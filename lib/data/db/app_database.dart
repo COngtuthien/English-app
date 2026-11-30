@@ -9,7 +9,7 @@ import 'package:sqflite/sqflite.dart';
 const int kContentVersion = 1;
 
 /// Schema version of the user (progress) database.
-const int kUserSchemaVersion = 1;
+const int kUserSchemaVersion = 2;
 
 /// Opens the two databases used by the app:
 ///  * the read-only **content** database shipped inside the APK (copied once to app storage), and
@@ -22,18 +22,46 @@ class AppDatabase {
   final String contentPath;
   final String userPath;
 
-  AppDatabase._(this.db, this.contentPath, this.userPath);
+  final bool hasLessons;
+
+  AppDatabase._(this.db, this.contentPath, this.userPath, {this.hasLessons = false});
 
   static Future<AppDatabase> openForApp() async {
     final dir = await getDatabasesPath();
     await Directory(dir).create(recursive: true);
     final contentPath = await _ensureContentDb(dir);
     final userPath = p.join(dir, 'user.db');
-    return open(contentPath: contentPath, userPath: userPath, factory: databaseFactory);
+    await _snapshotBeforeMigration(userPath);
+    return open(contentPath: contentPath, userPath: userPath, lessonsPath: p.join(dir, 'lessons.db'), factory: databaseFactory);
+  }
+
+  /// Copies user.db to `user_backup_v<old>.db` before a schema upgrade, so a failed migration can be
+  /// recovered by hand (rollback strategy). Only done once per old version.
+  static Future<void> _snapshotBeforeMigration(String userPath) async {
+    final f = File(userPath);
+    if (!await f.exists()) return;
+    Database? d;
+    int version;
+    try {
+      d = await openReadOnlyDatabase(userPath);
+      version = await d.getVersion();
+    } catch (_) {
+      return;
+    } finally {
+      await d?.close();
+    }
+    if (version >= kUserSchemaVersion || version < 1) return;
+    final snap = File(p.join(p.dirname(userPath), 'user_backup_v$version.db'));
+    if (!await snap.exists()) await f.copy(snap.path);
   }
 
   /// Opens with explicit paths (used by tests with sqflite_common_ffi).
-  static Future<AppDatabase> open({required String contentPath, required String userPath, required DatabaseFactory factory}) async {
+  static Future<AppDatabase> open({
+    required String contentPath,
+    required String userPath,
+    String? lessonsPath,
+    required DatabaseFactory factory,
+  }) async {
     final db = await factory.openDatabase(
       userPath,
       options: OpenDatabaseOptions(
@@ -43,7 +71,7 @@ class AppDatabase {
         },
         onCreate: (db, version) async {
           final batch = db.batch();
-          for (final stmt in userSchemaV1) {
+          for (final stmt in [...userSchemaV1, ...userSchemaV2]) {
             batch.execute(stmt);
           }
           await batch.commit(noResult: true);
@@ -59,11 +87,15 @@ class AppDatabase {
     );
     // sqflite returns the same connection if the user DB is opened again (e.g. when Android re-creates
     // the activity in a living process), so only attach the content DB once.
-    final attached = (await db.rawQuery('PRAGMA database_list')).any((r) => r['name'] == 'c');
-    if (!attached) {
+    final names = (await db.rawQuery('PRAGMA database_list')).map((r) => r['name']).toSet();
+    if (!names.contains('c')) {
       await db.execute('ATTACH DATABASE ? AS c', [contentPath]);
     }
-    return AppDatabase._(db, contentPath, userPath);
+    // Lesson content (Speaking & Writing) – a separate, rebuildable database (see LessonStore).
+    if (lessonsPath != null && !names.contains('l')) {
+      await db.execute('ATTACH DATABASE ? AS l', [lessonsPath]);
+    }
+    return AppDatabase._(db, contentPath, userPath, hasLessons: lessonsPath != null);
   }
 
   Future<void> close() => db.close();
@@ -167,8 +199,79 @@ const List<String> userSchemaV1 = [
        study_ms INTEGER NOT NULL DEFAULT 0)''',
 ];
 
-/// Future schema migrations: version -> statements.
-const Map<int, List<String>> userMigrations = {};
+/// Version 2 (app 1.1.0): Speaking & Writing learning progress. Lesson ids are stable string ids
+/// from the lesson content packs; the content itself lives in lessons.db (schema `l`).
+const List<String> userSchemaV2 = [
+  '''CREATE TABLE IF NOT EXISTS lesson_progress(
+       lesson_id TEXT PRIMARY KEY,
+       status INTEGER NOT NULL DEFAULT 1 CHECK(status IN (1,2)),
+       open_count INTEGER NOT NULL DEFAULT 0,
+       first_opened INTEGER,
+       last_opened INTEGER,
+       completed_at INTEGER)''',
+  'CREATE TABLE IF NOT EXISTS lesson_bookmarks(lesson_id TEXT PRIMARY KEY, created_at INTEGER NOT NULL)',
+  '''CREATE TABLE IF NOT EXISTS saved_phrases(
+       phrase_key TEXT PRIMARY KEY,
+       phrase TEXT NOT NULL,
+       meaning_vi TEXT,
+       lesson_id TEXT,
+       area TEXT NOT NULL CHECK(area IN ('speaking','writing')),
+       entry_id INTEGER,
+       created_at INTEGER NOT NULL)''',
+  '''CREATE TABLE IF NOT EXISTS phrase_cards(
+       phrase_key TEXT PRIMARY KEY REFERENCES saved_phrases(phrase_key) ON DELETE CASCADE,
+       state INTEGER NOT NULL,
+       step INTEGER,
+       stability REAL,
+       difficulty REAL,
+       due INTEGER NOT NULL,
+       last_review INTEGER,
+       reps INTEGER NOT NULL DEFAULT 0,
+       lapses INTEGER NOT NULL DEFAULT 0,
+       last_rating INTEGER,
+       created_at INTEGER NOT NULL)''',
+  'CREATE INDEX IF NOT EXISTS idx_phrase_due ON phrase_cards(due)',
+  '''CREATE TABLE IF NOT EXISTS phrase_reviews(
+       id INTEGER PRIMARY KEY AUTOINCREMENT,
+       phrase_key TEXT NOT NULL,
+       rating INTEGER NOT NULL CHECK(rating BETWEEN 1 AND 4),
+       reviewed_at INTEGER NOT NULL,
+       local_day TEXT NOT NULL)''',
+  '''CREATE TABLE IF NOT EXISTS speaking_sessions(
+       id INTEGER PRIMARY KEY AUTOINCREMENT,
+       lesson_id TEXT NOT NULL,
+       part INTEGER NOT NULL,
+       started_at INTEGER NOT NULL,
+       prep_seconds INTEGER NOT NULL DEFAULT 0,
+       speak_seconds INTEGER NOT NULL DEFAULT 0,
+       checklist TEXT,
+       note TEXT,
+       recording_id INTEGER,
+       local_day TEXT NOT NULL)''',
+  'CREATE INDEX IF NOT EXISTS idx_speaking_sessions_lesson ON speaking_sessions(lesson_id)',
+  '''CREATE TABLE IF NOT EXISTS speaking_recordings(
+       id INTEGER PRIMARY KEY AUTOINCREMENT,
+       lesson_id TEXT NOT NULL,
+       file_name TEXT NOT NULL,
+       duration_ms INTEGER NOT NULL DEFAULT 0,
+       created_at INTEGER NOT NULL)''',
+  '''CREATE TABLE IF NOT EXISTS writing_drafts(
+       id INTEGER PRIMARY KEY AUTOINCREMENT,
+       lesson_id TEXT,
+       task INTEGER NOT NULL CHECK(task IN (1,2)),
+       prompt TEXT NOT NULL DEFAULT '',
+       body TEXT NOT NULL DEFAULT '',
+       word_count INTEGER NOT NULL DEFAULT 0,
+       elapsed_seconds INTEGER NOT NULL DEFAULT 0,
+       status TEXT NOT NULL DEFAULT 'draft' CHECK(status IN ('draft','submitted')),
+       checklist TEXT,
+       created_at INTEGER NOT NULL,
+       updated_at INTEGER NOT NULL)''',
+  'CREATE INDEX IF NOT EXISTS idx_drafts_lesson ON writing_drafts(lesson_id)',
+];
+
+/// Schema migrations: version -> statements (applied in order on upgrade).
+const Map<int, List<String>> userMigrations = {2: userSchemaV2};
 
 /// Tables included in backups, in restore order.
 const List<String> backupTables = [
@@ -181,4 +284,12 @@ const List<String> backupTables = [
   'achievements',
   'user_settings',
   'study_activity',
+  // v2 – Speaking & Writing (recording audio files are not part of backups)
+  'lesson_progress',
+  'lesson_bookmarks',
+  'saved_phrases',
+  'phrase_cards',
+  'phrase_reviews',
+  'speaking_sessions',
+  'writing_drafts',
 ];

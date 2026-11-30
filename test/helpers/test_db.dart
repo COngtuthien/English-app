@@ -14,12 +14,17 @@ class TestDb {
 
   static String? _contentCopy;
 
-  static Future<TestDb> open({String? userDbPath}) async {
+  static Future<TestDb> open({String? userDbPath, bool withLessons = false}) async {
     sqfliteFfiInit();
     final dir = await Directory.systemTemp.createTemp('ivm_test_');
     _contentCopy ??= await _copyContent();
     final userPath = userDbPath ?? p.join(dir.path, 'user.db');
-    final db = await AppDatabase.open(contentPath: _contentCopy!, userPath: userPath, factory: databaseFactoryFfiNoIsolate);
+    final db = await AppDatabase.open(
+      contentPath: _contentCopy!,
+      userPath: userPath,
+      lessonsPath: withLessons ? p.join(dir.path, 'lessons.db') : null,
+      factory: databaseFactoryFfiNoIsolate,
+    );
     return TestDb(db, dir);
   }
 

@@ -1,0 +1,23 @@
+{
+ "format": "ielts-lesson-manifest",
+ "packs": [
+  {
+   "id": "speaking-core",
+   "version": 1,
+   "file": "assets/content/packs/speaking-core.json",
+   "lessons": 4
+  },
+  {
+   "id": "writing-core",
+   "version": 1,
+   "file": "assets/content/packs/writing-core.json",
+   "lessons": 2
+  },
+  {
+   "id": "forecast-2026-q4",
+   "version": 1,
+   "file": "assets/content/packs/forecast-2026-q4.json",
+   "lessons": 0
+  }
+ ]
+}

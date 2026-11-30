@@ -19,7 +19,11 @@ class BackupSummary {
   final DateTime createdAt;
   final int schemaVersion;
   final Map<String, int> rowCounts;
-  const BackupSummary(this.createdAt, this.schemaVersion, this.rowCounts);
+
+  /// Tables contained in the backup. Older backups (schema 1) do not contain the Speaking & Writing
+  /// tables; restoring them leaves that newer data untouched.
+  final Set<String> tables;
+  const BackupSummary(this.createdAt, this.schemaVersion, this.rowCounts, [this.tables = const {}]);
   int get learnedWords => rowCounts['learning_cards'] ?? 0;
 }
 
@@ -28,7 +32,7 @@ class BackupSummary {
 class BackupService {
   final Database db;
   final String appVersion;
-  BackupService(this.db, {this.appVersion = '1.0.5'});
+  BackupService(this.db, {this.appVersion = '1.1.0'});
 
   Future<Uint8List> exportBytes({DateTime? now}) async {
     final data = <String, Object?>{};
@@ -75,7 +79,6 @@ class BackupService {
     for (final t in backupTables) {
       final rows = data[t];
       if (rows == null) {
-        tables[t] = [];
         counts[t] = 0;
         continue;
       }
@@ -97,17 +100,19 @@ class BackupService {
     } catch (_) {
       throw BackupException('Ngày tạo bản sao lưu không hợp lệ.');
     }
-    return (BackupSummary(created, schema, counts), tables);
+    return (BackupSummary(created, schema, counts, tables.keys.toSet()), tables);
   }
 
-  /// Replaces all user data with the backup inside one transaction (all-or-nothing).
+  /// Replaces the user data contained in the backup inside one transaction (all-or-nothing).
+  /// Tables that the backup does not contain (e.g. Speaking & Writing progress in a 1.0.x backup) are kept.
   Future<BackupSummary> restore(Uint8List bytes) async {
     final (summary, tables) = await validate(bytes);
     await db.transaction((txn) async {
       for (final t in backupTables.reversed) {
-        await txn.delete(t);
+        if (tables.containsKey(t)) await txn.delete(t);
       }
       for (final t in backupTables) {
+        if (!tables.containsKey(t)) continue;
         final batch = txn.batch();
         for (final row in tables[t]!) {
           batch.insert(t, row);

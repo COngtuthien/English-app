@@ -27,6 +27,8 @@ dependencies:
   flutter_timezone: ^5.1.1
   collection: ^1.19.1
   crypto: ^3.0.6
+  record: ^6.2.1
+  audioplayers: ^6.7.1
 
 dev_dependencies:
   flutter_test:
@@ -43,6 +45,8 @@ flutter:
   assets:
     - assets/db/
     - assets/images/
+    - assets/content/
+    - assets/content/packs/
   fonts:
     - family: BeVietnamPro
       fonts:

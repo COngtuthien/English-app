@@ -1,13 +1,17 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/date_symbol_data_local.dart';
+import 'package:path/path.dart' as p;
+import 'package:path_provider/path_provider.dart';
 
 import 'app.dart';
 import 'core/theme/app_theme.dart';
 import 'data/db/app_database.dart';
+import 'data/lessons/content_sync.dart';
 import 'data/repositories/settings_repository.dart';
 import 'providers.dart';
 
@@ -28,6 +32,7 @@ class BootstrapApp extends StatefulWidget {
 class _BootstrapAppState extends State<BootstrapApp> {
   AppDatabase? _db;
   AppSettings? _settings;
+  Directory? _packsDir;
   Object? _error;
 
   @override
@@ -43,6 +48,10 @@ class _BootstrapAppState extends State<BootstrapApp> {
       await initializeDateFormatting('vi');
       final db = await AppDatabase.openForApp();
       final settings = await SettingsRepository(db.db).load();
+      // Speaking & Writing lessons: import bundled content packs into lessons.db when they are new
+      // or updated (first launch after install/upgrade). User progress is not touched.
+      final packsDir = Directory(p.join((await getApplicationSupportDirectory()).path, 'content_packs'));
+      await ContentSync(db.db, importedDir: packsDir).syncBundled();
       // keep the splash visible briefly so it does not flash
       final elapsed = DateTime.now().difference(started);
       if (elapsed < const Duration(milliseconds: 700)) {
@@ -51,6 +60,7 @@ class _BootstrapAppState extends State<BootstrapApp> {
       setState(() {
         _db = db;
         _settings = settings;
+        _packsDir = packsDir;
       });
     } catch (e) {
       setState(() => _error = e);
@@ -61,7 +71,11 @@ class _BootstrapAppState extends State<BootstrapApp> {
   Widget build(BuildContext context) {
     if (_db != null && _settings != null) {
       return ProviderScope(
-        overrides: [databaseProvider.overrideWithValue(_db!), initialSettingsProvider.overrideWithValue(_settings!)],
+        overrides: [
+          databaseProvider.overrideWithValue(_db!),
+          initialSettingsProvider.overrideWithValue(_settings!),
+          contentPacksDirProvider.overrideWithValue(_packsDir),
+        ],
         child: const IeltsVocabularyApp(),
       );
     }
@@ -111,7 +125,7 @@ class SplashScreen extends StatelessWidget {
                   if (error == null) ...[
                     const SizedBox(width: 28, height: 28, child: CircularProgressIndicator(color: Colors.white, strokeWidth: 3)),
                     const SizedBox(height: 14),
-                    Text('Đang chuẩn bị dữ liệu từ vựng…', style: TextStyle(color: Colors.white.withValues(alpha: 0.85))),
+                    Text('Đang chuẩn bị dữ liệu từ vựng và bài học…', style: TextStyle(color: Colors.white.withValues(alpha: 0.85))),
                   ] else ...[
                     const Icon(Icons.error_outline, color: Colors.white, size: 40),
                     const SizedBox(height: 12),
