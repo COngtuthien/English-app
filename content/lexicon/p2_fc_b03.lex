@@ -160,3 +160,9 @@ vi: vật lộn, chiến đấu với
 en: to try very hard to deal with something difficult
 ex: Commuters battle the traffic every morning. || Người đi làm vật lộn với giao thông mỗi sáng.
 forms: battling; battled
+
+@ be fully present
+type: collocation
+vi: hoàn toàn sống trong hiện tại, tập trung trọn vẹn
+en: to give all your attention to what is happening now
+ex: When you are with your family, try to be fully present. || Khi ở bên gia đình, hãy cố gắng tập trung trọn vẹn.
