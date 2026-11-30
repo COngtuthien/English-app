@@ -270,3 +270,9 @@ vi: màn hình điện thoại
 en: the display of a mobile phone
 ex: Staring at your phone screen before bed can affect your sleep. || Nhìn màn hình điện thoại trước khi ngủ có thể ảnh hưởng giấc ngủ.
 forms: phone screens
+
+@ nervous around
+type: collocation
+vi: lo lắng, e sợ khi ở gần
+en: feeling worried or uncomfortable when you are near someone or something
+ex: Some children are nervous around large dogs. || Một số trẻ em e sợ khi ở gần những con chó lớn.
