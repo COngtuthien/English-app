@@ -60,12 +60,13 @@ class _LessonListScreenState extends ConsumerState<LessonListScreen> {
     final topics = ref.watch(topicFamiliesProvider(_area)).valueOrNull ?? const [];
     final color = areaColor(_area);
     final qtypes = <String>{
-      if (_f.kinds.length == 1) ...switch (_f.kinds.first) {
-        LessonKind.p3 => const ['opinion', 'compare', 'cause', 'solution', 'predict', 'evaluate', 'explain', 'hypothetical'],
-        LessonKind.t1 => const ['line', 'bar', 'pie', 'table', 'mixed', 'process', 'map', 'multi'],
-        LessonKind.t2 => const ['opinion', 'discuss', 'advdis', 'problem', 'cause', 'twopart', 'posneg', 'mixed'],
-        _ => const <String>[],
-      },
+      if (_f.kinds.length == 1)
+        ...switch (_f.kinds.first) {
+          LessonKind.p3 => const ['opinion', 'compare', 'cause', 'solution', 'predict', 'evaluate', 'explain', 'hypothetical'],
+          LessonKind.t1 => const ['line', 'bar', 'pie', 'table', 'mixed', 'process', 'map', 'multi'],
+          LessonKind.t2 => const ['opinion', 'discuss', 'advdis', 'problem', 'cause', 'twopart', 'posneg', 'mixed'],
+          _ => const <String>[],
+        },
     };
     return Scaffold(
       appBar: AppBar(title: Text(widget.title)),
@@ -99,8 +100,18 @@ class _LessonListScreenState extends ConsumerState<LessonListScreen> {
               padding: const EdgeInsets.symmetric(horizontal: 16),
               children: [
                 _chip('Đã lưu', _f.bookmarkedOnly, () => setState(() => _f = _f.copyWith(bookmarkedOnly: !_f.bookmarkedOnly)), color),
-                _chip('Chưa học', _f.status == 0, () => setState(() => _f = _f.status == 0 ? _f.copyWith(clearStatus: true) : _f.copyWith(status: 0)), color),
-                _chip('Đã xong', _f.status == 2, () => setState(() => _f = _f.status == 2 ? _f.copyWith(clearStatus: true) : _f.copyWith(status: 2)), color),
+                _chip(
+                  'Chưa học',
+                  _f.status == 0,
+                  () => setState(() => _f = _f.status == 0 ? _f.copyWith(clearStatus: true) : _f.copyWith(status: 0)),
+                  color,
+                ),
+                _chip(
+                  'Đã xong',
+                  _f.status == 2,
+                  () => setState(() => _f = _f.status == 2 ? _f.copyWith(clearStatus: true) : _f.copyWith(status: 2)),
+                  color,
+                ),
                 if (topics.isNotEmpty)
                   Padding(
                     padding: const EdgeInsets.only(right: 8),
@@ -110,7 +121,13 @@ class _LessonListScreenState extends ConsumerState<LessonListScreen> {
                       onPressed: () => _pickTopic(topics),
                     ),
                   ),
-                for (final q in qtypes) _chip(qtypeLabel(_f.kinds.first, q), _f.qtype == q, () => setState(() => _f = _f.qtype == q ? _f.copyWith(clearQtype: true) : _f.copyWith(qtype: q)), color),
+                for (final q in qtypes)
+                  _chip(
+                    qtypeLabel(_f.kinds.first, q),
+                    _f.qtype == q,
+                    () => setState(() => _f = _f.qtype == q ? _f.copyWith(clearQtype: true) : _f.copyWith(qtype: q)),
+                    color,
+                  ),
               ],
             ),
           ),
@@ -293,12 +310,14 @@ class _ForecastScreenState extends ConsumerState<ForecastScreen> {
             list.when(
               data: (items) => Column(
                 children: [
-                  if (items.isEmpty)
-                    const Padding(padding: EdgeInsets.all(24), child: Text('Không có bài cho bộ lọc này.')),
+                  if (items.isEmpty) const Padding(padding: EdgeInsets.all(24), child: Text('Không có bài cho bộ lọc này.')),
                   for (final l in items) LessonTile(l),
                 ],
               ),
-              loading: () => const Padding(padding: EdgeInsets.all(32), child: Center(child: CircularProgressIndicator())),
+              loading: () => const Padding(
+                padding: EdgeInsets.all(32),
+                child: Center(child: CircularProgressIndicator()),
+              ),
               error: (e, _) => ErrorView(e),
             ),
             const SectionHeader('Nguồn tham khảo & ngày kiểm tra'),
@@ -335,7 +354,10 @@ class _SourceList extends ConsumerWidget {
                   const SizedBox(height: 2),
                   Text(s.note, style: const TextStyle(fontSize: 13, height: 1.4)),
                   const SizedBox(height: 4),
-                  Text('Đăng/cập nhật: ${s.published} • Đã kiểm tra: ${s.verified}', style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
+                  Text(
+                    'Đăng/cập nhật: ${s.published} • Đã kiểm tra: ${s.verified}',
+                    style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant),
+                  ),
                   Text('Quyền sử dụng: ${s.rights}', style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
                   if (s.url.isNotEmpty) SelectableText(s.url, style: const TextStyle(fontSize: 12)),
                 ],
@@ -462,7 +484,11 @@ class _PhraseReviewScreenState extends ConsumerState<PhraseReviewScreen> {
       body: items == null
           ? const LoadingView()
           : items.isEmpty
-          ? const EmptyState(icon: Icons.inbox_rounded, title: 'Chưa có cụm từ để ôn', message: 'Hãy lưu cụm từ từ các bài mẫu Speaking/Writing.')
+          ? const EmptyState(
+              icon: Icons.inbox_rounded,
+              title: 'Chưa có cụm từ để ôn',
+              message: 'Hãy lưu cụm từ từ các bài mẫu Speaking/Writing.',
+            )
           : _i >= items.length
           ? EmptyState(
               icon: Icons.celebration_rounded,
@@ -507,11 +533,23 @@ class _PhraseReviewScreenState extends ConsumerState<PhraseReviewScreen> {
                                     ),
                                     if (_entry != null) ...[
                                       const SizedBox(height: 8),
-                                      Text(_entry!.en, textAlign: TextAlign.center, style: TextStyle(color: cs.onSurfaceVariant)),
+                                      Text(
+                                        _entry!.en,
+                                        textAlign: TextAlign.center,
+                                        style: TextStyle(color: cs.onSurfaceVariant),
+                                      ),
                                       if (_entry!.example != null) ...[
                                         const SizedBox(height: 12),
-                                        Text(_entry!.example![0], textAlign: TextAlign.center, style: const TextStyle(fontStyle: FontStyle.italic)),
-                                        Text(_entry!.example![1], textAlign: TextAlign.center, style: TextStyle(color: cs.onSurfaceVariant)),
+                                        Text(
+                                          _entry!.example![0],
+                                          textAlign: TextAlign.center,
+                                          style: const TextStyle(fontStyle: FontStyle.italic),
+                                        ),
+                                        Text(
+                                          _entry!.example![1],
+                                          textAlign: TextAlign.center,
+                                          style: TextStyle(color: cs.onSurfaceVariant),
+                                        ),
                                       ],
                                     ],
                                   ],
@@ -588,7 +626,10 @@ class LessonProgressScreen extends ConsumerWidget {
                           children: [
                             Text(k.label, style: const TextStyle(fontWeight: FontWeight.w700)),
                             const Spacer(),
-                            Text('${s.completed[k] ?? 0}/${s.total[k] ?? 0}', style: TextStyle(color: color, fontWeight: FontWeight.w800)),
+                            Text(
+                              '${s.completed[k] ?? 0}/${s.total[k] ?? 0}',
+                              style: TextStyle(color: color, fontWeight: FontWeight.w800),
+                            ),
                           ],
                         ),
                         const SizedBox(height: 8),
@@ -605,22 +646,44 @@ class LessonProgressScreen extends ConsumerWidget {
               const SizedBox(height: 6),
               Row(
                 children: [
-                  Expanded(child: StatTile(label: 'Câu hỏi đã lưu', value: '${s.bookmarks}', icon: Icons.bookmark_rounded, color: color)),
+                  Expanded(
+                    child: StatTile(label: 'Câu hỏi đã lưu', value: '${s.bookmarks}', icon: Icons.bookmark_rounded, color: color),
+                  ),
                   const SizedBox(width: 10),
-                  Expanded(child: StatTile(label: 'Cụm từ đã lưu', value: '${s.savedPhrases}', icon: Icons.style_rounded, color: AppColors.teal)),
+                  Expanded(
+                    child: StatTile(label: 'Cụm từ đã lưu', value: '${s.savedPhrases}', icon: Icons.style_rounded, color: AppColors.teal),
+                  ),
                 ],
               ),
               const SizedBox(height: 10),
               Row(
                 children: [
                   if (area == 'speaking') ...[
-                    Expanded(child: StatTile(label: 'Lượt luyện nói', value: '${s.practiceSessions}', icon: Icons.mic_rounded, color: AppColors.amber)),
+                    Expanded(
+                      child: StatTile(
+                        label: 'Lượt luyện nói',
+                        value: '${s.practiceSessions}',
+                        icon: Icons.mic_rounded,
+                        color: AppColors.amber,
+                      ),
+                    ),
                     const SizedBox(width: 10),
-                    Expanded(child: StatTile(label: 'Bản ghi âm', value: '${s.recordings}', icon: Icons.graphic_eq_rounded, color: AppColors.indigo)),
+                    Expanded(
+                      child: StatTile(
+                        label: 'Bản ghi âm',
+                        value: '${s.recordings}',
+                        icon: Icons.graphic_eq_rounded,
+                        color: AppColors.indigo,
+                      ),
+                    ),
                   ] else ...[
-                    Expanded(child: StatTile(label: 'Bài nháp', value: '${s.drafts}', icon: Icons.edit_document, color: AppColors.amber)),
+                    Expanded(
+                      child: StatTile(label: 'Bài nháp', value: '${s.drafts}', icon: Icons.edit_document, color: AppColors.amber),
+                    ),
                     const SizedBox(width: 10),
-                    Expanded(child: StatTile(label: 'Bài đã nộp', value: '${s.submitted}', icon: Icons.task_alt_rounded, color: AppColors.indigo)),
+                    Expanded(
+                      child: StatTile(label: 'Bài đã nộp', value: '${s.submitted}', icon: Icons.task_alt_rounded, color: AppColors.indigo),
+                    ),
                   ],
                 ],
               ),

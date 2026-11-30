@@ -79,10 +79,7 @@ const task2Guides = [
     'Câu hỏi hai phần',
     'Đề có hai câu hỏi trực tiếp, ví dụ "Why is this happening? Is it a positive or negative development?".',
     'Mở bài (trả lời ngắn cả 2 câu) → Thân bài 1 (trả lời câu hỏi 1) → Thân bài 2 (trả lời câu hỏi 2) → Kết bài.',
-    [
-      'Trả lời đầy đủ CẢ HAI câu hỏi với độ sâu tương đương.',
-      'Đây là dạng dễ lạc đề nhất nếu chỉ tập trung vào một câu hỏi.',
-    ],
+    ['Trả lời đầy đủ CẢ HAI câu hỏi với độ sâu tương đương.', 'Đây là dạng dễ lạc đề nhất nếu chỉ tập trung vào một câu hỏi.'],
     'Nowadays many people choose to buy second-hand goods. Why do people do this? Should governments encourage it?',
   ),
   TypeGuide(
@@ -91,9 +88,7 @@ const task2Guides = [
     'Xu hướng tích cực hay tiêu cực',
     '"Is this a positive or negative development?"',
     'Mở bài (quan điểm: chủ yếu tích cực/tiêu cực) → Thân bài 1 (mặt được nhấn mạnh) → Thân bài 2 (mặt còn lại / nhượng bộ) → Kết bài.',
-    [
-      'Giống dạng Opinion: cần phán đoán rõ ràng, không chỉ liệt kê mặt tốt – xấu.',
-    ],
+    ['Giống dạng Opinion: cần phán đoán rõ ràng, không chỉ liệt kê mặt tốt – xấu.'],
     'More people are now living alone than in the past. Is this a positive or negative development?',
   ),
   TypeGuide(

@@ -116,9 +116,9 @@ class _WritingEditorScreenState extends ConsumerState<WritingEditorScreen> {
       if (!mounted) return;
       setState(() => _elapsed++);
       if (_elapsed == _limitSeconds) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Hết ${_limitSeconds ~/ 60} phút gợi ý cho Task $_task. Hãy hoàn thiện và kiểm tra bài.')),
-        );
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(SnackBar(content: Text('Hết ${_limitSeconds ~/ 60} phút gợi ý cho Task $_task. Hãy hoàn thiện và kiểm tra bài.')));
       }
     });
     setState(() => _running = true);
@@ -142,7 +142,12 @@ class _WritingEditorScreenState extends ConsumerState<WritingEditorScreen> {
 
   @override
   Widget build(BuildContext context) {
-    if (_loading) return Scaffold(appBar: AppBar(title: const Text('Luyện viết')), body: const LoadingView());
+    if (_loading) {
+      return Scaffold(
+        appBar: AppBar(title: const Text('Luyện viết')),
+        body: const LoadingView(),
+      );
+    }
     final words = wordCount(_text.text);
     final cs = Theme.of(context).colorScheme;
     final left = _limitSeconds - _elapsed;
@@ -155,7 +160,11 @@ class _WritingEditorScreenState extends ConsumerState<WritingEditorScreen> {
         appBar: AppBar(
           title: Text('Task $_task${submitted ? ' • đã nộp' : ''}'),
           actions: [
-            IconButton(tooltip: 'Dàn ý & gợi ý', icon: const Icon(Icons.account_tree_outlined), onPressed: _lesson == null ? null : _showPlan),
+            IconButton(
+              tooltip: 'Dàn ý & gợi ý',
+              icon: const Icon(Icons.account_tree_outlined),
+              onPressed: _lesson == null ? null : _showPlan,
+            ),
             IconButton(tooltip: 'Kiểm tra bài (hỗ trợ viết)', icon: const Icon(Icons.fact_check_outlined), onPressed: _showChecks),
             PopupMenuButton<String>(
               onSelected: (v) {
@@ -216,7 +225,11 @@ class _WritingEditorScreenState extends ConsumerState<WritingEditorScreen> {
                 ],
               ),
             ),
-            LinearProgressIndicator(value: (words / _minWords).clamp(0, 1).toDouble(), minHeight: 3, color: words >= _minWords ? AppColors.success : writingColor),
+            LinearProgressIndicator(
+              value: (words / _minWords).clamp(0, 1).toDouble(),
+              minHeight: 3,
+              color: words >= _minWords ? AppColors.success : writingColor,
+            ),
             // ------------------------------------------- prompt
             if (_draft!.prompt.isNotEmpty)
               Material(
@@ -245,10 +258,7 @@ class _WritingEditorScreenState extends ConsumerState<WritingEditorScreen> {
             if (_promptOpen && _lesson?.chart != null)
               ConstrainedBox(
                 constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * 0.42),
-                child: SingleChildScrollView(
-                  padding: const EdgeInsets.fromLTRB(12, 0, 12, 0),
-                  child: Task1Visual(_lesson!.chart!),
-                ),
+                child: SingleChildScrollView(padding: const EdgeInsets.fromLTRB(12, 0, 12, 0), child: Task1Visual(_lesson!.chart!)),
               ),
             const Divider(height: 1),
             Expanded(
@@ -342,7 +352,8 @@ class _WritingEditorScreenState extends ConsumerState<WritingEditorScreen> {
             if (l.overview != null) ...[const SizedBox(height: 10), LabeledStep(label: 'Overview', text: l.overview!, color: writingColor)],
             if (l.thesis != null) ...[const SizedBox(height: 10), LabeledStep(label: 'Luận điểm', text: l.thesis!, color: writingColor)],
             const SizedBox(height: 8),
-            for (var i = 0; i < l.plan.length; i++) LabeledStep(index: i + 1, label: l.plan[i][0], text: l.plan[i][1], color: AppColors.teal),
+            for (var i = 0; i < l.plan.length; i++)
+              LabeledStep(index: i + 1, label: l.plan[i][0], text: l.plan[i][1], color: AppColors.teal),
             if (l.ideas.isNotEmpty) ...[
               const SizedBox(height: 8),
               const Text('Ý tưởng', style: TextStyle(fontWeight: FontWeight.w800)),
@@ -476,14 +487,19 @@ class _WritingEditorScreenState extends ConsumerState<WritingEditorScreen> {
       final go = await confirmDialog(
         context,
         title: 'Viết trước đã?',
-        message: 'Bạn nên viết ít nhất khoảng ${(_minWords * 0.6).round()} từ hoặc nộp bài trước khi xem bài mẫu, để tự so sánh hiệu quả hơn. Vẫn mở bài mẫu?',
+        message:
+            'Bạn nên viết ít nhất khoảng ${(_minWords * 0.6).round()} từ hoặc nộp bài trước khi xem bài mẫu, để tự so sánh hiệu quả hơn. Vẫn mở bài mẫu?',
         confirm: 'Vẫn mở',
       );
       if (!go || !mounted) return;
     }
     await _save();
     if (!mounted) return;
-    Navigator.of(context).push(MaterialPageRoute(builder: (_) => _CompareScreen(lesson: l, mine: _text.text)));
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => _CompareScreen(lesson: l, mine: _text.text),
+      ),
+    );
   }
 
   Future<void> _export() async {
@@ -529,7 +545,12 @@ class _CompareScreen extends ConsumerWidget {
       child: Scaffold(
         appBar: AppBar(
           title: const Text('So sánh với bài mẫu'),
-          bottom: const TabBar(tabs: [Tab(text: 'Bài của bạn'), Tab(text: 'Bài mẫu')]),
+          bottom: const TabBar(
+            tabs: [
+              Tab(text: 'Bài của bạn'),
+              Tab(text: 'Bài mẫu'),
+            ],
+          ),
         ),
         body: TabBarView(
           children: [
@@ -556,7 +577,9 @@ class _CompareScreen extends ConsumerWidget {
                         const Text('Gợi ý so sánh', style: TextStyle(fontWeight: FontWeight.w800)),
                         const SizedBox(height: 6),
                         for (final s in [
-                          lesson.kind == LessonKind.t1 ? 'Overview của bạn có nêu cùng đặc điểm chính như bài mẫu không?' : 'Luận điểm của bạn có rõ ràng như câu thesis của bài mẫu không?',
+                          lesson.kind == LessonKind.t1
+                              ? 'Overview của bạn có nêu cùng đặc điểm chính như bài mẫu không?'
+                              : 'Luận điểm của bạn có rõ ràng như câu thesis của bài mẫu không?',
                           'Mỗi đoạn của bạn có một ý chính/câu chủ đề không?',
                           'Bạn dùng được những cụm từ nào tương tự phần từ khóa của bài mẫu?',
                           'Chọn chế độ "Từng câu" ở tab Bài mẫu để xem phân tích từng câu.',

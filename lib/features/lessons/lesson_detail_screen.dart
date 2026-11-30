@@ -60,7 +60,11 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
         lesson,
         builder: (l) {
           if (l == null) {
-            return const EmptyState(icon: Icons.search_off_rounded, title: 'Không tìm thấy bài học', message: 'Bài học này không còn trong gói nội dung.');
+            return const EmptyState(
+              icon: Icons.search_off_rounded,
+              title: 'Không tìm thấy bài học',
+              message: 'Bài học này không còn trong gói nội dung.',
+            );
           }
           return _body(context, l, prefs);
         },
@@ -157,7 +161,12 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
                   Expanded(
                     child: SelectableText(
                       l.question,
-                      style: TextStyle(color: Colors.white, fontSize: (l.kind == LessonKind.t1 || l.kind == LessonKind.t2 ? 16 : 19) * sc, fontWeight: FontWeight.w700, height: 1.35),
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontSize: (l.kind == LessonKind.t1 || l.kind == LessonKind.t2 ? 16 : 19) * sc,
+                        fontWeight: FontWeight.w700,
+                        height: 1.35,
+                      ),
                     ),
                   ),
                   SpeakButton(l.question, color: Colors.white),
@@ -165,15 +174,25 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
               ),
               if (l.bullets.isNotEmpty) ...[
                 const SizedBox(height: 6),
-                Text('You should say:', style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontStyle: FontStyle.italic)),
+                Text(
+                  'You should say:',
+                  style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontStyle: FontStyle.italic),
+                ),
                 for (final b in l.bullets)
                   Padding(
                     padding: const EdgeInsets.only(top: 4, left: 4),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text('• ${b[0]}', style: TextStyle(color: Colors.white, fontSize: 15 * sc, fontWeight: FontWeight.w600)),
-                        if (showVi) Text('   ${b[1]}', style: TextStyle(color: Colors.white.withValues(alpha: 0.8), fontSize: 13.5 * sc)),
+                        Text(
+                          '• ${b[0]}',
+                          style: TextStyle(color: Colors.white, fontSize: 15 * sc, fontWeight: FontWeight.w600),
+                        ),
+                        if (showVi)
+                          Text(
+                            '   ${b[1]}',
+                            style: TextStyle(color: Colors.white.withValues(alpha: 0.8), fontSize: 13.5 * sc),
+                          ),
                       ],
                     ),
                   ),
@@ -184,7 +203,10 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
                   width: double.infinity,
                   padding: const EdgeInsets.all(10),
                   decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(12)),
-                  child: Text(l.questionVi, style: TextStyle(color: Colors.white, fontSize: 14.5 * sc, height: 1.45)),
+                  child: Text(
+                    l.questionVi,
+                    style: TextStyle(color: Colors.white, fontSize: 14.5 * sc, height: 1.45),
+                  ),
                 ),
               if (prefs.mode == TextMode.en)
                 Align(
@@ -251,7 +273,10 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(d[0], style: TextStyle(fontWeight: FontWeight.w700, color: color)),
+                      Text(
+                        d[0],
+                        style: TextStyle(fontWeight: FontWeight.w700, color: color),
+                      ),
                       const SizedBox(height: 2),
                       Text(d[1], style: t.copyWith(fontStyle: FontStyle.italic)),
                     ],
@@ -414,12 +439,18 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(g[0], style: TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5 * sc)),
+                      Text(
+                        g[0],
+                        style: TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5 * sc),
+                      ),
                       const SizedBox(height: 4),
                       Text(g[1], style: t),
                       if (g.length > 2 && g[2].isNotEmpty) ...[
                         const SizedBox(height: 4),
-                        Text('Ví dụ: ${g[2]}', style: t.copyWith(fontStyle: FontStyle.italic, color: cs.onSurfaceVariant)),
+                        Text(
+                          'Ví dụ: ${g[2]}',
+                          style: t.copyWith(fontStyle: FontStyle.italic, color: cs.onSurfaceVariant),
+                        ),
                       ],
                     ],
                   ),
@@ -454,7 +485,8 @@ class _LessonDetailScreenState extends ConsumerState<LessonDetailScreen> {
             icon: Icons.alt_route_rounded,
             color: const Color(0xFFEC4899),
             children: [
-              for (final a in l.alternatives) Bullet(a.replaceAll('=>', '→'), icon: Icons.swap_horiz_rounded, color: const Color(0xFFEC4899), scale: sc),
+              for (final a in l.alternatives)
+                Bullet(a.replaceAll('=>', '→'), icon: Icons.swap_horiz_rounded, color: const Color(0xFFEC4899), scale: sc),
               if (l.altStories.isNotEmpty) ...[
                 _sub('Câu chuyện / ví dụ thay thế'),
                 for (final a in l.altStories) Bullet(a, color: const Color(0xFFEC4899), scale: sc),
@@ -524,7 +556,10 @@ class _BodyDevCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(b[0], style: TextStyle(fontWeight: FontWeight.w800, color: color)),
+          Text(
+            b[0],
+            style: TextStyle(fontWeight: FontWeight.w800, color: color),
+          ),
           const SizedBox(height: 6),
           for (var i = 1; i < b.length && i <= labels.length; i++)
             Padding(
@@ -536,7 +571,10 @@ class _BodyDevCard extends StatelessWidget {
                       text: '${labels[i - 1]}: ',
                       style: const TextStyle(fontWeight: FontWeight.w700),
                     ),
-                    TextSpan(text: b[i], style: i == 1 ? const TextStyle(fontStyle: FontStyle.italic) : null),
+                    TextSpan(
+                      text: b[i],
+                      style: i == 1 ? const TextStyle(fontStyle: FontStyle.italic) : null,
+                    ),
                   ],
                 ),
                 style: TextStyle(fontSize: 14 * scale, height: 1.45),
@@ -669,7 +707,10 @@ class _ForecastInfo extends ConsumerWidget {
               const SizedBox(height: 6),
               Text('Tên chủ đề theo nguồn: "${lesson.forecastTitle}"', style: const TextStyle(fontStyle: FontStyle.italic, height: 1.4)),
             ],
-            if (lesson.forecastNote != null) ...[const SizedBox(height: 6), Text(lesson.forecastNote!, style: const TextStyle(height: 1.4))],
+            if (lesson.forecastNote != null) ...[
+              const SizedBox(height: 6),
+              Text(lesson.forecastNote!, style: const TextStyle(height: 1.4)),
+            ],
             const SizedBox(height: 6),
             for (final s in sources.where((s) => s.cls != 'original'))
               Padding(

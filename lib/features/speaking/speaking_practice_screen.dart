@@ -123,16 +123,18 @@ class _SpeakingPracticeScreenState extends ConsumerState<SpeakingPracticeScreen>
   }
 
   Future<void> _save(Lesson l) async {
-    await ref.read(lessonRepoProvider).saveSpeakingSession(
-      lessonId: l.id,
-      part: int.parse(l.kind.code.substring(1)),
-      startedAt: _started,
-      prepSeconds: _prepUsed,
-      speakSeconds: _speakUsed,
-      checklist: Map.of(_checks),
-      note: _sessionNote.text.trim().isEmpty ? null : _sessionNote.text.trim(),
-      recordingId: _recordingId,
-    );
+    await ref
+        .read(lessonRepoProvider)
+        .saveSpeakingSession(
+          lessonId: l.id,
+          part: int.parse(l.kind.code.substring(1)),
+          startedAt: _started,
+          prepSeconds: _prepUsed,
+          speakSeconds: _speakUsed,
+          checklist: Map.of(_checks),
+          note: _sessionNote.text.trim().isEmpty ? null : _sessionNote.text.trim(),
+          recordingId: _recordingId,
+        );
     bumpLessons(ref);
     if (!mounted) return;
     setState(() => _saved = true);
@@ -179,7 +181,9 @@ class _SpeakingPracticeScreenState extends ConsumerState<SpeakingPracticeScreen>
   Widget _body(BuildContext context, Lesson l) {
     final cs = Theme.of(context).colorScheme;
     final recordings = ref.watch(recordingsProvider(l.id)).valueOrNull ?? const [];
-    final timerColor = _phase == _Phase.prep ? AppColors.amber : (_left < 0 || (_phase == _Phase.speaking && _left <= 10) ? AppColors.danger : speakingColor);
+    final timerColor = _phase == _Phase.prep
+        ? AppColors.amber
+        : (_left < 0 || (_phase == _Phase.speaking && _left <= 10) ? AppColors.danger : speakingColor);
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
       children: [
@@ -204,19 +208,24 @@ class _SpeakingPracticeScreenState extends ConsumerState<SpeakingPracticeScreen>
             padding: const EdgeInsets.all(16),
             child: Column(
               children: [
-                Text(
-                  switch (_phase) {
-                    _Phase.ready => l.kind == LessonKind.p2 ? '1 phút chuẩn bị + 2 phút nói' : 'Gợi ý: nói khoảng ${speakSeconds(l.kind)} giây',
-                    _Phase.prep => 'Chuẩn bị – ghi từ khóa',
-                    _Phase.speaking => _left >= 0 ? 'Đang nói' : 'Hết thời gian gợi ý – hãy kết thúc ý',
-                    _Phase.done => 'Hoàn thành',
-                  },
-                  style: TextStyle(color: cs.onSurfaceVariant),
-                ),
+                Text(switch (_phase) {
+                  _Phase.ready =>
+                    l.kind == LessonKind.p2 ? '1 phút chuẩn bị + 2 phút nói' : 'Gợi ý: nói khoảng ${speakSeconds(l.kind)} giây',
+                  _Phase.prep => 'Chuẩn bị – ghi từ khóa',
+                  _Phase.speaking => _left >= 0 ? 'Đang nói' : 'Hết thời gian gợi ý – hãy kết thúc ý',
+                  _Phase.done => 'Hoàn thành',
+                }, style: TextStyle(color: cs.onSurfaceVariant)),
                 const SizedBox(height: 6),
                 Text(
-                  _phase == _Phase.done ? _mmss(_speakUsed) : _mmss(_phase == _Phase.ready ? (prepSeconds(l.kind) > 0 ? 60 : speakSeconds(l.kind)) : _left),
-                  style: TextStyle(fontSize: 52, fontWeight: FontWeight.w800, color: timerColor, fontFeatures: const [FontFeature.tabularFigures()]),
+                  _phase == _Phase.done
+                      ? _mmss(_speakUsed)
+                      : _mmss(_phase == _Phase.ready ? (prepSeconds(l.kind) > 0 ? 60 : speakSeconds(l.kind)) : _left),
+                  style: TextStyle(
+                    fontSize: 52,
+                    fontWeight: FontWeight.w800,
+                    color: timerColor,
+                    fontFeatures: const [FontFeature.tabularFigures()],
+                  ),
                 ),
                 if (_rec.isRecording)
                   const Row(
@@ -253,7 +262,11 @@ class _SpeakingPracticeScreenState extends ConsumerState<SpeakingPracticeScreen>
                     decoration: const InputDecoration(hintText: 'Ghi chú từ khóa (không viết câu hoàn chỉnh)…'),
                   ),
                   const SizedBox(height: 10),
-                  FilledButton.icon(onPressed: () => _startSpeaking(l), icon: const Icon(Icons.mic_rounded), label: const Text('Bắt đầu nói ngay')),
+                  FilledButton.icon(
+                    onPressed: () => _startSpeaking(l),
+                    icon: const Icon(Icons.mic_rounded),
+                    label: const Text('Bắt đầu nói ngay'),
+                  ),
                 ],
                 if (_phase == _Phase.speaking) ...[
                   if (_notes.text.isNotEmpty)
@@ -340,7 +353,11 @@ class _SpeakingPracticeScreenState extends ConsumerState<SpeakingPracticeScreen>
             Card(
               child: ListTile(
                 leading: IconButton(
-                  icon: Icon(_playing == r.fileName ? Icons.stop_circle_rounded : Icons.play_circle_fill_rounded, color: speakingColor, size: 34),
+                  icon: Icon(
+                    _playing == r.fileName ? Icons.stop_circle_rounded : Icons.play_circle_fill_rounded,
+                    color: speakingColor,
+                    size: 34,
+                  ),
                   onPressed: () async {
                     if (_playing == r.fileName) {
                       await _rec.stopPlayback();
@@ -394,7 +411,11 @@ class SpeakingHistoryScreen extends ConsumerWidget {
       body: AsyncView<List<SpeakingSession>>(
         sessions,
         builder: (list) => list.isEmpty
-            ? const EmptyState(icon: Icons.mic_none_rounded, title: 'Chưa có buổi luyện nói', message: 'Mở một câu hỏi và chọn "Luyện nói".')
+            ? const EmptyState(
+                icon: Icons.mic_none_rounded,
+                title: 'Chưa có buổi luyện nói',
+                message: 'Mở một câu hỏi và chọn "Luyện nói".',
+              )
             : ListView(
                 padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
                 children: [
@@ -403,7 +424,10 @@ class SpeakingHistoryScreen extends ConsumerWidget {
                       child: ListTile(
                         leading: CircleAvatar(
                           backgroundColor: speakingColor.withValues(alpha: 0.12),
-                          child: Text('P${s.part}', style: const TextStyle(color: speakingDeep, fontWeight: FontWeight.w800)),
+                          child: Text(
+                            'P${s.part}',
+                            style: const TextStyle(color: speakingDeep, fontWeight: FontWeight.w800),
+                          ),
                         ),
                         title: Text(s.lessonTitle ?? s.lessonId, maxLines: 2, overflow: TextOverflow.ellipsis),
                         subtitle: Text(

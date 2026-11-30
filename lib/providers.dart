@@ -35,9 +35,7 @@ final notificationProvider = Provider<NotificationService>((ref) => Notification
 /// Directory holding content packs imported by the user (overridden in main()).
 final contentPacksDirProvider = Provider<Directory?>((ref) => null);
 final lessonRepoProvider = Provider((ref) => LessonRepository(ref.watch(databaseProvider).db, ref.watch(schedulerProvider)));
-final contentSyncProvider = Provider(
-  (ref) => ContentSync(ref.watch(databaseProvider).db, importedDir: ref.watch(contentPacksDirProvider)),
-);
+final contentSyncProvider = Provider((ref) => ContentSync(ref.watch(databaseProvider).db, importedDir: ref.watch(contentPacksDirProvider)));
 
 /// Initial settings loaded before the UI starts (overridden in main()).
 final initialSettingsProvider = Provider<AppSettings>((ref) => const AppSettings());

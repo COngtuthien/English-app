@@ -145,16 +145,13 @@ class LessonRepository {
 
   /// Topic families with lesson counts for the given kinds.
   Future<List<TopicFamily>> topics(Set<LessonKind> kinds) async {
-    final rows = await db.rawQuery(
-      '''
+    final rows = await db.rawQuery('''
       SELECT t.code, t.en, t.vi, t.area, t.icon, COUNT(x.id) AS n,
              SUM(CASE WHEN p.status = 2 THEN 1 ELSE 0 END) AS done
       FROM l.topics t JOIN l.lessons x ON x.topic = t.code
       LEFT JOIN lesson_progress p ON p.lesson_id = x.id
       WHERE x.kind IN (${List.filled(kinds.length, '?').join(',')})
-      GROUP BY t.code ORDER BY n DESC, t.en''',
-      kinds.map((k) => k.code).toList(),
-    );
+      GROUP BY t.code ORDER BY n DESC, t.en''', kinds.map((k) => k.code).toList());
     return rows
         .map(
           (r) => TopicFamily(
@@ -183,9 +180,7 @@ class LessonRepository {
   }
 
   Future<Map<LessonKind, int>> kindCounts({bool forecastOnly = false}) async {
-    final rows = await db.rawQuery(
-      "SELECT kind, COUNT(*) AS n FROM l.lessons ${forecastOnly ? "WHERE periods <> ''" : ''} GROUP BY kind",
-    );
+    final rows = await db.rawQuery("SELECT kind, COUNT(*) AS n FROM l.lessons ${forecastOnly ? "WHERE periods <> ''" : ''} GROUP BY kind");
     return {for (final r in rows) LessonKind.fromCode(r['kind'] as String): r['n'] as int};
   }
 
@@ -235,10 +230,7 @@ class LessonRepository {
     final out = <String, KeywordEntry>{};
     for (var i = 0; i < list.length; i += 400) {
       final chunk = list.sublist(i, i + 400 > list.length ? list.length : i + 400);
-      final rows = await db.rawQuery(
-        'SELECT data FROM l.keywords WHERE key IN (${List.filled(chunk.length, '?').join(',')})',
-        chunk,
-      );
+      final rows = await db.rawQuery('SELECT data FROM l.keywords WHERE key IN (${List.filled(chunk.length, '?').join(',')})', chunk);
       for (final r in rows) {
         final e = KeywordEntry.fromRow(r);
         out[e.key] = e;
@@ -268,13 +260,10 @@ class LessonRepository {
       where += ' AND (kw.phrase LIKE ? OR kw.data LIKE ?)';
       args.addAll(['%${query.trim()}%', '%${query.trim()}%']);
     }
-    final rows = await db.rawQuery(
-      '''
+    final rows = await db.rawQuery('''
       SELECT kw.data FROM l.keywords kw
       WHERE kw.key IN (SELECT lk.key FROM l.lesson_keywords lk JOIN l.lessons x ON x.id = lk.lesson_id WHERE $where)
-      ORDER BY kw.phrase COLLATE NOCASE''',
-      args,
-    );
+      ORDER BY kw.phrase COLLATE NOCASE''', args);
     return rows.map(KeywordEntry.fromRow).toList();
   }
 

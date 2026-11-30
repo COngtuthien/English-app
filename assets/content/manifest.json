@@ -3,21 +3,24 @@
  "packs": [
   {
    "id": "speaking-core",
-   "version": 1,
+   "version": 2,
    "file": "assets/content/packs/speaking-core.json",
-   "lessons": 156
+   "lessons": 156,
+   "content_hash": "1be1b866796ba845aa81bf69bd0cf25b12a40a46880dc0195de3b0a0f17cecac"
   },
   {
    "id": "writing-core",
-   "version": 1,
+   "version": 2,
    "file": "assets/content/packs/writing-core.json",
-   "lessons": 7
+   "lessons": 7,
+   "content_hash": "36c1fc58d7aa4d2e0009592e6bb9079376630e0da99db68785c33fc8e23e3dcd"
   },
   {
    "id": "forecast-2026-q4",
-   "version": 1,
+   "version": 2,
    "file": "assets/content/packs/forecast-2026-q4.json",
-   "lessons": 9
+   "lessons": 14,
+   "content_hash": "c16eb74d5c18f67053aead274ef96239da06184da80f5bb6a9c1a531d8cfe6f6"
   }
  ]
 }

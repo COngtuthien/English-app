@@ -199,7 +199,12 @@ class WritingTypesScreen extends ConsumerWidget {
       child: Scaffold(
         appBar: AppBar(
           title: const Text('Các dạng bài Writing'),
-          bottom: const TabBar(tabs: [Tab(text: 'Task 2 – Essay'), Tab(text: 'Task 1 – Biểu đồ')]),
+          bottom: const TabBar(
+            tabs: [
+              Tab(text: 'Task 2 – Essay'),
+              Tab(text: 'Task 1 – Biểu đồ'),
+            ],
+          ),
         ),
         body: TabBarView(
           children: [
@@ -212,7 +217,9 @@ class WritingTypesScreen extends ConsumerWidget {
   }
 }
 
-final _qtypeCounts = FutureProvider.autoDispose.family<Map<String, int>, LessonKind>((ref, k) => ref.watch(lessonRepoProvider).qtypeCounts(k));
+final _qtypeCounts = FutureProvider.autoDispose.family<Map<String, int>, LessonKind>(
+  (ref, k) => ref.watch(lessonRepoProvider).qtypeCounts(k),
+);
 
 class _GuideList extends StatelessWidget {
   final List<TypeGuide> guides;
@@ -230,7 +237,10 @@ class _GuideList extends StatelessWidget {
             icon: Icons.label_important_outline_rounded,
             color: writingColor,
             children: [
-              Text(g.name, style: const TextStyle(fontWeight: FontWeight.w700, fontStyle: FontStyle.italic)),
+              Text(
+                g.name,
+                style: const TextStyle(fontWeight: FontWeight.w700, fontStyle: FontStyle.italic),
+              ),
               const SizedBox(height: 8),
               LabeledStep(label: 'Nhận diện', text: g.recognise, color: writingColor),
               LabeledStep(label: 'Cấu trúc', text: g.structure, color: AppColors.teal),
@@ -302,7 +312,11 @@ class _WritingStructuresScreenState extends ConsumerState<WritingStructuresScree
             child: FutureBuilder<List<KeywordEntry>>(
               future: ref
                   .read(lessonRepoProvider)
-                  .keywordLibrary(kinds: const {LessonKind.t1, LessonKind.t2}, types: _type == 'phrase' ? {'phrase', 'expression', 'idiom', 'phrasal'} : {_type}, query: _q),
+                  .keywordLibrary(
+                    kinds: const {LessonKind.t1, LessonKind.t2},
+                    types: _type == 'phrase' ? {'phrase', 'expression', 'idiom', 'phrasal'} : {_type},
+                    query: _q,
+                  ),
               builder: (c, s) {
                 if (!s.hasData) return const LoadingView();
                 final list = s.data!;
@@ -353,7 +367,10 @@ class WritingDraftsScreen extends ConsumerWidget {
                       child: ListTile(
                         leading: CircleAvatar(
                           backgroundColor: writingColor.withValues(alpha: 0.12),
-                          child: Text('T${d.task}', style: const TextStyle(color: writingDeep, fontWeight: FontWeight.w800)),
+                          child: Text(
+                            'T${d.task}',
+                            style: const TextStyle(color: writingDeep, fontWeight: FontWeight.w800),
+                          ),
                         ),
                         title: Text(d.prompt.isEmpty ? '(Đề tự do)' : d.prompt, maxLines: 2, overflow: TextOverflow.ellipsis),
                         subtitle: Text(
@@ -366,7 +383,14 @@ class WritingDraftsScreen extends ConsumerWidget {
                         trailing: IconButton(
                           icon: const Icon(Icons.delete_outline_rounded),
                           onPressed: () async {
-                            if (!await confirmDialog(context, title: 'Xóa bài viết?', message: 'Bài viết sẽ bị xóa vĩnh viễn.', destructive: true)) return;
+                            if (!await confirmDialog(
+                              context,
+                              title: 'Xóa bài viết?',
+                              message: 'Bài viết sẽ bị xóa vĩnh viễn.',
+                              destructive: true,
+                            )) {
+                              return;
+                            }
                             await ref.read(lessonRepoProvider).deleteDraft(d.id);
                             bumpLessons(ref);
                           },

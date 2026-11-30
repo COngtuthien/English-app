@@ -31,12 +31,8 @@ class Task1Visual extends StatelessWidget {
                   label: const Text('Dạng bảng'),
                 ),
               TextButton.icon(
-                onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute(
-                    fullscreenDialog: true,
-                    builder: (_) => _FullScreenChart(chart: chart),
-                  ),
-                ),
+                onPressed: () =>
+                    Navigator.of(context).push(MaterialPageRoute(fullscreenDialog: true, builder: (_) => _FullScreenChart(chart: chart))),
                 icon: const Icon(Icons.zoom_out_map_rounded, size: 18),
                 label: const Text('Phóng to'),
               ),
@@ -144,10 +140,7 @@ class _AxisLabel extends StatelessWidget {
   final String text;
   const _AxisLabel(this.text);
   @override
-  Widget build(BuildContext context) => Text(
-    text,
-    style: TextStyle(fontSize: 10.5, color: Theme.of(context).colorScheme.onSurfaceVariant),
-  );
+  Widget build(BuildContext context) => Text(text, style: TextStyle(fontSize: 10.5, color: Theme.of(context).colorScheme.onSurfaceVariant));
 }
 
 double _niceMax(double v) {
@@ -173,8 +166,7 @@ class _LineView extends StatelessWidget {
     final unit = c['unit'] as String? ?? '';
     return Column(
       children: [
-        if (c['yLabel'] != null)
-          Align(alignment: Alignment.centerLeft, child: _AxisLabel(c['yLabel'] as String)),
+        if (c['yLabel'] != null) Align(alignment: Alignment.centerLeft, child: _AxisLabel(c['yLabel'] as String)),
         const SizedBox(height: 6),
         Container(
           height: large ? 360 : 230,
@@ -272,8 +264,7 @@ class _BarView extends StatelessWidget {
     final width = math.max(6.0, math.min(22.0, 200 / (cats.length * series.length)));
     return Column(
       children: [
-        if (c['yLabel'] != null)
-          Align(alignment: Alignment.centerLeft, child: _AxisLabel(c['yLabel'] as String)),
+        if (c['yLabel'] != null) Align(alignment: Alignment.centerLeft, child: _AxisLabel(c['yLabel'] as String)),
         const SizedBox(height: 6),
         SizedBox(
           height: large ? 360 : 240,
@@ -422,7 +413,11 @@ class _TableView extends StatelessWidget {
   Widget build(BuildContext context) {
     final cols = (c['columns'] as List).map((e) => '$e').toList();
     final rows = (c['rows'] as List).cast<List>();
-    return _DataGrid(columns: cols, rows: [for (final r in rows) r.map((e) => e is num ? _fmt(e) : '$e').toList()], note: c['unit'] as String?);
+    return _DataGrid(
+      columns: cols,
+      rows: [for (final r in rows) r.map((e) => e is num ? _fmt(e) : '$e').toList()],
+      note: c['unit'] as String?,
+    );
   }
 }
 
@@ -452,12 +447,7 @@ class _DataGrid extends StatelessWidget {
                 DataRow(
                   cells: [
                     for (var i = 0; i < r.length; i++)
-                      DataCell(
-                        Text(
-                          r[i],
-                          style: TextStyle(fontSize: 12.5, fontWeight: i == 0 ? FontWeight.w600 : FontWeight.normal),
-                        ),
-                      ),
+                      DataCell(Text(r[i], style: TextStyle(fontSize: 12.5, fontWeight: i == 0 ? FontWeight.w600 : FontWeight.normal))),
                   ],
                 ),
             ],
@@ -510,10 +500,7 @@ class _ProcessView extends StatelessWidget {
                     children: [
                       Text(stages[i]['label'] as String, style: const TextStyle(fontWeight: FontWeight.w700)),
                       if (stages[i]['detail'] != null)
-                        Text(
-                          stages[i]['detail'] as String,
-                          style: TextStyle(fontSize: 12.5, color: cs.onSurfaceVariant),
-                        ),
+                        Text(stages[i]['detail'] as String, style: TextStyle(fontSize: 12.5, color: cs.onSurfaceVariant)),
                     ],
                   ),
                 ),
@@ -627,7 +614,12 @@ class _MapView extends StatelessWidget {
                       const Positioned(
                         right: 6,
                         top: 4,
-                        child: Column(children: [Icon(Icons.navigation_rounded, size: 16), Text('N', style: TextStyle(fontSize: 10))]),
+                        child: Column(
+                          children: [
+                            Icon(Icons.navigation_rounded, size: 16),
+                            Text('N', style: TextStyle(fontSize: 10)),
+                          ],
+                        ),
                       ),
                   ],
                 ),
@@ -675,7 +667,10 @@ class _FullScreenChart extends StatelessWidget {
         minScale: 0.8,
         maxScale: 4,
         boundaryMargin: const EdgeInsets.all(80),
-        child: ListView(padding: const EdgeInsets.all(16), children: [_ChartBody(chart: chart, large: true)]),
+        child: ListView(
+          padding: const EdgeInsets.all(16),
+          children: [_ChartBody(chart: chart, large: true)],
+        ),
       ),
     );
   }

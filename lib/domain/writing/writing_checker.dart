@@ -21,13 +21,104 @@ class WritingReport {
 }
 
 const _stop = {
-  'the', 'a', 'an', 'and', 'or', 'but', 'of', 'to', 'in', 'on', 'at', 'for', 'with', 'by', 'from', 'as', 'is', 'are',
-  'was', 'were', 'be', 'been', 'being', 'it', 'its', 'this', 'that', 'these', 'those', 'they', 'them', 'their', 'there',
-  'which', 'who', 'whom', 'whose', 'what', 'when', 'where', 'while', 'than', 'then', 'so', 'such', 'can', 'could', 'will',
-  'would', 'should', 'may', 'might', 'must', 'have', 'has', 'had', 'do', 'does', 'did', 'not', 'no', 'more', 'most',
-  'some', 'many', 'much', 'also', 'into', 'over', 'other', 'if', 'because', 'about', 'between', 'during', 'after',
-  'before', 'both', 'each', 'all', 'any', 'i', 'we', 'you', 'he', 'she', 'our', 'my', 'your', 'his', 'her', 'one',
-  'people', 'percent', 'per', 'cent', 'year', 'years',
+  'the',
+  'a',
+  'an',
+  'and',
+  'or',
+  'but',
+  'of',
+  'to',
+  'in',
+  'on',
+  'at',
+  'for',
+  'with',
+  'by',
+  'from',
+  'as',
+  'is',
+  'are',
+  'was',
+  'were',
+  'be',
+  'been',
+  'being',
+  'it',
+  'its',
+  'this',
+  'that',
+  'these',
+  'those',
+  'they',
+  'them',
+  'their',
+  'there',
+  'which',
+  'who',
+  'whom',
+  'whose',
+  'what',
+  'when',
+  'where',
+  'while',
+  'than',
+  'then',
+  'so',
+  'such',
+  'can',
+  'could',
+  'will',
+  'would',
+  'should',
+  'may',
+  'might',
+  'must',
+  'have',
+  'has',
+  'had',
+  'do',
+  'does',
+  'did',
+  'not',
+  'no',
+  'more',
+  'most',
+  'some',
+  'many',
+  'much',
+  'also',
+  'into',
+  'over',
+  'other',
+  'if',
+  'because',
+  'about',
+  'between',
+  'during',
+  'after',
+  'before',
+  'both',
+  'each',
+  'all',
+  'any',
+  'i',
+  'we',
+  'you',
+  'he',
+  'she',
+  'our',
+  'my',
+  'your',
+  'his',
+  'her',
+  'one',
+  'people',
+  'percent',
+  'per',
+  'cent',
+  'year',
+  'years',
 };
 
 int wordCount(String text) => RegExp(r"[A-Za-z0-9][A-Za-z0-9'’-]*").allMatches(text).length;
@@ -63,10 +154,16 @@ WritingReport checkWriting(String text, {required int task}) {
   final checks = <WritingCheck>[];
   final min = task == 1 ? 150 : 250;
   if (words < min) {
-    checks.add(WritingCheck('Chưa đủ số từ', 'Bài có $words từ; yêu cầu tối thiểu $min từ. Bài dưới mức tối thiểu sẽ bị trừ điểm.', CheckLevel.warn));
+    checks.add(
+      WritingCheck('Chưa đủ số từ', 'Bài có $words từ; yêu cầu tối thiểu $min từ. Bài dưới mức tối thiểu sẽ bị trừ điểm.', CheckLevel.warn),
+    );
   } else if (words > (task == 1 ? 220 : 340)) {
     checks.add(
-      WritingCheck('Bài khá dài', 'Bài có $words từ. Viết dài hơn không được cộng điểm và dễ phát sinh lỗi; hãy ưu tiên chất lượng.', CheckLevel.info),
+      WritingCheck(
+        'Bài khá dài',
+        'Bài có $words từ. Viết dài hơn không được cộng điểm và dễ phát sinh lỗi; hãy ưu tiên chất lượng.',
+        CheckLevel.info,
+      ),
     );
   } else {
     checks.add(WritingCheck('Độ dài phù hợp', '$words từ (tối thiểu $min).', CheckLevel.ok));
@@ -88,7 +185,9 @@ WritingReport checkWriting(String text, {required int task}) {
   }
 
   if (task == 1) {
-    final overview = RegExp(r'\b(overall|in general|generally|it is (clear|evident|noticeable)|the most (striking|noticeable))\b').hasMatch(lower);
+    final overview = RegExp(
+      r'\b(overall|in general|generally|it is (clear|evident|noticeable)|the most (striking|noticeable))\b',
+    ).hasMatch(lower);
     checks.add(
       overview
           ? const WritingCheck('Có dấu hiệu overview', 'Tìm thấy cụm mở đầu overview (Overall / It is clear that…).', CheckLevel.ok)
@@ -99,7 +198,9 @@ WritingReport checkWriting(String text, {required int task}) {
             ),
     );
     if (RegExp(r'\b(i think|i believe|in my opinion|because of the government)\b').hasMatch(lower)) {
-      checks.add(const WritingCheck('Có ý kiến cá nhân', 'Task 1 chỉ mô tả dữ liệu – không đưa ý kiến hoặc lý do ngoài biểu đồ.', CheckLevel.warn));
+      checks.add(
+        const WritingCheck('Có ý kiến cá nhân', 'Task 1 chỉ mô tả dữ liệu – không đưa ý kiến hoặc lý do ngoài biểu đồ.', CheckLevel.warn),
+      );
     }
     final numbers = RegExp(r'\d').allMatches(text).length;
     if (numbers == 0 && words > 60) {
@@ -124,18 +225,28 @@ WritingReport checkWriting(String text, {required int task}) {
     checks.add(
       concl
           ? const WritingCheck('Có kết bài', 'Đoạn cuối có cụm kết luận.', CheckLevel.ok)
-          : const WritingCheck('Chưa thấy kết bài rõ ràng', 'Đoạn cuối chưa có cụm như "In conclusion,". Hãy tóm tắt lại quan điểm.', CheckLevel.info),
+          : const WritingCheck(
+              'Chưa thấy kết bài rõ ràng',
+              'Đoạn cuối chưa có cụm như "In conclusion,". Hãy tóm tắt lại quan điểm.',
+              CheckLevel.info,
+            ),
     );
     final contractions = RegExp(r"\b\w+n't\b|\b(i'm|it's|that's|there's|they're|we're|you're)\b").allMatches(lower).length;
     if (contractions > 0) {
       checks.add(
-        WritingCheck('Dạng viết tắt', 'Có $contractions dạng viết tắt (don\'t, it\'s…). Văn học thuật nên viết đầy đủ: do not, it is.', CheckLevel.info),
+        WritingCheck(
+          'Dạng viết tắt',
+          'Có $contractions dạng viết tắt (don\'t, it\'s…). Văn học thuật nên viết đầy đủ: do not, it is.',
+          CheckLevel.info,
+        ),
       );
     }
   }
   final longSentences = sentences.where((s) => wordCount(s) > 45).length;
   if (longSentences > 0) {
-    checks.add(WritingCheck('Câu quá dài', '$longSentences câu dài hơn 45 từ – dễ mất kiểm soát ngữ pháp. Cân nhắc tách câu.', CheckLevel.info));
+    checks.add(
+      WritingCheck('Câu quá dài', '$longSentences câu dài hơn 45 từ – dễ mất kiểm soát ngữ pháp. Cân nhắc tách câu.', CheckLevel.info),
+    );
   }
   if (repeated.isNotEmpty) {
     checks.add(

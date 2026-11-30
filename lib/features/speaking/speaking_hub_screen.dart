@@ -19,7 +19,9 @@ class SpeakingHubScreen extends ConsumerWidget {
     final due = ref.watch(duePhrasesProvider).valueOrNull ?? 0;
     String badge(LessonKind k) => progress == null ? '' : '${progress.completed[k] ?? 0}/${progress.total[k] ?? 0}';
     final total = progress == null ? 0 : LessonKind.values.where((k) => k.isSpeaking).fold<int>(0, (a, k) => a + (progress.total[k] ?? 0));
-    final done = progress == null ? 0 : LessonKind.values.where((k) => k.isSpeaking).fold<int>(0, (a, k) => a + (progress.completed[k] ?? 0));
+    final done = progress == null
+        ? 0
+        : LessonKind.values.where((k) => k.isSpeaking).fold<int>(0, (a, k) => a + (progress.completed[k] ?? 0));
     return Scaffold(
       appBar: AppBar(title: const Text('IELTS Speaking')),
       body: ListView(
@@ -174,7 +176,10 @@ class SpeakingHubScreen extends ConsumerWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const Padding(padding: EdgeInsets.only(bottom: 8), child: Text('Luyện ngẫu nhiên', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16))),
+            const Padding(
+              padding: EdgeInsets.only(bottom: 8),
+              child: Text('Luyện ngẫu nhiên', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+            ),
             for (final o in [
               ('Part 1', {LessonKind.p1}),
               ('Part 2 – Cue card', {LessonKind.p2}),

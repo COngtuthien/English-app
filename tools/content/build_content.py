@@ -676,6 +676,13 @@ def main():
         return 1
 
     OUT_PACKS.mkdir(parents=True, exist_ok=True)
+    # Pack versions bump automatically when a pack's content changes, so an app that already has
+    # an older build of the pack re-imports it (versions only ever grow).
+    prev = {}
+    man_path = ROOT / "assets" / "content" / "manifest.json"
+    if man_path.exists():
+        for m in json.loads(man_path.read_text(encoding="utf-8")).get("packs", []):
+            prev[m["id"]] = m
     by_pack = defaultdict(list)
     for L in complete:
         by_pack[pack_for(L, sources)].append(L)
@@ -704,11 +711,17 @@ def main():
             "lexicon": lex_out,
             "lessons": [lesson_out(L) for L in ls],
         }
+        content_hash = hashlib.sha256(json.dumps({k: v for k, v in pack.items() if k != "version"}, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+        p0 = prev.get(pid, {})
+        version = max(PACK_VERSIONS[pid], p0.get("version", 0))
+        if p0 and p0.get("content_hash") != content_hash:
+            version = p0.get("version", 0) + 1
+        pack["version"] = version
         body = json.dumps(pack, ensure_ascii=False, separators=(",", ":"))
         pack["checksum"] = hashlib.sha256(body.encode()).hexdigest()
         path = OUT_PACKS / f"{pid}.json"
         path.write_text(json.dumps(pack, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        manifest["packs"].append({"id": pid, "version": PACK_VERSIONS[pid], "file": f"assets/content/packs/{pid}.json", "lessons": len(ls)})
+        manifest["packs"].append({"id": pid, "version": version, "file": f"assets/content/packs/{pid}.json", "lessons": len(ls), "content_hash": content_hash})
         print(f"wrote {path.relative_to(ROOT)}: {len(ls)} lessons, {len(lex_out)} keywords, {path.stat().st_size:,} bytes")
     (ROOT / "assets" / "content" / "manifest.json").write_text(json.dumps(manifest, indent=1), encoding="utf-8")
     return 1 if fatal else 0

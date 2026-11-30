@@ -60,9 +60,7 @@ class _ModelAnswerViewState extends State<ModelAnswerView> {
   List<InlineSpan> _sentenceSpans(Sentence s, int pi, int si, {bool selectable = true}) {
     final roleColor = widget.showRoles && s.role != null ? roleColors[s.role] : null;
     final selected = _selected == (pi, si);
-    final bg = selected
-        ? widget.color.withValues(alpha: 0.14)
-        : roleColor?.withValues(alpha: 0.13);
+    final bg = selected ? widget.color.withValues(alpha: 0.14) : roleColor?.withValues(alpha: 0.13);
     final dark = Theme.of(context).brightness == Brightness.dark;
     final spans = <InlineSpan>[];
     for (final run in parseMarked(s.en)) {
@@ -174,7 +172,10 @@ class _ModelAnswerViewState extends State<ModelAnswerView> {
               if (widget.paragraphs.length > 1)
                 Padding(
                   padding: const EdgeInsets.only(top: 4, bottom: 6),
-                  child: Text('Đoạn ${pi + 1}', style: TextStyle(fontWeight: FontWeight.w800, color: widget.color)),
+                  child: Text(
+                    'Đoạn ${pi + 1}',
+                    style: TextStyle(fontWeight: FontWeight.w800, color: widget.color),
+                  ),
                 ),
               for (var si = 0; si < widget.paragraphs[pi].length; si++)
                 Builder(
@@ -195,7 +196,10 @@ class _ModelAnswerViewState extends State<ModelAnswerView> {
                         children: [
                           Row(
                             children: [
-                              Text('Câu $n', style: TextStyle(fontSize: 11.5, color: cs.onSurfaceVariant, fontWeight: FontWeight.w700)),
+                              Text(
+                                'Câu $n',
+                                style: TextStyle(fontSize: 11.5, color: cs.onSurfaceVariant, fontWeight: FontWeight.w700),
+                              ),
                               if (s.role != null) ...[
                                 const SizedBox(width: 8),
                                 Text(
@@ -207,7 +211,10 @@ class _ModelAnswerViewState extends State<ModelAnswerView> {
                           ),
                           const SizedBox(height: 2),
                           Text.rich(TextSpan(children: _sentenceSpans(s, pi, si, selectable: false)), style: _base),
-                          Text(s.vi, style: TextStyle(fontSize: 14 * widget.scale, height: 1.5, color: cs.onSurfaceVariant)),
+                          Text(
+                            s.vi,
+                            style: TextStyle(fontSize: 14 * widget.scale, height: 1.5, color: cs.onSurfaceVariant),
+                          ),
                           if (s.note != null) ...[
                             const SizedBox(height: 4),
                             Text('💡 ${s.note}', style: TextStyle(fontSize: 13 * widget.scale, height: 1.45)),
@@ -243,7 +250,9 @@ class _ModelAnswerViewState extends State<ModelAnswerView> {
                   children: [
                     Text.rich(
                       TextSpan(
-                        children: [for (var si = 0; si < widget.paragraphs[pi].length; si++) ..._sentenceSpans(widget.paragraphs[pi][si], pi, si)],
+                        children: [
+                          for (var si = 0; si < widget.paragraphs[pi].length; si++) ..._sentenceSpans(widget.paragraphs[pi][si], pi, si),
+                        ],
                       ),
                       style: _base,
                     ),

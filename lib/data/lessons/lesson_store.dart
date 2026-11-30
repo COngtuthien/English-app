@@ -245,9 +245,7 @@ class LessonStore {
         kws++;
       }
       await kwBatch.commit(noResult: true);
-      final classes = {
-        for (final r in await txn.rawQuery('SELECT id, cls FROM l.sources')) r['id'] as String: r['cls'] as String,
-      };
+      final classes = {for (final r in await txn.rawQuery('SELECT id, cls FROM l.sources')) r['id'] as String: r['cls'] as String};
       final existingFp = {
         for (final r in await txn.rawQuery('SELECT fingerprint, id FROM l.lessons')) r['fingerprint'] as String: r['id'] as String,
       };

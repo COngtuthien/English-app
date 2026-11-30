@@ -125,10 +125,8 @@ GoRouter buildRouter(Ref ref) {
       GoRoute(
         path: '/writing/editor',
         parentNavigatorKey: _rootKey,
-        builder: (c, s) => WritingEditorScreen(
-          lessonId: s.uri.queryParameters['lesson'],
-          draftId: int.tryParse(s.uri.queryParameters['draft'] ?? ''),
-        ),
+        builder: (c, s) =>
+            WritingEditorScreen(lessonId: s.uri.queryParameters['lesson'], draftId: int.tryParse(s.uri.queryParameters['draft'] ?? '')),
       ),
       GoRoute(path: '/writing/drafts', parentNavigatorKey: _rootKey, builder: (c, s) => const WritingDraftsScreen()),
       GoRoute(path: '/writing/types', parentNavigatorKey: _rootKey, builder: (c, s) => const WritingTypesScreen()),
@@ -146,11 +144,7 @@ GoRouter buildRouter(Ref ref) {
         parentNavigatorKey: _rootKey,
         builder: (c, s) => SpeakingPackScreen(code: s.pathParameters['code']!),
       ),
-      GoRoute(
-        path: '/lessons',
-        parentNavigatorKey: _rootKey,
-        builder: (c, s) => LessonListScreen.fromQuery(s.uri.queryParameters),
-      ),
+      GoRoute(path: '/lessons', parentNavigatorKey: _rootKey, builder: (c, s) => LessonListScreen.fromQuery(s.uri.queryParameters)),
       GoRoute(
         path: '/lesson/:id',
         parentNavigatorKey: _rootKey,

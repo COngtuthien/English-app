@@ -163,7 +163,9 @@ class Bullet extends StatelessWidget {
             child: Icon(icon, size: icon == Icons.circle ? 7 : 18, color: c),
           ),
           const SizedBox(width: 10),
-          Expanded(child: Text(text, style: TextStyle(height: 1.45, fontSize: 14.5 * scale))),
+          Expanded(
+            child: Text(text, style: TextStyle(height: 1.45, fontSize: 14.5 * scale)),
+          ),
         ],
       ),
     );
@@ -229,7 +231,11 @@ class SourceBadge extends StatelessWidget {
       'official' => AppColors.success,
       _ => const Color(0xFF64748B),
     };
-    return Pill(sourceClassLabels[cls]?.$1 ?? cls, color: color, icon: cls == 'original' ? Icons.edit_note_rounded : Icons.insights_rounded);
+    return Pill(
+      sourceClassLabels[cls]?.$1 ?? cls,
+      color: color,
+      icon: cls == 'original' ? Icons.edit_note_rounded : Icons.insights_rounded,
+    );
   }
 }
 
@@ -375,9 +381,15 @@ class KeywordSheet extends ConsumerWidget {
               ],
             ),
             const SizedBox(height: 12),
-            Text(k.vi, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: color)),
+            Text(
+              k.vi,
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: color),
+            ),
             const SizedBox(height: 4),
-            Text(k.en, style: TextStyle(color: cs.onSurfaceVariant, height: 1.4, fontStyle: FontStyle.italic)),
+            Text(
+              k.en,
+              style: TextStyle(color: cs.onSurfaceVariant, height: 1.4, fontStyle: FontStyle.italic),
+            ),
             if (k.use != null) ...[
               const SizedBox(height: 14),
               _Label('Cách dùng', Icons.lightbulb_outline_rounded, color),
@@ -409,12 +421,20 @@ class KeywordSheet extends ConsumerWidget {
             if (k.collocations.isNotEmpty) ...[
               const SizedBox(height: 14),
               _Label('Collocations', Icons.join_inner_rounded, color),
-              Wrap(spacing: 6, runSpacing: 6, children: [for (final c in k.collocations) Chip(label: Text(c), visualDensity: VisualDensity.compact)]),
+              Wrap(
+                spacing: 6,
+                runSpacing: 6,
+                children: [for (final c in k.collocations) Chip(label: Text(c), visualDensity: VisualDensity.compact)],
+              ),
             ],
             if (k.synonyms.isNotEmpty) ...[
               const SizedBox(height: 14),
               _Label('Từ đồng nghĩa / paraphrase', Icons.swap_horiz_rounded, color),
-              Wrap(spacing: 6, runSpacing: 6, children: [for (final c in k.synonyms) Chip(label: Text(c), visualDensity: VisualDensity.compact)]),
+              Wrap(
+                spacing: 6,
+                runSpacing: 6,
+                children: [for (final c in k.synonyms) Chip(label: Text(c), visualDensity: VisualDensity.compact)],
+              ),
             ],
             if (k.mistake != null) ...[
               const SizedBox(height: 14),
@@ -512,7 +532,10 @@ class _Label extends StatelessWidget {
       children: [
         Icon(icon, size: 16, color: color),
         const SizedBox(width: 6),
-        Text(text, style: TextStyle(fontWeight: FontWeight.w700, color: color)),
+        Text(
+          text,
+          style: TextStyle(fontWeight: FontWeight.w700, color: color),
+        ),
       ],
     ),
   );
@@ -599,7 +622,15 @@ class HubTile extends StatelessWidget {
   final Color color;
   final VoidCallback onTap;
   final String? badge;
-  const HubTile({super.key, required this.title, required this.subtitle, required this.icon, required this.color, required this.onTap, this.badge});
+  const HubTile({
+    super.key,
+    required this.title,
+    required this.subtitle,
+    required this.icon,
+    required this.color,
+    required this.onTap,
+    this.badge,
+  });
   @override
   Widget build(BuildContext context) {
     return Card(
@@ -627,7 +658,12 @@ class HubTile extends StatelessWidget {
                 ],
               ),
               const Spacer(),
-              Text(title, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15)),
+              Text(
+                title,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15),
+              ),
               const SizedBox(height: 2),
               Text(
                 subtitle,
