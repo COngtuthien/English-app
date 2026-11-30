@@ -72,6 +72,20 @@ built-in offline text-to-speech voices.
 - **Writing**: 141 vocabulary exercises for Task 1 (describing charts) and Task 2 (opinion essays).
 - **Speaking**: 24 phrase packs for Parts 1, 2 and 3.
 
+### Speaking & Writing lessons (1.1.0, testing build)
+- **Speaking Part 1 / 2 / 3** and **Academic Writing Task 1 / 2** lessons: question with Vietnamese translation, task
+  analysis, ideas, outline, an original Band 7–8-style model answer with full Vietnamese translation, grammar, why it
+  works, alternatives, common mistakes and a practice task. Current content: 204 / 27 / 29 Speaking and 16 / 13
+  Writing lessons (written by AI, not yet reviewed by a teacher).
+- Task 1 charts are drawn from data (line, bar, pie, table, process, map, mixed); model answers are checked so that
+  every number matches the chart.
+- Tap a **highlighted keyword** for meaning, usage, example, collocations and synonyms, and save it to review.
+- English / Vietnamese / bilingual / sentence-by-sentence display.
+- **Speaking practice** with timers and recordings that stay on the device (no automatic scoring).
+- **Writing editor** with timer, word count, autosaved drafts, rule-based hints (not a score), self-review and .txt export.
+- **Forecast topics** with sources, dates and a clear "reported / predicted / practice prompt" label – never official.
+- Offline, checksummed content packs; extra packs can be imported from a JSON file.
+
 ### Dictionary
 - Search in **English or Vietnamese, with or without diacritics** (`moi truong` finds *environment*), backed by SQLite full-text search.
 - Word pages with UK/US IPA, offline pronunciation (normal and slow), Vietnamese meanings, definitions, examples with translations, collocations, synonyms/antonyms and word families.

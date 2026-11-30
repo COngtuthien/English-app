@@ -1,6 +1,6 @@
 # Project status – IELTS Vocabulary Master
 
-_Last updated: 2026-11-19_
+_Last updated: 2026-12-01_
 
 ## Summary
 | Area | Status |
@@ -8,9 +8,19 @@ _Last updated: 2026-11-19_
 | Development environment | Ready: Flutter 3.41.4 (C:\flutter), Temurin JDK 21 (user-scoped), Android SDK 36, build-tools 35/36, NDK 28.2, emulator AVD `IELTS_Test_API36` |
 | Vocabulary database | **10,657 validated entries**, validation PASSED (0 errors) – see release/VOCABULARY_REPORT.md |
 | App features (25 screens) | Implemented – see TASKS.md for per-feature status and evidence |
-| Automated tests | 67 passed, 1 skipped (host SQLite lacks FTS4; fallback verified) + integration test passed on emulator – see release/TEST_REPORT.md |
+| Automated tests (v1.0.x) | 67 passed, 1 skipped (host SQLite lacks FTS4; fallback verified) + integration test passed on emulator – see release/TEST_REPORT.md |
 | Release APK | **Built & verified**: release/IELTS_Vocabulary_Master.apk, 78,397,944 bytes, SHA-256 89f49bc4…e414, signed (v2) with local release key |
 | Device verification | Release APK installed & used offline (airplane mode) on Android 16 emulator; no physical phone available |
+
+## v1.1.0 testing build – Advanced Speaking & Writing (branch `feature/advanced-speaking-writing`, NOT merged)
+* APK `release/1.1.0/IELTS_Vocabulary_Master_1.1.0_testing.apk` – versionCode 7, 85,411,005 bytes, SHA-256
+  `c0d51c4b…85ed`, same certificate as 1.0.x, no INTERNET permission, new RECORD_AUDIO.
+* Tests: `flutter analyze` clean; `flutter test` 115 passed / 1 pre-existing skip; integration test passed on the
+  emulator; upgrade 1.0.5 → 1.1.0 keeps progress (emulator, airplane mode). See release/1.1.0/TEST_REPORT.md.
+* Content (validated, complete): Part 1 204, Part 2 27, Part 3 29, Task 1 16, Task 2 13 (targets 250/100/150/60/120
+  **not met** for P2, P3, T1, T2); 52 forecast lessons; 904-entry lexicon. Written by AI, no human review yet.
+* Not verified: physical phone, real microphone/speaker, iOS build of this branch.
+* Waiting for the owner's testing and approval before merge / tag / GitHub Release.
 
 ## v1.0.5 (main) – iOS support
 * `ios/` Runner project: bundle id `com.ieltsvocabulary.master`, iOS 14.0+ (required by

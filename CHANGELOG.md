@@ -4,6 +4,35 @@ All Android APKs are signed with the same release key
 (certificate SHA-256 `e7f0e58a4854d365fecf97fff7d82bfaee4739a0b8d6a6ac466e440ebccdc2b2`),
 so every version installs as an update over the previous one and keeps learning progress.
 
+## [Unreleased] – 1.1.0 testing build · versionCode 7 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+### Added
+- **IELTS Speaking learning system** (Part 1, Part 2 cue cards, Part 3): question + Vietnamese translation, task
+  analysis, brainstorming, answer directions, outline, original Band 7–8-style model answer with full Vietnamese
+  translation, grammar points, why it works, alternatives, common mistakes, practice tasks.
+- **Academic Writing Task 1 & Task 2**: charts rendered from data (line, bar, pie, table, process, map, mixed) with
+  table view and full-screen zoom, sentence-by-sentence and paragraph analysis, essay types and structure guides.
+- Interactive highlighted keywords: bottom sheet with VI/EN meaning, usage, example, collocations, synonyms;
+  "Lưu" creates FSRS phrase cards and adds linked words to the vocabulary study queue. Phrase review screen.
+- Display modes EN / VI / bilingual / sentence-by-sentence, adjustable font size (remembered).
+- Speaking practice: preparation and speaking timers, **local-only** recording, playback, delete, self-check on the
+  four official criteria (no automatic scoring), history.
+- Writing editor: timer, live word count, autosave and resume of drafts, plan panel, rule-based assistance (clearly
+  labelled as not a score), self-review checklist, compare with the model answer, export to .txt.
+- Forecast / recent topics (Sep–Dec 2026, Jan–Apr 2027 preview, writing trends 2026–2027) with source, URL,
+  verification date and classification (reported / prediction / original prompt) and a non-official disclaimer.
+- Versioned, checksummed offline content packs (speaking-core, writing-core, forecast-2026-q4), import of user packs,
+  content-packs screen. Content: 204 Part 1, 27 Part 2, 29 Part 3, 16 Task 1, 13 Task 2 lessons; 904-entry lexicon.
+### Changed
+- User database schema v2 (new tables for lesson progress, bookmarks, phrases, phrase reviews, speaking sessions,
+  recordings, writing drafts); a copy `user_backup_v1.db` is made before migrating. Backups include the new data;
+  1.0.x backups still restore without wiping it. Recordings are never included in backups.
+- Lesson content lives in a separate rebuildable `lessons.db`; the vocabulary database is unchanged.
+- New permission `RECORD_AUDIO` (requested only when recording starts). Still no `INTERNET` permission.
+### Fixed
+- Keyword-sheet section labels no longer overflow on narrow screens.
+
+APK `release/1.1.0/IELTS_Vocabulary_Master_1.1.0_testing.apk` – SHA-256 `c0d51c4b30458613701b53ae12abf88a5ba55e145b7dd913f55577478be885ed` (testing build, not a Release)
+
 ## [1.0.5] – 2026-11-19 · versionCode 6 · tag `v1.0.5`
 ### Added
 - **iOS support** (iOS 14.0+): Xcode project (bundle id `com.ieltsvocabulary.master`), app icon and
