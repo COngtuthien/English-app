@@ -250,3 +250,23 @@ type: word
 vi: thư giãn
 en: making you feel calm and comfortable
 ex: A walk by the lake is very relaxing. || Đi dạo bên hồ rất thư giãn.
+
+@ elegant
+type: word
+vi: thanh lịch, duyên dáng
+en: graceful and attractive in appearance or style
+ex: She looked elegant in her silk dress. || Cô ấy trông thanh lịch trong chiếc váy lụa.
+
+@ pass away
+type: phrasal
+vi: qua đời (cách nói tế nhị)
+en: a polite way of saying "die"
+ex: My grandfather passed away last spring. || Ông tôi qua đời vào mùa xuân năm ngoái.
+forms: passed away
+
+@ phone screen
+type: collocation
+vi: màn hình điện thoại
+en: the display of a mobile phone
+ex: Staring at your phone screen before bed can affect your sleep. || Nhìn màn hình điện thoại trước khi ngủ có thể ảnh hưởng giấc ngủ.
+forms: phone screens
