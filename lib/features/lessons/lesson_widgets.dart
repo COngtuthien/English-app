@@ -532,9 +532,11 @@ class _Label extends StatelessWidget {
       children: [
         Icon(icon, size: 16, color: color),
         const SizedBox(width: 6),
-        Text(
-          text,
-          style: TextStyle(fontWeight: FontWeight.w700, color: color),
+        Flexible(
+          child: Text(
+            text,
+            style: TextStyle(fontWeight: FontWeight.w700, color: color),
+          ),
         ),
       ],
     ),
