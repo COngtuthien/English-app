@@ -1,0 +1,502 @@
+### P1 p1-family-01
+topic: family
+q: Can you tell me about your family?
+vi: Bạn có thể kể về gia đình mình không?
+ask: Giám khảo muốn nghe giới thiệu ngắn: số thành viên, mỗi người làm gì, và một nét đặc trưng của gia đình. Không cần kể quá dài.
+idea: Số thành viên, ai là ai.
+idea: Một nét chung: thân thiết, cùng sở thích, sống chung ba thế hệ.
+dir: Gia đình nhỏ | There are four of us: my parents, my younger sister and me.
+dir: Đại gia đình | I live in an extended family with my grandparents.
+plan: Thành viên | Câu giới thiệu.
+plan: Nét đặc trưng | Một chi tiết.
+ans:
+There are five of us: my parents, my grandmother, my older brother and me. || Nhà tôi có năm người: bố mẹ, bà, anh trai và tôi.
+We're a [[close-knit]] family, and even though my brother works in Hanoi now, we still have a video call every Sunday. || Chúng tôi là một gia đình gắn bó, và dù anh trai tôi giờ làm việc ở Hà Nội, chúng tôi vẫn gọi video mỗi Chủ nhật.
+My grandmother is definitely the [[head of the family]] – nobody makes a big decision without asking her first! || Bà tôi chắc chắn là người đứng đầu gia đình – không ai đưa ra quyết định lớn mà không hỏi bà trước!
+why: Câu đầu liệt kê gọn ("There are five of us"), sau đó mô tả mối quan hệ với một ví dụ cụ thể (gọi video Chủ nhật) và kết thúc bằng một chi tiết hài hước, sinh động.
+gram: There are + số + of us | Cách nói số thành viên tự nhiên. | There are three of us in my study group.
+alt: close-knit => very close / tight-knit
+mis: Nói "My family has 5 people" – đúng ngữ pháp nhưng kém tự nhiên hơn "There are five of us".
+prac: Giới thiệu gia đình bạn trong 30 giây: số người + mối quan hệ + một chi tiết thú vị.
+
+### P1 p1-family-02
+topic: family
+q: Who are you closest to in your family?
+vi: Bạn thân thiết nhất với ai trong gia đình?
+ask: Chọn một người, giải thích vì sao thân (tính cách, hoạt động chung, sự giúp đỡ).
+idea: Mẹ/bố: luôn lắng nghe, cho lời khuyên.
+idea: Anh chị em: cùng tuổi, cùng sở thích.
+dir: Mẹ | Probably my mum – I can tell her anything.
+dir: Em gái | My younger sister; we're only two years apart.
+plan: Người đó | Nêu ngay.
+plan: Vì sao | Ví dụ thể hiện sự thân thiết.
+ans:
+I'd say I'm closest to my older sister. || Tôi sẽ nói tôi thân nhất với chị gái.
+We're only two years apart, so we've always shared the same interests, and she's the first person I [[turn to]] when I have a problem. || Chúng tôi chỉ cách nhau hai tuổi, nên luôn có chung sở thích, và chị là người đầu tiên tôi tìm đến khi gặp chuyện.
+She's also really good at [[giving advice]] without making me feel judged. || Chị cũng rất giỏi đưa ra lời khuyên mà không khiến tôi cảm thấy bị phán xét.
+why: Lý do có chiều sâu: khoảng cách tuổi → sở thích chung → vai trò cụ thể (người tôi tìm đến). Cụm "turn to someone" và "without making me feel judged" rất tự nhiên.
+gram: be + time + apart | Nói khoảng cách tuổi/khoảng cách. | My brother and I are five years apart.
+alt: the first person I turn to => the person I always go to / my go-to person
+mis: Nói "I'm closest with my sister" – thường dùng "closest to".
+prac: Nói về người bạn thân nhất trong gia đình, dùng "turn to" và một ví dụ.
+
+### P1 p1-family-03
+topic: family
+q: Do you spend a lot of time with your family?
+vi: Bạn có dành nhiều thời gian cho gia đình không?
+ask: Trả lời về mức độ thường xuyên và hoạt động chung; có thể so sánh với trước đây.
+idea: Thời gian: bữa tối, cuối tuần, lễ Tết.
+idea: Lý do ít/nhiều: bận học, sống xa nhà.
+dir: Không nhiều như trước | Not as much as I used to.
+dir: Có | Yes, we have dinner together every evening.
+plan: Mức độ | Nhiều/ít.
+plan: Hoạt động & lý do | Làm gì cùng nhau.
+ans:
+Not as much as I'd like to, unfortunately. || Tiếc là không nhiều như tôi mong muốn.
+Since I started university, my [[hectic schedule]] means I only really see them at weekends. || Từ khi vào đại học, lịch trình bận rộn khiến tôi chỉ thực sự gặp gia đình vào cuối tuần.
+But we always [[make time for]] a big family meal on Sunday, and that's something I really look forward to. || Nhưng chúng tôi luôn dành thời gian cho một bữa ăn lớn cả nhà vào Chủ nhật, và đó là điều tôi thực sự mong chờ.
+why: Câu trả lời thật, có lý do (lịch bận) và thể hiện giá trị cá nhân (make time for). "look forward to" dùng đúng với danh từ/ V-ing.
+gram: Not as much as I'd like to | Câu trả lời rút gọn tự nhiên, thể hiện tiếc nuối. | I don't exercise as much as I'd like to.
+alt: make time for => set aside time for / always find time for
+mis: Nói "I look forward to see them" – phải là "look forward to seeing".
+prac: Trả lời câu hỏi bằng khung: mức độ → lý do → hoạt động chung bạn mong chờ.
+
+### P1 p1-family-04
+topic: family
+q: Are you more similar to your mother or your father?
+vi: Bạn giống mẹ hay giống bố hơn?
+ask: So sánh tính cách/ngoại hình. Nêu ví dụ cụ thể về điểm giống.
+idea: Ngoại hình: mắt, chiều cao.
+idea: Tính cách: kiên nhẫn, nóng tính, hài hước, ngăn nắp.
+dir: Giống bố | Personality-wise, I take after my dad.
+dir: Pha trộn | I look like my mum, but I act like my dad.
+plan: Giống ai | Nêu ngay.
+plan: Ví dụ | Chi tiết điểm giống.
+ans:
+I look like my mum, but in terms of personality I definitely [[take after]] my dad. || Tôi giống mẹ về ngoại hình, nhưng về tính cách thì chắc chắn tôi giống bố.
+We're both quite [[laid-back]] and we hate arguing, whereas my mum is much more organised and direct. || Cả hai chúng tôi đều khá thoải mái, dễ tính và ghét cãi nhau, trong khi mẹ tôi ngăn nắp và thẳng thắn hơn nhiều.
+why: Tách hai khía cạnh (ngoại hình/tính cách) giúp câu trả lời có cấu trúc; "whereas" tạo đối lập tự nhiên giữa hai người.
+gram: whereas + mệnh đề | Liên từ đối lập giữa hai đối tượng. | My sister loves sport, whereas I prefer reading.
+alt: take after => resemble / be like
+mis: Nói "I'm similar with my dad" – phải là "similar to".
+prac: So sánh bạn với một người thân, dùng "take after" và "whereas".
+
+### P1 p1-family-05
+topic: family
+q: Has your family influenced the way you live?
+vi: Gia đình có ảnh hưởng đến cách bạn sống không?
+ask: Câu hỏi về ảnh hưởng – nêu một giá trị/thói quen học từ gia đình và ví dụ.
+idea: Giá trị: chăm chỉ, tiết kiệm, tôn trọng người lớn.
+idea: Thói quen: ăn uống, đọc sách, dậy sớm.
+dir: Chăm chỉ | Yes, my parents taught me the value of hard work.
+dir: Tiết kiệm | Definitely, especially in how I manage money.
+plan: Có ảnh hưởng | Khẳng định.
+plan: Giá trị + ví dụ | Điều cụ thể bạn học được.
+ans:
+Very much so. || Rất nhiều.
+My parents ran a small noodle shop, so I grew up watching them get up at four every morning, and that taught me the [[value of hard work]]. || Bố mẹ tôi mở một quán phở nhỏ, nên tôi lớn lên trong cảnh nhìn họ dậy lúc bốn giờ mỗi sáng, và điều đó dạy tôi giá trị của sự chăm chỉ.
+I think that's why I rarely [[complain]] about long working hours now. || Tôi nghĩ đó là lý do vì sao bây giờ tôi hiếm khi phàn nàn về giờ làm việc dài.
+why: Câu trả lời ngắn "Very much so" rồi chứng minh bằng hình ảnh cụ thể (dậy lúc 4 giờ), sau đó liên hệ hiện tại – tạo mạch lạc nguyên nhân → kết quả.
+gram: grow up + V-ing | Diễn tả trải nghiệm lặp lại trong tuổi thơ. | I grew up listening to my grandfather's stories.
+alt: Very much so => Definitely / Absolutely
+mis: Dùng "learn" thay cho "teach": "My parents learned me..." → phải là "taught me".
+prac: Nói về một bài học/thói quen bạn có từ gia đình, dùng "taught me" và "that's why...".
+
+### P1 p1-family-06
+topic: family
+q: What do you usually do together as a family?
+vi: Gia đình bạn thường làm gì cùng nhau?
+ask: Kể hoạt động chung thường xuyên – thì hiện tại đơn, trạng từ tần suất.
+idea: Ăn tối, xem phim, đi chơi cuối tuần, về quê.
+idea: Hoạt động đặc biệt dịp lễ.
+dir: Ăn uống | We usually eat out on Saturday nights.
+dir: Du lịch | We go on a trip together once a year.
+plan: Hoạt động chính | Một hoặc hai hoạt động.
+plan: Chi tiết | Ở đâu, khi nào, cảm nhận.
+ans:
+We don't do anything special, but we try to have dinner together every evening, with the TV off. || Chúng tôi không làm gì đặc biệt, nhưng chúng tôi cố gắng ăn tối cùng nhau mỗi tối, với TV tắt.
+It's a chance to [[catch up on]] each other's day. || Đó là dịp để cập nhật chuyện trong ngày của nhau.
+Once a year we also go on a [[family trip]], usually to the beach in Quy Nhon. || Mỗi năm một lần chúng tôi cũng đi du lịch cả nhà, thường là ra biển ở Quy Nhơn.
+why: Câu trả lời khiêm tốn, tự nhiên ("We don't do anything special, but..."), có chi tiết cụ thể (TV tắt, Quy Nhơn) và trạng từ tần suất đúng.
+gram: once a year / twice a month | Cụm chỉ tần suất đặt đầu hoặc cuối câu. | We visit my grandparents twice a month.
+alt: catch up on each other's day => talk about our day / share what's happened
+mis: Nói "We have dinner with together" – thừa "with".
+prac: Kể hai hoạt động gia đình bạn làm cùng nhau, dùng hai cụm tần suất khác nhau.
+
+### P1 p1-friends-01
+topic: friends
+q: Do you have many friends?
+vi: Bạn có nhiều bạn bè không?
+ask: Trả lời về số lượng và chất lượng tình bạn; có thể phân biệt bạn thân và người quen.
+idea: Nhiều người quen nhưng ít bạn thân.
+idea: Nguồn bạn bè: trường, công ty, câu lạc bộ.
+dir: Ít mà thân | Not many, but the ones I have are really close.
+dir: Nhiều | Quite a lot, because I'm in a few clubs.
+plan: Số lượng | Nhiều/ít.
+plan: Phân biệt | Bạn thân vs người quen.
+ans:
+I have quite a few [[acquaintances]] from university and work, but only a handful of really close friends. || Tôi có khá nhiều người quen từ trường đại học và nơi làm việc, nhưng chỉ có một vài người bạn thật sự thân.
+I'm more of a [[quality over quantity]] person, so I'd rather have three friends I can trust than thirty I barely know. || Tôi là kiểu người coi trọng chất lượng hơn số lượng, nên tôi thà có ba người bạn có thể tin tưởng còn hơn ba mươi người mà tôi hầu như không biết rõ.
+why: Phân biệt "acquaintances" và "close friends" cho thấy vốn từ chính xác; cấu trúc "I'd rather... than..." thể hiện quan điểm rõ ràng.
+gram: I'd rather + V + than + V | Diễn tả sự lựa chọn ưu tiên. | I'd rather stay in than go to a noisy party.
+alt: a handful of => a few / a small number of
+mis: Nói "I have many friend" – danh từ phải số nhiều: "friends".
+prac: Trả lời câu hỏi, dùng "acquaintances", "a handful of" và "I'd rather... than...".
+
+### P1 p1-friends-02
+topic: friends
+q: How do you usually spend time with your friends?
+vi: Bạn thường dành thời gian với bạn bè như thế nào?
+ask: Mô tả hoạt động chung và tần suất; có thể nói về sự thay đổi do bận rộn.
+idea: Đi cà phê, chơi thể thao, chơi game, đi du lịch.
+idea: Gặp trực tiếp vs liên lạc online.
+dir: Cà phê | We usually hang out at a café near campus.
+dir: Thể thao | We play badminton every Saturday.
+plan: Hoạt động | Một hai hoạt động.
+plan: Chi tiết | Ở đâu, bao lâu một lần.
+ans:
+Most of the time we just [[hang out]] at a coffee shop and chat for hours. || Hầu hết thời gian chúng tôi chỉ đi chơi ở quán cà phê và trò chuyện hàng giờ.
+Now that we're all working, it's harder to [[find a time that suits everyone]], so we usually meet once a month and try out a new restaurant. || Bây giờ khi tất cả đã đi làm, thật khó để tìm được thời gian phù hợp với mọi người, nên chúng tôi thường gặp mỗi tháng một lần và thử một nhà hàng mới.
+why: "hang out" là cụm tự nhiên trong văn nói; "Now that..." giải thích sự thay đổi hoàn cảnh, và chi tiết "try out a new restaurant" làm câu trả lời cụ thể.
+gram: Now that + mệnh đề | "Bây giờ khi mà..." – nêu lý do do hoàn cảnh mới. | Now that I live alone, I cook more.
+alt: hang out => spend time together / get together
+mis: Nói "We often go to drink coffee" – tự nhiên hơn: "go for a coffee".
+prac: Mô tả cách bạn gặp bạn bè hiện nay so với hồi đi học, dùng "Now that...".
+
+### P1 p1-friends-03
+topic: friends
+q: Is it easy for you to make new friends?
+vi: Bạn có dễ kết bạn mới không?
+ask: Tự đánh giá tính cách xã giao; nêu lý do và ví dụ (tình huống mới quen).
+idea: Hướng ngoại: dễ bắt chuyện.
+idea: Hướng nội: cần thời gian, thân qua hoạt động chung.
+dir: Không dễ | Not really, I'm quite shy at first.
+dir: Dễ | Yes, I'm pretty outgoing.
+plan: Dễ/khó | Tự nhận xét.
+plan: Lý do + ví dụ | Tình huống cụ thể.
+ans:
+Not especially, because I'm a bit [[reserved]] when I first meet people. || Không hẳn, vì tôi hơi dè dặt khi mới gặp mọi người.
+I find it much easier to make friends through shared activities, like a sports club or a group project, where we already have something to talk about. || Tôi thấy dễ kết bạn hơn nhiều thông qua các hoạt động chung, như câu lạc bộ thể thao hay dự án nhóm, nơi chúng tôi đã có sẵn điều để nói.
+Once I [[break the ice]], though, I'm quite chatty. || Tuy nhiên, một khi đã phá vỡ sự ngại ngùng ban đầu, tôi khá là nói nhiều.
+why: Tự nhận xét chân thật, giải thích bằng tình huống cụ thể và kết thúc bằng thành ngữ "break the ice" – thể hiện vốn từ tự nhiên.
+gram: find it + adj + to V | Bày tỏ cảm nhận về độ khó/dễ. | I find it hard to wake up early.
+alt: reserved => shy / quiet at first
+mis: Nói "I'm easy to make friends" – nên nói "It's easy for me to make friends" hoặc "I make friends easily".
+prac: Trả lời câu hỏi, dùng "find it + adj + to V" và thành ngữ "break the ice".
+
+### P1 p1-friends-04
+topic: friends
+q: What qualities do you look for in a friend?
+vi: Bạn tìm kiếm phẩm chất gì ở một người bạn?
+ask: Nêu 1–2 phẩm chất quan trọng nhất và giải thích vì sao, tốt nhất có ví dụ.
+idea: Trung thực, đáng tin cậy, hài hước, biết lắng nghe.
+idea: Ví dụ khi bạn bè thể hiện phẩm chất đó.
+dir: Trung thực | Honesty is the most important thing for me.
+dir: Đáng tin cậy | I need someone I can rely on.
+plan: Phẩm chất | 1–2 phẩm chất.
+plan: Giải thích | Vì sao/ ví dụ.
+ans:
+Above all, I value [[loyalty]] and a good sense of humour. || Trên hết, tôi coi trọng sự trung thành và óc hài hước.
+A real friend is someone who [[stands by you]] when things go wrong, not just when everything is going well. || Một người bạn thật sự là người luôn ở bên bạn khi mọi chuyện không suôn sẻ, chứ không chỉ khi mọi thứ đang tốt đẹp.
+And life's stressful enough, so I appreciate people who can make me laugh. || Và cuộc sống đã đủ căng thẳng rồi, nên tôi trân trọng những người có thể làm tôi cười.
+why: "Above all" làm nổi bật ưu tiên; câu định nghĩa "A real friend is someone who..." dùng mệnh đề quan hệ hiệu quả; mỗi phẩm chất đều có lý do.
+gram: someone who + V | Mệnh đề quan hệ mô tả người. | A good teacher is someone who never gives up on students.
+alt: Above all => Most importantly / More than anything
+mis: Nói "a friend who is loyalty" – phải dùng tính từ "loyal".
+prac: Mô tả người bạn lý tưởng bằng hai câu "A good friend is someone who...".
+
+### P1 p1-friends-05
+topic: friends
+q: Do you still keep in touch with your childhood friends?
+vi: Bạn còn giữ liên lạc với bạn bè thời thơ ấu không?
+ask: Trả lời có/không, cách giữ liên lạc, và lý do nếu đã mất liên lạc.
+idea: Có: nhóm chat, gặp dịp Tết.
+idea: Không: chuyển nhà, mỗi người một hướng.
+dir: Một vài người | With a couple of them, yes.
+dir: Mất liên lạc | Sadly, I've lost touch with most of them.
+plan: Có/không | Trả lời.
+plan: Cách thức/lý do | Chi tiết.
+ans:
+With a couple of them, yes. || Với một vài người thì có.
+We have a group chat and we usually meet up when everyone [[goes back home]] for Tet. || Chúng tôi có một nhóm chat và thường gặp nhau khi mọi người về quê ăn Tết.
+But I've [[lost touch with]] most of my primary school friends, simply because we went to different schools and our lives [[went in different directions]]. || Nhưng tôi đã mất liên lạc với phần lớn bạn bè tiểu học, đơn giản vì chúng tôi học các trường khác nhau và cuộc sống mỗi người rẽ theo những hướng khác nhau.
+why: Trả lời có phân biệt (vài người – phần lớn), dùng cặp đối lập "keep in touch / lose touch" và cụm tự nhiên "went in different directions".
+gram: simply because + mệnh đề | Nhấn mạnh lý do đơn giản. | I stopped playing, simply because I didn't have time.
+alt: lost touch with => drifted apart from / fell out of contact with
+mis: Nói "I lost contact to them" – phải là "lost touch with" hoặc "lost contact with".
+prac: Kể về bạn cũ bạn còn/không còn liên lạc, dùng "keep in touch" hoặc "lose touch with".
+
+### P1 p1-friends-06
+topic: friends
+q: Do you prefer to have one close friend or a big group of friends?
+vi: Bạn thích có một người bạn thân hay một nhóm bạn đông?
+ask: Câu hỏi lựa chọn – chọn và so sánh ưu điểm.
+idea: Một bạn thân: hiểu sâu, tin tưởng.
+idea: Nhóm đông: vui, đa dạng, luôn có người đi cùng.
+dir: Bạn thân | One close friend – I value depth.
+dir: Nhóm | A big group – there's always something going on.
+plan: Lựa chọn | Nêu ngay.
+plan: So sánh | Lợi ích so với lựa chọn kia.
+ans:
+I'd go for one close friend, to be honest. || Thành thật mà nói, tôi sẽ chọn một người bạn thân.
+With a big group, conversations tend to stay quite [[superficial]], whereas with a best friend you can really [[open up]] about anything. || Với một nhóm đông, các cuộc trò chuyện thường khá hời hợt, trong khi với bạn thân bạn có thể thực sự cởi mở về mọi thứ.
+That said, it's nice to have a wider group for things like birthdays and trips. || Dù vậy, có một nhóm rộng hơn cho những dịp như sinh nhật và đi chơi xa thì cũng tốt.
+why: Lựa chọn rõ ràng, so sánh với "whereas", rồi nhượng bộ bằng "That said" – thể hiện câu trả lời cân bằng, không cực đoan.
+gram: tend to + V | Diễn tả xu hướng thường xảy ra. | People tend to spend more at weekends.
+alt: open up => talk openly / share your feelings
+mis: Nói "superficial" về người khi muốn nói "nông cạn trong cảm xúc" – cẩn thận ngữ cảnh, ở đây dùng cho cuộc trò chuyện là phù hợp.
+prac: Trả lời câu hỏi lựa chọn khác (đọc sách giấy hay sách điện tử) theo khung: chọn → whereas → That said.
+
+### P1 p1-routine-01
+topic: daily_routine
+q: What is your daily routine like?
+vi: Thói quen hằng ngày của bạn như thế nào?
+ask: Mô tả ngắn gọn các mốc trong ngày bằng hiện tại đơn và từ chỉ trình tự. Chọn lọc, đừng kể từng phút.
+idea: Sáng: dậy, tập thể dục, đi học/làm.
+idea: Chiều/tối: học, làm thêm, thư giãn.
+dir: Đều đặn | It's pretty much the same every weekday.
+dir: Thay đổi | My routine changes depending on my shifts.
+plan: Buổi sáng | Mốc đầu.
+plan: Trong ngày | Hoạt động chính.
+plan: Buổi tối | Kết thúc.
+ans:
+On weekdays my routine is pretty [[predictable]]. || Vào các ngày trong tuần, thói quen của tôi khá dễ đoán.
+I get up at six, go for a quick run and then [[head to]] university for morning classes. || Tôi dậy lúc sáu giờ, chạy bộ một chút rồi đến trường đại học học các lớp buổi sáng.
+In the afternoon I usually study in the library, and in the evening I [[wind down]] by cooking dinner and watching a series. || Buổi chiều tôi thường học ở thư viện, và buổi tối tôi thư giãn bằng cách nấu bữa tối và xem phim bộ.
+why: Trình tự rõ ràng (sáng → chiều → tối), dùng động từ đa dạng (get up, head to, wind down) thay vì lặp "go", và nhận xét tổng quát ở câu đầu.
+gram: wind down by + V-ing | Thư giãn bằng cách làm gì. | I wind down by reading before bed.
+alt: head to => go to / make my way to
+mis: Dùng "I am getting up at six every day" (tiếp diễn) cho thói quen – nên dùng hiện tại đơn.
+prac: Mô tả ngày thường của bạn với 3 mốc và ít nhất 3 động từ khác nhau (không lặp "go").
+
+### P1 p1-routine-02
+topic: daily_routine
+q: Are you a morning person or a night person?
+vi: Bạn là người hoạt động hiệu quả buổi sáng hay buổi tối?
+ask: Chọn và giải thích bằng thói quen/năng suất của bạn.
+idea: Sáng: tỉnh táo, yên tĩnh, làm việc hiệu quả.
+idea: Tối: sáng tạo, không bị làm phiền.
+dir: Buổi sáng | Definitely a morning person.
+dir: Buổi tối | I'm a night owl.
+plan: Lựa chọn | Nêu ngay.
+plan: Bằng chứng | Bạn làm gì vào lúc đó.
+ans:
+I'm definitely a [[night owl]]. || Tôi chắc chắn là một "cú đêm".
+My brain doesn't really [[get going]] until about ten in the morning, but after dinner I feel full of energy, so that's when I do my most [[productive]] work. || Đầu óc tôi không thực sự hoạt động cho đến khoảng mười giờ sáng, nhưng sau bữa tối tôi thấy tràn đầy năng lượng, nên đó là lúc tôi làm việc hiệu quả nhất.
+The downside is that I often [[stay up]] too late. || Điểm bất lợi là tôi thường thức quá khuya.
+why: Thành ngữ "night owl" trả lời trực tiếp; chứng minh bằng mốc thời gian cụ thể; thêm "The downside is..." để câu trả lời cân bằng.
+gram: not... until + mốc thời gian | "Mãi đến... mới..." | I don't feel awake until I've had coffee.
+alt: night owl => night person; morning person => early bird
+mis: Nói "I'm a person of night" – không tự nhiên.
+prac: Trả lời câu hỏi, dùng "not... until" và "The downside is...".
+
+### P1 p1-routine-03
+topic: daily_routine
+q: Do you think it is important to have a routine?
+vi: Bạn có nghĩ việc có thói quen cố định là quan trọng không?
+ask: Nêu quan điểm + lý do; có thể thừa nhận mặt hạn chế (nhàm chán, cứng nhắc).
+idea: Lợi ích: kỷ luật, đỡ căng thẳng, quản lý thời gian.
+idea: Hạn chế: nhàm chán, thiếu linh hoạt.
+dir: Có | Yes, it helps me stay organised.
+dir: Có nhưng linh hoạt | Yes, as long as it's flexible.
+plan: Quan điểm | Có/không.
+plan: Lý do + nhượng bộ | Lợi ích và giới hạn.
+ans:
+Yes, I think so, as long as it isn't too [[rigid]]. || Có, tôi nghĩ vậy, miễn là nó không quá cứng nhắc.
+Having a routine means I don't waste energy deciding what to do next, and it helps me [[stay on track]] with my studies. || Có thói quen nghĩa là tôi không tốn năng lượng để quyết định việc tiếp theo, và nó giúp tôi đi đúng hướng trong việc học.
+But it's also good to [[break the routine]] now and then, otherwise life gets a bit boring. || Nhưng thỉnh thoảng phá vỡ thói quen cũng tốt, nếu không cuộc sống sẽ hơi nhàm chán.
+why: Quan điểm có điều kiện ("as long as..."), lý do cụ thể, và nhượng bộ ở cuối – cách trả lời cân bằng phù hợp với câu hỏi ý kiến.
+gram: as long as + mệnh đề | "Miễn là" – đặt điều kiện. | You can borrow my laptop as long as you're careful.
+gram: otherwise + mệnh đề | "Nếu không thì" – hậu quả. | Leave now, otherwise you'll miss the bus.
+alt: now and then => from time to time / occasionally
+mis: Nói "as long as it is not too rigid, so..." – không cần "so".
+prac: Trả lời "Is it important to plan your free time?" dùng "as long as" và "otherwise".
+
+### P1 p1-routine-04
+topic: daily_routine
+q: Has your routine changed recently?
+vi: Thói quen của bạn gần đây có thay đổi không?
+ask: Dùng hiện tại hoàn thành để nói về thay đổi; nêu nguyên nhân và cảm nhận.
+idea: Nguyên nhân: đi làm, chuyển nhà, kỳ thi, sở thích mới.
+idea: Thay đổi cụ thể: giờ dậy, thời gian học.
+dir: Có – đi làm | Yes, since I started my internship.
+dir: Có – ôn thi | A lot, because I'm preparing for IELTS.
+plan: Thay đổi | Gì đã thay đổi.
+plan: Nguyên nhân & cảm nhận | Vì sao, tốt hay không.
+ans:
+Yes, quite a lot, since I started preparing for IELTS. || Có, khá nhiều, kể từ khi tôi bắt đầu ôn thi IELTS.
+I've [[cut down on]] time on social media, and now I spend an hour every evening practising speaking and writing. || Tôi đã cắt giảm thời gian dùng mạng xã hội, và bây giờ mỗi tối tôi dành một giờ luyện nói và viết.
+It was hard at first, but I've [[got used to]] it, and I actually feel more productive. || Lúc đầu thì khó, nhưng tôi đã quen với nó, và thực sự cảm thấy làm việc hiệu quả hơn.
+why: Dùng hiện tại hoàn thành chính xác cho thay đổi gần đây, và phân biệt "get used to" (dần quen) với "used to" (thói quen cũ).
+gram: get used to + N/V-ing | Dần quen với điều gì. | I'm getting used to living alone.
+alt: cut down on => spend less time on / reduce
+mis: Nói "I got used to wake up early" – phải là "waking".
+prac: Kể một thay đổi trong thói quen của bạn, dùng "cut down on" và "get used to".
+
+### P1 p1-routine-05
+topic: daily_routine
+q: What is your favourite part of the day?
+vi: Thời điểm nào trong ngày bạn thích nhất?
+ask: Chọn một khoảng thời gian, mô tả bạn làm gì và cảm giác.
+idea: Sáng sớm yên tĩnh, giờ ăn trưa, buổi tối thư giãn.
+idea: Cảm giác: bình yên, tràn năng lượng.
+dir: Sáng sớm | Early morning, before everyone wakes up.
+dir: Buổi tối | The evening, when work is done.
+plan: Thời điểm | Nêu ngay.
+plan: Hoạt động & cảm giác | Làm gì, vì sao thích.
+ans:
+I love the early morning, before the rest of the city wakes up. || Tôi yêu buổi sáng sớm, trước khi cả thành phố thức dậy.
+I make a coffee, sit on the balcony and plan my day while it's still [[cool and quiet]]. || Tôi pha một tách cà phê, ngồi ngoài ban công và lên kế hoạch cho ngày mới khi trời vẫn còn mát mẻ và yên tĩnh.
+It's the only time I get completely [[to myself]], so it really [[sets the tone]] for the rest of the day. || Đó là khoảng thời gian duy nhất tôi được hoàn toàn ở một mình, nên nó thực sự định hình tâm trạng cho cả ngày.
+why: Hình ảnh cụ thể (cà phê, ban công) tạo câu trả lời sống động; "set the tone" là collocation nâng cao dùng tự nhiên.
+gram: the only time + S + V | Nhấn mạnh tính duy nhất. | It's the only time I can relax.
+alt: sets the tone for => shapes / influences
+mis: Nói "I have time for myself alone" – thừa; dùng "time to myself".
+prac: Mô tả khoảng thời gian bạn thích nhất trong tuần (không phải trong ngày), dùng "set the tone".
+
+### P1 p1-routine-06
+topic: daily_routine
+q: Do you do the same thing at weekends as on weekdays?
+vi: Cuối tuần bạn có làm giống ngày thường không?
+ask: So sánh cuối tuần và ngày thường – nêu điểm khác biệt chính.
+idea: Ngày thường: học/làm, giờ giấc cố định.
+idea: Cuối tuần: ngủ nướng, gặp bạn bè, việc nhà, về quê.
+dir: Khác hẳn | Not at all – weekends are completely different.
+dir: Gần giống | Pretty similar, because I work on Saturdays.
+plan: Giống/khác | Nhận xét chung.
+plan: So sánh | Chi tiết khác biệt.
+ans:
+Not at all. || Hoàn toàn không.
+During the week everything is planned around my classes, but at weekends I [[have a lie-in]], do the housework and usually visit my grandparents. || Trong tuần mọi thứ đều được sắp xếp theo lịch học, nhưng cuối tuần tôi ngủ nướng, làm việc nhà và thường đến thăm ông bà.
+It's a nice [[change of pace]]. || Đó là một sự thay đổi nhịp độ dễ chịu.
+why: Đối lập rõ ràng ngày thường – cuối tuần với "but"; cụm "have a lie-in" (Anh–Anh) và "change of pace" tự nhiên, ngắn gọn.
+gram: be planned around + N | "Được sắp xếp xoay quanh..." | My week is planned around my work schedule.
+alt: have a lie-in => sleep in / sleep late
+mis: Nói "In weekend" – phải là "at the weekend" (Anh) / "on the weekend" (Mỹ) / "at weekends".
+prac: So sánh ngày thường và cuối tuần của bạn trong 3 câu, có một cụm "change of pace".
+
+### P1 p1-hobbies-01
+topic: hobbies
+q: What do you like to do in your free time?
+vi: Bạn thích làm gì khi rảnh rỗi?
+ask: Nêu 1–2 sở thích chính, tần suất và lý do thích. Tránh liệt kê dài.
+idea: Sở thích tĩnh: đọc sách, vẽ, nấu ăn.
+idea: Sở thích động: thể thao, đi phượt, nhảy.
+dir: Thể thao | I'm really into badminton.
+dir: Sáng tạo | I enjoy drawing and photography.
+plan: Sở thích | 1–2 hoạt động.
+plan: Lý do | Vì sao thích.
+ans:
+I'm really [[into]] cooking at the moment. || Hiện tại tôi rất mê nấu ăn.
+I started watching cooking videos during the lockdown and now I try a new recipe almost every weekend. || Tôi bắt đầu xem các video nấu ăn trong thời gian giãn cách và bây giờ tôi thử một công thức mới gần như mỗi cuối tuần.
+I find it really [[therapeutic]], and it's a great excuse to invite friends over. || Tôi thấy nó thực sự giúp thư giãn tinh thần, và đó là cái cớ tuyệt vời để mời bạn bè đến chơi.
+why: "be into + N" là cách nói sở thích tự nhiên hơn "my hobby is"; câu trả lời có nguồn gốc sở thích, tần suất và hai lý do.
+gram: be into + N/V-ing | Thích, mê cái gì (văn nói). | My brother is really into video games.
+alt: I'm really into => I'm a big fan of / I'm keen on
+mis: Mở đầu bằng "My hobby is..." rồi liệt kê – nghe khô cứng.
+prac: Nói về sở thích của bạn: "I'm really into..." + bắt đầu từ khi nào + vì sao thích.
+
+### P1 p1-hobbies-02
+topic: hobbies
+q: Did you have any hobbies when you were a child?
+vi: Khi còn nhỏ bạn có sở thích gì không?
+ask: Dùng thì quá khứ / used to. Nêu sở thích và (tùy chọn) bây giờ còn không.
+idea: Sưu tầm, thả diều, chơi đá bóng, vẽ.
+idea: So sánh với hiện tại.
+dir: Sưu tầm | I used to collect stamps.
+dir: Ngoài trời | I spent hours flying kites with my cousins.
+plan: Sở thích | Quá khứ.
+plan: Hiện tại | Còn tiếp tục không.
+ans:
+Yes, I used to be [[obsessed with]] collecting football stickers. || Có, tôi từng mê tít việc sưu tầm hình dán bóng đá.
+My friends and I would swap them every break time, and I spent all my [[pocket money]] on them. || Tôi và các bạn thường trao đổi chúng vào mỗi giờ ra chơi, và tôi tiêu hết tiền tiêu vặt vào chúng.
+I [[grew out of]] it as a teenager, but I still have the albums somewhere at my parents' house. || Tôi bỏ sở thích đó khi lên tuổi thiếu niên, nhưng vẫn còn giữ những cuốn album đâu đó ở nhà bố mẹ.
+why: Dùng cả "used to" và "would" để mô tả thói quen quá khứ – dấu hiệu ngữ pháp đa dạng; "grew out of" là cụm động từ tự nhiên.
+gram: would + V (thói quen quá khứ) | Diễn tả hành động lặp lại trong quá khứ (không dùng cho trạng thái). | We would play in the river every summer.
+alt: obsessed with => crazy about / mad about
+mis: Dùng "would" cho trạng thái: "I would have a dog" (sai nghĩa) – trạng thái dùng "used to".
+prac: Kể về sở thích thời thơ ấu, dùng cả "used to" và "would".
+
+### P1 p1-hobbies-03
+topic: hobbies
+q: Is there a hobby you would like to try in the future?
+vi: Có sở thích nào bạn muốn thử trong tương lai không?
+ask: Câu hỏi về mong muốn – "I'd love to", "I've always wanted to". Nêu lý do và điều cản trở.
+idea: Leo núi, lặn biển, chơi nhạc cụ, làm gốm.
+idea: Lý do chưa làm: thời gian, chi phí.
+dir: Nhạc cụ | I've always wanted to learn the guitar.
+dir: Mạo hiểm | I'd love to try scuba diving.
+plan: Sở thích | Nêu.
+plan: Vì sao + trở ngại | Lý do muốn và vì sao chưa làm.
+ans:
+I've always wanted to try [[pottery]]. || Tôi luôn muốn thử làm gốm.
+It looks really relaxing, and I like the idea of making something useful with my own hands. || Nó trông rất thư giãn, và tôi thích ý tưởng tự tay làm ra thứ gì đó hữu ích.
+There's a studio near my office that runs weekend classes, so I'm planning to [[sign up]] once my exams are over. || Có một xưởng gần văn phòng tôi mở lớp cuối tuần, nên tôi định đăng ký khi thi xong.
+why: Hiện tại hoàn thành "I've always wanted to" diễn tả mong muốn lâu dài; câu trả lời có lý do và kế hoạch cụ thể (studio, sau kỳ thi).
+gram: I've always wanted to + V | Mong muốn từ lâu nhưng chưa thực hiện. | I've always wanted to visit Japan.
+alt: sign up => enrol / register
+mis: Nói "I always want to try" – thiếu sắc thái kéo dài; dùng "I've always wanted".
+prac: Nói về một kỹ năng/sở thích bạn muốn thử: "I've always wanted to..." + lý do + kế hoạch.
+
+### P1 p1-hobbies-04
+topic: hobbies
+q: Do you prefer indoor or outdoor activities?
+vi: Bạn thích hoạt động trong nhà hay ngoài trời hơn?
+ask: Câu hỏi lựa chọn; có thể nói phụ thuộc vào thời tiết/tâm trạng nhưng phải rõ ràng.
+idea: Ngoài trời: không khí trong lành, vận động.
+idea: Trong nhà: tránh nắng nóng, mưa, thoải mái.
+dir: Ngoài trời | Outdoor, definitely.
+dir: Tùy thời tiết | It depends on the weather.
+plan: Lựa chọn | Nêu.
+plan: Lý do | Có thể gắn với thời tiết ở Việt Nam.
+ans:
+I'm more of an outdoor person. || Tôi thuộc kiểu người thích hoạt động ngoài trời hơn.
+After sitting in front of a computer all week, I really need to [[get some fresh air]], so at weekends I often go cycling or hiking just outside the city. || Sau khi ngồi trước máy tính cả tuần, tôi thực sự cần hít thở không khí trong lành, nên cuối tuần tôi thường đi xe đạp hoặc leo núi ngay ngoại thành.
+That said, in the middle of summer it's [[unbearably hot]], so I end up at the cinema instead. || Dù vậy, vào giữa mùa hè trời nóng không chịu nổi, nên cuối cùng tôi lại đi xem phim.
+why: Lựa chọn rõ, lý do có bối cảnh thật (ngồi máy tính cả tuần), và nhượng bộ hợp lý về thời tiết – câu trả lời tự nhiên, không máy móc.
+gram: end up + V-ing / at + nơi chốn | Cuối cùng lại (làm gì) dù không định trước. | We ended up staying home.
+alt: I'm more of an outdoor person => I prefer being outside
+mis: Nói "I like outdoor more than indoor" – thiếu danh từ: "outdoor activities".
+prac: Trả lời câu hỏi lựa chọn và kết thúc bằng một câu với "end up".
+
+### P1 p1-hobbies-05
+topic: hobbies
+q: Do you think hobbies are important?
+vi: Bạn có nghĩ sở thích là quan trọng không?
+ask: Nêu quan điểm và 1–2 lợi ích (sức khỏe tinh thần, kỹ năng, kết nối xã hội).
+idea: Giảm căng thẳng, cân bằng cuộc sống.
+idea: Học kỹ năng mới, kết bạn.
+dir: Rất quan trọng | Absolutely, especially for stress.
+dir: Quan trọng nhưng… | Yes, as long as they don't take over your life.
+plan: Quan điểm | Khẳng định.
+plan: Lợi ích | Hai lợi ích, có ví dụ.
+ans:
+Definitely, especially for people with stressful jobs. || Chắc chắn rồi, đặc biệt là với những người có công việc căng thẳng.
+A hobby gives you something to [[look forward to]] outside work, and it helps you [[recharge your batteries]]. || Một sở thích cho bạn điều gì đó để mong chờ ngoài công việc, và giúp bạn nạp lại năng lượng.
+Some hobbies, like team sports, are also a great way to [[meet like-minded people]]. || Một số sở thích, như các môn thể thao đồng đội, cũng là cách tuyệt vời để gặp những người cùng chí hướng.
+why: Câu trả lời đưa hai lợi ích khác nhau (tinh thần và xã hội), mỗi lợi ích một cụm từ tự nhiên, và giới hạn đối tượng ở câu đầu để thể hiện suy nghĩ.
+gram: give someone something to + V | "Cho ai đó cái gì để làm". | Volunteering gives retired people something to do.
+alt: recharge your batteries => unwind / relax and recover
+mis: Nói "Hobbies make people relax" – đúng nhưng đơn giản; thêm lý do cụ thể.
+prac: Nêu hai lợi ích của việc đọc sách, mỗi lợi ích một câu với một collocation.
+
+### P1 p1-hobbies-06
+topic: hobbies
+q: How much time do you spend on your hobbies?
+vi: Bạn dành bao nhiêu thời gian cho sở thích của mình?
+ask: Nêu thời lượng/tần suất, và có thể so sánh với mong muốn hoặc với trước đây.
+idea: Số giờ mỗi tuần, thời điểm.
+idea: Nhiều/ít hơn trước vì sao.
+dir: Ít | Not as much as I'd like.
+dir: Đều đặn | About five hours a week.
+plan: Thời lượng | Cụ thể.
+plan: So sánh/lý do | Vì sao.
+ans:
+Probably around four or five hours a week. || Có lẽ khoảng bốn đến năm giờ mỗi tuần.
+I play the guitar for about half an hour most evenings, mostly to [[unwind]] after studying. || Tôi chơi guitar khoảng nửa tiếng hầu hết các buổi tối, chủ yếu để thư giãn sau khi học.
+During exam periods it's much less, because I simply can't [[spare the time]]. || Trong mùa thi thì ít hơn nhiều, vì tôi đơn giản là không thể dành ra thời gian.
+why: Con số cụ thể giúp câu trả lời đáng tin; mô tả thói quen và ngoại lệ (mùa thi) cho thấy khả năng mở rộng ý tự nhiên.
+gram: spare the time / spare + time | "Dành ra" thời gian (vốn đã ít). | Can you spare five minutes?
+alt: unwind => relax / chill out
+mis: Nói "I spend 4 hours for my hobby" – phải là "spend time on" hoặc "spend time + V-ing".
+prac: Nói bạn dành bao nhiêu thời gian cho tiếng Anh mỗi tuần, có một ngoại lệ.
