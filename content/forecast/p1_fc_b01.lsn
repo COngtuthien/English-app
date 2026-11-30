@@ -1,0 +1,299 @@
+### P1 p1-fc-shoes-01
+topic: clothes
+src: sf_2026q4,dep_2026q4
+period: 2026-09_12
+fc_title: Shoes
+fc_note: Chủ đề Part 1 "Shoes" được thí sinh báo cáo (Scorefactory 09–12/2026; danh sách tháng 11–12/2026 của Daily English Pro). Câu hỏi và bài mẫu do ứng dụng tự viết; không đảm bảo xuất hiện.
+q: Do you like buying shoes?
+vi: Bạn có thích mua giày không?
+ask: Câu hỏi sở thích đơn giản – thích/không, mua ở đâu, ưu tiên gì (thoải mái hay thời trang).
+idea: Thích: sưu tầm giày thể thao, theo xu hướng.
+idea: Không: chỉ mua khi giày cũ hỏng, ưu tiên thoải mái.
+dir: Không hẳn | Not really – I only buy them when my old ones wear out.
+dir: Có | I love trainers – I probably have too many.
+plan: Thái độ | Thích/không.
+plan: Lý do + ưu tiên | Thoải mái, bền, giá.
+ans:
+Not really, to be honest. || Thành thật mà nói, không hẳn.
+I only buy new shoes when my old ones [[wear out]], and I usually go for comfort rather than style, because I walk a lot. || Tôi chỉ mua giày mới khi đôi cũ đã mòn hỏng, và tôi thường chọn sự thoải mái hơn là kiểu dáng, vì tôi đi bộ nhiều.
+My sister is the opposite – she has about twenty pairs and still says she has [[nothing to wear]]! || Chị tôi thì ngược lại – chị có khoảng hai mươi đôi mà vẫn nói là chẳng có gì để mang!
+why: Câu trả lời ngắn, có lý do (đi bộ nhiều → ưu tiên thoải mái) và một chi tiết đối lập hài hước giúp câu trả lời tự nhiên, dễ nhớ.
+gram: go for X rather than Y | Chọn cái này hơn cái kia. | I go for quality rather than quantity.
+alt: wear out => fall apart / get worn out
+mis: Nói "a shoes" – "shoes" luôn số nhiều; dùng "a pair of shoes".
+prac: Trả lời "Do you like buying clothes?" với một lý do và một người đối lập trong gia đình.
+
+### P1 p1-fc-shoes-02
+topic: clothes
+src: sf_2026q4,dep_2026q4
+period: 2026-09_12
+fc_title: Shoes
+fc_note: Chủ đề "Shoes" do thí sinh báo cáo (Scorefactory, Daily English Pro – 09–12/2026). Câu hỏi và bài mẫu do ứng dụng tự viết.
+q: Do you prefer comfortable shoes or fashionable shoes?
+vi: Bạn thích giày thoải mái hay giày thời trang hơn?
+ask: Câu hỏi lựa chọn – chọn một và giải thích, có thể nói tùy dịp.
+idea: Thoải mái: đi bộ nhiều, đứng cả ngày, sức khỏe bàn chân.
+idea: Thời trang: dịp đặc biệt, phỏng vấn, tiệc.
+dir: Thoải mái | Comfortable ones, nine times out of ten.
+dir: Tùy dịp | It depends on the occasion.
+plan: Lựa chọn | Nêu.
+plan: Lý do + ngoại lệ | Dịp đặc biệt.
+ans:
+Comfortable ones, [[nine times out of ten]]. || Thoải mái, chín trên mười lần.
+I learned my lesson after wearing a pair of stylish but tight shoes to a friend's wedding – I ended up with [[blisters]] and could hardly walk the next day. || Tôi đã rút kinh nghiệm sau khi mang một đôi giày sành điệu nhưng chật đến đám cưới của một người bạn – cuối cùng tôi bị phồng rộp chân và gần như không đi nổi vào ngày hôm sau.
+Now I'll only wear smart shoes for short events, like a job interview. || Giờ tôi chỉ mang giày lịch sự cho những sự kiện ngắn, như buổi phỏng vấn xin việc.
+why: Câu trả lời dứt khoát với thành ngữ tần suất, chứng minh bằng một trải nghiệm cụ thể (phồng chân sau đám cưới) và nêu ngoại lệ hợp lý.
+gram: learn your lesson | Rút ra bài học (sau trải nghiệm xấu). | I learned my lesson and never left my umbrella at home again.
+alt: nine times out of ten => almost always / in most cases
+mis: Nói "fashion shoes" – nên dùng tính từ "fashionable shoes".
+prac: Trả lời "Do you prefer cheap clothes or expensive ones?" với một trải nghiệm làm bằng chứng.
+
+### P1 p1-fc-tired-01
+topic: daily_routine
+src: sf_2026q4,dep_2026q4
+period: 2026-09_12
+fc_title: Tiredness
+fc_note: Chủ đề Part 1 "Tiredness" do thí sinh báo cáo (Scorefactory; Daily English Pro – 11–12/2026). Câu hỏi và bài mẫu do ứng dụng tự viết; không đảm bảo xuất hiện.
+q: When do you usually feel tired?
+vi: Bạn thường cảm thấy mệt mỏi vào lúc nào?
+ask: Nêu thời điểm cụ thể và nguyên nhân; có thể nói cách bạn xử lý.
+idea: Đầu giờ chiều sau bữa trưa, cuối tuần làm việc, sau khi thức khuya.
+idea: Cách xử lý: ngủ trưa ngắn, cà phê, đi dạo.
+dir: Sau bữa trưa | Usually in the early afternoon.
+dir: Cuối tuần | By Friday evening I'm exhausted.
+plan: Thời điểm | Nêu.
+plan: Nguyên nhân + cách xử lý | Chi tiết.
+ans:
+Usually in the early afternoon, just after lunch. || Thường là vào đầu giờ chiều, ngay sau bữa trưa.
+I get a real [[energy dip]] around two o'clock, especially if I've eaten a big bowl of rice. || Tôi bị tụt năng lượng rõ rệt vào khoảng hai giờ, đặc biệt nếu vừa ăn một bát cơm lớn.
+Luckily my office lets us take a short [[power nap]], so I sleep for about fifteen minutes and feel much more alert afterwards. || May là văn phòng tôi cho phép chợp mắt ngắn, nên tôi ngủ khoảng mười lăm phút và sau đó cảm thấy tỉnh táo hơn nhiều.
+why: Thời điểm cụ thể + nguyên nhân + giải pháp thực tế (ngủ trưa – rất Việt Nam), dùng từ vựng chính xác (energy dip, power nap, alert).
+gram: let + O + V | Cho phép ai làm gì (không dùng "to"). | My parents let me stay out late at weekends.
+alt: feel much more alert => feel refreshed / wake up properly
+mis: Nói "I feel tiring" – phải là "tired" (người cảm thấy); "tiring" mô tả việc gây mệt.
+prac: Trả lời "When do you feel most energetic?" với thời điểm, nguyên nhân và một thói quen.
+
+### P1 p1-fc-tired-02
+topic: daily_routine
+src: sf_2026q4,dep_2026q4
+period: 2026-09_12
+fc_title: Tiredness
+fc_note: Chủ đề "Tiredness" do thí sinh báo cáo (Scorefactory; Daily English Pro – 09–12/2026). Câu hỏi và bài mẫu do ứng dụng tự viết.
+q: What do you do when you feel tired?
+vi: Bạn làm gì khi cảm thấy mệt?
+ask: Nêu 1–2 cách bạn lấy lại năng lượng; có thể phân biệt mệt thể chất và mệt tinh thần.
+idea: Mệt thể chất: ngủ, nghỉ ngơi.
+idea: Mệt tinh thần: đi dạo, nghe nhạc, gặp bạn.
+dir: Tùy loại mệt | It depends on whether I'm physically or mentally tired.
+dir: Ngủ | I just go to bed early.
+plan: Phân loại | Hai loại mệt.
+plan: Cách xử lý | Cho mỗi loại.
+ans:
+It depends on what kind of tired I am. || Còn tùy tôi mệt kiểu gì.
+If I'm physically exhausted, the only thing that helps is an early night. || Nếu mệt về thể chất, điều duy nhất có ích là đi ngủ sớm.
+But if I'm [[mentally drained]] from studying, sleeping doesn't really work, so I go for a walk or call a friend to [[take my mind off]] things. || Nhưng nếu kiệt sức về tinh thần vì học, ngủ không thực sự hiệu quả, nên tôi đi dạo hoặc gọi cho một người bạn để quên đi mọi chuyện.
+why: Phân biệt mệt thể chất và tinh thần cho thấy suy nghĩ tinh tế; mỗi loại có giải pháp riêng với từ vựng phù hợp.
+gram: the only thing that helps is + N | Nhấn mạnh giải pháp duy nhất. | The only thing that helps is a cup of tea.
+alt: an early night => going to bed early
+mis: Nói "I go sleep" – thiếu "to": "go to sleep" hoặc "go to bed".
+prac: Trả lời "What do you do when you feel stressed?" phân biệt hai tình huống.
+
+### P1 p1-fc-collect-01
+topic: hobbies
+src: sf_2026q4,dep_2026q4
+period: 2026-09_12
+fc_title: Collecting things
+fc_note: Chủ đề Part 1 "Collecting things" do thí sinh báo cáo (Scorefactory; Daily English Pro – 11–12/2026). Câu hỏi và bài mẫu do ứng dụng tự viết.
+q: Do you collect anything?
+vi: Bạn có sưu tầm thứ gì không?
+ask: Có/không; nếu có thì sưu tầm gì, từ khi nào, vì sao; nếu không thì từng sưu tầm hồi nhỏ không.
+idea: Tem, tiền xu, vé xem phim, móc khóa, đá, nam châm tủ lạnh.
+idea: Lý do: kỷ niệm, giá trị, niềm vui tìm kiếm.
+dir: Có | I collect fridge magnets from places I visit.
+dir: Không | Not any more, but I used to collect stamps.
+plan: Có/không | Trả lời.
+plan: Chi tiết | Gì, từ khi nào, vì sao.
+ans:
+Yes, I collect [[fridge magnets]] from every place I travel to. || Có, tôi sưu tầm nam châm tủ lạnh từ mọi nơi tôi đi du lịch.
+I started about five years ago, and now our fridge is completely covered – there are about forty of them from different provinces and a few countries. || Tôi bắt đầu khoảng năm năm trước, và giờ tủ lạnh nhà tôi kín mít – có khoảng bốn mươi cái từ các tỉnh khác nhau và vài quốc gia.
+They're cheap and small, but each one [[brings back memories]] of a particular trip. || Chúng rẻ và nhỏ, nhưng mỗi cái đều gợi lại kỷ niệm về một chuyến đi cụ thể.
+why: Câu trả lời có số liệu cụ thể (5 năm, 40 cái), hình ảnh vui (tủ lạnh kín mít) và lý do cảm xúc – đủ ba lớp thông tin.
+gram: be completely covered (with) | Bị động mô tả trạng thái. | The wall is completely covered with photos.
+alt: brings back memories => reminds me of
+mis: Nói "I collect the stamps" khi nói chung – không cần "the".
+prac: Trả lời câu hỏi bằng một bộ sưu tập (có thật hoặc từng có), kèm số lượng và lý do.
+
+### P1 p1-fc-collect-02
+topic: hobbies
+src: sf_2026q4,dep_2026q4
+period: 2026-09_12
+fc_title: Collecting things
+fc_note: Chủ đề "Collecting things" do thí sinh báo cáo (09–12/2026). Câu hỏi và bài mẫu do ứng dụng tự viết.
+q: Why do you think some people like collecting things?
+vi: Bạn nghĩ tại sao một số người thích sưu tầm đồ vật?
+ask: Câu hỏi giải thích hành vi người khác – nêu 2 lý do (kỷ niệm, cảm giác hoàn thành, đầu tư, cộng đồng).
+idea: Cảm giác thỏa mãn khi hoàn thành bộ sưu tập.
+idea: Kỷ niệm, giá trị tình cảm; một số món tăng giá trị.
+dir: Hoàn thành | I think it's the thrill of the hunt.
+dir: Đầu tư | Some see it as an investment.
+plan: Lý do 1 | Niềm vui tìm kiếm, hoàn thành.
+plan: Lý do 2 | Kỷ niệm/đầu tư.
+ans:
+I think a lot of it is about the [[thrill of the hunt]] – searching for a rare item and finally finding it gives people a real sense of achievement. || Tôi nghĩ phần lớn là do cảm giác hồi hộp khi săn tìm – việc tìm kiếm một món hiếm và cuối cùng tìm được mang lại cảm giác thành tựu thực sự.
+For others, it's more about memories, because each object reminds them of a person or a period of their life. || Với những người khác, đó là về kỷ niệm, vì mỗi món đồ gợi nhớ một người hoặc một giai đoạn trong cuộc đời họ.
+And some people collect things like coins or watches as an [[investment]], hoping their value will go up. || Và một số người sưu tầm những thứ như tiền xu hay đồng hồ như một khoản đầu tư, hy vọng giá trị của chúng sẽ tăng lên.
+why: Ba lý do khác nhau (tâm lý, cảm xúc, tài chính), mỗi lý do một câu rõ ràng – câu trả lời mạch lạc dù ngắn.
+gram: For others, it's more about + N | Chuyển sang nhóm người khác với lý do khác. | For others, it's more about money.
+alt: sense of achievement => feeling of success
+mis: Nói "people like collect" – phải là "like collecting" hoặc "like to collect".
+prac: Trả lời "Why do some people like keeping pets?" với ba lý do thuộc ba loại khác nhau.
+
+### P1 p1-fc-lost-01
+topic: objects
+src: sf_2026q4,dep_2026q4
+period: 2026-09_12
+fc_title: Lost and found
+fc_note: Chủ đề Part 1 "Lost and found" do thí sinh báo cáo (Scorefactory; Daily English Pro – 11–12/2026). Câu hỏi và bài mẫu do ứng dụng tự viết.
+q: Have you ever lost something important?
+vi: Bạn đã bao giờ làm mất thứ gì quan trọng chưa?
+ask: Hiện tại hoàn thành cho kinh nghiệm, quá khứ đơn cho chi tiết; có tìm lại được không, cảm xúc.
+idea: Ví, điện thoại, chìa khóa, giấy tờ.
+idea: Kết quả: tìm lại nhờ người tốt / mất hẳn.
+dir: Có – tìm lại được | Yes, my wallet, but someone returned it.
+dir: Có – mất hẳn | My phone, and I never got it back.
+plan: Có | Hiện tại hoàn thành.
+plan: Chi tiết + kết quả | Quá khứ đơn.
+ans:
+Yes, I once lost my wallet on a bus, with my ID card and all my money inside. || Có, tôi từng làm mất ví trên xe buýt, bên trong có căn cước và toàn bộ tiền của tôi.
+I was [[in a complete panic]], but the next day a stranger called me – he'd found my number on a card in the wallet. || Tôi hoàn toàn hoảng loạn, nhưng ngày hôm sau một người lạ gọi cho tôi – anh ấy đã tìm thấy số điện thoại của tôi trên một tấm thẻ trong ví.
+He refused to [[accept a reward]], which really [[restored my faith in]] people. || Anh ấy từ chối nhận tiền cảm ơn, điều đó thực sự khôi phục niềm tin của tôi vào con người.
+why: Câu chuyện ngắn có kết thúc bất ngờ và cảm động; quá khứ hoàn thành "he'd found" chỉ hành động xảy ra trước; cụm "restored my faith in people" giàu cảm xúc.
+gram: had + V3 (quá khứ hoàn thành) | Hành động xảy ra trước một hành động quá khứ khác. | When I arrived, the train had already left.
+alt: in a complete panic => really worried / frantic
+mis: Nói "I have lost my wallet last year" – có mốc thời gian quá khứ phải dùng quá khứ đơn.
+prac: Kể ngắn một lần bạn mất đồ, dùng quá khứ hoàn thành và một cảm xúc mạnh.
+
+### P1 p1-fc-lost-02
+topic: objects
+src: sf_2026q4,dep_2026q4
+period: 2026-09_12
+fc_title: Lost and found
+fc_note: Chủ đề "Lost and found" do thí sinh báo cáo (09–12/2026). Câu hỏi và bài mẫu do ứng dụng tự viết.
+q: What would you do if you found something that belonged to someone else?
+vi: Bạn sẽ làm gì nếu nhặt được đồ của người khác?
+ask: Câu hỏi giả định – điều kiện loại 2. Nêu hành động cụ thể theo loại đồ vật và lý do đạo đức.
+idea: Đồ có giấy tờ: liên lạc chủ, đến công an/quầy thất lạc.
+idea: Đồ ở nơi công cộng: giao cho nhân viên.
+dir: Trả lại | I'd try to return it to the owner.
+dir: Giao cho nơi phù hợp | I'd hand it in to the staff or the police.
+plan: Hành động | Theo tình huống.
+plan: Lý do | Đạo đức, đặt mình vào vị trí người mất.
+ans:
+I'd definitely try to [[get it back]] to the owner. || Tôi chắc chắn sẽ cố gắng trả lại cho chủ nhân.
+If there were any contact details, I'd call them myself, and if not, I'd [[hand it in]] to the staff at the shop or to the nearest police station. || Nếu có thông tin liên lạc, tôi sẽ tự gọi cho họ, còn nếu không, tôi sẽ giao nó cho nhân viên cửa hàng hoặc đồn công an gần nhất.
+I've lost things myself, so I know how stressful it is. || Bản thân tôi cũng từng mất đồ, nên tôi biết điều đó căng thẳng thế nào.
+why: Câu điều kiện loại 2 được dùng nhất quán, có hai tình huống (có/không có thông tin liên lạc) và lý do dựa trên trải nghiệm cá nhân.
+gram: If there were + N, I'd + V | Điều kiện loại 2 với "there were". | If there were more buses, I'd use them.
+alt: hand it in => give it to / take it to
+mis: Nói "If I find..., I would..." – trộn loại 1 và loại 2.
+prac: Trả lời "What would you do if you saw someone cheating in an exam?" bằng câu điều kiện loại 2 và hai tình huống.
+
+### P1 p1-fc-keys-01
+topic: objects
+src: dep_2027q1
+period: 2027-01_04
+fc_title: Keys
+fc_note: Daily English Pro gắn nhãn "Return candidate (new in Jan 2026)" cho chủ đề Part 1 "Keys" trong dự đoán 01–04/2027 (kiểm tra 30/11/2026). Dự đoán của bên thứ ba; câu hỏi và bài mẫu do ứng dụng tự viết.
+q: Do you often forget your keys?
+vi: Bạn có hay quên chìa khóa không?
+ask: Thói quen – tần suất và cách bạn tránh quên.
+idea: Hay quên: vội vàng buổi sáng.
+idea: Giải pháp: móc treo cạnh cửa, khóa vân tay, móc chìa với ví.
+dir: Có | More often than I'd like.
+dir: Không | Hardly ever – I have a system.
+plan: Tần suất | Nêu.
+plan: Ví dụ/giải pháp | Cụ thể.
+ans:
+I used to, all the time, especially when I was rushing out in the morning. || Tôi từng quên suốt, đặc biệt là khi vội vàng ra khỏi nhà vào buổi sáng.
+Once I [[locked myself out]] and had to wait two hours for my roommate to come home. || Có lần tôi tự khóa mình ở ngoài và phải đợi hai tiếng cho bạn cùng phòng về.
+Since then I've put a small hook by the door, and I always [[hang my keys]] there the moment I walk in, so now it rarely happens. || Từ đó tôi treo một cái móc nhỏ cạnh cửa, và luôn treo chìa khóa ở đó ngay khi bước vào nhà, nên giờ hiếm khi xảy ra nữa.
+why: Câu trả lời có quá khứ ("used to"), một sự cố cụ thể và giải pháp với hiện tại hoàn thành – cho thấy thay đổi theo thời gian một cách tự nhiên.
+gram: the moment + mệnh đề | Ngay khi. | I call my mum the moment I land.
+alt: rushing out => leaving in a hurry
+mis: Nói "I forgot my keys at home" – tự nhiên hơn: "I left my keys at home".
+prac: Trả lời "Do you often lose things?" với một sự cố và một giải pháp bạn đã áp dụng.
+
+### P1 p1-fc-keys-02
+topic: objects
+src: dep_2027q1
+period: 2027-01_04
+fc_title: Keys
+fc_note: Chủ đề "Keys" – dự đoán "Return candidate" cho 01–04/2027 của Daily English Pro. Câu hỏi và bài mẫu do ứng dụng tự viết.
+q: Do you think keys will disappear in the future?
+vi: Bạn có nghĩ chìa khóa sẽ biến mất trong tương lai không?
+ask: Câu hỏi dự đoán – will/might/probably; nêu công nghệ thay thế và lý do chìa khóa vẫn tồn tại.
+idea: Thay thế: khóa vân tay, mã số, khóa điện thoại, thẻ từ.
+idea: Vẫn cần: rẻ, không cần pin, không bị hack.
+dir: Dần dần | They'll probably become much less common.
+dir: Không | I doubt they'll disappear completely.
+plan: Dự đoán | Có điều kiện.
+plan: Lý do hai phía | Công nghệ thay thế vs ưu điểm của chìa khóa.
+ans:
+I think they'll become much less common, but I doubt they'll disappear completely. || Tôi nghĩ chúng sẽ ít phổ biến hơn nhiều, nhưng tôi nghi ngờ việc chúng biến mất hoàn toàn.
+A lot of new apartments already have [[fingerprint locks]] or use your phone instead of a key, and many cars start with a button. || Nhiều căn hộ mới đã có khóa vân tay hoặc dùng điện thoại thay chìa khóa, và nhiều ô tô khởi động bằng nút bấm.
+But traditional keys are cheap and don't need batteries or an internet connection, so I think they'll stay as a [[backup]] for a long time. || Nhưng chìa khóa truyền thống rẻ và không cần pin hay kết nối internet, nên tôi nghĩ chúng sẽ còn tồn tại như một phương án dự phòng trong thời gian dài.
+why: Dự đoán có sắc thái ("less common, but... not disappear completely"), dẫn chứng xu hướng hiện tại và lý do thực tế cho ý ngược lại – kỹ năng cần thiết cho Part 3.
+gram: I doubt (that) + S + will + V | Diễn đạt dự đoán phủ định nhẹ nhàng. | I doubt it will rain tomorrow.
+alt: backup => spare option / plan B
+mis: Nói "keys will be disappeared" – "disappear" là nội động từ, không có bị động.
+prac: Trả lời "Do you think cash will disappear in the future?" với dự đoán có sắc thái.
+
+### P1 p1-fc-punctual-01
+topic: time_management
+src: dep_2027q1,sf_2026q4
+period: 2026-09_12,2027-01_04
+fc_title: Punctuality
+fc_note: "Punctuality" có trong danh sách thí sinh báo cáo của Scorefactory (09–12/2026) và được Daily English Pro đánh dấu "Reported Sep to Dec 2026" trong dự đoán 01–04/2027. Câu hỏi và bài mẫu do ứng dụng tự viết.
+q: Are you usually on time?
+vi: Bạn có thường đúng giờ không?
+ask: Tự đánh giá + ví dụ/thói quen giúp đúng giờ (hoặc lý do hay muộn).
+idea: Đúng giờ: đi sớm 10 phút, đặt báo thức.
+idea: Hay muộn: kẹt xe, đánh giá thấp thời gian.
+dir: Có | I'm almost always early.
+dir: Không hẳn | I try, but traffic makes it hard.
+plan: Tự đánh giá | Nêu.
+plan: Thói quen/lý do | Ví dụ.
+ans:
+I'd say I'm quite [[punctual]], mainly because I hate keeping people waiting. || Tôi cho rằng mình khá đúng giờ, chủ yếu vì tôi ghét bắt người khác chờ.
+I always [[allow extra time]] for traffic, so I usually arrive about ten minutes early. || Tôi luôn dự trù thêm thời gian cho kẹt xe, nên thường đến sớm khoảng mười phút.
+If I'm going to be late for any reason, I always send a message in advance. || Nếu vì lý do nào đó tôi sẽ đến muộn, tôi luôn nhắn tin báo trước.
+why: Tự đánh giá kèm lý do tính cách ("hate keeping people waiting"), thói quen cụ thể và cách xử lý khi muộn – câu trả lời toàn diện.
+gram: keep + O + V-ing | Khiến ai phải tiếp tục làm gì. | Sorry to keep you waiting.
+alt: allow extra time => leave early / give myself time
+mis: Nói "I'm always on the time" – cụm đúng là "on time".
+prac: Trả lời "Are you an organised person?" với một lý do tính cách và một thói quen cụ thể.
+
+### P1 p1-fc-punctual-02
+topic: time_management
+src: dep_2027q1,sf_2026q4
+period: 2026-09_12,2027-01_04
+fc_title: Punctuality
+fc_note: "Punctuality" – thí sinh báo cáo (Scorefactory 09–12/2026) và dự đoán tiếp tục 01–04/2027 (Daily English Pro). Câu hỏi và bài mẫu do ứng dụng tự viết.
+q: Is being on time important in your culture?
+vi: Đúng giờ có quan trọng trong văn hóa của bạn không?
+ask: Nhận xét văn hóa – có thể phân biệt bối cảnh (công việc vs xã giao) và sự thay đổi.
+idea: Công việc: rất quan trọng (phỏng vấn, họp).
+idea: Xã giao: thoải mái hơn ("giờ dây thun").
+dir: Tùy bối cảnh | It depends on the situation.
+dir: Đang thay đổi | It's becoming more important.
+plan: Nhận định | Tùy bối cảnh.
+plan: Ví dụ hai bối cảnh | Công việc vs bạn bè.
+ans:
+It really depends on the situation. || Điều đó thực sự tùy vào tình huống.
+For work, like job interviews or meetings with clients, being late is seen as [[unprofessional]], so people make a real effort. || Trong công việc, như phỏng vấn hay gặp khách hàng, đến muộn bị coi là thiếu chuyên nghiệp, nên mọi người thực sự cố gắng.
+But for social events, we're much more relaxed – if a party starts at seven, most guests will [[turn up]] at half past, and nobody minds. || Nhưng với các sự kiện xã giao, chúng tôi thoải mái hơn nhiều – nếu bữa tiệc bắt đầu lúc bảy giờ, hầu hết khách sẽ đến lúc bảy rưỡi, và chẳng ai phiền lòng.
+why: Câu trả lời phân biệt hai bối cảnh với ví dụ cụ thể, bị động "is seen as" thể hiện quan niệm xã hội – nhận xét văn hóa tinh tế mà không khái quát hóa quá mức.
+gram: be seen as + adj/N | Bị coi là. | Working late is seen as a sign of commitment.
+alt: turn up => arrive / show up
+mis: Nói "Vietnamese people are always late" – khái quát hóa quá mức, thiếu tinh tế.
+prac: Trả lời "Is it important to dress formally in your culture?" phân biệt hai bối cảnh.
