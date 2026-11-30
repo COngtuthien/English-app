@@ -1,0 +1,504 @@
+### P1 p1-art-01
+topic: art
+q: Do you like art?
+vi: Bạn có thích nghệ thuật không?
+ask: Thái độ chung + loại hình nghệ thuật cụ thể + lý do.
+idea: Hội họa, nhiếp ảnh, điêu khắc, nghệ thuật đường phố.
+idea: Thích xem hơn tự làm.
+dir: Có | Yes, especially modern painting.
+dir: Không nhiều | I don't know much about it.
+plan: Thái độ | Nêu.
+plan: Loại hình + lý do | Cụ thể.
+ans:
+Yes, although I'm more of an [[admirer]] than an artist. || Có, dù tôi là người ngắm nhìn hơn là nghệ sĩ.
+I especially like [[street art]], because it brings colour to ordinary walls and anyone can enjoy it for free. || Tôi đặc biệt thích nghệ thuật đường phố, vì nó mang màu sắc đến những bức tường bình thường và ai cũng có thể thưởng thức miễn phí.
+There's a [[mural]] near my office showing old Hanoi, and I still notice new details every time I walk past it. || Có một bức tranh tường gần văn phòng tôi vẽ Hà Nội xưa, và mỗi lần đi qua tôi vẫn phát hiện thêm chi tiết mới.
+why: Câu trả lời có tự nhận xét khiêm tốn, loại hình cụ thể với lý do (miễn phí, ai cũng thưởng thức được), và một ví dụ có thật.
+gram: I'm more of an X than a Y | So sánh vai trò/tính cách. | I'm more of a listener than a talker.
+alt: admirer => viewer / fan
+mis: Nói "I like the art" khi nói chung – không cần "the".
+prac: Trả lời "Do you like music?" với "I'm more of a... than a..." và một ví dụ cụ thể.
+
+### P1 p1-art-02
+topic: art
+q: Did you learn to draw or paint at school?
+vi: Hồi đi học bạn có học vẽ không?
+ask: Quá khứ; trải nghiệm môn mỹ thuật, cảm nhận, năng khiếu.
+idea: Có môn mỹ thuật ở tiểu học/THCS.
+idea: Kỷ niệm: tranh được khen/bị chê.
+dir: Có | Yes, but I wasn't very talented.
+dir: Có, thích | I loved art lessons.
+plan: Trải nghiệm | Quá khứ.
+plan: Cảm nhận | Kỷ niệm.
+ans:
+Yes, we had art lessons once a week until I was about fourteen. || Có, chúng tôi học mỹ thuật mỗi tuần một lần cho đến khi tôi khoảng mười bốn tuổi.
+I wasn't particularly [[gifted]], but I loved using [[watercolours]], because you never quite knew how the colours would mix. || Tôi không đặc biệt có năng khiếu, nhưng tôi thích dùng màu nước, vì bạn không bao giờ biết chắc các màu sẽ hòa vào nhau thế nào.
+Unfortunately, art was seen as less important than maths, so it was the first subject to be dropped. || Đáng tiếc là mỹ thuật bị coi là kém quan trọng hơn toán, nên nó là môn đầu tiên bị cắt.
+why: Có thời gian cụ thể, cảm nhận cá nhân với lý do thú vị, và một nhận xét về hệ thống giáo dục.
+gram: the first + N + to be + V3 | Bị động với "the first... to". | It was the first building to be repaired.
+alt: gifted => talented / naturally good at it
+mis: Nói "I learned drawing at school" – tự nhiên hơn: "I learned to draw".
+prac: Kể về một môn học bạn thích nhưng không giỏi, dùng "I wasn't particularly..., but...".
+
+### P1 p1-art-03
+topic: art
+q: Do you often visit art galleries or museums?
+vi: Bạn có thường đến phòng tranh hay bảo tàng không?
+ask: Tần suất + lý do; có thể nêu một lần đến đáng nhớ.
+idea: Thỉnh thoảng, khi đi du lịch, khi có triển lãm đặc biệt.
+idea: Lý do ít đi: bận, ít triển lãm hay.
+dir: Thỉnh thoảng | Now and then, mostly when I travel.
+dir: Hiếm | Not really – there aren't many near me.
+plan: Tần suất | Nêu.
+plan: Ví dụ | Một lần đáng nhớ.
+ans:
+Not as often as I'd like, maybe two or three times a year. || Không thường xuyên như tôi muốn, có lẽ hai ba lần một năm.
+I usually go when there's a [[temporary exhibition]] that sounds interesting. || Tôi thường đi khi có một triển lãm tạm thời nghe có vẻ thú vị.
+The last one I saw was a photography exhibition about the Mekong Delta, which was really [[thought-provoking]]. || Triển lãm gần nhất tôi xem là một triển lãm nhiếp ảnh về đồng bằng sông Cửu Long, thực sự gợi nhiều suy ngẫm.
+why: Tần suất cụ thể, điều kiện đi (khi có triển lãm hay), và ví dụ gần đây với tính từ đánh giá chính xác.
+gram: Not as often as I'd like | Câu trả lời rút gọn diễn tả mong muốn. | I don't read as much as I'd like.
+alt: thought-provoking => made me think / inspiring
+mis: Nói "I seldom don't go" – phủ định kép.
+prac: Trả lời "Do you often go to the theatre?" với tần suất, điều kiện và một ví dụ.
+
+### P1 p1-art-04
+topic: art
+q: Would you like to have a painting in your home?
+vi: Bạn có muốn treo một bức tranh trong nhà không?
+ask: Giả định – would; loại tranh, vị trí, lý do.
+idea: Tranh phong cảnh, tranh trừu tượng, tranh của họa sĩ trẻ.
+idea: Lý do: không gian sinh động, thể hiện cá tính.
+dir: Có | I'd love a landscape for my living room.
+dir: Ảnh thay tranh | I'd prefer a large photograph.
+plan: Có | Loại tranh.
+plan: Vị trí + lý do | Cụ thể.
+ans:
+Yes, I'd love a large landscape painting for my living room, ideally of the mountains in the north. || Có, tôi rất muốn một bức tranh phong cảnh lớn cho phòng khách, lý tưởng nhất là vẽ núi non phía Bắc.
+I think a good painting can completely [[change the feel]] of a room and make it feel more personal. || Tôi nghĩ một bức tranh đẹp có thể thay đổi hoàn toàn cảm giác của một căn phòng và khiến nó mang dấu ấn cá nhân hơn.
+I'd rather buy an [[original]] from a young local artist than a mass-produced print. || Tôi thà mua một bức tranh gốc của một họa sĩ trẻ địa phương hơn là một bản in sản xuất hàng loạt.
+why: Mong muốn cụ thể (tranh gì, ở đâu), lý do về không gian và lựa chọn có giá trị (ủng hộ họa sĩ trẻ).
+gram: I'd rather + V + N + than + N | So sánh lựa chọn với danh từ. | I'd rather have a small garden than a big flat.
+alt: change the feel of a room => transform a room
+mis: Nói "hang a painting on my house" – nên là "in my house" hoặc "on the wall".
+prac: Trả lời "Would you like to have a pet at home?" với lựa chọn cụ thể và "I'd rather... than...".
+
+### P1 p1-art-05
+topic: art
+q: Do you think art is important for children?
+vi: Bạn có nghĩ nghệ thuật quan trọng với trẻ em không?
+ask: Quan điểm + lợi ích (sáng tạo, cảm xúc, vận động tinh).
+idea: Phát triển sáng tạo, thể hiện cảm xúc.
+idea: Kỹ năng vận động tinh, sự kiên nhẫn.
+dir: Rất quan trọng | Absolutely.
+dir: Quan trọng, không nên ép | Yes, but it shouldn't be forced.
+plan: Quan điểm | Có.
+plan: Lợi ích | Hai lợi ích.
+ans:
+Absolutely. || Chắc chắn rồi.
+Art lets children [[express themselves]] in ways they might not be able to with words, especially when they're very young. || Nghệ thuật cho phép trẻ thể hiện bản thân theo những cách mà các em có thể không làm được bằng lời nói, đặc biệt khi còn rất nhỏ.
+It also [[encourages creativity]] and teaches them that there isn't always one correct answer, which is a useful lesson in a school system that focuses heavily on exams. || Nó cũng khuyến khích sự sáng tạo và dạy các em rằng không phải lúc nào cũng chỉ có một đáp án đúng, một bài học hữu ích trong hệ thống giáo dục tập trung nặng vào thi cử.
+why: Hai lợi ích sâu sắc (thể hiện cảm xúc, tư duy mở) với liên hệ bối cảnh giáo dục – vượt mức trả lời thông thường.
+gram: in ways (that) + S + might not be able to | Mệnh đề quan hệ với "ways". | Music helps people in ways words cannot.
+alt: express themselves => show their feelings
+mis: Nói "art is important to develop children" – mơ hồ; nên nói cụ thể "for children's development".
+prac: Trả lời "Is sport important for children?" với hai lợi ích sâu hơn "it's healthy".
+
+### P1 p1-art-06
+topic: art
+q: What kind of art is popular in your country?
+vi: Loại hình nghệ thuật nào phổ biến ở nước bạn?
+ask: Nêu 1–2 loại hình truyền thống và hiện đại.
+idea: Tranh sơn mài, tranh Đông Hồ, múa rối nước.
+idea: Hiện đại: nghệ thuật đường phố, nhiếp ảnh.
+dir: Truyền thống | Lacquer painting and water puppetry.
+dir: Hiện đại | Street art is growing.
+plan: Truyền thống | Ví dụ.
+plan: Hiện đại | Xu hướng.
+ans:
+Traditional forms like [[lacquer painting]] and Đông Hồ folk prints are still very well known, especially around Tet. || Các loại hình truyền thống như tranh sơn mài và tranh dân gian Đông Hồ vẫn rất nổi tiếng, đặc biệt vào dịp Tết.
+Water puppetry is also popular with tourists, because it's so [[unique]] to Vietnam. || Múa rối nước cũng được du khách yêu thích, vì nó rất đặc trưng của Việt Nam.
+Among young people, though, digital illustration and street art seem to be the [[trendiest]] forms at the moment. || Tuy nhiên, với người trẻ, minh họa kỹ thuật số và nghệ thuật đường phố có vẻ là những loại hình thịnh hành nhất hiện nay.
+why: Kết hợp truyền thống và hiện đại, ví dụ văn hóa cụ thể, phân biệt theo đối tượng (du khách, người trẻ).
+gram: Among + N, ... | Giới hạn nhóm người. | Among teenagers, short videos are the most popular.
+alt: unique to => only found in / typical of
+mis: Nói "water puppet is popular" – đúng là "water puppetry" (loại hình) hoặc "water puppet shows".
+prac: Trả lời "What kind of music is popular in your country?" kết hợp truyền thống và hiện đại.
+
+### P1 p1-lang-01
+topic: languages
+q: How many languages can you speak?
+vi: Bạn nói được bao nhiêu ngôn ngữ?
+ask: Số ngôn ngữ, mức độ thành thạo, đang học gì.
+idea: Tiếng Việt (mẹ đẻ), tiếng Anh (khá), một ngôn ngữ thứ ba cơ bản.
+idea: Mức độ: fluent, conversational, basic.
+dir: Hai | Two – Vietnamese and English.
+dir: Ba | Two, plus a little Korean.
+plan: Số lượng | Nêu.
+plan: Mức độ | Mỗi ngôn ngữ.
+ans:
+Two and a bit, I'd say. || Tôi sẽ nói là hai và một chút.
+Vietnamese is my [[mother tongue]], and my English is good enough to work in, although I'm still trying to improve my speaking. || Tiếng Việt là tiếng mẹ đẻ của tôi, và tiếng Anh của tôi đủ tốt để làm việc, dù tôi vẫn đang cố cải thiện kỹ năng nói.
+I also know some basic Japanese from an evening course, but I'm far from [[fluent]]. || Tôi cũng biết một ít tiếng Nhật cơ bản từ một khóa học buổi tối, nhưng còn xa mới lưu loát.
+why: Câu mở hài hước ("Two and a bit"), mỗi ngôn ngữ có mức độ được mô tả chính xác.
+gram: good enough to + V + in | Đủ tốt để làm gì. | My English is good enough to study in.
+alt: far from fluent => nowhere near fluent / only a beginner
+mis: Nói "I can speak two language" – thiếu số nhiều.
+prac: Trả lời câu hỏi với từ vựng mô tả mức độ: mother tongue, fluent, conversational, basic.
+
+### P1 p1-lang-02
+topic: languages
+q: Why are you learning English?
+vi: Tại sao bạn học tiếng Anh?
+ask: Lý do – học tập, công việc, du lịch, sở thích; nên có lý do cá nhân cụ thể.
+idea: Du học, thăng tiến, đọc tài liệu, xem phim.
+idea: Kỳ thi IELTS cho mục tiêu cụ thể.
+dir: Du học | I'm hoping to do a master's abroad.
+dir: Công việc | My company works with foreign clients.
+plan: Lý do chính | Nêu.
+plan: Lý do phụ | Cá nhân.
+ans:
+Mainly because I'm planning to do a master's degree in Australia, and I need an IELTS score of 7.5 to [[get in]]. || Chủ yếu vì tôi đang định học thạc sĩ ở Úc, và tôi cần điểm IELTS 7.5 để được nhận.
+But even without that, English [[opens a lot of doors]] – most of the best online courses and research are in English. || Nhưng ngay cả không vì điều đó, tiếng Anh mở ra rất nhiều cơ hội – hầu hết các khóa học trực tuyến và nghiên cứu tốt nhất đều bằng tiếng Anh.
+And honestly, I just enjoy watching films without [[subtitles]]! || Và thành thật mà nói, tôi chỉ đơn giản là thích xem phim không cần phụ đề!
+why: Ba lý do theo thứ tự quan trọng (học tập – cơ hội – sở thích), có mục tiêu cụ thể (7.5), thành ngữ "opens doors".
+gram: even without that, ... | Nhấn mạnh lý do độc lập. | Even without the bonus, I'd still take the job.
+alt: opens a lot of doors => creates opportunities
+mis: Nói "I learn English for go abroad" – sai cấu trúc; "to go abroad".
+prac: Trả lời câu hỏi với ba lý do theo thứ tự quan trọng.
+
+### P1 p1-lang-03
+topic: languages
+q: What is the most difficult part of learning English for you?
+vi: Phần khó nhất khi học tiếng Anh với bạn là gì?
+ask: Nêu một khó khăn cụ thể và cách bạn đối phó.
+idea: Nghe người bản xứ nói nhanh, phát âm, ngữ pháp thì, từ vựng học thuật.
+idea: Cách khắc phục: nghe podcast, shadowing.
+dir: Nghe | Understanding native speakers.
+dir: Phát âm | Pronunciation, especially word endings.
+plan: Khó khăn | Nêu.
+plan: Cách khắc phục | Cụ thể.
+ans:
+For me, it's pronunciation, especially [[word endings]] like "-ed" and "-s", because we don't have those sounds at the end of words in Vietnamese. || Với tôi, đó là phát âm, đặc biệt là âm cuối như "-ed" và "-s", vì tiếng Việt không có những âm đó ở cuối từ.
+I often drop them without noticing. || Tôi thường bỏ chúng mà không để ý.
+Recently I've started [[shadowing]] podcasts – repeating sentences straight after the speaker – and recording myself, which has really helped. || Gần đây tôi bắt đầu luyện nói đuổi theo podcast – lặp lại câu ngay sau người nói – và ghi âm bản thân, điều đó thực sự giúp ích.
+why: Khó khăn rất cụ thể với giải thích ngôn ngữ học (tiếng Việt không có âm cuối), có giải pháp chi tiết – câu trả lời thể hiện ý thức học tập cao.
+gram: have started + V-ing | Hiện tại hoàn thành cho thói quen mới. | I've started going to bed earlier.
+alt: drop them => leave them out / forget to pronounce them
+mis: Nói "the difficult for me is..." – thiếu danh từ: "the difficult part/thing".
+prac: Nói về khó khăn lớn nhất của bạn với tiếng Anh, giải thích vì sao và nêu một phương pháp bạn đang dùng.
+
+### P1 p1-lang-04
+topic: languages
+q: Would you like to learn another language in the future?
+vi: Bạn có muốn học thêm một ngôn ngữ khác trong tương lai không?
+ask: Mong muốn + ngôn ngữ cụ thể + lý do.
+idea: Tiếng Hàn, Nhật, Trung (công việc, văn hóa), tiếng Tây Ban Nha.
+idea: Lý do: du lịch, công việc, phim ảnh.
+dir: Có | Spanish, because it's so widely spoken.
+dir: Có – văn hóa | Korean, because I love the culture.
+plan: Ngôn ngữ | Nêu.
+plan: Lý do | Cụ thể.
+ans:
+Yes, I'd love to learn Spanish one day. || Có, tôi rất muốn học tiếng Tây Ban Nha một ngày nào đó.
+It's spoken in so many countries that it would be really useful for travelling, and I've heard the pronunciation is fairly [[straightforward]] once you learn the rules. || Nó được nói ở rất nhiều quốc gia nên sẽ rất hữu ích khi đi du lịch, và tôi nghe nói phát âm khá dễ hiểu một khi bạn nắm được quy tắc.
+But I want to [[reach a high level]] in English first, so it'll have to wait. || Nhưng tôi muốn đạt trình độ cao tiếng Anh trước, nên nó sẽ phải đợi.
+why: Lựa chọn cụ thể, hai lý do (hữu ích, dễ học), và kế hoạch thực tế (ưu tiên tiếng Anh trước).
+gram: so many + N + that + mệnh đề | Mức độ dẫn đến kết quả. | There are so many options that I can't decide.
+alt: it'll have to wait => it's not a priority right now
+mis: Nói "Spanish is spoken by many country" – cần số nhiều "countries".
+prac: Trả lời câu hỏi bằng "so... that..." và một kế hoạch thực tế.
+
+### P1 p1-lang-05
+topic: languages
+q: Do you think children should learn a foreign language at primary school?
+vi: Bạn có nghĩ trẻ em nên học ngoại ngữ từ tiểu học không?
+ask: Quan điểm + lý do (học sớm dễ phát âm) + điều kiện (giáo viên tốt, không áp lực).
+idea: Có: trẻ bắt chước phát âm tốt, ít ngại.
+idea: Điều kiện: giáo viên giỏi, học qua trò chơi.
+dir: Có | Yes, the earlier the better.
+dir: Có, nhưng... | Yes, but in a fun way.
+plan: Quan điểm | Có.
+plan: Lý do + điều kiện | Cụ thể.
+ans:
+Yes, I think the earlier, the better. || Có, tôi nghĩ càng sớm càng tốt.
+Young children [[pick up]] pronunciation much more naturally, and they're not as afraid of making mistakes as teenagers are. || Trẻ nhỏ học phát âm tự nhiên hơn nhiều, và các em không sợ mắc lỗi như thanh thiếu niên.
+The important thing is that lessons are [[fun]] – songs and games rather than grammar tests – otherwise children might start to [[associate]] the language with stress. || Điều quan trọng là các bài học phải vui – bài hát và trò chơi thay vì bài kiểm tra ngữ pháp – nếu không trẻ có thể bắt đầu gắn ngôn ngữ đó với sự căng thẳng.
+why: Thành ngữ "the earlier, the better", hai lý do tâm lý, điều kiện quan trọng với hậu quả nếu làm sai.
+gram: the + so sánh hơn, the + so sánh hơn | "Càng... càng..." | The more you practise, the better you get.
+alt: pick up => learn / acquire
+mis: Nói "the more early the more good" – sai dạng so sánh.
+prac: Trả lời "Should children learn to swim at a young age?" với "the earlier, the better" và một điều kiện.
+
+### P1 p1-lang-06
+topic: languages
+q: Is English widely spoken in your country?
+vi: Tiếng Anh có được nói phổ biến ở nước bạn không?
+ask: Mức độ phổ biến, khác biệt thành thị – nông thôn, thế hệ.
+idea: Thành phố lớn, ngành du lịch: phổ biến.
+idea: Nông thôn, người lớn tuổi: ít.
+dir: Đang tăng | It's becoming much more common.
+dir: Tùy nơi | It depends on where you are.
+plan: Nhận định | Đang tăng.
+plan: Khác biệt | Thành thị – nông thôn, thế hệ.
+ans:
+It's becoming much more common, especially among young people in big cities. || Tiếng Anh ngày càng phổ biến, đặc biệt với người trẻ ở các thành phố lớn.
+In tourist areas like Hoi An, even street vendors can [[get by]] in English. || Ở những khu du lịch như Hội An, ngay cả người bán hàng rong cũng có thể giao tiếp đủ dùng bằng tiếng Anh.
+But in rural areas and among older people, you'd probably struggle to find someone who speaks it [[confidently]]. || Nhưng ở nông thôn và với người lớn tuổi, có lẽ bạn sẽ khó tìm được ai nói tiếng Anh một cách tự tin.
+why: Phân biệt theo địa lý và thế hệ, ví dụ cụ thể (Hội An), cụm "get by" diễn tả trình độ đủ dùng chính xác.
+gram: you'd probably struggle to + V | Dự đoán giả định nhẹ nhàng. | You'd probably struggle to find a taxi at night.
+alt: get by => manage / communicate at a basic level
+mis: Nói "English is popular speak" – sai cấu trúc; "widely spoken".
+prac: Trả lời "Is the internet widely used in your country?" phân biệt theo nơi và thế hệ.
+
+### P1 p1-child-01
+topic: childhood
+q: Where did you grow up?
+vi: Bạn lớn lên ở đâu?
+ask: Nơi lớn lên + mô tả ngắn + kỷ niệm/cảm nhận.
+idea: Thành phố/nông thôn, đặc điểm.
+idea: Kỷ niệm tuổi thơ gắn với nơi đó.
+dir: Nông thôn | In a small village in the Mekong Delta.
+dir: Thành phố | Right in the centre of Hanoi.
+plan: Nơi | Nêu.
+plan: Mô tả + kỷ niệm | Chi tiết.
+ans:
+I grew up in a small village in the Mekong Delta, surrounded by rice fields and [[canals]]. || Tôi lớn lên ở một ngôi làng nhỏ ở đồng bằng sông Cửu Long, xung quanh là ruộng lúa và kênh rạch.
+Most families had a small boat, and I learned to swim in the canal behind our house before I could even ride a bike. || Hầu hết gia đình đều có một chiếc thuyền nhỏ, và tôi học bơi ở con kênh sau nhà trước cả khi biết đi xe đạp.
+It was a very simple life, but I think it gave me a deep [[connection]] to nature. || Đó là một cuộc sống rất giản dị, nhưng tôi nghĩ nó cho tôi một sự gắn bó sâu sắc với thiên nhiên.
+why: Mô tả nơi lớn lên bằng hình ảnh đặc trưng (ruộng lúa, kênh rạch, thuyền), có chi tiết thú vị (học bơi trước khi biết đi xe đạp) và cảm nhận.
+gram: before I could even + V | Nhấn mạnh trình tự đáng ngạc nhiên. | She could read before she could even walk properly.
+alt: surrounded by => with... all around
+mis: Nói "I grew up at a village" – giới từ đúng là "in".
+prac: Mô tả nơi bạn lớn lên với hai hình ảnh đặc trưng và một chi tiết bất ngờ.
+
+### P1 p1-child-02
+topic: childhood
+q: What did you enjoy doing as a child?
+vi: Hồi nhỏ bạn thích làm gì?
+ask: Quá khứ – used to/would; hoạt động + lý do.
+idea: Chơi trò dân gian, thả diều, đọc truyện tranh, chơi điện tử.
+idea: Với ai, ở đâu.
+dir: Ngoài trời | Playing outside with the neighbourhood kids.
+dir: Trong nhà | Reading comics and drawing.
+plan: Hoạt động | Nêu.
+plan: Chi tiết | Ai, ở đâu, cảm nhận.
+ans:
+I used to spend hours playing [[traditional games]] with the neighbourhood kids, like hopscotch and hide-and-seek. || Tôi từng dành hàng giờ chơi các trò chơi dân gian với lũ trẻ trong xóm, như nhảy lò cò và trốn tìm.
+We didn't have smartphones, so we'd [[make up]] our own games using whatever we could find – stones, sticks or old bottle caps. || Chúng tôi không có điện thoại thông minh, nên chúng tôi tự nghĩ ra trò chơi bằng bất cứ thứ gì tìm được – đá, que hay nắp chai cũ.
+Looking back, it taught me to be [[creative]]. || Nhìn lại, điều đó dạy tôi tính sáng tạo.
+why: Dùng "used to" và "would" cho thói quen quá khứ, ví dụ cụ thể (nắp chai), suy ngẫm ở cuối.
+gram: whatever + mệnh đề | Bất cứ thứ gì. | Take whatever you need.
+alt: make up our own games => invent our own games
+mis: Nói "I used to playing" – sau "used to" là V nguyên mẫu.
+prac: Kể về trò chơi tuổi thơ, dùng "used to", "would" và "whatever".
+
+### P1 p1-child-03
+topic: childhood
+q: Do you think children today have a better childhood than in the past?
+vi: Bạn có nghĩ trẻ em ngày nay có tuổi thơ tốt hơn trước không?
+ask: So sánh – hai mặt, đánh giá.
+idea: Tốt hơn: điều kiện vật chất, y tế, giáo dục.
+idea: Kém hơn: ít chơi ngoài trời, áp lực học, màn hình.
+dir: Hai mặt | In some ways yes, in others no.
+dir: Không | Not necessarily.
+plan: Mặt tốt | Vật chất.
+plan: Mặt kém | Tự do, áp lực.
+ans:
+In some ways, yes – they have better healthcare, more toys and far more [[educational resources]]. || Ở một số mặt thì có – các em có y tế tốt hơn, nhiều đồ chơi hơn và nhiều tài nguyên học tập hơn hẳn.
+But I think they have less freedom. || Nhưng tôi nghĩ các em có ít tự do hơn.
+Many spend their weekends at [[extra classes]] and their free time on screens, so they rarely get to play outside the way we did. || Nhiều em dành cuối tuần ở các lớp học thêm và thời gian rảnh với màn hình, nên hiếm khi được chơi ngoài trời như chúng tôi ngày trước.
+So I'd say they're better off [[materially]], but not necessarily happier. || Vì vậy tôi cho rằng các em khá giả hơn về vật chất, nhưng không nhất thiết hạnh phúc hơn.
+why: So sánh hai mặt rõ ràng, liên hệ bối cảnh Việt Nam (học thêm), kết luận tinh tế (vật chất vs hạnh phúc).
+gram: the way we did | "Như chúng tôi đã làm" – so sánh cách thức. | They don't cook the way my grandmother did.
+alt: better off materially => have more material comforts
+mis: Nói "children nowadays is" – "children" là số nhiều.
+prac: Trả lời "Do young people today have an easier life than their parents?" theo khung hai mặt.
+
+### P1 p1-child-04
+topic: childhood
+q: Who did you spend most of your time with as a child?
+vi: Hồi nhỏ bạn dành phần lớn thời gian với ai?
+ask: Nêu người (bà, anh chị, bạn hàng xóm) và hoạt động cùng nhau.
+idea: Ông bà trông khi bố mẹ đi làm.
+idea: Anh chị em, bạn hàng xóm.
+dir: Bà | My grandmother, because my parents worked long hours.
+dir: Anh trai | My older brother.
+plan: Người | Nêu + lý do.
+plan: Hoạt động | Kỷ niệm.
+ans:
+Mostly with my grandmother, because both my parents worked long hours. || Chủ yếu là với bà, vì cả bố và mẹ tôi đều làm việc nhiều giờ.
+She [[looked after]] me every day after school, and she'd tell me folk tales while she cooked dinner. || Bà chăm sóc tôi mỗi ngày sau giờ học, và bà thường kể chuyện cổ tích trong lúc nấu bữa tối.
+I think that's why I'm so close to her now, and why I still [[love listening to]] stories. || Tôi nghĩ đó là lý do tôi rất thân với bà bây giờ, và vì sao tôi vẫn thích nghe kể chuyện.
+why: Lý do rõ ràng, hình ảnh ấm áp (kể chuyện khi nấu ăn), liên kết quá khứ với hiện tại.
+gram: that's why + mệnh đề | Nối nguyên nhân với kết quả hiện tại. | I lived abroad – that's why my English is good.
+alt: looked after => took care of
+mis: Nói "my grandmother took care me" – thiếu "of".
+prac: Kể người bạn gần gũi nhất hồi nhỏ, dùng "would" và "that's why".
+
+### P1 p1-child-05
+topic: childhood
+q: What did you want to be when you were a child?
+vi: Hồi nhỏ bạn muốn trở thành gì?
+ask: Ước mơ tuổi thơ + lý do + bây giờ còn không.
+idea: Bác sĩ, phi hành gia, giáo viên, cầu thủ.
+idea: So sánh với nghề hiện tại.
+dir: Phi hành gia | An astronaut.
+dir: Giáo viên | A teacher, like my aunt.
+plan: Ước mơ | Nêu.
+plan: Lý do + hiện tại | Thay đổi.
+ans:
+When I was about eight, I was [[determined]] to become an astronaut. || Khi khoảng tám tuổi, tôi quyết tâm trở thành phi hành gia.
+I'd watched a documentary about the moon landing and I covered my bedroom walls with pictures of planets. || Tôi đã xem một phim tài liệu về cuộc đổ bộ lên mặt trăng và dán kín tường phòng ngủ bằng ảnh các hành tinh.
+I [[ended up]] studying economics instead, but I'm still fascinated by space and I never miss a rocket launch online. || Cuối cùng tôi lại học kinh tế, nhưng vẫn bị cuốn hút bởi vũ trụ và không bao giờ bỏ lỡ một buổi phóng tên lửa trực tuyến.
+why: Ước mơ có nguồn gốc cụ thể (phim tài liệu, quá khứ hoàn thành "I'd watched"), chi tiết sinh động và liên hệ hiện tại.
+gram: be determined to + V | Quyết tâm làm gì. | She's determined to pass the exam.
+alt: ended up => in the end I chose
+mis: Nói "I wanted to become astronaut" – thiếu mạo từ "an".
+prac: Kể ước mơ tuổi thơ: nguồn gốc (quá khứ hoàn thành), chi tiết, và hiện tại.
+
+### P1 p1-child-06
+topic: childhood
+q: Is there anything you miss about being a child?
+vi: Có điều gì bạn nhớ về thời thơ ấu không?
+ask: Nêu điều nhớ nhất + lý do (vô lo, thời gian rảnh, gia đình).
+idea: Không phải lo tiền bạc, công việc.
+idea: Kỳ nghỉ hè dài, bạn bè gần nhà.
+dir: Vô lo | Not having any responsibilities.
+dir: Kỳ nghỉ hè | The long summer holidays.
+plan: Điều nhớ | Nêu.
+plan: Lý do | So sánh hiện tại.
+ans:
+I definitely miss the long summer holidays. || Tôi chắc chắn nhớ những kỳ nghỉ hè dài.
+Three months without any [[responsibilities]] seems almost unbelievable now that I have a full-time job and bills to pay. || Ba tháng không có trách nhiệm gì giờ có vẻ gần như không thể tin nổi khi tôi đã có công việc toàn thời gian và hóa đơn phải trả.
+I also miss being able to [[fall asleep]] anywhere without worrying about anything! || Tôi cũng nhớ việc có thể ngủ ở bất cứ đâu mà chẳng lo lắng điều gì!
+why: Điều nhớ cụ thể và đối chiếu với hiện tại ("now that..."), kết thúc hài hước.
+gram: now that + mệnh đề | "Bây giờ khi mà..." | Now that I live alone, I cook more.
+alt: responsibilities => duties / things to worry about
+mis: Nói "I miss when I was child" – thiếu "a": "when I was a child".
+prac: Trả lời "Is there anything you miss about your hometown?" dùng "now that".
+
+### P1 p1-mem-01
+topic: memories
+q: Are you good at remembering things?
+vi: Bạn có giỏi ghi nhớ không?
+ask: Tự đánh giá, phân biệt loại trí nhớ (số, mặt người, tên, sự kiện), mẹo ghi nhớ.
+idea: Giỏi nhớ mặt nhưng quên tên.
+idea: Dùng ứng dụng nhắc việc, ghi chú.
+dir: Tùy loại | It depends on what kind of thing.
+dir: Không giỏi | My memory is terrible.
+plan: Tự đánh giá | Phân loại.
+plan: Mẹo | Cụ thể.
+ans:
+It depends on what it is. || Còn tùy vào đó là gì.
+I'm great at remembering faces, but [[hopeless]] with names – I often meet someone, chat for ten minutes and then realise I've completely forgotten what they're called. || Tôi rất giỏi nhớ mặt người, nhưng tệ hại với tên – tôi thường gặp ai đó, trò chuyện mười phút rồi nhận ra mình đã quên sạch tên họ.
+For important things, I don't rely on my memory at all; I put everything into my phone's [[reminders]]. || Với những việc quan trọng, tôi hoàn toàn không dựa vào trí nhớ; tôi đưa mọi thứ vào phần nhắc việc trong điện thoại.
+why: Phân biệt hai loại trí nhớ với ví dụ hài hước, rồi nêu giải pháp thực tế.
+gram: be hopeless with/at + N | Rất kém về. | I'm hopeless at maths.
+alt: hopeless with names => terrible at remembering names
+mis: Nói "I forgot what is their name" – câu hỏi gián tiếp không đảo: "what their name is".
+prac: Trả lời "Are you good at managing your time?" phân biệt hai tình huống và nêu một mẹo.
+
+### P1 p1-mem-02
+topic: memories
+q: What is your earliest memory?
+vi: Ký ức sớm nhất của bạn là gì?
+ask: Mô tả một ký ức cụ thể, độ tuổi, cảm xúc; có thể thừa nhận ký ức mờ.
+idea: Ngày đầu đi mẫu giáo, chuyến đi biển, em bé chào đời.
+idea: Chi tiết giác quan.
+dir: Ngày đầu đi học | My first day at kindergarten.
+dir: Em chào đời | The day my sister was born.
+plan: Ký ức | Mô tả.
+plan: Chi tiết + cảm xúc | Giác quan.
+ans:
+I think my earliest memory is of the day my younger sister was born, when I was about three. || Tôi nghĩ ký ức sớm nhất của tôi là ngày em gái chào đời, khi tôi khoảng ba tuổi.
+I remember sitting on a hospital bench holding a [[sticky]] rice cake, and feeling a bit jealous when everyone crowded around the baby. || Tôi nhớ mình ngồi trên ghế dài ở bệnh viện, cầm một chiếc bánh nếp dính tay, và cảm thấy hơi ghen tị khi mọi người xúm quanh em bé.
+It's quite a [[blurry]] memory, though, so some of it might come from stories my parents have told me since. || Tuy nhiên đó là một ký ức khá mờ nhạt, nên một phần có thể đến từ những câu chuyện bố mẹ kể lại sau này.
+why: Ký ức cụ thể với chi tiết giác quan (bánh nếp dính), cảm xúc thật (ghen tị) và nhận xét thông minh về độ tin cậy của ký ức.
+gram: remember + V-ing | Nhớ đã làm gì. | I remember playing in the rain.
+alt: blurry => vague / not very clear
+mis: Nói "my first memory is when I am three years old" – sai thì; "when I was three".
+prac: Kể ký ức sớm nhất của bạn với một chi tiết giác quan và một cảm xúc.
+
+### P1 p1-mem-03
+topic: memories
+q: Do you keep anything to remind you of the past?
+vi: Bạn có giữ đồ vật gì để nhắc nhớ về quá khứ không?
+ask: Nêu đồ vật kỷ niệm, nguồn gốc, ý nghĩa.
+idea: Ảnh, thư tay, vé xem phim, nhật ký, quà tặng.
+idea: Cất ở đâu, khi nào lấy ra xem.
+dir: Thư tay | Letters from my best friend.
+dir: Vé | Old concert tickets.
+plan: Đồ vật | Nêu.
+plan: Ý nghĩa | Kỷ niệm.
+ans:
+Yes, I keep a small box of [[keepsakes]] under my bed. || Có, tôi giữ một chiếc hộp nhỏ đựng đồ kỷ niệm dưới gầm giường.
+It's full of things like cinema tickets, handwritten notes from school friends and the wristband from my first music festival. || Nó chứa đầy những thứ như vé xem phim, những mẩu giấy viết tay của bạn học và chiếc vòng tay từ lễ hội âm nhạc đầu tiên của tôi.
+Every now and then I open it, and each item [[brings back]] a specific moment. || Thỉnh thoảng tôi mở nó ra, và mỗi món đồ lại gợi về một khoảnh khắc cụ thể.
+why: Từ vựng chính xác (keepsakes), liệt kê ba đồ vật cụ thể, mô tả thói quen và ý nghĩa.
+gram: Every now and then | Thỉnh thoảng (cụm tần suất tự nhiên). | Every now and then, I call my old teacher.
+alt: keepsakes => mementos / souvenirs
+mis: Nói "I keep many memory things" – không tự nhiên; dùng "keepsakes" hoặc "things that remind me of...".
+prac: Mô tả một đồ vật kỷ niệm của bạn và khoảnh khắc nó gợi nhớ.
+
+### P1 p1-mem-04
+topic: memories
+q: Do you prefer to remember things by taking photos or by writing?
+vi: Bạn thích lưu giữ kỷ niệm bằng chụp ảnh hay bằng viết?
+ask: Lựa chọn + lý do; ưu điểm riêng của từng cách.
+idea: Ảnh: nhanh, trực quan.
+idea: Viết: ghi lại suy nghĩ, cảm xúc.
+dir: Ảnh | Photos, because I'm lazy!
+dir: Viết | Writing, because it captures feelings.
+plan: Lựa chọn | Nêu.
+plan: So sánh | Lý do.
+ans:
+Mostly photos, because they're quick and I always have my phone. || Chủ yếu là ảnh, vì nhanh và tôi luôn có điện thoại bên mình.
+But when something really important happens, I also write a few lines in a journal, because a photo shows what happened but not what I was [[thinking]]. || Nhưng khi có điều gì thực sự quan trọng xảy ra, tôi cũng viết vài dòng vào nhật ký, vì một bức ảnh cho thấy điều gì đã xảy ra nhưng không cho thấy tôi đang nghĩ gì.
+Reading old entries can be quite [[revealing]] – sometimes I don't recognise the person who wrote them! || Đọc lại những trang cũ có thể khá thú vị và bộc lộ nhiều điều – đôi khi tôi không nhận ra người đã viết chúng!
+why: Lựa chọn thực tế kèm ngoại lệ có lý do sâu sắc (ảnh vs suy nghĩ), kết thúc bằng nhận xét hài hước về sự thay đổi bản thân.
+gram: shows what happened but not what I was thinking | Mệnh đề danh từ song song. | The report shows what we did but not why we did it.
+alt: revealing => eye-opening / interesting
+mis: Nói "photo can't show what I think at that time" – thì không khớp; "what I was thinking".
+prac: Trả lời "Do you prefer calling or video-calling your family?" với lựa chọn chính và một ngoại lệ có lý do.
+
+### P1 p1-mem-05
+topic: memories
+q: Is there a period of your life you remember particularly well?
+vi: Có giai đoạn nào trong đời bạn nhớ đặc biệt rõ không?
+ask: Giai đoạn + vì sao nhớ rõ (cảm xúc mạnh, nhiều trải nghiệm mới).
+idea: Năm cuối cấp ba, năm đầu đại học, thời gian du học.
+idea: Lý do: thay đổi lớn, cảm xúc.
+dir: Năm cuối cấp | My final year of high school.
+dir: Năm nhất | My first year at university.
+plan: Giai đoạn | Nêu.
+plan: Lý do | Cảm xúc, trải nghiệm.
+ans:
+My first year at university is still very [[vivid]] in my mind. || Năm đầu đại học vẫn còn rất rõ nét trong tâm trí tôi.
+Everything was new – I'd moved to a big city on my own, made friends from all over the country and learned to cook for the first time. || Mọi thứ đều mới mẻ – tôi một mình chuyển đến thành phố lớn, kết bạn từ khắp cả nước và lần đầu học nấu ăn.
+I think we remember periods like that so clearly because there were so many [[firsts]]. || Tôi nghĩ chúng ta nhớ những giai đoạn như thế rõ đến vậy vì có quá nhiều "lần đầu tiên".
+why: Giai đoạn cụ thể, ba trải nghiệm mới liệt kê song song, và một nhận xét khái quát sâu sắc ("so many firsts").
+gram: be vivid in my mind | Còn rõ nét trong tâm trí. | That day is still vivid in my mind.
+alt: firsts => new experiences
+mis: Nói "I remember very clear" – cần trạng từ "clearly".
+prac: Kể một giai đoạn bạn nhớ rõ, liệt kê ba trải nghiệm mới và giải thích vì sao nhớ.
+
+### P1 p1-mem-06
+topic: memories
+q: Do you think it is important to remember the past?
+vi: Bạn có nghĩ việc ghi nhớ quá khứ là quan trọng không?
+ask: Quan điểm – cá nhân (học từ sai lầm) và xã hội (lịch sử); cân bằng với sống cho hiện tại.
+idea: Học từ sai lầm, biết ơn, bản sắc.
+idea: Nhưng không nên sống mãi trong quá khứ.
+dir: Có | Yes, so we can learn from it.
+dir: Có, nhưng... | Yes, but we shouldn't dwell on it.
+plan: Quan điểm | Có.
+plan: Lý do + giới hạn | Cụ thể.
+ans:
+Yes, both for individuals and for society. || Có, cả với mỗi cá nhân lẫn xã hội.
+Remembering our mistakes helps us avoid repeating them, and knowing our history gives us a sense of who we are. || Ghi nhớ sai lầm giúp chúng ta tránh lặp lại, và hiểu lịch sử cho chúng ta ý thức về việc mình là ai.
+That said, I don't think we should [[dwell on]] the past – it's important to [[learn from it]] and then move on. || Dù vậy, tôi không nghĩ chúng ta nên day dứt mãi về quá khứ – điều quan trọng là học hỏi từ nó rồi bước tiếp.
+why: Hai cấp độ (cá nhân, xã hội) với lý do riêng, rồi giới hạn bằng "That said" – câu trả lời cân bằng và trưởng thành.
+gram: help + O + V | Giúp ai làm gì (không cần "to"). | Reading helps us understand others.
+alt: dwell on => keep thinking about / be stuck in
+mis: Nói "remember the past is important" – chủ ngữ phải là "remembering".
+prac: Trả lời "Is it important to plan for the future?" ở hai cấp độ, kèm một giới hạn.
