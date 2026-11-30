@@ -22,7 +22,7 @@ class SpeakingListScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final packs = ref.watch(_packsProvider);
     return Scaffold(
-      appBar: AppBar(title: const Text('Từ vựng IELTS Speaking')),
+      appBar: AppBar(title: const Text('Gói từ vựng Speaking')),
       body: AsyncView<List<SpeakingPack>>(
         packs,
         builder: (list) => ListView(
@@ -60,7 +60,7 @@ class SpeakingListScreen extends ConsumerWidget {
                       title: Text(p.title, style: const TextStyle(fontWeight: FontWeight.w600)),
                       subtitle: Text('${p.titleVi} • ${p.vocab.length} từ/cụm'),
                       trailing: const Icon(Icons.chevron_right_rounded),
-                      onTap: () => context.push('/speaking/${p.code}'),
+                      onTap: () => context.push('/speaking-packs/${p.code}'),
                     ),
                   ),
                 ),
