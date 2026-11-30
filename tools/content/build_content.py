@@ -70,7 +70,8 @@ ALL_KEYS = REPEATABLE | BLOCK | SINGLE
 KEY_RE = re.compile(r"^([a-z_]+):\s?(.*)$")
 MARK_RE = re.compile(r"\[\[([^\]|]+?)(?:\|([^\]]+?))?\]\]")
 ROLE_RE = re.compile(r"^\{(thesis|topic|overview|intro|conclusion)\}\s*")
-WORD_RE = re.compile(r"[A-Za-z][A-Za-z'’-]*")
+# Numbers count as words in IELTS (and in the app's word counter).
+WORD_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9'’.,%-]*")
 
 
 def norm_key(s: str) -> str:
@@ -330,6 +331,8 @@ def chart_values(ch, out: set, years: set):
             years.add(float(x))
     for s in ch.get("series", []):
         out.update(float(v) for v in s.get("values", []) if v is not None)
+        if re.fullmatch(r"\d{4}", str(s.get("name", ""))):
+            years.add(float(s["name"]))
     for c in ch.get("charts", []):
         if re.fullmatch(r"\d{4}", str(c.get("title", ""))):
             years.add(float(c["title"]))
