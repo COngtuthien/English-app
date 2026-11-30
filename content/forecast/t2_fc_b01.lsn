@@ -1,0 +1,153 @@
+### T2 t2-fc-ai-workplace
+topic: ai
+qtype: advdis
+src: cat_2026,dep_w2026
+period: 2026-2027_w
+fc_title: Generative AI in the workplace
+fc_note: "Generative AI in the workplace" nằm trong danh sách chủ đề "trending 2025–2026" của Cathoven (cập nhật 29/04/2026) và Daily English Pro dự đoán các đề về công cụ AI trong công việc (cập nhật 09/11/2026). Đề dưới đây là đề luyện tập do ứng dụng tự viết theo chủ đề được dự đoán – KHÔNG phải đề thi được thí sinh báo cáo.
+title: AI tools in the workplace
+title_vi: Công cụ AI tại nơi làm việc
+q: More and more companies are using artificial intelligence tools to write emails, reports and other documents. Do the advantages of this development outweigh the disadvantages?
+vi: Ngày càng nhiều công ty sử dụng công cụ trí tuệ nhân tạo để viết email, báo cáo và các tài liệu khác. Lợi ích của xu hướng này có lớn hơn tác hại không?
+ask: Dạng "Do the advantages outweigh the disadvantages?" – thực chất là câu hỏi QUAN ĐIỂM: bạn phải bàn cả lợi ích và tác hại, nhưng phải kết luận rõ bên nào lớn hơn ngay từ mở bài. Phạm vi: AI viết văn bản trong công việc (không phải AI nói chung, không phải robot).
+idea: Hướng 1 – Lợi ích lớn hơn (khuyên dùng): tiết kiệm thời gian cho việc lặp lại, nhân viên tập trung vào việc sáng tạo; rủi ro có thể kiểm soát bằng quy định và kiểm tra của con người.
+idea: Hướng 2 – Tác hại lớn hơn: sai sót/thông tin bịa, rò rỉ dữ liệu, kỹ năng viết của nhân viên suy giảm. Khó chứng minh "lớn hơn" nếu không có lập luận chặt.
+idea: Tránh liệt kê quá nhiều lợi ích/tác hại nông; chọn 1–2 ý mỗi bên và phát triển sâu.
+thesis: Chọn hướng 1 với điều kiện: "Although AI-generated documents carry risks, I believe the benefits are greater, provided that a human remains responsible for checking the final version." Điều kiện "provided that" giúp thesis cân bằng và thuyết phục.
+plan: Mở bài | Paraphrase xu hướng + thesis: lợi ích lớn hơn, với điều kiện có con người kiểm tra.
+plan: Thân bài 1 – Lợi ích | Tiết kiệm thời gian cho văn bản lặp lại → nhân viên tập trung vào việc giá trị cao; ví dụ nhân viên chăm sóc khách hàng.
+plan: Thân bài 2 – Tác hại | Thông tin sai, rò rỉ dữ liệu, kỹ năng viết suy giảm – nhưng có thể giảm thiểu bằng quy định và đào tạo.
+plan: Kết bài | Khẳng định lợi ích lớn hơn nếu có giám sát.
+para: Thân bài 1 | The most obvious advantage is that AI saves employees a great deal of time on routine writing. | Tiết kiệm thời gian cho việc viết lặp lại. | Thời gian tiết kiệm được dùng cho công việc đòi hỏi phán đoán, sáng tạo, giao tiếp trực tiếp. | Nhân viên chăm sóc khách hàng dùng AI soạn nháp câu trả lời, xử lý gấp đôi số yêu cầu. | Chứng minh vế "lợi ích lớn".
+para: Thân bài 2 | However, relying on AI also creates real risks. | Sai sót, rò rỉ dữ liệu, kỹ năng suy giảm. | AI có thể tạo thông tin sai nghe rất thuyết phục; dữ liệu mật có thể bị tải lên dịch vụ bên ngoài. | Một báo cáo có số liệu sai gửi cho khách hàng gây mất uy tín. | Thừa nhận tác hại nhưng chỉ ra có thể kiểm soát → vẫn ủng hộ thesis.
+ans:
+In recent years, a growing number of businesses have begun to rely on artificial intelligence to [[draft]] everyday documents such as emails and reports. || Trong những năm gần đây, ngày càng nhiều doanh nghiệp bắt đầu dựa vào trí tuệ nhân tạo để soạn thảo các tài liệu hằng ngày như email và báo cáo. || Câu mở đầu paraphrase đề: "more and more companies" → "a growing number of businesses", "write" → "draft".
+{thesis}Although this trend [[carries certain risks]], I believe its advantages clearly [[outweigh]] its drawbacks, [[provided that]] a human remains responsible for the final version. || Mặc dù xu hướng này mang theo một số rủi ro, tôi tin rằng lợi ích của nó rõ ràng lớn hơn tác hại, với điều kiện con người vẫn chịu trách nhiệm cho bản cuối cùng. || Thesis trả lời trực tiếp câu hỏi "outweigh" và thêm điều kiện "provided that" để quan điểm có sắc thái.
+
+{topic}The most obvious advantage is that AI saves employees a great deal of time on [[routine]] writing tasks. || Lợi ích rõ ràng nhất là AI giúp nhân viên tiết kiệm rất nhiều thời gian cho các công việc viết lách lặp đi lặp lại. || Câu chủ đề nêu lợi ích chính; "a great deal of time" là cụm học thuật thay cho "a lot of time".
+Instead of spending an hour composing a standard reply or summarising a meeting, staff can produce a [[first draft]] in seconds and simply edit it. || Thay vì mất một giờ để soạn một câu trả lời theo mẫu hay tóm tắt một cuộc họp, nhân viên có thể tạo bản nháp đầu tiên trong vài giây và chỉ cần chỉnh sửa lại. || Giải thích cơ chế tiết kiệm thời gian bằng phép đối chiếu "Instead of... staff can...".
+This allows them to focus on tasks that require human judgement, such as solving complex problems or building relationships with clients. || Điều này cho phép họ tập trung vào những việc đòi hỏi sự phán đoán của con người, như giải quyết các vấn đề phức tạp hay xây dựng quan hệ với khách hàng. || "This allows them to..." nối kết quả; nêu giá trị thực sự của thời gian được tiết kiệm.
+For example, a customer service team that uses AI to prepare draft answers may be able to handle twice as many enquiries without lowering the quality of its service. || Ví dụ, một nhóm chăm sóc khách hàng dùng AI để chuẩn bị câu trả lời nháp có thể xử lý gấp đôi số yêu cầu mà không làm giảm chất lượng dịch vụ. || Ví dụ giả định hợp lý, dùng "may be able to" để thận trọng; "twice as many" là so sánh gấp bội.
+
+{topic}On the other hand, relying on AI also creates genuine risks. || Mặt khác, việc dựa vào AI cũng tạo ra những rủi ro thực sự. || Câu chủ đề thân bài 2 chuyển sang mặt trái bằng "On the other hand".
+These tools can produce information that sounds convincing but is simply wrong, and a report containing inaccurate figures could seriously [[damage a company's reputation]]. || Những công cụ này có thể tạo ra thông tin nghe có vẻ thuyết phục nhưng hoàn toàn sai, và một báo cáo chứa số liệu không chính xác có thể làm tổn hại nghiêm trọng danh tiếng của công ty. || Rủi ro 1 kèm hậu quả cụ thể; cấu trúc "sounds... but is..." tạo đối lập.
+There are also concerns about [[data privacy]], since employees may upload confidential documents to external services. || Ngoài ra còn có lo ngại về quyền riêng tư dữ liệu, vì nhân viên có thể tải tài liệu mật lên các dịch vụ bên ngoài. || Rủi ro 2 với "There are also concerns about..." – cách giới thiệu vấn đề học thuật.
+However, these problems can largely be [[addressed]] through clear company policies, staff training and, above all, careful human checking before anything is sent. || Tuy nhiên, những vấn đề này phần lớn có thể được giải quyết thông qua các chính sách rõ ràng của công ty, đào tạo nhân viên và, trên hết, sự kiểm tra cẩn thận của con người trước khi gửi bất cứ thứ gì. || Câu then chốt: thừa nhận rủi ro nhưng chỉ ra chúng kiểm soát được → quay lại ủng hộ thesis.
+
+{conclusion}[[In conclusion]], while AI writing tools are not without risks, the time they save and the opportunities they create for more meaningful work make them a positive development overall. || Tóm lại, mặc dù công cụ viết AI không phải không có rủi ro, thời gian chúng tiết kiệm và những cơ hội chúng tạo ra cho công việc ý nghĩa hơn khiến chúng nhìn chung là một xu hướng tích cực. || Kết bài nhắc lại quan điểm bằng từ ngữ khác; "not without risks" là cách nói nhượng bộ tinh tế.
+The key is to treat AI as an assistant rather than a replacement for human responsibility. || Điều then chốt là xem AI như một trợ lý thay vì một sự thay thế cho trách nhiệm của con người. || Câu kết khái quát, gắn với điều kiện trong thesis – tạo vòng tròn mạch lạc.
+parans: Mở bài: giới thiệu xu hướng và trả lời trực tiếp "outweigh" – lợi ích lớn hơn, kèm điều kiện có người kiểm tra.
+parans: Thân bài 1: một lợi ích được phát triển sâu (tiết kiệm thời gian → tập trung vào việc giá trị cao) với ví dụ cụ thể.
+parans: Thân bài 2: hai rủi ro thực sự, rồi lập luận rằng chúng có thể kiểm soát – nên không làm thay đổi kết luận.
+parans: Kết bài: nhắc lại quan điểm và gói gọn bằng một nguyên tắc (AI là trợ lý, không thay thế trách nhiệm).
+why: Bài viết trả lời đúng dạng "outweigh" bằng một thesis rõ ràng có điều kiện, phát triển sâu thay vì liệt kê, và dùng chiến lược "thừa nhận – giảm nhẹ" ở thân bài 2 để quan điểm nhất quán. Từ vựng học thuật chính xác (draft, routine, data privacy, damage a company's reputation) và ngôn ngữ thận trọng (may, could, largely) phù hợp văn phong Task 2.
+gram: provided that + mệnh đề | "Với điều kiện là" – thêm điều kiện cho quan điểm. | Online learning is effective, provided that students are self-disciplined.
+gram: Instead of + V-ing, S + can + V | Đối chiếu cách làm cũ và mới. | Instead of queuing at the bank, customers can pay online.
+gram: can largely be + V3 + through + N | Bị động với động từ khuyết thiếu và trạng từ – nêu giải pháp. | These problems can largely be solved through better planning.
+gram: while X is not without risks, ... | Nhượng bộ tinh tế (phủ định kép). | While the plan is not without flaws, it is worth trying.
+mis: Chỉ liệt kê 4–5 lợi ích và 4–5 tác hại mà không kết luận bên nào lớn hơn – không trả lời câu hỏi.
+mis: Lạc sang bàn về robot thay thế công nhân nhà máy – đề chỉ nói về AI viết văn bản.
+mis: Viết "AI make our life easier" – chủ ngữ số ít cần "makes".
+prac: Tự viết (40 phút, ≥250 từ): "Many students now use AI tools to help them with homework. Do the advantages of this development outweigh the disadvantages?" Dùng thesis có "provided that" và chiến lược thừa nhận – giảm nhẹ ở thân bài 2.
+
+### T2 t2-fc-housing-young
+topic: housing
+qtype: cause
+src: cat_2026,dep_w2026
+period: 2026-2027_w
+fc_title: Cost of living and housing affordability
+fc_note: "Cost of living and housing affordability" nằm trong danh sách chủ đề "trending 2025–2026" của Cathoven; Daily English Pro (09/11/2026) dự đoán đề vấn đề – giải pháp về người trẻ khó mua/thuê nhà. Đề dưới đây do ứng dụng tự viết theo chủ đề dự đoán – không phải đề thi được báo cáo.
+title: Young adults and the cost of housing
+title_vi: Người trẻ và chi phí nhà ở
+q: In many cities, young adults cannot afford to buy or even rent a home of their own. What are the causes of this problem, and what measures could be taken to solve it?
+vi: Ở nhiều thành phố, người trẻ không đủ khả năng mua hay thậm chí thuê một ngôi nhà riêng. Nguyên nhân của vấn đề này là gì, và có thể áp dụng những biện pháp nào để giải quyết?
+ask: Dạng Causes – Solutions (hai câu hỏi). Phải trả lời CẢ HAI: nguyên nhân (thân bài 1) và giải pháp (thân bài 2). Giải pháp nên tương ứng với nguyên nhân đã nêu. Phạm vi: người trẻ ở thành phố, cả mua và thuê nhà.
+idea: Nguyên nhân: giá nhà tăng nhanh hơn thu nhập; đầu cơ bất động sản; nguồn cung nhà giá rẻ thiếu; dân số đổ về thành phố.
+idea: Giải pháp: xây nhà ở xã hội/nhà cho thuê giá rẻ; đánh thuế nhà bỏ trống/đầu cơ; phát triển giao thông để người trẻ sống ở ngoại ô.
+idea: Tránh giải pháp chung chung "chính phủ nên giúp" – nêu rõ chính sách cụ thể và vì sao hiệu quả.
+thesis: Với dạng này không cần quan điểm đồng ý/không đồng ý; thesis nên "báo trước" hai nguyên nhân chính và hai giải pháp chính: "This is mainly because property prices have risen far faster than wages and because too many homes are bought as investments; however, governments could ease the problem by building affordable housing and discouraging speculation."
+plan: Mở bài | Paraphrase vấn đề + báo trước 2 nguyên nhân và 2 giải pháp.
+plan: Thân bài 1 – Nguyên nhân | Giá nhà tăng nhanh hơn lương; nhà bị mua để đầu cơ, bỏ trống.
+plan: Thân bài 2 – Giải pháp | Xây nhà ở xã hội cho thuê dài hạn; đánh thuế nhà bỏ trống + mở rộng giao thông công cộng ra ngoại ô.
+plan: Kết bài | Tóm tắt, nhấn mạnh cần kết hợp nhiều chính sách.
+para: Thân bài 1 | The main cause is that property prices have risen far faster than incomes. | Khoảng cách giữa giá nhà và thu nhập; đầu cơ. | Dân số đô thị tăng làm cầu tăng; nhà bị mua làm tài sản đầu tư và bỏ trống, giảm nguồn cung. | Một nhân viên trẻ có thể phải tiết kiệm toàn bộ lương trong vài chục năm mới mua nổi căn hộ nhỏ. | Giải thích vế "causes".
+para: Thân bài 2 | Governments could take several measures to address this. | Nhà ở xã hội + chống đầu cơ + giao thông. | Nhà cho thuê giá rẻ tăng nguồn cung trực tiếp; thuế nhà bỏ trống khuyến khích cho thuê; giao thông nhanh giúp sống ở ngoại ô rẻ hơn. | Các thành phố áp dụng thuế nhà bỏ trống đã đưa thêm căn hộ ra thị trường cho thuê. | Trả lời vế "measures", tương ứng từng nguyên nhân.
+ans:
+In many major cities, owning or even renting a home has become an [[unrealistic goal]] for a large number of young adults. || Ở nhiều thành phố lớn, sở hữu hay thậm chí thuê một ngôi nhà đã trở thành mục tiêu phi thực tế đối với rất nhiều người trẻ. || Paraphrase đề: "cannot afford" → "has become an unrealistic goal".
+{thesis}This situation has two main causes, namely the gap between house prices and wages and the growing number of homes bought as investments, but it could be eased through more affordable housing and measures that discourage [[speculation]]. || Tình trạng này có hai nguyên nhân chính, cụ thể là khoảng cách giữa giá nhà và tiền lương cùng số lượng ngày càng tăng các căn nhà được mua để đầu tư, nhưng nó có thể được giảm bớt thông qua nhà ở giá phải chăng hơn và các biện pháp hạn chế đầu cơ. || Thesis "báo trước" toàn bộ bài: 2 nguyên nhân + 2 nhóm giải pháp; "namely" giới thiệu danh sách học thuật.
+
+{topic}The most important cause is that property prices have risen far faster than incomes. || Nguyên nhân quan trọng nhất là giá bất động sản tăng nhanh hơn nhiều so với thu nhập. || Câu chủ đề nêu nguyên nhân 1; "far faster than" so sánh nhấn mạnh.
+As more people move to cities in search of work, the [[demand for housing]] keeps growing, while the supply of [[reasonably priced]] homes cannot [[keep up]]. || Khi ngày càng nhiều người chuyển đến thành phố tìm việc, nhu cầu nhà ở tiếp tục tăng, trong khi nguồn cung nhà giá hợp lý không thể theo kịp. || Giải thích bằng quan hệ cung – cầu; "while" tạo đối lập.
+As a result, a young office worker might have to save almost their entire salary for decades to buy even a small apartment. || Kết quả là một nhân viên văn phòng trẻ có thể phải tiết kiệm gần như toàn bộ lương trong nhiều thập kỷ để mua dù chỉ một căn hộ nhỏ. || Ví dụ minh họa mức độ nghiêm trọng, dùng "might" để giả định.
+The problem is made worse by investors who buy several properties purely to [[make a profit]] and then leave many of them empty, which further reduces the number of homes available to live in. || Vấn đề càng trầm trọng hơn bởi các nhà đầu tư mua nhiều bất động sản chỉ để kiếm lời rồi để nhiều căn bỏ trống, điều này càng làm giảm số lượng nhà có thể ở được. || Nguyên nhân 2 với "is made worse by" (bị động) và mệnh đề "which" chỉ hệ quả.
+
+{topic}There are, however, several measures that governments could take to [[tackle]] this issue. || Tuy nhiên, có một số biện pháp mà chính phủ có thể áp dụng để giải quyết vấn đề này. || Câu chủ đề thân bài 2 chuyển sang giải pháp.
+The most direct solution would be to build more [[social housing]], especially long-term rental flats offered at below-market prices to young people on modest incomes. || Giải pháp trực tiếp nhất là xây thêm nhà ở xã hội, đặc biệt là căn hộ cho thuê dài hạn với giá thấp hơn thị trường dành cho người trẻ có thu nhập khiêm tốn. || Giải pháp 1 tương ứng nguyên nhân 1 (thiếu cung); "would be to" đề xuất lịch sự.
+In addition, taxing homes that are left empty for long periods would encourage owners to rent them out, increasing supply without any new construction. || Ngoài ra, đánh thuế những căn nhà bị bỏ trống trong thời gian dài sẽ khuyến khích chủ nhà cho thuê, tăng nguồn cung mà không cần xây mới. || Giải pháp 2 tương ứng nguyên nhân 2 (đầu cơ); phân từ "increasing..." chỉ kết quả.
+Finally, better public transport would allow young people to live in cheaper suburbs while still reaching city-centre jobs quickly. || Cuối cùng, giao thông công cộng tốt hơn sẽ cho phép người trẻ sống ở vùng ngoại ô rẻ hơn mà vẫn đến được nơi làm việc ở trung tâm một cách nhanh chóng. || Giải pháp bổ sung, mở rộng hướng nhìn ngoài chính sách nhà ở.
+
+{conclusion}[[In conclusion]], young people are being priced out of urban housing mainly because wages have not kept pace with property prices and because many homes are treated as investments rather than places to live. || Tóm lại, người trẻ đang bị giá cả đẩy ra khỏi thị trường nhà ở đô thị chủ yếu vì tiền lương không theo kịp giá bất động sản và vì nhiều căn nhà được xem như tài sản đầu tư thay vì nơi để ở. || Kết bài tóm tắt nguyên nhân bằng từ ngữ mới ("priced out", "kept pace with").
+A combination of social housing, taxes on empty properties and improved transport links would go a long way towards solving the problem. || Sự kết hợp giữa nhà ở xã hội, thuế đối với nhà bỏ trống và cải thiện kết nối giao thông sẽ góp phần đáng kể vào việc giải quyết vấn đề. || Tóm tắt giải pháp; thành ngữ "go a long way towards" = góp phần lớn.
+parans: Mở bài: diễn đạt lại vấn đề và báo trước đầy đủ 2 nguyên nhân + các giải pháp – giám khảo thấy ngay bài trả lời cả hai câu hỏi.
+parans: Thân bài 1: nguyên nhân 1 (cung – cầu, khoảng cách giá – lương) có ví dụ, rồi nguyên nhân 2 (đầu cơ, nhà bỏ trống).
+parans: Thân bài 2: ba giải pháp, hai giải pháp đầu tương ứng trực tiếp với hai nguyên nhân, giải pháp thứ ba mở rộng.
+parans: Kết bài: tóm tắt nguyên nhân và giải pháp, nhấn mạnh cần kết hợp chính sách.
+why: Bài viết trả lời trọn vẹn cả hai câu hỏi, giải pháp khớp với nguyên nhân (tính mạch lạc rất được đánh giá cao ở tiêu chí Task Response), và dùng ngôn ngữ nhân quả đa dạng (As a result, is made worse by, which further reduces). Từ vựng chủ đề nhà ở chính xác: social housing, speculation, below-market prices, priced out.
+gram: X is made worse by + N | Bị động nhấn mạnh yếu tố làm trầm trọng vấn đề. | The traffic problem is made worse by poor planning.
+gram: namely + danh sách | "Cụ thể là" – giới thiệu các ý được báo trước. | Two factors are important, namely cost and location.
+gram: would go a long way towards + V-ing | Góp phần lớn vào việc gì. | Free school meals would go a long way towards reducing hunger.
+gram: V-ing (mệnh đề phân từ chỉ kết quả) | Rút gọn mệnh đề kết quả. | The factory closed, leaving hundreds unemployed.
+mis: Chỉ viết nguyên nhân hoặc chỉ viết giải pháp – mất điểm Task Response nặng.
+mis: Giải pháp không liên quan đến nguyên nhân đã nêu (ví dụ nêu nguyên nhân đầu cơ nhưng giải pháp là "young people should work harder").
+mis: Dùng "house price is increasing very high" – nên viết "house prices are rising sharply" hoặc "have risen dramatically".
+prac: Tự viết (40 phút, ≥250 từ): "Many young people today find it difficult to get their first job. What are the causes of this problem, and what can be done to solve it?" Đảm bảo mỗi giải pháp khớp với một nguyên nhân.
+
+### T2 t2-fc-four-day-week
+topic: employment
+qtype: opinion
+src: cat_2026,dep_w2026
+period: 2026-2027_w
+fc_title: Four-day working week
+fc_note: "Four-day working week" là một chủ đề "trending 2025–2026" trong danh sách của Cathoven và được Daily English Pro (09/11/2026) dự đoán cho dạng đề Opinion. Đề dưới đây do ứng dụng tự viết – không phải đề thi được báo cáo.
+title: The four-day working week
+title_vi: Tuần làm việc bốn ngày
+q: Some people believe that a four-day working week would benefit both employees and employers. To what extent do you agree or disagree?
+vi: Một số người cho rằng tuần làm việc bốn ngày sẽ mang lại lợi ích cho cả người lao động lẫn người sử dụng lao động. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion. Từ khóa: "benefit BOTH employees AND employers" – bạn phải xét lợi ích cho cả hai phía. Có thể đồng ý phần lớn nhưng chỉ ra ngành nghề không phù hợp.
+idea: Đồng ý phần lớn (khuyên dùng): nhân viên khỏe hơn, ít kiệt sức → năng suất cao hơn, giữ chân nhân tài → doanh nghiệp có lợi. Nhưng không phù hợp mọi ngành (bệnh viện, bán lẻ).
+idea: Không đồng ý: chi phí tăng, khó áp dụng với dịch vụ 24/7, khối lượng công việc dồn nén khiến căng thẳng hơn.
+thesis: "I largely agree, because a shorter week can make staff healthier and more productive, although it may not be practical in every industry." Phạm vi đồng ý "largely" + giới hạn rõ ràng.
+plan: Mở bài | Paraphrase + quan điểm: đồng ý phần lớn, có giới hạn ngành nghề.
+plan: Thân bài 1 – Lợi ích cho nhân viên | Sức khỏe tinh thần, thời gian cho gia đình, ít kiệt sức.
+plan: Thân bài 2 – Lợi ích cho doanh nghiệp + giới hạn | Năng suất, giữ chân nhân viên; nhưng bệnh viện, cửa hàng cần người liên tục.
+plan: Kết bài | Nhắc lại quan điểm + gợi ý áp dụng linh hoạt.
+para: Thân bài 1 | For employees, the benefits of an extra day off are clear. | Cân bằng công việc – cuộc sống. | Một ngày nghỉ thêm giúp nghỉ ngơi, chăm sóc gia đình, học thêm → giảm căng thẳng và kiệt sức. | Phụ huynh có thời gian đưa con đi khám bệnh mà không phải xin nghỉ. | Chứng minh lợi ích cho người lao động.
+para: Thân bài 2 | Employers can also gain from this arrangement, although not in every sector. | Năng suất và giữ chân nhân tài; giới hạn ngành. | Nhân viên nghỉ ngơi đủ tập trung tốt hơn, ít nghỉ ốm; đề xuất 4 ngày thu hút ứng viên. Nhưng dịch vụ liên tục khó áp dụng. | Bệnh viện cần nhân viên mỗi ngày, rút giờ có thể phải thuê thêm người. | Hoàn thiện vế "both" và giải thích phần "to what extent".
+ans:
+The idea of a four-day working week has attracted growing attention, with supporters claiming that it would be good for both workers and the businesses that employ them. || Ý tưởng về tuần làm việc bốn ngày đang thu hút ngày càng nhiều sự chú ý, với những người ủng hộ cho rằng nó sẽ tốt cho cả người lao động lẫn doanh nghiệp tuyển dụng họ. || Mở bài paraphrase: "benefit employees and employers" → "good for both workers and the businesses that employ them".
+{thesis}I [[largely agree]] with this view, as a shorter week can make staff healthier and more productive, although I accept that it may not be practical in every industry. || Tôi phần lớn đồng ý với quan điểm này, vì một tuần làm việc ngắn hơn có thể giúp nhân viên khỏe mạnh và năng suất hơn, dù tôi thừa nhận rằng nó có thể không khả thi ở mọi ngành. || Thesis thể hiện mức độ ("largely") và giới hạn ("not practical in every industry") – trả lời đúng "to what extent".
+
+{topic}For employees, the benefits of an extra day off are fairly clear. || Đối với nhân viên, lợi ích của một ngày nghỉ thêm khá rõ ràng. || Câu chủ đề thân bài 1, tập trung vào một phía (employees).
+Many people today struggle to achieve a healthy [[work-life balance]], and long hours are a major cause of stress and [[burnout]]. || Nhiều người ngày nay vật lộn để đạt được sự cân bằng lành mạnh giữa công việc và cuộc sống, và giờ làm việc dài là nguyên nhân chính gây căng thẳng và kiệt sức. || Nêu vấn đề nền tảng để thấy giá trị của giải pháp.
+A third day of rest would give them time to recover, look after their families or develop new skills. || Ngày nghỉ thứ ba sẽ cho họ thời gian để hồi phục, chăm sóc gia đình hoặc phát triển kỹ năng mới. || Liệt kê ba lợi ích cụ thể bằng cấu trúc song song.
+For instance, working parents could take their children to medical appointments without having to request [[unpaid leave]]. || Ví dụ, những phụ huynh đi làm có thể đưa con đi khám bệnh mà không phải xin nghỉ không lương. || Ví dụ cụ thể, gần gũi; "without having to" diễn tả điều được tránh.
+
+{topic}Employers can also gain from this arrangement, although not in every sector. || Người sử dụng lao động cũng có thể hưởng lợi từ cách sắp xếp này, dù không phải ở mọi lĩnh vực. || Câu chủ đề vừa nêu ý chính vừa báo trước giới hạn – đúng tinh thần "to what extent".
+Employees who are well rested tend to concentrate better and take fewer sick days, so their output may not fall even though they work fewer hours. || Những nhân viên được nghỉ ngơi đầy đủ thường tập trung tốt hơn và ít nghỉ ốm hơn, nên năng suất của họ có thể không giảm dù họ làm ít giờ hơn. || Lập luận then chốt: ít giờ hơn ≠ ít năng suất hơn; "even though" tạo đối lập.
+Moreover, a four-day week is an attractive benefit that can help companies recruit and [[retain]] talented staff in a [[competitive job market]]. || Hơn nữa, tuần làm bốn ngày là một phúc lợi hấp dẫn có thể giúp công ty tuyển dụng và giữ chân nhân viên tài năng trong một thị trường lao động cạnh tranh. || Lợi ích thứ hai cho doanh nghiệp với "Moreover".
+However, in services that must operate every day, such as hospitals or supermarkets, reducing working days would simply mean hiring more workers, which could [[significantly increase]] costs. || Tuy nhiên, ở những dịch vụ phải hoạt động mỗi ngày, như bệnh viện hay siêu thị, việc giảm ngày làm việc đơn giản là phải thuê thêm người, điều này có thể làm tăng chi phí đáng kể. || Nhượng bộ có ví dụ cụ thể, giải thích vì sao quan điểm chỉ "largely" chứ không "completely".
+
+{conclusion}[[In conclusion]], I believe that a four-day week would benefit both workers and many employers by improving well-being and productivity. || Tóm lại, tôi tin rằng tuần làm bốn ngày sẽ mang lại lợi ích cho cả người lao động và nhiều người sử dụng lao động nhờ cải thiện sức khỏe và năng suất. || Nhắc lại quan điểm, lưu ý chữ "many employers" (không phải tất cả) nhất quán với thesis.
+Nevertheless, it should be introduced flexibly, with each sector adapting the idea to its own needs rather than following a single rule. || Tuy nhiên, nó nên được áp dụng một cách linh hoạt, với mỗi lĩnh vực điều chỉnh ý tưởng theo nhu cầu riêng thay vì tuân theo một quy tắc duy nhất. || Câu kết đưa khuyến nghị ngắn, phù hợp giới hạn đã nêu.
+parans: Mở bài: paraphrase và nêu quan điểm "largely agree" kèm giới hạn – trả lời trực tiếp "to what extent".
+parans: Thân bài 1: lợi ích cho người lao động (cân bằng công việc – cuộc sống), có ví dụ cụ thể.
+parans: Thân bài 2: lợi ích cho doanh nghiệp (năng suất, giữ chân nhân tài) và giới hạn ở các ngành phải hoạt động liên tục.
+parans: Kết bài: tái khẳng định quan điểm và đề xuất áp dụng linh hoạt.
+why: Bài viết xử lý chính xác từ khóa "both" bằng cách dành mỗi thân bài cho một phía, và trả lời "to what extent" bằng mức độ đồng ý rõ ràng có giới hạn. Lập luận "fewer hours ≠ lower output" là điểm then chốt có sức thuyết phục. Từ vựng chủ đề việc làm chính xác: work-life balance, burnout, unpaid leave, retain staff.
+gram: I largely agree with this view, as... although... | Câu thesis thể hiện mức độ đồng ý và giới hạn. | I largely agree with this idea, as it saves time, although it may be costly.
+gram: S + who are well rested tend to + V | Mệnh đề quan hệ xác định + "tend to" khái quát hóa. | Students who sleep well tend to perform better.
+gram: reducing X would simply mean + V-ing | Danh động từ làm chủ ngữ + "mean V-ing" (dẫn đến). | Cutting the budget would simply mean closing schools.
+mis: Chỉ bàn lợi ích cho nhân viên mà quên "employers" – trả lời thiếu đề.
+mis: Viết "I agree and disagree" mà không nói rõ mức độ.
+mis: Viết "four days working week" – đúng là "four-day working week" (danh từ ghép không có "s").
+prac: Tự viết (40 phút): "Some people think that working from home benefits both employees and companies. To what extent do you agree or disagree?" Mỗi thân bài dành cho một phía, có một câu nhượng bộ.

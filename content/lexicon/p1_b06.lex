@@ -235,7 +235,7 @@ vi: kiệt sức (vì làm việc quá nhiều)
 en: to become extremely tired and unable to work well because of too much stress
 ex: Teachers who work too many hours often burn out. || Giáo viên làm việc quá nhiều giờ thường bị kiệt sức.
 use: Danh từ: burnout.
-forms: burnt out; burned out; burning out
+forms: burnt out; burned out; burning out; burnout
 
 @ suffer
 type: word
