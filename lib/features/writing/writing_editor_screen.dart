@@ -281,18 +281,27 @@ class _WritingEditorScreenState extends ConsumerState<WritingEditorScreen> {
             child: Row(
               children: [
                 Expanded(
-                  child: OutlinedButton.icon(
+                  child: OutlinedButton(
+                    style: OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 6)),
                     onPressed: _showChecks,
-                    icon: const Icon(Icons.fact_check_outlined, size: 18),
-                    label: const Text('Kiểm tra'),
+                    child: const FittedBox(child: Text('Kiểm tra')),
                   ),
                 ),
                 const SizedBox(width: 8),
                 Expanded(
-                  child: OutlinedButton.icon(
+                  child: OutlinedButton(
+                    style: OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 6)),
                     onPressed: _lesson == null ? null : _showModel,
-                    icon: Icon(_canSeeModel ? Icons.compare_rounded : Icons.lock_outline_rounded, size: 18),
-                    label: const Text('Bài mẫu'),
+                    child: FittedBox(
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          if (!_canSeeModel) const Icon(Icons.lock_outline_rounded, size: 16),
+                          if (!_canSeeModel) const SizedBox(width: 4),
+                          const Text('Bài mẫu'),
+                        ],
+                      ),
+                    ),
                   ),
                 ),
                 const SizedBox(width: 8),

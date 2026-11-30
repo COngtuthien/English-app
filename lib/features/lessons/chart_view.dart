@@ -176,8 +176,9 @@ class _LineView extends StatelessWidget {
         if (c['yLabel'] != null)
           Align(alignment: Alignment.centerLeft, child: _AxisLabel(c['yLabel'] as String)),
         const SizedBox(height: 6),
-        SizedBox(
+        Container(
           height: large ? 360 : 230,
+          padding: const EdgeInsets.only(right: 16),
           child: LineChart(
             LineChartData(
               minY: 0,
