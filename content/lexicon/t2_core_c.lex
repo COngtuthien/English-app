@@ -118,3 +118,23 @@ type: collocation
 vi: xu hướng đáng lo ngại
 en: a development that causes concern
 ex: The rise in youth unemployment is a worrying trend. || Thất nghiệp thanh niên gia tăng là một xu hướng đáng lo ngại.
+
+@ manage your own finances
+type: collocation
+vi: tự quản lý tài chính
+en: to control how you earn, spend and save your money
+ex: University students have to learn to manage their own finances. || Sinh viên đại học phải học cách tự quản lý tài chính.
+forms: manage their own finances; manage my own finances
+
+@ self-reliant
+type: word
+vi: tự lập
+en: able to do things without depending on other people
+ex: Living abroad made her more self-reliant. || Sống ở nước ngoài khiến cô ấy tự lập hơn.
+syn: independent
+
+@ heavily advertised
+type: collocation
+vi: được quảng cáo rầm rộ
+en: promoted a lot through advertisements
+ex: Energy drinks are heavily advertised to teenagers. || Nước tăng lực được quảng cáo rầm rộ tới thanh thiếu niên.
