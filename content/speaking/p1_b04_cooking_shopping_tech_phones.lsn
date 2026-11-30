@@ -1,0 +1,502 @@
+### P1 p1-cooking-01
+topic: cooking
+q: Do you like cooking?
+vi: Bạn có thích nấu ăn không?
+ask: Có/không + mức độ thành thạo + món thường nấu hoặc lý do không nấu.
+idea: Thích: sáng tạo, tiết kiệm, nấu cho gia đình.
+idea: Không: bận, không giỏi, ở ký túc xá.
+dir: Có | I love it, but I'm not a great cook.
+dir: Không | Not really – I'm hopeless in the kitchen.
+plan: Có/không | Mức độ.
+plan: Chi tiết | Món nấu hoặc lý do.
+ans:
+I enjoy it, although I wouldn't call myself a good cook. || Tôi thích, mặc dù tôi sẽ không tự nhận mình là người nấu ăn giỏi.
+I can [[rustle up]] a few simple dishes, like fried rice or tomato egg soup, but anything complicated usually ends in disaster. || Tôi có thể nhanh tay nấu vài món đơn giản, như cơm rang hay canh trứng cà chua, nhưng bất cứ món gì phức tạp thường kết thúc thảm họa.
+I'm trying to learn a few of my mum's recipes [[from scratch]]. || Tôi đang cố học vài công thức của mẹ từ đầu.
+why: Câu trả lời khiêm tốn, hài hước, có ví dụ món ăn cụ thể; "rustle up" và "from scratch" là cụm tự nhiên về nấu ăn.
+gram: I wouldn't call myself + N/adj | Tự nhận xét khiêm tốn. | I wouldn't call myself an expert.
+alt: ends in disaster => goes horribly wrong
+mis: Nói "I'm not good at cook" – phải là "good at cooking".
+prac: Trả lời "Do you like doing housework?" với "I wouldn't call myself..." và ví dụ cụ thể.
+
+### P1 p1-cooking-02
+topic: cooking
+q: Who does the cooking in your family?
+vi: Ai là người nấu ăn trong gia đình bạn?
+ask: Nêu người nấu chính và lý do; có thể nhắc đến sự thay đổi vai trò.
+idea: Mẹ, bà, bố; chia nhau nấu.
+idea: Món đặc trưng của người đó.
+dir: Mẹ | Mostly my mum.
+dir: Chia nhau | We take turns.
+plan: Người nấu | Nêu.
+plan: Chi tiết | Món đặc trưng / chia việc.
+ans:
+Mostly my dad, which surprises a lot of people. || Chủ yếu là bố tôi, điều này khiến nhiều người ngạc nhiên.
+He used to work as a chef, so he takes cooking very seriously and won't let anyone else [[take over]] his kitchen. || Bố từng làm đầu bếp, nên bố rất nghiêm túc với việc nấu ăn và không để ai khác chiếm lấy căn bếp của mình.
+My job is just to do the washing-up afterwards, which I think is a [[fair deal]]! || Việc của tôi chỉ là rửa bát sau đó, tôi nghĩ đó là một thỏa thuận công bằng!
+why: Chi tiết bất ngờ ("which surprises a lot of people") gây chú ý; lý do hợp lý (từng là đầu bếp); câu kết hài hước tự nhiên.
+gram: ..., which + V (bình luận cả mệnh đề) | Mệnh đề quan hệ không xác định bình luận về sự việc. | He cooks every night, which is great for me.
+alt: take over his kitchen => be in charge of the kitchen
+mis: Nói "My father cooks the meal for my family everyday" – "every day" phải tách rời.
+prac: Kể ai làm việc nhà chính trong gia đình bạn, có một câu "which...".
+
+### P1 p1-cooking-03
+topic: cooking
+q: Did you learn to cook when you were a child?
+vi: Bạn có học nấu ăn khi còn nhỏ không?
+ask: Quá khứ – ai dạy, học món gì, kỷ niệm.
+idea: Phụ giúp mẹ/bà, học món đơn giản.
+idea: Chưa học, tự học khi xa nhà.
+dir: Có | My grandmother taught me the basics.
+dir: Không | Not really – I learned when I moved out.
+plan: Có/không | Trả lời.
+plan: Kỷ niệm | Ai, món gì.
+ans:
+Only a little. || Chỉ một chút thôi.
+I used to help my grandmother wrap banh chung before Tet, but I wasn't allowed near the stove. || Tôi từng giúp bà gói bánh chưng trước Tết, nhưng tôi không được phép lại gần bếp.
+I only really learned to cook when I [[moved out]] for university and had to [[fend for myself]]. || Tôi chỉ thực sự học nấu ăn khi chuyển ra ở riêng để học đại học và phải tự lo cho bản thân.
+why: Kỷ niệm văn hóa cụ thể (gói bánh chưng) làm câu trả lời đặc sắc; bị động "wasn't allowed" và cụm "fend for myself" dùng chính xác.
+gram: be allowed + to V / near + N | Được phép. | We weren't allowed to use phones in class.
+alt: fend for myself => look after myself / take care of myself
+mis: Nói "I was not allowed to near the stove" – "near" là giới từ, không đi sau "to": "allowed near".
+prac: Kể về một kỹ năng bạn chỉ thực sự học khi phải tự lập, dùng "fend for myself".
+
+### P1 p1-cooking-04
+topic: cooking
+q: Do you think it is important for children to learn to cook?
+vi: Bạn có nghĩ việc trẻ em học nấu ăn là quan trọng không?
+ask: Quan điểm + lý do (kỹ năng sống, sức khỏe, an toàn).
+idea: Kỹ năng sống, tự lập, ăn uống lành mạnh.
+idea: Lưu ý an toàn, tùy độ tuổi.
+dir: Có | Yes, it's an essential life skill.
+dir: Có, khi đủ lớn | Yes, but only when they're old enough.
+plan: Quan điểm | Có.
+plan: Lý do + điều kiện | Lợi ích, lưu ý.
+ans:
+Yes, I think it's an [[essential life skill]]. || Có, tôi nghĩ đó là một kỹ năng sống thiết yếu.
+If children can cook a few basic meals, they're less likely to [[rely on]] fast food when they grow up. || Nếu trẻ em có thể nấu vài bữa ăn cơ bản, chúng sẽ ít có khả năng phụ thuộc vào đồ ăn nhanh khi lớn lên.
+Of course, they need to be supervised at first, but even small tasks like washing vegetables teach them to be independent. || Tất nhiên, ban đầu chúng cần được giám sát, nhưng ngay cả những việc nhỏ như rửa rau cũng dạy chúng tính tự lập.
+why: Quan điểm + hệ quả (less likely to...) + nhượng bộ an toàn ("Of course... but...") – cấu trúc lập luận ngắn gọn, phù hợp Part 1 nhưng có chiều sâu.
+gram: be less likely to + V | Ít có khả năng. | People who exercise are less likely to get sick.
+alt: essential life skill => basic survival skill / something everyone should know
+mis: Nói "children should be learned to cook" – sai bị động; "children should learn to cook" / "be taught to cook".
+prac: Trả lời "Should children learn to manage money?" dùng "less likely to" và "Of course..., but...".
+
+### P1 p1-cooking-05
+topic: cooking
+q: What dish would you like to learn to cook?
+vi: Bạn muốn học nấu món gì?
+ask: Nêu món, vì sao chưa nấu được và vì sao muốn học.
+idea: Món truyền thống khó (phở, bánh xèo), món nước ngoài.
+idea: Lý do: món của bà/mẹ, nấu cho bạn bè.
+dir: Món truyền thống | I'd love to master my mum's pho.
+dir: Món nước ngoài | Japanese ramen, from scratch.
+plan: Món | Nêu.
+plan: Lý do + khó khăn | Vì sao.
+ans:
+I'd love to learn how to make proper pho, [[from scratch]]. || Tôi rất muốn học cách nấu phở chuẩn, từ đầu.
+The broth takes hours and you need exactly the right balance of spices, which is why most people just buy it. || Nước dùng mất hàng giờ và cần sự cân bằng gia vị chính xác, đó là lý do hầu hết mọi người chỉ mua ăn.
+My aunt makes the best pho I've ever tasted, so I'm hoping she'll [[pass on]] her secret recipe one day. || Dì tôi nấu phở ngon nhất mà tôi từng ăn, nên tôi hy vọng một ngày nào đó dì sẽ truyền lại công thức bí mật.
+why: Giải thích độ khó cụ thể (nước dùng, cân bằng gia vị) làm rõ lý do; hiện tại hoàn thành trong so sánh nhất ("the best... I've ever tasted").
+gram: the + so sánh nhất + N + I've ever + V3 | Kinh nghiệm cao nhất từ trước đến nay. | It's the most beautiful place I've ever visited.
+alt: pass on her secret recipe => share her recipe with me / teach me her recipe
+mis: Nói "the best pho I ever eat" – phải là "I've ever eaten/tasted".
+prac: Nói về một kỹ năng bạn muốn học từ người thân, dùng "pass on" và "the best... I've ever...".
+
+### P1 p1-cooking-06
+topic: cooking
+q: Do you watch cooking programmes or videos?
+vi: Bạn có xem chương trình/video nấu ăn không?
+ask: Nêu thói quen xem, nền tảng, và bạn học được gì.
+idea: YouTube, TikTok, chương trình truyền hình thi nấu ăn.
+idea: Học công thức, giải trí.
+dir: Có | Yes, short recipe videos.
+dir: Đôi khi | Sometimes, mostly cooking competitions.
+plan: Có/không | Thói quen.
+plan: Chi tiết | Nền tảng, lợi ích.
+ans:
+Yes, quite a lot, mostly short recipe videos on social media. || Có, khá nhiều, chủ yếu là các video công thức ngắn trên mạng xã hội.
+They're great because they show you each step in under a minute, so they're easy to [[follow]]. || Chúng rất hay vì cho bạn xem từng bước trong chưa đến một phút, nên rất dễ làm theo.
+I also enjoy cooking competitions, although I mostly watch those for the [[drama]] rather than to learn anything! || Tôi cũng thích các cuộc thi nấu ăn, mặc dù tôi chủ yếu xem vì những tình huống kịch tính chứ không phải để học gì!
+why: Hai loại chương trình với hai mục đích khác nhau, kết thúc hài hước; "rather than" so sánh mục đích.
+gram: easy to + V | Tính từ + to V. | The instructions are easy to understand.
+alt: easy to follow => simple to copy / straightforward
+mis: Nói "They are easy for following" – phải là "easy to follow".
+prac: Trả lời "Do you watch sports programmes?" với hai loại chương trình và "rather than".
+
+### P1 p1-shopping-01
+topic: shopping
+q: Do you enjoy shopping?
+vi: Bạn có thích mua sắm không?
+ask: Thích hay không, mua gì, và lý do (thư giãn, tốn thời gian).
+idea: Thích: thư giãn, đi cùng bạn bè.
+idea: Không: đông người, tốn thời gian, chỉ mua khi cần.
+dir: Không | Not really – I only shop when I need something.
+dir: Có | I love browsing, even if I don't buy anything.
+plan: Thái độ | Thích/không.
+plan: Lý do + ví dụ | Mua gì, ở đâu.
+ans:
+Not really, to be honest. || Thành thật mà nói, không hẳn.
+I only go shopping when I actually need something, and I like to get in and out as quickly as possible. || Tôi chỉ đi mua sắm khi thực sự cần thứ gì đó, và tôi thích vào mua rồi ra thật nhanh.
+The only exception is bookshops – I can easily spend an hour [[browsing]] there without buying anything. || Ngoại lệ duy nhất là hiệu sách – tôi có thể dễ dàng dành cả tiếng để xem lướt mà không mua gì.
+why: Thái độ rõ ràng, có hình ảnh cụ thể ("get in and out"), và ngoại lệ thú vị – kỹ thuật làm câu trả lời không đơn điệu.
+gram: The only exception is + N | Nêu ngoại lệ. | I don't like sweets – the only exception is chocolate.
+alt: browsing => looking around / window-shopping
+mis: Nói "I don't enjoy to shop" – phải là "enjoy shopping".
+prac: Trả lời "Do you enjoy travelling by bus?" với "The only exception is...".
+
+### P1 p1-shopping-02
+topic: shopping
+q: Do you prefer shopping online or in shops?
+vi: Bạn thích mua sắm trực tuyến hay ở cửa hàng hơn?
+ask: So sánh và lựa chọn theo loại hàng; lý do: tiện, giá, chất lượng, thử đồ.
+idea: Online: tiện, rẻ, nhiều lựa chọn, giao tận nơi.
+idea: Cửa hàng: xem tận tay, thử, không lo hàng giả.
+dir: Tùy mặt hàng | It depends on what I'm buying.
+dir: Online | Online, because it saves time.
+plan: Lựa chọn | Theo mặt hàng.
+plan: Lý do | Cho từng trường hợp.
+ans:
+It depends on what I'm buying. || Còn tùy vào việc tôi mua gì.
+For everyday things like books or skincare, I shop online because it's cheaper and it [[saves me a lot of time]]. || Với những thứ hằng ngày như sách hay đồ chăm sóc da, tôi mua online vì rẻ hơn và tiết kiệm cho tôi rất nhiều thời gian.
+But for clothes and shoes I prefer going to a shop, because I like to [[try things on]] first. || Nhưng với quần áo và giày dép, tôi thích ra cửa hàng hơn, vì tôi thích thử đồ trước.
+why: Phân loại theo mặt hàng, mỗi loại có lý do cụ thể – cách trả lời "It depends" hiệu quả.
+gram: try something on | Cụm động từ tách được: try it on, try them on. | Can I try these shoes on?
+alt: saves me a lot of time => is much quicker
+mis: Nói "try on it" – với đại từ phải tách: "try it on".
+prac: Trả lời "Do you prefer paying in cash or by card?" theo khung It depends → hai trường hợp.
+
+### P1 p1-shopping-03
+topic: shopping
+q: What was the last thing you bought?
+vi: Món đồ gần nhất bạn mua là gì?
+ask: Thì quá khứ – nêu món đồ, mua ở đâu, vì sao, cảm nhận.
+idea: Đồ dùng, quần áo, quà tặng, đồ điện tử.
+idea: Hài lòng hay không.
+dir: Đồ dùng | A new pair of running shoes.
+dir: Quà | A birthday present for my sister.
+plan: Món đồ | Nêu.
+plan: Chi tiết | Ở đâu, vì sao, cảm nhận.
+ans:
+The last thing I bought was a pair of noise-cancelling headphones. || Món đồ gần nhất tôi mua là một chiếc tai nghe chống ồn.
+I'd been [[saving up]] for a few months, because I study in a noisy dormitory. || Tôi đã tiết kiệm trong vài tháng, vì tôi học ở một ký túc xá ồn ào.
+They were quite expensive, but they've been [[worth every penny]] – I can finally concentrate. || Chúng khá đắt, nhưng đáng từng đồng – cuối cùng tôi cũng có thể tập trung.
+why: Quá khứ hoàn thành tiếp diễn ("I'd been saving up") diễn tả quá trình trước khi mua – dấu hiệu ngữ pháp đa dạng; thành ngữ "worth every penny" kết luận tự nhiên.
+gram: had been V-ing | Hành động kéo dài trước một thời điểm trong quá khứ. | I'd been waiting for an hour when the bus came.
+alt: worth every penny => a great investment / money well spent
+mis: Nói "I bought it since three months" – sai cách dùng "since".
+prac: Kể món đồ gần nhất bạn mua, dùng "I'd been saving up" hoặc "worth every penny".
+
+### P1 p1-shopping-04
+topic: shopping
+q: Do you often buy things you don't need?
+vi: Bạn có thường mua những thứ không cần thiết không?
+ask: Thừa nhận thói quen mua sắm bốc đồng (impulse buying) hay không, và ví dụ.
+idea: Có: khuyến mãi, mua sắm online, cảm xúc.
+idea: Không: lập danh sách, tiết kiệm.
+dir: Đôi khi | Occasionally, especially during online sales.
+dir: Hiếm khi | Hardly ever – I always make a list.
+plan: Mức độ | Thừa nhận/khẳng định.
+plan: Ví dụ/cách kiểm soát | Cụ thể.
+ans:
+More often than I'd like to admit! || Thường xuyên hơn tôi muốn thừa nhận!
+During big online sales, it's really easy to make [[impulse purchases]], like a gadget that looked amazing in the video but that I've hardly used. || Trong các đợt khuyến mãi lớn trên mạng, rất dễ mua sắm bốc đồng, như một món đồ công nghệ trông tuyệt vời trong video nhưng tôi hầu như chưa dùng.
+Now I try to leave things in my basket for a day before I [[check out]]. || Bây giờ tôi cố để đồ trong giỏ hàng một ngày trước khi thanh toán.
+why: Câu mở đầu thành thật và hài hước; ví dụ cụ thể; giải pháp cá nhân – câu trả lời cân bằng và tự nhiên.
+gram: hardly + V (trạng từ phủ định) | "Hầu như không". | I've hardly slept this week.
+alt: impulse purchases => buying on impulse / spur-of-the-moment buys
+mis: Nói "I hardly don't use it" – "hardly" đã mang nghĩa phủ định.
+prac: Nói về một thói quen xấu nhỏ của bạn và cách bạn kiểm soát nó.
+
+### P1 p1-shopping-05
+topic: shopping
+q: Are there many shopping centres where you live?
+vi: Nơi bạn sống có nhiều trung tâm mua sắm không?
+ask: Mô tả hiện trạng + so sánh với chợ truyền thống / quá khứ.
+idea: Trung tâm thương mại lớn, chợ truyền thống, siêu thị mini.
+idea: Thay đổi trong những năm gần đây.
+dir: Nhiều | Quite a few, and more are being built.
+dir: Ít | Not really – people mostly use local markets.
+plan: Hiện trạng | Nhiều/ít.
+plan: So sánh | Chợ truyền thống / thay đổi.
+ans:
+Yes, there are several big [[shopping malls]] now, and a new one seems to open every year. || Có, hiện có vài trung tâm thương mại lớn, và có vẻ năm nào cũng mở thêm một cái.
+They're popular with young people, especially at weekends, because they're [[air-conditioned]] and have cinemas and food courts. || Chúng được người trẻ ưa chuộng, đặc biệt vào cuối tuần, vì có điều hòa, có rạp chiếu phim và khu ẩm thực.
+But older people like my parents still prefer the [[traditional market]] for fresh food. || Nhưng những người lớn tuổi như bố mẹ tôi vẫn thích chợ truyền thống để mua thực phẩm tươi.
+why: Mô tả xu hướng ("a new one seems to open every year"), lý do phổ biến với người trẻ, và đối chiếu với thói quen người lớn tuổi – phân tích theo nhóm người.
+gram: seem to + V | Có vẻ như. | Prices seem to go up every month.
+alt: popular with young people => a favourite hangout for young people
+mis: Nói "There have many malls" – phải là "There are many malls".
+prac: Mô tả nơi giải trí ở khu bạn sống, phân biệt sở thích của người trẻ và người lớn tuổi.
+
+### P1 p1-shopping-06
+topic: shopping
+q: Do you like to compare prices before buying something?
+vi: Bạn có thích so sánh giá trước khi mua không?
+ask: Thói quen so sánh giá – tùy giá trị món hàng; công cụ (ứng dụng, website).
+idea: Món đắt: so sánh kỹ, đọc đánh giá.
+idea: Món rẻ: mua luôn.
+dir: Món đắt | For anything expensive, definitely.
+dir: Luôn luôn | Always – I'm quite careful with money.
+plan: Thói quen | Có/khi nào.
+plan: Cách làm | Ví dụ.
+ans:
+For anything expensive, definitely. || Với bất cứ thứ gì đắt tiền, chắc chắn rồi.
+Before I bought my laptop, I spent a week [[shopping around]] and reading [[customer reviews]], and I saved nearly two million dong. || Trước khi mua laptop, tôi đã dành một tuần để tham khảo giá nhiều nơi và đọc đánh giá của khách hàng, và tôi tiết kiệm được gần hai triệu đồng.
+For small things like snacks, though, it's not worth the effort. || Tuy nhiên, với những thứ nhỏ như đồ ăn vặt thì không đáng công.
+why: Phân biệt theo giá trị món hàng; ví dụ có con số cụ thể làm câu trả lời thuyết phục; "not worth the effort" kết thúc gọn.
+gram: spend + time + V-ing | Dành thời gian làm gì. | I spent the whole weekend cleaning.
+alt: shopping around => comparing prices in different shops
+mis: Nói "it's not worth to compare" – phải là "not worth comparing".
+prac: Kể lần bạn so sánh giá kỹ trước khi mua, dùng "shop around".
+
+### P1 p1-tech-01
+topic: technology
+q: What technology do you use every day?
+vi: Bạn sử dụng những công nghệ nào hằng ngày?
+ask: Nêu thiết bị/ứng dụng chính và mục đích; chọn lọc 2–3 thứ quan trọng nhất.
+idea: Điện thoại, laptop, ứng dụng học tập, bản đồ, ví điện tử.
+idea: Mục đích: học, làm, giải trí.
+dir: Điện thoại | My phone, obviously, for almost everything.
+dir: Laptop | My laptop for studying.
+plan: Thiết bị | 2–3 thứ.
+plan: Mục đích | Dùng để làm gì.
+ans:
+Apart from my phone, which I use for pretty much everything, I rely heavily on my laptop for studying. || Ngoài điện thoại, thứ tôi dùng cho gần như mọi việc, tôi phụ thuộc nhiều vào laptop để học.
+I also use a lot of apps to [[make life easier]], like ride-hailing apps and [[mobile banking]]. || Tôi cũng dùng nhiều ứng dụng giúp cuộc sống dễ dàng hơn, như ứng dụng gọi xe và ngân hàng di động.
+Honestly, I'm not sure how people managed without them! || Thật lòng, tôi không chắc người ta đã xoay xở thế nào khi không có chúng!
+why: "Apart from..., which..." gộp hai ý trong một câu phức; ví dụ ứng dụng cụ thể; câu kết cảm thán tự nhiên.
+gram: Apart from + N, ... | "Ngoài... ra". | Apart from English, I also speak a little French.
+alt: rely heavily on => depend a lot on
+mis: Nói "I use technology in every day" – nên nói "every day" không có "in".
+prac: Kể ba công nghệ bạn dùng hằng ngày, có câu "Apart from..., which...".
+
+### P1 p1-tech-02
+topic: technology
+q: Is there any piece of technology you could not live without?
+vi: Có thiết bị công nghệ nào bạn không thể sống thiếu không?
+ask: Chọn một thứ và giải thích vì sao quan trọng; có thể nói vui về sự phụ thuộc.
+idea: Điện thoại, laptop, máy giặt, điều hòa.
+idea: Lý do thực tế hoặc cảm xúc.
+dir: Điều hòa | In this heat, definitely the air conditioner!
+dir: Điện thoại | My phone – it's my map, wallet and diary.
+plan: Thiết bị | Nêu.
+plan: Lý do | Cụ thể.
+ans:
+I'd have to say my phone, although I'm a bit embarrassed to admit it. || Tôi sẽ phải nói là điện thoại, mặc dù hơi ngại khi thừa nhận.
+It's my map, my wallet, my diary and my dictionary all [[rolled into one]]. || Nó là bản đồ, ví tiền, nhật ký và từ điển của tôi, tất cả gộp làm một.
+When I [[left it at home]] once, I felt completely lost for the whole day. || Có lần để quên nó ở nhà, tôi cảm thấy hoàn toàn mất phương hướng cả ngày.
+why: Liệt kê bốn chức năng bằng thành ngữ "rolled into one" rất sinh động, kèm trải nghiệm cụ thể chứng minh sự phụ thuộc.
+gram: I'd have to say + N | Mở đầu câu trả lời sau khi cân nhắc. | I'd have to say summer is my favourite season.
+alt: rolled into one => all in one device
+mis: Nói "I forgot my phone at home" – tự nhiên hơn: "left my phone at home".
+prac: Nói về đồ vật bạn không thể thiếu, dùng "rolled into one" hoặc một trải nghiệm khi thiếu nó.
+
+### P1 p1-tech-03
+topic: technology
+q: Do you think you spend too much time using technology?
+vi: Bạn có nghĩ mình dành quá nhiều thời gian cho công nghệ không?
+ask: Tự đánh giá; có thể nêu số liệu (screen time) và cách điều chỉnh.
+idea: Có: lướt mạng, xem video.
+idea: Cách giảm: hẹn giờ, tắt thông báo.
+dir: Có | Probably, yes.
+dir: Không | Not really, I'm quite disciplined.
+plan: Tự đánh giá | Có/không.
+plan: Bằng chứng + cách điều chỉnh | Cụ thể.
+ans:
+Probably, yes. || Có lẽ là có.
+My phone says my [[screen time]] is about six hours a day, which shocked me when I first saw it. || Điện thoại báo thời gian sử dụng màn hình của tôi khoảng sáu giờ mỗi ngày, điều đó làm tôi sốc khi lần đầu nhìn thấy.
+I've started [[turning off notifications]] and leaving my phone in another room when I study, and it's made a big difference. || Tôi đã bắt đầu tắt thông báo và để điện thoại ở phòng khác khi học, và điều đó tạo ra khác biệt lớn.
+why: Có số liệu cụ thể làm bằng chứng, có cảm xúc ("shocked me") và giải pháp với hiện tại hoàn thành ("it's made a big difference").
+gram: make a big difference | Tạo ra khác biệt lớn. | Sleeping eight hours makes a big difference.
+alt: screen time => time spent on my phone
+mis: Nói "It made a big different" – "difference" là danh từ.
+prac: Tự đánh giá thời gian bạn dùng mạng xã hội, có số liệu và một thay đổi bạn đã làm.
+
+### P1 p1-tech-04
+topic: technology
+q: Are you good at using new technology?
+vi: Bạn có giỏi sử dụng công nghệ mới không?
+ask: Tự đánh giá khả năng; ví dụ; có thể so sánh với người khác (bố mẹ).
+idea: Giỏi: học nhanh, hướng dẫn bố mẹ.
+idea: Không: cần thời gian làm quen.
+dir: Khá giỏi | Pretty good – I'm the family IT support.
+dir: Bình thường | I get there eventually.
+plan: Tự đánh giá | Mức độ.
+plan: Ví dụ | Cụ thể.
+ans:
+I'd say I'm fairly [[tech-savvy]]. || Tôi nghĩ mình khá thành thạo công nghệ.
+I usually [[figure out]] new apps quite quickly, so I've become the unofficial IT support for my whole family. || Tôi thường tìm hiểu ra cách dùng ứng dụng mới khá nhanh, nên tôi trở thành người hỗ trợ kỹ thuật không chính thức cho cả gia đình.
+Last week I spent an hour showing my grandparents how to make video calls! || Tuần trước tôi dành một tiếng để hướng dẫn ông bà cách gọi video!
+why: Tính từ chính xác (tech-savvy), vai trò hài hước ("unofficial IT support") và ví dụ gần đây – câu trả lời tự nhiên, có cá tính.
+gram: show someone how to + V | Hướng dẫn ai cách làm. | Can you show me how to use this app?
+alt: tech-savvy => good with technology / quick to learn new tech
+mis: Nói "I'm good in technology" – nên dùng "good with technology" hoặc "good at using technology".
+prac: Trả lời "Are you good at cooking?" với một tính từ chính xác và ví dụ gần đây.
+
+### P1 p1-tech-05
+topic: technology
+q: How has technology changed your life?
+vi: Công nghệ đã thay đổi cuộc sống của bạn như thế nào?
+ask: Hiện tại hoàn thành; chọn 1–2 thay đổi cụ thể (học tập, giao tiếp, công việc).
+idea: Học online, làm việc từ xa, liên lạc với người thân ở xa.
+idea: Mặt trái: phụ thuộc, mất tập trung.
+dir: Học tập | It's completely changed the way I study.
+dir: Liên lạc | It helps me stay close to family abroad.
+plan: Thay đổi chính | Nêu.
+plan: Ví dụ | Cụ thể.
+ans:
+It's [[transformed]] the way I learn. || Nó đã thay đổi hoàn toàn cách tôi học.
+Ten years ago I'd have needed a private tutor to prepare for IELTS, but now I can find lessons, practice tests and even [[native speakers]] online, mostly for free. || Mười năm trước tôi sẽ cần gia sư riêng để ôn IELTS, nhưng giờ tôi có thể tìm bài học, đề luyện tập và thậm chí người bản xứ trên mạng, phần lớn là miễn phí.
+The downside is that it's also much easier to [[get distracted]]. || Điểm bất lợi là cũng dễ bị xao nhãng hơn nhiều.
+why: Câu điều kiện hỗn hợp/giả định quá khứ ("I'd have needed") so sánh quá khứ – hiện tại; có mặt tích cực và mặt trái.
+gram: would have + V3 | Điều sẽ xảy ra trong quá khứ (giả định). | Without the map, we would have got lost.
+alt: transformed => completely changed / revolutionised
+mis: Nói "Technology changed my life a lot" (quá khứ đơn) – nên dùng hiện tại hoàn thành vì ảnh hưởng còn đến nay.
+prac: Nói công nghệ đã thay đổi cách bạn mua sắm, có một câu "Ten years ago I would have...".
+
+### P1 p1-tech-06
+topic: technology
+q: What new technology would you like to have in the future?
+vi: Bạn muốn có công nghệ mới nào trong tương lai?
+ask: Câu hỏi tưởng tượng – would/could; mô tả công nghệ và lợi ích cho bạn.
+idea: Xe tự lái, robot việc nhà, máy dịch tức thời.
+idea: Lợi ích: tiết kiệm thời gian, an toàn.
+dir: Robot việc nhà | A robot that does all the housework.
+dir: Xe tự lái | A self-driving car for my commute.
+plan: Công nghệ | Mô tả.
+plan: Lợi ích | Vì sao.
+ans:
+I'd love a robot that could do all the housework. || Tôi rất muốn có một con robot có thể làm hết việc nhà.
+Robot vacuum cleaners already exist, but I mean something that could cook, do the laundry and [[tidy up]] after me. || Robot hút bụi đã có rồi, nhưng ý tôi là thứ có thể nấu ăn, giặt giũ và dọn dẹp sau tôi.
+It would [[free up]] so much time for things I actually enjoy. || Nó sẽ giải phóng rất nhiều thời gian cho những việc tôi thực sự thích.
+why: Mô tả cụ thể bằng mệnh đề quan hệ với "could", phân biệt với công nghệ hiện có, và nêu lợi ích bằng cụm "free up time".
+gram: N + that could + V | Mệnh đề quan hệ giả định khả năng. | an app that could translate any language
+alt: free up time => give me more time / save me hours
+mis: Nói "a robot can do housework" khi đang tưởng tượng – nên dùng "could".
+prac: Mô tả một ứng dụng bạn muốn được phát minh, dùng "that could" và "free up".
+
+### P1 p1-phones-01
+topic: mobile_phones
+q: How often do you use your mobile phone?
+vi: Bạn sử dụng điện thoại di động thường xuyên như thế nào?
+ask: Tần suất, mục đích chính; có thể tự nhận xét.
+idea: Liên tục, kiểm tra tin nhắn, mạng xã hội, học tập.
+idea: Thói quen buổi sáng/tối.
+dir: Liên tục | Pretty much constantly.
+dir: Kiểm soát | Less than most people my age.
+plan: Tần suất | Nêu.
+plan: Mục đích | Dùng để làm gì.
+ans:
+Far too often, to be honest. || Thành thật mà nói, quá thường xuyên.
+It's the first thing I [[reach for]] when I wake up and the last thing I look at before I go to sleep. || Đó là thứ đầu tiên tôi với lấy khi thức dậy và là thứ cuối cùng tôi nhìn trước khi đi ngủ.
+I mainly use it for messaging and studying, but I'm trying to be more [[mindful]] about it. || Tôi chủ yếu dùng nó để nhắn tin và học, nhưng tôi đang cố gắng sử dụng có ý thức hơn.
+why: Hình ảnh đối xứng "the first thing... the last thing..." tạo câu văn nhịp nhàng; tự nhận xét và có ý định thay đổi.
+gram: the first thing I... and the last thing I... | Cấu trúc song song nhấn mạnh thói quen. | Coffee is the first thing I think about in the morning.
+alt: Far too often => More than I should / Constantly
+mis: Nói "I use my phone very much" – tự nhiên hơn: "a lot".
+prac: Mô tả một thói quen của bạn bằng cấu trúc "the first thing... the last thing...".
+
+### P1 p1-phones-02
+topic: mobile_phones
+q: What do you mainly use your phone for?
+vi: Bạn chủ yếu dùng điện thoại để làm gì?
+ask: Liệt kê 2–3 mục đích chính, sắp xếp theo mức độ quan trọng.
+idea: Liên lạc, học tập, giải trí, thanh toán.
+idea: Ứng dụng cụ thể.
+dir: Liên lạc | Mostly for keeping in touch with people.
+dir: Học tập | Increasingly for studying.
+plan: Mục đích chính | Nêu.
+plan: Mục đích phụ | 1–2 cái nữa.
+ans:
+Mainly for staying in touch with friends and family through messaging apps. || Chủ yếu để giữ liên lạc với bạn bè và gia đình qua các ứng dụng nhắn tin.
+I also use it a lot for studying – I have a vocabulary app and I listen to English podcasts [[on the go]]. || Tôi cũng dùng nó nhiều để học – tôi có một ứng dụng từ vựng và nghe podcast tiếng Anh khi đang di chuyển.
+And, like everyone else, I [[pay for]] almost everything by scanning QR codes now. || Và giống như mọi người, giờ tôi trả tiền cho gần như mọi thứ bằng cách quét mã QR.
+why: Sắp xếp theo mức độ (Mainly... also... And...), mỗi mục đích có ví dụ cụ thể; chi tiết QR rất thực tế ở Việt Nam.
+gram: by + V-ing | Diễn tả phương tiện, cách thức. | You can pay by scanning this code.
+alt: on the go => while I'm out / while travelling
+mis: Nói "I use it to contact with friends" – "contact" không đi với "with".
+prac: Trả lời "What do you mainly use your laptop for?" theo thứ tự quan trọng.
+
+### P1 p1-phones-03
+topic: mobile_phones
+q: Do you remember your first mobile phone?
+vi: Bạn có nhớ chiếc điện thoại đầu tiên của mình không?
+ask: Kể lại – quá khứ đơn; khi nào, loại gì, cảm xúc, so sánh với bây giờ.
+idea: Điện thoại cũ của bố mẹ, điện thoại bàn phím.
+idea: Cảm xúc khi có điện thoại đầu tiên.
+dir: Điện thoại cũ | It was my dad's old phone.
+dir: Quà | I got it as a present when I passed an exam.
+plan: Khi nào, loại gì | Quá khứ.
+plan: Cảm xúc/so sánh | Ngày ấy vs bây giờ.
+ans:
+Yes, I got my first phone when I was twelve – it was my mum's old Nokia. || Có, tôi có chiếc điện thoại đầu tiên năm mười hai tuổi – đó là chiếc Nokia cũ của mẹ.
+It could only make calls and send texts, but I was [[over the moon]] because I was the first in my class to have one. || Nó chỉ có thể gọi điện và nhắn tin, nhưng tôi vô cùng sung sướng vì là người đầu tiên trong lớp có điện thoại.
+Compared with today's smartphones, it seems like an [[antique]]! || So với điện thoại thông minh ngày nay, nó trông như một món đồ cổ!
+why: Câu chuyện ngắn có thời gian, chi tiết, cảm xúc ("over the moon") và so sánh hài hước với hiện tại.
+gram: the first + N + to V | Người/vật đầu tiên làm gì. | She was the first person to arrive.
+alt: over the moon => thrilled / delighted
+mis: Nói "I was the first in my class having one" – nên dùng "to have".
+prac: Kể về chiếc xe đạp/máy tính đầu tiên của bạn, dùng "the first... to..." và "over the moon".
+
+### P1 p1-phones-04
+topic: mobile_phones
+q: Do you think children should have mobile phones?
+vi: Bạn có nghĩ trẻ em nên có điện thoại di động không?
+ask: Quan điểm có điều kiện – theo độ tuổi, mục đích; lợi và hại.
+idea: Lợi: an toàn, liên lạc với bố mẹ.
+idea: Hại: nghiện, nội dung xấu, ảnh hưởng học tập.
+dir: Có, giới hạn | Yes, but a basic phone, not a smartphone.
+dir: Không | Not until they're teenagers.
+plan: Quan điểm | Có điều kiện.
+plan: Lý do | Lợi và hại.
+ans:
+I think it depends on their age. || Tôi nghĩ còn tùy vào độ tuổi.
+For [[safety reasons]], it makes sense for a ten-year-old to have a basic phone so they can call their parents. || Vì lý do an toàn, việc một đứa trẻ mười tuổi có một chiếc điện thoại cơ bản để gọi bố mẹ là hợp lý.
+But I don't think young children should have smartphones, because they can easily become [[addicted]] to games and videos. || Nhưng tôi không nghĩ trẻ nhỏ nên có điện thoại thông minh, vì chúng có thể dễ dàng nghiện trò chơi và video.
+why: Phân biệt "basic phone" và "smartphone" thể hiện suy nghĩ tinh tế; lý do an toàn đối lập với nguy cơ nghiện.
+gram: it makes sense for + O + to V | Việc ai đó làm gì là hợp lý. | It makes sense for students to share a flat.
+alt: addicted to => hooked on
+mis: Nói "addicted with games" – giới từ đúng là "to".
+prac: Trả lời "Should teenagers have their own bank cards?" với phân biệt theo độ tuổi.
+
+### P1 p1-phones-05
+topic: mobile_phones
+q: Do you prefer calling or texting?
+vi: Bạn thích gọi điện hay nhắn tin hơn?
+ask: Lựa chọn + lý do; có thể phân biệt theo người/tình huống.
+idea: Nhắn tin: tiện, không làm phiền, có thời gian suy nghĩ.
+idea: Gọi: nhanh, tình cảm hơn, tránh hiểu lầm.
+dir: Nhắn tin | Texting, for most things.
+dir: Gọi | Calling, because it's more personal.
+plan: Lựa chọn | Nêu.
+plan: Lý do + ngoại lệ | Tình huống.
+ans:
+I generally prefer texting, because I can reply when it's [[convenient]] and I don't [[interrupt]] people. || Nhìn chung tôi thích nhắn tin hơn, vì tôi có thể trả lời khi tiện và không làm phiền người khác.
+But with my parents, I always call, because they like hearing my voice, and texts can easily be [[misunderstood]]. || Nhưng với bố mẹ, tôi luôn gọi điện, vì bố mẹ thích nghe giọng tôi, và tin nhắn có thể dễ bị hiểu lầm.
+why: Lựa chọn chung + ngoại lệ có lý do rõ ràng; dùng bị động "can be misunderstood" chính xác.
+gram: can be + V3 | Bị động với động từ khuyết thiếu. | Emails can be misread.
+alt: generally => on the whole / for the most part
+mis: Nói "I prefer to text than call" – nên nói "I prefer texting to calling" hoặc "I'd rather text than call".
+prac: Trả lời "Do you prefer emails or phone calls at work?" có ngoại lệ.
+
+### P1 p1-phones-06
+topic: mobile_phones
+q: Would you ever spend a day without your phone?
+vi: Bạn có bao giờ dành một ngày không dùng điện thoại không?
+ask: Giả định – would; nêu lý do muốn/không, có thể kể trải nghiệm "digital detox".
+idea: Muốn thử để thư giãn, tập trung.
+idea: Khó: công việc, liên lạc khẩn cấp.
+dir: Có, đã thử | I actually tried it once.
+dir: Khó | I'd find it really hard because of work.
+plan: Có/không | Trả lời.
+plan: Trải nghiệm/lý do | Cụ thể.
+ans:
+I actually tried a [[digital detox]] last month, on a trip to the mountains with no signal. || Thật ra tôi đã thử cai nghiện thiết bị số vào tháng trước, trong một chuyến đi lên núi không có sóng.
+The first few hours felt strange, but by the afternoon I'd completely forgotten about it and was really enjoying the [[scenery]]. || Vài giờ đầu cảm thấy lạ lẫm, nhưng đến chiều tôi đã hoàn toàn quên nó và thực sự tận hưởng phong cảnh.
+I'd happily do it again, but probably only on holiday. || Tôi sẵn lòng làm lại, nhưng có lẽ chỉ trong kỳ nghỉ.
+why: Trải nghiệm thật làm bằng chứng; quá khứ hoàn thành "I'd completely forgotten" diễn tả trình tự; câu kết với "would" trả lời đúng câu hỏi giả định.
+gram: by + mốc thời gian + had + V3 | Đến thời điểm nào đó thì việc gì đã xảy ra. | By the time we arrived, the film had started.
+alt: digital detox => a break from screens / a day offline
+mis: Nói "I would happy do it again" – phải là trạng từ "happily".
+prac: Kể một lần bạn không dùng thứ gì đó quen thuộc (điện thoại, mạng, xe máy), dùng "by + time + had + V3".
