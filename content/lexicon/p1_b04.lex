@@ -333,3 +333,9 @@ vi: phong cảnh
 en: the natural features of an area, such as mountains and forests
 ex: The scenery in Ha Giang is breathtaking. || Phong cảnh ở Hà Giang đẹp đến nghẹt thở.
 use: Danh từ không đếm được (không nói "sceneries").
+
+@ get in and out
+type: expression
+vi: vào rồi ra thật nhanh
+en: to go somewhere and leave again quickly, spending as little time there as possible
+ex: I hate queues, so I try to get in and out of the supermarket quickly. || Tôi ghét xếp hàng nên cố vào siêu thị rồi ra thật nhanh.
