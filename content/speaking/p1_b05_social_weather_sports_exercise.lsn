@@ -74,7 +74,7 @@ plan: Quan điểm | Có.
 plan: Ví dụ + rủi ro | Cụ thể.
 ans:
 Some people definitely do. || Một số người chắc chắn là vậy.
-I have friends who post their location every time they go out, which seems quite risky to me. || Tôi có những người bạn đăng vị trí mỗi lần ra ngoài, điều đó với tôi có vẻ khá rủi ro.
+I have friends who [[post their location]] every time they go out, which seems quite risky to me. || Tôi có những người bạn đăng vị trí mỗi lần ra ngoài, điều đó với tôi có vẻ khá rủi ro.
 Also, people tend to share only the [[highlights]] of their lives, which can make others feel their own life is boring. || Ngoài ra, mọi người có xu hướng chỉ chia sẻ những khoảnh khắc nổi bật trong cuộc sống, điều này có thể khiến người khác cảm thấy cuộc sống của mình nhàm chán.
 why: Hai khía cạnh (an toàn, tâm lý) đều có ví dụ; hai mệnh đề "which..." bình luận tự nhiên.
 gram: tend to + V | Có xu hướng. | People tend to exaggerate online.
@@ -411,7 +411,7 @@ plan: Lý do/so sánh | Cụ thể.
 ans:
 I really enjoy swimming. || Tôi rất thích bơi.
 It's a [[low-impact]] form of exercise, so it's easy on my knees, unlike running. || Đó là hình thức tập luyện ít tác động, nên nhẹ nhàng với đầu gối của tôi, không giống như chạy bộ.
-And in a hot country like Vietnam, there's nothing better than jumping into a pool after a long day. || Và ở một đất nước nóng như Việt Nam, không gì tuyệt hơn nhảy xuống hồ bơi sau một ngày dài.
+And in a hot country like Vietnam, [[there's nothing better than]] jumping into a pool after a long day. || Và ở một đất nước nóng như Việt Nam, không gì tuyệt hơn nhảy xuống hồ bơi sau một ngày dài.
 why: Thuật ngữ chính xác (low-impact), so sánh với "unlike running", và lý do gắn với bối cảnh khí hậu.
 gram: unlike + N | Không giống như (so sánh đối lập). | Unlike my brother, I love vegetables.
 alt: there's nothing better than => nothing beats

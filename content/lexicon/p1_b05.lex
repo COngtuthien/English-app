@@ -107,12 +107,6 @@ en: extremely hot
 ex: It was a scorching day, so we stayed inside. || Hôm đó nóng như thiêu đốt nên chúng tôi ở trong nhà.
 syn: boiling; blazing
 
-@ motivated
-type: word
-vi: có động lực
-en: wanting to do something and willing to work hard at it
-ex: Sunny days make me feel more motivated. || Những ngày nắng khiến tôi có nhiều động lực hơn.
-
 @ keep someone motivated
 type: collocation
 vi: giúp ai duy trì động lực
@@ -350,3 +344,18 @@ vi: viện cớ
 en: to give reasons for not doing something, especially reasons that are not true
 ex: Stop making excuses and start studying. || Đừng viện cớ nữa, bắt đầu học đi.
 forms: making excuses; made excuses
+
+@ share your location
+type: collocation
+vi: chia sẻ vị trí
+en: to let other people see where you are, usually through an app
+ex: Be careful about sharing your location with strangers. || Hãy cẩn thận khi chia sẻ vị trí với người lạ.
+forms: post their location; sharing your location; share my location
+
+@ there's nothing better than
+type: structure
+vi: không gì tuyệt hơn
+en: used to say that something is the best or most enjoyable experience
+ex: There's nothing better than a cold drink on a hot day. || Không gì tuyệt hơn một ly nước mát vào ngày nóng.
+pat: There's nothing better than + N / V-ing
+syn: nothing beats; there's nothing like
