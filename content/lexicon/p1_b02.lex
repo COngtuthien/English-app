@@ -5,6 +5,7 @@ en: (of a family or group) having strong relationships and supporting each other
 ex: We live in a close-knit community where everyone knows each other. || Chúng tôi sống trong một cộng đồng gắn bó, nơi mọi người đều biết nhau.
 col: a close-knit family/community/team
 syn: tight-knit; very close
+forms: tight-knit
 
 @ head of the family
 type: collocation
