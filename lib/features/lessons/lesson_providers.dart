@@ -84,6 +84,16 @@ final recordingsProvider = FutureProvider.autoDispose.family<List<Recording>, St
   return ref.watch(lessonRepoProvider).recordings(lessonId: lessonId);
 });
 
+/// Every recording with its lesson title, including recordings of lessons removed in a content update.
+final allRecordingsProvider = FutureProvider.autoDispose<List<Recording>>((ref) {
+  ref.watch(lessonDataVersionProvider);
+  return ref.watch(lessonRepoProvider).allRecordings();
+});
+
+final retiredLessonProvider = FutureProvider.autoDispose.family<RetiredLesson?, String>((ref, id) {
+  return ref.watch(lessonRepoProvider).retiredLesson(id);
+});
+
 final packsProvider = FutureProvider.autoDispose((ref) {
   ref.watch(lessonDataVersionProvider);
   return ref.watch(lessonRepoProvider).packs();

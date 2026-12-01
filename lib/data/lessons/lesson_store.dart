@@ -59,9 +59,30 @@ const List<String> lessonSchema = [
        key TEXT NOT NULL,
        PRIMARY KEY(lesson_id, key))''',
   'CREATE INDEX IF NOT EXISTS l.idx_lk_key ON lesson_keywords(key)',
+  // Lessons that shipped in an earlier build and were later removed. User data (progress, recordings, drafts)
+  // refers to lessons by id, so history keeps the original question instead of a dead link. Created with
+  // IF NOT EXISTS, so existing installs get the table without a lessons.db rebuild.
+  '''CREATE TABLE IF NOT EXISTS l.retired_lessons(
+       id TEXT PRIMARY KEY,
+       pack_id TEXT NOT NULL REFERENCES packs(id) ON DELETE CASCADE,
+       kind TEXT NOT NULL,
+       title TEXT,
+       question TEXT NOT NULL,
+       question_vi TEXT,
+       retired_in TEXT)''',
 ];
 
-const List<String> _lessonTables = ['lesson_keywords', 'keywords', 'lessons', 'periods', 'sources', 'topics', 'packs', 'meta'];
+const List<String> _lessonTables = [
+  'retired_lessons',
+  'lesson_keywords',
+  'keywords',
+  'lessons',
+  'periods',
+  'sources',
+  'topics',
+  'packs',
+  'meta',
+];
 
 class PackException implements Exception {
   final String messageVi;
@@ -168,6 +189,15 @@ class LessonStore {
             final key = normKey(m.group(2) ?? m.group(1)!);
             if (!keywords.contains(key)) throw PackException('Bài $id dùng từ khóa chưa có giải thích: $key');
           }
+        }
+      }
+    }
+    final retired = pack['retired'];
+    if (retired != null) {
+      if (retired is! List) throw PackException('Danh sách bài đã gỡ trong gói không hợp lệ.');
+      for (final r in retired) {
+        if (r is! Map || r['id'] is! String || r['q'] is! String || r['kind'] is! String) {
+          throw PackException('Danh sách bài đã gỡ trong gói không hợp lệ.');
         }
       }
     }
@@ -299,6 +329,18 @@ class LessonStore {
           lessonBatch.insert('l.lesson_keywords', {'lesson_id': lid, 'key': k}, conflictAlgorithm: ConflictAlgorithm.ignore);
         }
         added++;
+      }
+      for (final raw in (pack['retired'] as List? ?? const [])) {
+        final r = raw as Map;
+        lessonBatch.insert('l.retired_lessons', {
+          'id': r['id'],
+          'pack_id': id,
+          'kind': r['kind'],
+          'title': r['title'],
+          'question': r['q'],
+          'question_vi': r['vi'],
+          'retired_in': r['retired_in'],
+        }, conflictAlgorithm: ConflictAlgorithm.replace);
       }
       await lessonBatch.commit(noResult: true);
       await txn.update('l.packs', {'lessons': added, 'duplicates': dups}, where: 'id=?', whereArgs: [id]);

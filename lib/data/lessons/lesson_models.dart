@@ -392,7 +392,13 @@ class SpeakingSession {
   final Map<String, bool> checklist;
   final String? note;
   final int? recordingId;
+
+  /// Title or question of the lesson; for a lesson removed in a content update, the original question
+  /// (from `retired_lessons`) when known, otherwise null.
   final String? lessonTitle;
+
+  /// False when the lesson is no longer in the library (removed in a content update).
+  final bool lessonAvailable;
   const SpeakingSession(
     this.id,
     this.lessonId,
@@ -403,8 +409,9 @@ class SpeakingSession {
     this.checklist,
     this.note,
     this.recordingId,
-    this.lessonTitle,
-  );
+    this.lessonTitle, [
+    this.lessonAvailable = true,
+  ]);
   factory SpeakingSession.fromRow(Map<String, Object?> r) => SpeakingSession(
     r['id'] as int,
     r['lesson_id'] as String,
@@ -416,6 +423,7 @@ class SpeakingSession {
     r['note'] as String?,
     r['recording_id'] as int?,
     r['lesson_title'] as String?,
+    (r['lesson_available'] as int?) != 0,
   );
 }
 
@@ -425,15 +433,43 @@ class Recording {
   final String fileName;
   final int durationMs;
   final DateTime createdAt;
-  const Recording(this.id, this.lessonId, this.fileName, this.durationMs, this.createdAt);
+
+  /// Only filled by [LessonRepository.allRecordings]: see [SpeakingSession.lessonTitle].
+  final String? lessonTitle;
+  final bool lessonAvailable;
+  const Recording(this.id, this.lessonId, this.fileName, this.durationMs, this.createdAt, [this.lessonTitle, this.lessonAvailable = true]);
   factory Recording.fromRow(Map<String, Object?> r) => Recording(
     r['id'] as int,
     r['lesson_id'] as String,
     r['file_name'] as String,
     (r['duration_ms'] as int?) ?? 0,
     DateTime.fromMillisecondsSinceEpoch(r['created_at'] as int),
+    r['lesson_title'] as String?,
+    (r['lesson_available'] as int?) != 0,
   );
 }
+
+/// A lesson that shipped in an earlier build and was later removed from the library.
+class RetiredLesson {
+  final String id;
+  final LessonKind kind;
+  final String question;
+  final String? questionVi;
+  final String? title;
+  final String? retiredIn;
+  const RetiredLesson(this.id, this.kind, this.question, this.questionVi, this.title, this.retiredIn);
+  factory RetiredLesson.fromRow(Map<String, Object?> r) => RetiredLesson(
+    r['id'] as String,
+    LessonKind.fromCode(r['kind'] as String),
+    r['question'] as String,
+    r['question_vi'] as String?,
+    r['title'] as String?,
+    r['retired_in'] as String?,
+  );
+}
+
+/// Shown for history entries whose lesson was removed and whose original question is unknown.
+const String kRetiredLessonLabel = 'Câu hỏi cũ (không còn trong thư viện)';
 
 class WritingDraft {
   final int id;

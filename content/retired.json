@@ -1,0 +1,9 @@
+[
+  {
+    "id": "p1-clothes-comfort-01",
+    "kind": "P1",
+    "q": "Do you prefer comfortable clothes or fashionable clothes?",
+    "vi": "Bạn thích quần áo thoải mái hay hợp thời trang hơn?",
+    "retired_in": "1.1.0 RC3"
+  }
+]

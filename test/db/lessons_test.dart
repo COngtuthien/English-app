@@ -55,6 +55,81 @@ void main() {
     expect(ids.toSet().length, ids.length, reason: 'lesson ids are unique');
   });
 
+  group('history of lessons removed in a content update', () {
+    const retiredId = 'p1-clothes-comfort-01'; // shipped in RC2, replaced in RC3
+    const unknownId = 'p1-never-known-99'; // removed id with no registry entry
+
+    test('the bundled packs register the retired lesson with its original question', () async {
+      expect(await repo.lesson(retiredId), isNull);
+      final r = (await repo.retiredLesson(retiredId))!;
+      expect(r.question, 'Do you prefer comfortable clothes or fashionable clothes?');
+      expect(r.kind, LessonKind.p1);
+      expect(r.questionVi, isNotEmpty);
+      expect(await repo.retiredLesson('p1-clothes-weekdays-01'), isNull, reason: 'active lessons are not retired');
+    });
+
+    test('sessions and recordings keep a readable title and can still be deleted', () async {
+      final live = (await repo.lessons(const LessonFilter(kinds: {LessonKind.p1}), limit: 1)).single;
+      for (final id in [live.id, retiredId, unknownId]) {
+        final rec = await repo.addRecording(id, '$id.m4a', 20000);
+        await repo.saveSpeakingSession(
+          lessonId: id,
+          part: 1,
+          startedAt: now,
+          prepSeconds: 0,
+          speakSeconds: 20,
+          checklist: const {'fc1': true},
+          recordingId: rec,
+        );
+      }
+      final sessions = {for (final s in await repo.speakingSessions()) s.lessonId: s};
+      expect(sessions[live.id]!.lessonAvailable, isTrue);
+      expect(sessions[live.id]!.lessonTitle, isNotEmpty);
+      expect(sessions[retiredId]!.lessonAvailable, isFalse);
+      expect(sessions[retiredId]!.lessonTitle, 'Do you prefer comfortable clothes or fashionable clothes?');
+      expect(sessions[unknownId]!.lessonAvailable, isFalse);
+      expect(sessions[unknownId]!.lessonTitle, isNull, reason: 'UI falls back to kRetiredLessonLabel');
+
+      final recs = await repo.allRecordings();
+      expect(recs.length, 3, reason: 'no recording is hidden or dropped');
+      final byLesson = {for (final r in recs) r.lessonId: r};
+      expect(byLesson[retiredId]!.lessonTitle, startsWith('Do you prefer comfortable'));
+      expect(byLesson[retiredId]!.lessonAvailable, isFalse);
+      expect(byLesson[unknownId]!.lessonTitle, isNull);
+      expect((await repo.recordings(lessonId: retiredId)).single.fileName, '$retiredId.m4a');
+
+      await repo.deleteRecording(byLesson[unknownId]!.id);
+      expect((await repo.allRecordings()).map((r) => r.lessonId), isNot(contains(unknownId)));
+      expect((await repo.speakingSessions(lessonId: unknownId)).single.recordingId, isNull, reason: 'session kept, link cleared');
+    });
+
+    test('a draft for a removed lesson keeps its prompt and text', () async {
+      final id = await repo.createDraft(lessonId: 't2-removed-essay', task: 2, prompt: 'Original Task 2 question');
+      await repo.saveDraft(id, body: 'My essay so far', elapsedSeconds: 30);
+      final d = (await repo.drafts()).singleWhere((d) => d.id == id);
+      expect(d.prompt, 'Original Task 2 question');
+      expect(d.body, 'My essay so far');
+    });
+
+    test('older lessons.db without the registry table gets it without a rebuild', () async {
+      await t.db.db.execute('DROP TABLE l.retired_lessons'); // state of an RC3 install
+      expect(await LessonStore(t.db.db).ensureSchema(), isFalse);
+      expect(await repo.lessons(const LessonFilter(), limit: 1), isNotEmpty, reason: 'lessons untouched');
+      final m = jsonDecode(await File('assets/content/packs/speaking-core.json').readAsString()) as Map<String, dynamic>;
+      await LessonStore(t.db.db).importPack(m, origin: 'bundled', force: true);
+      expect(await repo.retiredLesson(retiredId), isNotNull);
+    });
+
+    test('a pack with a malformed retired list is rejected', () async {
+      final m = jsonDecode(await File('assets/content/packs/speaking-core.json').readAsString()) as Map<String, dynamic>;
+      m.remove('checksum');
+      m['retired'] = [
+        {'id': 'x'},
+      ];
+      expect(() => LessonStore.validatePack(m), throwsA(isA<PackException>()));
+    });
+  });
+
   test('a second sync is a no-op; a newer bundled version re-imports', () async {
     final again = await sync.syncBundled();
     expect(again.imported, isEmpty);

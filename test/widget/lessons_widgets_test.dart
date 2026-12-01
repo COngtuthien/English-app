@@ -6,7 +6,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ielts_vocabulary_master/app.dart';
 import 'package:ielts_vocabulary_master/data/lessons/content_sync.dart';
+import 'package:ielts_vocabulary_master/data/lessons/lesson_models.dart';
+import 'package:ielts_vocabulary_master/data/lessons/lesson_repository.dart';
 import 'package:ielts_vocabulary_master/data/repositories/settings_repository.dart';
+import 'package:ielts_vocabulary_master/domain/srs/srs_scheduler.dart';
 import 'package:ielts_vocabulary_master/features/lessons/lesson_providers.dart';
 import 'package:ielts_vocabulary_master/features/lessons/lesson_widgets.dart';
 import 'package:ielts_vocabulary_master/providers.dart';
@@ -49,6 +52,37 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     return container;
   }
+
+  testWidgets('history keeps recordings of removed lessons with the original or a neutral title', (tester) async {
+    final repo = LessonRepository(t.db.db, SrsScheduler(enableFuzzing: false));
+    for (final id in ['p1-clothes-comfort-01', 'p1-never-known-99']) {
+      final rec = await repo.addRecording(id, '$id.m4a', 15000);
+      await repo.saveSpeakingSession(
+        lessonId: id,
+        part: 1,
+        startedAt: DateTime.utc(2026, 11, 30),
+        prepSeconds: 0,
+        speakSeconds: 15,
+        checklist: const {},
+        recordingId: rec,
+      );
+    }
+    final c = await pumpApp(tester);
+    c.read(routerProvider).push('/speaking/history');
+    await pumpUntil(tester, find.text('Bản ghi âm (2)'));
+    expect(find.text('Do you prefer comfortable clothes or fashionable clothes?'), findsNWidgets(2)); // recording + session
+    expect(find.text(kRetiredLessonLabel), findsNWidgets(2));
+    expect(find.textContaining('câu hỏi đã gỡ khỏi thư viện'), findsWidgets);
+    expect(find.byTooltip('Xóa bản ghi'), findsNWidgets(2));
+    expect(find.byTooltip('Nghe lại'), findsNWidgets(2));
+
+    // the practice route of a removed lesson shows its original question and recordings instead of a blank page
+    c.read(routerProvider).push('/speaking/practice/p1-clothes-comfort-01');
+    await pumpUntil(tester, find.textContaining('đã được gỡ khỏi thư viện'));
+    expect(find.text('Do you prefer comfortable clothes or fashionable clothes?'), findsWidgets);
+    await pumpUntil(tester, find.text('Bản ghi âm của bạn'));
+    expect(find.text('Đã luyện 1 lần với câu hỏi này.'), findsOneWidget);
+  });
 
   testWidgets('Speaking hub shows Part 1/2/3 with lesson counts and opens a list', (tester) async {
     final c = await pumpApp(tester);

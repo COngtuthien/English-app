@@ -3,10 +3,10 @@
  "packs": [
   {
    "id": "speaking-core",
-   "version": 8,
+   "version": 9,
    "file": "assets/content/packs/speaking-core.json",
    "lessons": 462,
-   "content_hash": "4feb41759562365e3882810be2e8a818408eb49029dffa52b57bafde5f11e9ac"
+   "content_hash": "8c82097bd7e2206d7c64ff7c45399163bd96083c38dca9fae0518d245d54721e"
   },
   {
    "id": "writing-core",

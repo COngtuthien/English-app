@@ -602,6 +602,49 @@ def lesson_out(L):
     return o
 
 
+RETIRED_FILE = CONTENT / "retired.json"
+
+
+def load_retired(errors, complete):
+    """Lessons that shipped in an earlier build and were later removed.
+
+    User data (progress, recordings, drafts, saved phrases) refers to lessons by id, so a removed id must stay
+    known: the app shows the original question for history entries instead of a broken link. Every id that is in
+    the currently bundled packs but no longer produced must be listed here (checked below)."""
+    retired = []
+    if RETIRED_FILE.exists():
+        try:
+            retired = json.loads(RETIRED_FILE.read_text(encoding="utf-8"))
+        except ValueError as e:
+            errors.append(f"content/retired.json: invalid JSON ({e})")
+            return []
+    active = {L["id"] for L in complete}
+    seen = set()
+    for r in retired:
+        rid = r.get("id")
+        if not rid or r.get("kind") not in ("P1", "P2", "P3", "T1", "T2") or not r.get("q"):
+            errors.append(f"content/retired.json: entry needs id, kind (P1–T2) and q: {r}")
+            continue
+        if rid in active:
+            errors.append(f"content/retired.json: '{rid}' is retired but still an active lesson id")
+        if rid in seen:
+            errors.append(f"content/retired.json: duplicate id '{rid}'")
+        seen.add(rid)
+    # Guard: an id shipped in the currently bundled packs must not silently disappear.
+    for path in sorted(OUT_PACKS.glob("*.json")):
+        try:
+            shipped = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        for L in shipped.get("lessons", []):
+            if L["id"] not in active and L["id"] not in seen:
+                errors.append(
+                    f"lesson id '{L['id']}' shipped in {path.name} but is no longer produced: restore it, or add it to "
+                    "content/retired.json (id, kind, q, vi) so user history keeps its title"
+                )
+    return retired
+
+
 def pack_for(L, sources):
     if any(sources[s]["cls"] in ("reported", "prediction") for s in L["src"]):
         return "forecast-2026-q4"
@@ -637,6 +680,7 @@ def main():
         print(f"{len(MISSING)} missing keys")
 
     unused = sorted(k for k in lex if k not in used)
+    retired = load_retired(errors, complete)
     kinds = Counter(L["kind"] for L in complete)
     kinds_all = Counter(L["kind"] for L in lessons)
     forecast = [L for L in complete if any(sources[s]["cls"] in ("reported", "prediction") for s in L["src"])]
@@ -736,6 +780,13 @@ def main():
             "lexicon": lex_out,
             "lessons": [lesson_out(L) for L in ls],
         }
+        area_retired = [
+            {k: r[k] for k in ("id", "kind", "q", "vi", "title", "retired_in") if r.get(k)}
+            for r in retired
+            if pid != "forecast-2026-q4" and (pid == "speaking-core") == r["kind"].startswith("P")
+        ]
+        if area_retired:
+            pack["retired"] = area_retired
         content_hash = hashlib.sha256(json.dumps({k: v for k, v in pack.items() if k != "version"}, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
         p0 = prev.get(pid, {})
         version = max(PACK_VERSIONS[pid], p0.get("version", 0))

@@ -12,6 +12,7 @@ import '../../data/services/recording_service.dart';
 import '../../providers.dart';
 import '../lessons/lesson_providers.dart';
 import '../lessons/lesson_widgets.dart';
+import 'recording_list.dart';
 
 /// Self-assessment based on the four official Speaking criteria (names from ielts.org).
 /// These are self-check statements – the app does NOT score pronunciation or give a band.
@@ -173,7 +174,7 @@ class _SpeakingPracticeScreenState extends ConsumerState<SpeakingPracticeScreen>
       },
       child: Scaffold(
         appBar: AppBar(title: const Text('Luyện nói')),
-        body: AsyncView<Lesson?>(lesson, builder: (l) => l == null ? const SizedBox.shrink() : _body(context, l)),
+        body: AsyncView<Lesson?>(lesson, builder: (l) => l == null ? RetiredLessonView(widget.lessonId) : _body(context, l)),
       ),
     );
   }
@@ -399,18 +400,19 @@ class _SpeakingPracticeScreenState extends ConsumerState<SpeakingPracticeScreen>
   }
 }
 
-/// Speaking practice history and all recordings.
+/// Speaking practice history and all recordings (also those of lessons removed in a content update).
 class SpeakingHistoryScreen extends ConsumerWidget {
   const SpeakingHistoryScreen({super.key});
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final sessions = ref.watch(speakingSessionsProvider(null));
+    final recordings = ref.watch(allRecordingsProvider).valueOrNull ?? const <Recording>[];
     final cs = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(title: const Text('Lịch sử luyện nói')),
       body: AsyncView<List<SpeakingSession>>(
         sessions,
-        builder: (list) => list.isEmpty
+        builder: (list) => list.isEmpty && recordings.isEmpty
             ? const EmptyState(
                 icon: Icons.mic_none_rounded,
                 title: 'Chưa có buổi luyện nói',
@@ -419,6 +421,11 @@ class SpeakingHistoryScreen extends ConsumerWidget {
             : ListView(
                 padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
                 children: [
+                  if (recordings.isNotEmpty) ...[
+                    SectionHeader('Bản ghi âm (${recordings.length})'),
+                    RecordingList(recordings, showLessonTitle: true),
+                  ],
+                  if (list.isNotEmpty) const SectionHeader('Các buổi luyện nói'),
                   for (final s in list)
                     Card(
                       child: ListTile(
@@ -429,12 +436,13 @@ class SpeakingHistoryScreen extends ConsumerWidget {
                             style: const TextStyle(color: speakingDeep, fontWeight: FontWeight.w800),
                           ),
                         ),
-                        title: Text(s.lessonTitle ?? s.lessonId, maxLines: 2, overflow: TextOverflow.ellipsis),
+                        title: Text(s.lessonTitle ?? kRetiredLessonLabel, maxLines: 2, overflow: TextOverflow.ellipsis),
                         subtitle: Text(
                           '${DateFormat('dd/MM/yyyy HH:mm').format(s.startedAt.toLocal())} • nói ${s.speakSeconds}s'
                           '${s.prepSeconds > 0 ? ' • chuẩn bị ${s.prepSeconds}s' : ''}'
                           ' • tự đánh giá ${s.checklist.values.where((v) => v).length}/${s.checklist.length}'
                           '${s.recordingId != null ? ' • có ghi âm' : ''}'
+                          '${s.lessonAvailable ? '' : ' • câu hỏi đã gỡ khỏi thư viện'}'
                           '${s.note != null ? '\n${s.note}' : ''}',
                           style: TextStyle(color: cs.onSurfaceVariant),
                         ),

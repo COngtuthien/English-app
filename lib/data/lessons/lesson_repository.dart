@@ -498,11 +498,28 @@ class LessonRepository {
 
   Future<List<SpeakingSession>> speakingSessions({String? lessonId, int limit = 100}) async {
     final rows = await db.rawQuery(
-      'SELECT s.*, COALESCE(x.title, x.question) AS lesson_title FROM speaking_sessions s LEFT JOIN l.lessons x ON x.id = s.lesson_id '
+      'SELECT s.*, $_titleSql FROM speaking_sessions s $_titleJoin '
       '${lessonId == null ? '' : 'WHERE s.lesson_id = ?'} ORDER BY s.started_at DESC LIMIT ?',
       [?lessonId, limit],
     );
     return rows.map(SpeakingSession.fromRow).toList();
+  }
+
+  // Title of the lesson a history row belongs to: the live lesson, else the original question of a lesson that
+  // was removed in a content update (retired_lessons), else NULL (the UI shows kRetiredLessonLabel).
+  static const _titleSql = 'COALESCE(x.title, x.question, rl.title, rl.question) AS lesson_title, (x.id IS NOT NULL) AS lesson_available';
+  static const _titleJoin = 'LEFT JOIN l.lessons x ON x.id = s.lesson_id LEFT JOIN l.retired_lessons rl ON rl.id = s.lesson_id';
+
+  /// Every recording on the device with the title of its lesson, including recordings whose lesson was removed.
+  Future<List<Recording>> allRecordings() async {
+    final rows = await db.rawQuery('SELECT s.*, $_titleSql FROM speaking_recordings s $_titleJoin ORDER BY s.created_at DESC');
+    return rows.map(Recording.fromRow).toList();
+  }
+
+  /// The original question of a lesson that was removed from the library, if it is known.
+  Future<RetiredLesson?> retiredLesson(String id) async {
+    final r = await db.rawQuery('SELECT * FROM l.retired_lessons WHERE id = ?', [id]);
+    return r.isEmpty ? null : RetiredLesson.fromRow(r.first);
   }
 
   Future<int> addRecording(String lessonId, String fileName, int durationMs) =>
