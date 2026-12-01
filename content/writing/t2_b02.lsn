@@ -45,6 +45,9 @@ gram: depend on who/what + mệnh đề | Câu kết luận có điều kiện. 
 mis: Chỉ bàn một quan điểm hoặc nêu ý kiến riêng mà quên bàn quan điểm đối lập.
 mis: Không nêu ý kiến cá nhân dù đề yêu cầu "give your own opinion".
 mis: Dùng "online learning is more effective than offline learning" – "offline learning" ít trang trọng; nên dùng "face-to-face learning" hoặc "classroom teaching".
+alt: online courses => distance learning / internet-based courses
+alt: just as effective as => equally successful as / as good as
+alt: face-to-face learning => in-person teaching / classroom-based instruction
 prac: Tự viết (40 phút): "Some people believe that children should learn a foreign language at primary school, while others think they should start at secondary school. Discuss both views and give your own opinion."
 
 ### T2 t2-media-social-news
@@ -94,6 +97,9 @@ gram: on balance | Xét tổng thể (sau khi cân nhắc hai mặt). | On balan
 mis: Chỉ trả lời một trong hai câu hỏi (thường là bỏ quên câu "Why").
 mis: Viết "Social media is positive and negative" mà không kết luận.
 mis: Dùng "news are" – "news" là danh từ không đếm được, dùng "news is".
+alt: get their news from => rely on ... for news / follow the news through
+alt: newspapers or television => traditional media / the established press
+alt: positive or negative development => beneficial or harmful trend
 prac: Tự viết (40 phút): "More and more people are buying second-hand goods. Why do people do this? Is this a positive or negative development?"
 
 ### T2 t2-transport-congestion
@@ -143,4 +149,7 @@ gram: which would + V + and + V | Nêu hai lợi ích của giải pháp. | A su
 mis: Viết nguyên nhân ùn tắc thay vì hậu quả – đọc sai câu hỏi.
 mis: Giải pháp thiếu chủ thể và cách thực hiện ("People should not drive").
 mis: Viết "traffic jam is a serious problem in my city" – nên viết khái quát cho nhiều thành phố như đề.
+alt: traffic congestion => traffic jams / gridlock / heavy traffic
+alt: a serious problem => a growing concern / a major issue
+alt: measures => steps / policies / solutions
 prac: Tự viết (40 phút): "Many people today feel lonely despite being constantly connected online. What problems does this cause, and what can be done to address it?"

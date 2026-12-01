@@ -518,6 +518,7 @@ def validate(lessons, lex, topics, sources, periods):
             need(any(s.get("role") == "overview" for s in sentences), "T1 answer lacks {overview} sentence")
             need(all(s.get("note") for s in sentences), "T1 needs commentary on every sentence")
             need(nkw >= 6, f"T1 needs >=6 keywords (has {nkw})")
+            need(len(L["parans"]) >= len(L["paras"]), "T1 needs paragraph analysis (parans) for every paragraph")
             if "chart" in L:
                 ce = []
                 validate_chart(L["chart"], w, ce)
@@ -548,6 +549,7 @@ def validate(lessons, lex, topics, sources, periods):
             need(sum(1 for s in sentences if s.get("role") == "topic") >= 2, "T2 essay needs >=2 {topic} sentences")
             need(all(s.get("note") for s in sentences), "T2 needs commentary on every sentence")
             need(nkw >= 8, f"T2 needs >=8 keywords (has {nkw})")
+            need(len(L["alt"]) >= 3, "T2 needs >=3 paraphrasing techniques (alt: original => paraphrase)")
         if p:
             problems[L["id"]] = p
         else:
@@ -773,7 +775,8 @@ def write_markdown_report(r, targets, sources, periods, forecast):
         "* Part 2: bilingual cue card (≥3 bullets), story suggestion, one-minute plan, notes, ≥4-step flow, ≥220-word answer, ≥6 keywords, alternative stories.",
         "* Part 3: question type, ideas, perspectives, framework, counter-argument, 80–230-word answer, ≥4 keywords.",
         "* Task 1: chart data validated (series lengths, pie totals = 100, table shape, map coordinates); every number in the model answer must appear in the chart data or in an explicit `derived:` list; ≥150 words; overview sentence.",
-        "* Task 2: thesis, ≥4-step outline, ≥2 body-paragraph developments, ≥4 paragraphs, ≥250 words, thesis + ≥2 topic sentences tagged, paragraph analysis.",
+        "* Task 1 also needs paragraph-level analysis for every paragraph.",
+        "* Task 2: thesis, ≥4-step outline, ≥2 body-paragraph developments, ≥4 paragraphs, ≥250 words, thesis + ≥2 topic sentences tagged, paragraph analysis, ≥3 paraphrasing techniques.",
         "* No duplicate ids or duplicate questions (normalised text fingerprint). Forecast lessons need source, period, source topic title and a reliability note.",
         "",
         "## Not automatically verifiable",
