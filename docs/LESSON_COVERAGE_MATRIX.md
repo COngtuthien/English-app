@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T15:47:02 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T15:51:15 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -17,8 +17,8 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Reading | speaking | 7 | 2 | 3 | 1 | 0 | 13 | broad |
 | Music | speaking | 8 | 1 | 1 | 0 | 0 | 10 | speaking |
 | Movies | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
-| Food | speaking | 8 | 1 | 0 | 1 | 0 | 10 | broad |
-| Cooking | speaking | 6 | 0 | 1 | 0 | 0 | 7 | speaking |
+| Food | speaking | 8 | 2 | 0 | 1 | 0 | 11 | broad |
+| Cooking | speaking | 6 | 1 | 1 | 0 | 0 | 8 | speaking |
 | Shopping | both | 7 | 4 | 2 | 1 | 0 | 14 | broad |
 | Technology | both | 6 | 2 | 6 | 2 | 2 | 18 | broad |
 | Mobile phones | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
@@ -29,17 +29,17 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Transport | both | 7 | 1 | 3 | 5 | 2 | 18 | broad |
 | Public places | speaking | 6 | 1 | 0 | 1 | 0 | 8 | broad |
 | Holidays | speaking | 7 | 0 | 0 | 0 | 0 | 7 | speaking |
-| Travel | both | 6 | 0 | 2 | 0 | 0 | 8 | speaking |
+| Travel | both | 6 | 1 | 2 | 0 | 0 | 9 | speaking |
 | Clothes | speaking | 9 | 1 | 0 | 0 | 0 | 10 | speaking |
 | Photography | speaking | 6 | 1 | 1 | 0 | 0 | 8 | speaking |
-| Animals | speaking | 7 | 0 | 1 | 0 | 0 | 8 | speaking |
-| Plants | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
+| Animals | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
+| Plants | speaking | 6 | 1 | 0 | 0 | 0 | 7 | speaking |
 | Art | both | 7 | 1 | 3 | 0 | 0 | 11 | speaking |
 | Languages | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
 | Childhood | speaking | 6 | 1 | 0 | 0 | 0 | 7 | speaking |
 | Memories | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
 | Happiness | speaking | 2 | 0 | 4 | 0 | 0 | 6 | speaking |
-| Time management | speaking | 5 | 2 | 0 | 0 | 0 | 7 | speaking |
+| Time management | speaking | 5 | 3 | 0 | 0 | 0 | 8 | speaking |
 | Neighbours | speaking | 2 | 1 | 1 | 0 | 0 | 4 | speaking |
 | Festivals | speaking | 3 | 1 | 2 | 0 | 0 | 6 | speaking |
 | Gifts | speaking | 3 | 2 | 0 | 0 | 0 | 5 | speaking |
@@ -61,7 +61,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Public spending | writing | 0 | 0 | 3 | 0 | 2 | 5 | mixed |
 | Crime | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
 | Advertising | both | 0 | 1 | 2 | 0 | 1 | 4 | mixed |
-| Tourism | writing | 0 | 0 | 4 | 3 | 3 | 10 | broad |
+| Tourism | writing | 0 | 1 | 4 | 3 | 3 | 11 | broad |
 | Culture | writing | 0 | 1 | 5 | 1 | 2 | 9 | broad |
 | Globalization | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
 | Urbanization | writing | 0 | 1 | 3 | 3 | 2 | 9 | broad |
