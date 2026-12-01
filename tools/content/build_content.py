@@ -54,6 +54,7 @@ T1_TYPES = {"line", "bar", "pie", "table", "mixed", "process", "map", "multi"}
 T2_TYPES = {"opinion", "discuss", "advdis", "problem", "cause", "twopart", "posneg", "mixed"}
 P3_TYPES = {"opinion", "compare", "cause", "solution", "predict", "evaluate", "explain", "hypothetical"}
 SOURCE_CLASSES = {"original", "official", "reported", "prediction"}
+MAP_KINDS = {"building", "residential", "shop", "green", "water", "road", "parking", "school", "sport", "farm", "industry", "facility"}
 LEX_TYPES = {"word", "phrase", "collocation", "idiom", "phrasal", "linking", "structure", "expression"}
 
 REPEATABLE = {
@@ -392,6 +393,8 @@ def validate_chart(ch, where, errors):
             errors.append(f"{where}: map has no panels")
         for m in ch.get("maps", []):
             for ft in m.get("features", []):
+                if ft.get("kind", "building") not in MAP_KINDS:
+                    errors.append(f"{where}: map feature '{ft.get('label')}' has unsupported kind '{ft.get('kind')}' (use one of {sorted(MAP_KINDS)})")
                 for k in ("x", "y", "w", "h"):
                     v = ft.get(k)
                     if not isinstance(v, (int, float)) or v < 0 or v > 100:

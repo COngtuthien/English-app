@@ -177,7 +177,7 @@ chart:
   {"label":"Lecture halls","kind":"facility","x":8,"y":10,"w":34,"h":28},
   {"label":"Library","kind":"facility","x":50,"y":10,"w":20,"h":28},
   {"label":"Car park","kind":"parking","x":76,"y":10,"w":20,"h":28},
-  {"label":"Sports field","kind":"park","x":8,"y":58,"w":44,"h":34},
+  {"label":"Sports field","kind":"sport","x":8,"y":58,"w":44,"h":34},
   {"label":"Empty land","kind":"farm","x":58,"y":58,"w":38,"h":34}]},
  {"title":"Today","north":true,"features":[
   {"label":"Main entrance road (cycle lane added)","kind":"road","x":0,"y":44,"w":100,"h":8},
@@ -185,7 +185,7 @@ chart:
   {"label":"Library + study centre","kind":"facility","x":50,"y":10,"w":20,"h":28},
   {"label":"Bus stop + bike racks","kind":"facility","x":76,"y":10,"w":20,"h":28},
   {"label":"Sports hall","kind":"facility","x":8,"y":58,"w":20,"h":34},
-  {"label":"Sports field (smaller)","kind":"park","x":30,"y":58,"w":22,"h":34},
+  {"label":"Sports field (smaller)","kind":"sport","x":30,"y":58,"w":22,"h":34},
   {"label":"Student housing","kind":"residential","x":58,"y":58,"w":38,"h":34}]}]}
 ask: Hai bản đồ, so sánh khuôn viên năm 2010 và hiện nay. Overview: khuôn viên phát triển hơn, nhiều tiện ích cho sinh viên, ưu tiên giao thông bền vững (bỏ bãi đỗ xe). Mô tả theo khu vực (phía bắc / phía nam đường chính), dùng thì hiện tại hoàn thành bị động (has been replaced, has been built).
 feat: Bãi đỗ xe ở phía đông bắc được thay bằng điểm dừng xe buýt và giá để xe đạp.
