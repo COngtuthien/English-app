@@ -240,12 +240,14 @@ type: word
 vi: trách nhiệm giải trình
 en: the fact of being responsible for your actions and having to explain them
 ex: Online sellers need more accountability. || Người bán trực tuyến cần chịu trách nhiệm nhiều hơn.
+col: public accountability; lack of accountability; ensure accountability
 
 @ subsidies
 type: word
 vi: trợ cấp, trợ giá
 en: money given by a government to make something cheaper
 ex: Farmers receive subsidies for fertiliser. || Nông dân được trợ giá phân bón.
+col: government subsidies; farm subsidies; cut subsidies; provide subsidies for + N
 forms: subsidy
 
 @ dedicated bus lanes

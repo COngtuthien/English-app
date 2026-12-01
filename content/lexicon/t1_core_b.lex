@@ -102,6 +102,7 @@ type: word
 vi: theo chu trình
 en: (of a process) ending where it started, so that it can repeat
 ex: The water cycle is a cyclical process. || Vòng tuần hoàn nước là một quy trình theo chu trình.
+col: cyclical process; cyclical pattern; cyclical nature
 use: Đối lập với "linear" (tuyến tính). Cũng dùng: cyclic.
 
 @ recycling bin

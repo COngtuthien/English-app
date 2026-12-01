@@ -3,12 +3,14 @@ type: word
 vi: sự điều chỉnh
 en: a small change made to improve something
 ex: A small adjustment fixed the noise in the engine. || Một điều chỉnh nhỏ đã sửa được tiếng ồn của động cơ.
+col: make an adjustment; a period of adjustment; adjustment to + N
 
 @ honest
 type: word
 vi: trung thực
 en: telling the truth and not cheating
 ex: An honest mechanic tells you only what needs fixing. || Một thợ sửa xe trung thực chỉ nói với bạn những gì cần sửa.
+col: honest opinion; brutally honest; to be honest
 
 @ rip off
 type: phrasal
@@ -64,6 +66,7 @@ type: word
 vi: không nói nên lời
 en: unable to speak because of strong emotion
 ex: The view left us speechless. || Cảnh đẹp khiến chúng tôi không nói nên lời.
+col: leave someone speechless; completely speechless
 
 @ first aid
 type: collocation

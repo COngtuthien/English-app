@@ -83,6 +83,7 @@ type: word
 vi: đẹp đến nghẹt thở
 en: extremely beautiful or impressive
 ex: The view from the top was breathtaking. || Quang cảnh từ trên đỉnh đẹp đến nghẹt thở.
+col: breathtaking view; breathtaking scenery; absolutely breathtaking
 syn: stunning; spectacular
 
 @ sleeper berth
@@ -138,6 +139,7 @@ type: word
 vi: làm kiệt sức (về tinh thần)
 en: making you feel very tired
 ex: Long meetings are mentally draining. || Những cuộc họp dài làm kiệt sức về tinh thần.
+col: emotionally draining; physically draining; mentally draining
 syn: exhausting; tiring
 
 @ lively
@@ -145,6 +147,7 @@ type: word
 vi: sôi động, nhộn nhịp
 en: full of energy and activity
 ex: The old town has a lively atmosphere at night. || Phố cổ có bầu không khí nhộn nhịp vào ban đêm.
+col: lively atmosphere; lively discussion; lively market
 
 @ street performer
 type: collocation
@@ -234,6 +237,7 @@ type: word
 vi: vô lo vô nghĩ
 en: having no worries or responsibilities
 ex: Childhood is often a carefree time. || Tuổi thơ thường là khoảng thời gian vô lo.
+col: carefree childhood; carefree days; carefree attitude
 
 @ burn out
 type: phrasal
@@ -303,6 +307,7 @@ type: word
 vi: cởi mở
 en: willing to consider new ideas and opinions
 ex: Travelling has made me more open-minded. || Du lịch đã khiến tôi cởi mở hơn.
+col: open-minded about + N; become more open-minded
 
 @ travel light
 type: idiom
@@ -375,4 +380,5 @@ type: word
 vi: mệt nhoài, làm kiệt sức
 en: making you feel extremely tired
 ex: Looking after three children is exhausting. || Chăm ba đứa trẻ thật mệt nhoài.
+col: physically exhausting; an exhausting day; exhausting work
 syn: tiring; draining

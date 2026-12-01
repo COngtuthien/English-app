@@ -138,6 +138,7 @@ type: word
 vi: cân bằng, vừa vị
 en: having the right amounts of different things
 ex: The soup is perfectly balanced. || Nồi canh vừa vị hoàn hảo.
+col: balanced diet; balanced view; a balanced life
 
 @ harmony
 type: word

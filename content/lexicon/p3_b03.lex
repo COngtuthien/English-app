@@ -179,6 +179,7 @@ type: word
 vi: làm nản lòng, hạn chế (hành vi)
 en: to make someone less likely to do something
 ex: Taxes on cigarettes discourage smoking. || Thuế thuốc lá hạn chế việc hút thuốc.
+col: discourage someone from + V-ing; strongly discourage
 use: discourage someone from + V-ing.
 
 @ link to the past
@@ -262,3 +263,4 @@ type: word
 vi: gánh nặng
 en: a duty or responsibility that is difficult or tiring
 ex: Caring for elderly parents can be a heavy burden. || Chăm sóc cha mẹ già có thể là một gánh nặng lớn.
+col: a financial burden; a heavy burden; place a burden on + N

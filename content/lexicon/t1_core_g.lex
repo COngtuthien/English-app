@@ -93,6 +93,7 @@ type: word
 vi: (thuộc) công nghiệp
 en: relating to industry and factories
 ex: The town became an industrial centre. || Thị trấn trở thành trung tâm công nghiệp.
+col: industrial area; industrial waste; industrial zone
 
 @ container port
 type: collocation

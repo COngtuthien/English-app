@@ -126,6 +126,7 @@ type: word
 vi: làm dịu, giảm bớt
 en: to make a problem less serious
 ex: The new bridge has eased traffic in the area. || Cây cầu mới đã giảm bớt ùn tắc trong khu vực.
+col: ease the pressure; ease traffic congestion; ease the pain
 forms: eased; easing
 
 @ congestion charge

@@ -93,6 +93,7 @@ type: word
 vi: việc kèm cặp, cố vấn
 en: giving advice and support to a less experienced person over time
 ex: The company runs a mentoring programme for new managers. || Công ty có chương trình kèm cặp cho quản lý mới.
+col: mentoring programme; peer mentoring; receive mentoring
 
 @ under-representation
 type: word
@@ -141,6 +142,7 @@ type: word
 vi: hòa nhập, dành cho mọi người
 en: welcoming and suitable for everyone, whatever their ability or background
 ex: School sport should be more inclusive. || Thể thao học đường nên mang tính hòa nhập hơn.
+col: inclusive education; socially inclusive; an inclusive society
 
 @ hooked
 type: word
@@ -209,4 +211,5 @@ type: word
 vi: hình phạt, mức phạt
 en: punishments for breaking a rule or law
 ex: Penalties for late tax payments are small. || Mức phạt cho việc nộp thuế muộn là nhỏ.
+col: heavy penalties; impose penalties; stricter penalties
 forms: penalty

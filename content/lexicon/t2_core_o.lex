@@ -48,6 +48,7 @@ type: word
 vi: sự độc lập, tự chủ
 en: the ability to live and make decisions without help from others
 ex: A car gives young people independence. || Ô tô mang lại cho người trẻ sự tự chủ.
+col: financial independence; gain independence; a sense of independence
 
 @ emotional development
 type: collocation
@@ -156,6 +157,7 @@ type: word
 vi: sự cô lập, cô đơn
 en: the state of being alone or separated from other people
 ex: Social isolation is common among older people. || Sự cô lập xã hội phổ biến ở người cao tuổi.
+col: social isolation; feelings of isolation; in isolation
 
 @ supplements
 type: word

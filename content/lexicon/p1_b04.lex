@@ -17,6 +17,7 @@ type: phrasal
 vi: chiếm lấy, tiếp quản
 en: to take control of something
 ex: When my mum got sick, my sister took over the cooking. || Khi mẹ ốm, chị tôi tiếp quản việc nấu nướng.
+col: take over a role; take over the business; take over from someone
 forms: took over; taking over; takes over
 
 @ fair deal
@@ -207,6 +208,7 @@ type: phrasal
 vi: tìm ra, hiểu ra (cách làm)
 en: to understand or solve something by thinking about it
 ex: It took me a while to figure out how the app works. || Tôi mất một lúc để hiểu ra cách ứng dụng hoạt động.
+col: figure out a problem; figure out how to + V
 forms: figured out; figuring out; figures out
 syn: work out
 
@@ -240,6 +242,7 @@ type: phrasal
 vi: dọn dẹp gọn gàng
 en: to make a place neat by putting things where they belong
 ex: Please tidy up your room before the guests arrive. || Hãy dọn dẹp phòng trước khi khách đến.
+col: tidy up a room; tidy up after yourself
 forms: tidied up; tidying up; tidies up
 
 @ free up
@@ -247,6 +250,7 @@ type: phrasal
 vi: giải phóng, dành ra (thời gian, không gian)
 en: to make time or space available for something else
 ex: Automation frees up workers for more creative tasks. || Tự động hóa giải phóng người lao động cho các công việc sáng tạo hơn.
+col: free up time; free up space; free up money
 forms: freed up; freeing up; frees up
 
 @ reach for
@@ -261,6 +265,7 @@ type: word
 vi: có ý thức, chánh niệm
 en: aware of something and careful about it
 ex: Try to be mindful of how much sugar you eat. || Hãy có ý thức về lượng đường bạn ăn.
+col: mindful of + N; mindful eating; be mindful of others
 use: mindful of + N.
 
 @ on the go

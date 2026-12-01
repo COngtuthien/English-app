@@ -87,6 +87,7 @@ type: word
 vi: sức khỏe tinh thần, sự an lành
 en: the state of being healthy and happy
 ex: Exercise improves both physical and mental well-being. || Tập thể dục cải thiện cả sức khỏe thể chất lẫn tinh thần.
+col: mental well-being; physical well-being; improve well-being
 
 @ innovate
 type: word
@@ -144,6 +145,7 @@ type: word
 vi: làm chậm, trì hoãn
 en: to make something happen later than planned
 ex: High rents delay young people's independence. || Giá thuê cao làm chậm sự tự lập của người trẻ.
+col: delay a decision; delay + V-ing; be delayed by + N
 
 @ distribution
 type: word
@@ -200,6 +202,7 @@ type: word
 vi: mang tính thao túng
 en: trying to control people in a clever and unfair way
 ex: Some adverts use manipulative techniques. || Một số quảng cáo dùng kỹ thuật thao túng.
+col: manipulative advertising; manipulative behaviour
 
 @ durable
 type: word

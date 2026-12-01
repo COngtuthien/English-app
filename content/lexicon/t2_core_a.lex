@@ -80,6 +80,7 @@ type: word
 vi: sự đầu cơ
 en: buying property or goods in order to sell them later for a profit
 ex: Property speculation has pushed up house prices. || Đầu cơ bất động sản đã đẩy giá nhà lên cao.
+col: property speculation; wild speculation; speculation about + N
 use: Động từ: speculate; người đầu cơ: speculator.
 
 @ demand for housing
@@ -140,6 +141,7 @@ type: word
 vi: giữ chân, giữ lại
 en: to keep someone or something
 ex: Companies offer bonuses to retain experienced staff. || Các công ty đưa ra tiền thưởng để giữ chân nhân viên có kinh nghiệm.
+col: retain information; retain staff; retain customers
 use: Danh từ: retention (staff retention).
 
 @ significantly increase

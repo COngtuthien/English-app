@@ -197,6 +197,7 @@ type: word
 vi: phổ biến, phổ quát
 en: done or experienced by everyone
 ex: Smartphone use is almost universal among teenagers. || Việc dùng điện thoại thông minh gần như phổ biến với mọi thanh thiếu niên.
+col: universal access; universal healthcare; universal basic income
 
 @ livelihood
 type: word

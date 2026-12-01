@@ -27,6 +27,7 @@ type: word
 vi: công việc giấy tờ, thủ tục hành chính
 en: routine work involving forms, reports and documents
 ex: Teachers often complain about the amount of paperwork they have to do. || Giáo viên thường phàn nàn về lượng giấy tờ họ phải làm.
+col: a lot of paperwork; deal with paperwork; fill in paperwork
 use: Danh từ không đếm được: much paperwork, a lot of paperwork (không nói "paperworks").
 syn: admin; red tape (thủ tục rườm rà)
 
@@ -44,7 +45,7 @@ vi: tích lũy kinh nghiệm quý giá
 en: to learn useful skills and knowledge by doing something
 ex: Internships help students gain valuable experience before they graduate. || Thực tập giúp sinh viên tích lũy kinh nghiệm quý giá trước khi tốt nghiệp.
 forms: gaining valuable experience; gained valuable experience
-col: gain experience; hands-on experience; work experience
+col: an unforgettable experience; a memorable experience; a once-in-a-lifetime experience
 syn: build up experience; learn a lot
 
 @ set up your own business
@@ -133,6 +134,7 @@ type: word
 vi: hối tiếc, hối hận
 en: to feel sorry about something you did or did not do
 ex: I've never regretted moving to the city. || Tôi chưa bao giờ hối hận vì đã chuyển lên thành phố.
+col: deeply regret; regret + V-ing; have no regrets
 use: regret + V-ing (hối hận đã làm). Không dùng "regret to do" với nghĩa này.
 forms: regretted; regrets; regretting
 syn: be sorry about; wish you hadn't
@@ -151,6 +153,7 @@ type: word
 vi: tập trung
 en: to give all your attention to something
 ex: I can't concentrate when people are talking around me. || Tôi không thể tập trung khi mọi người nói chuyện xung quanh.
+col: concentrate on + N; find it hard to concentrate; fully concentrate
 use: concentrate on + N/V-ing. Danh từ: concentration.
 forms: concentrating; concentrated; concentrates
 syn: focus; pay attention
@@ -316,6 +319,7 @@ type: word
 vi: tẻ nhạt, buồn tẻ
 en: not interesting or exciting
 ex: The town is a bit dull in the evenings. || Thị trấn hơi tẻ nhạt vào buổi tối.
+col: dull routine; a dull job; dull and repetitive
 syn: boring; uneventful
 
 @ mild
@@ -331,6 +335,7 @@ type: word
 vi: tránh
 en: to stay away from something or prevent something from happening
 ex: I try to avoid driving during rush hour. || Tôi cố tránh lái xe vào giờ cao điểm.
+col: avoid + V-ing; avoid mistakes; try to avoid
 use: avoid + V-ing (không dùng "avoid to do").
 forms: avoiding; avoided; avoids
 syn: steer clear of; keep away from
@@ -355,6 +360,7 @@ type: word
 vi: chật chội
 en: too small for the number of people or things inside
 ex: Our first office was cramped and noisy. || Văn phòng đầu tiên của chúng tôi chật chội và ồn ào.
+col: cramped conditions; cramped apartment; cramped and noisy
 syn: crowded; poky; tight on space
 
 @ get together
@@ -408,6 +414,7 @@ type: word
 vi: bất tiện
 en: causing problems or difficulties
 ex: It's inconvenient that the shop closes so early. || Thật bất tiện khi cửa hàng đóng cửa sớm như vậy.
+col: inconvenient time; highly inconvenient; inconvenient for + N
 use: Danh từ: inconvenience.
 syn: awkward; impractical
 
@@ -432,6 +439,7 @@ type: word
 vi: bảo trì, duy trì
 en: to keep something in good condition
 ex: Old houses are expensive to maintain. || Nhà cũ tốn kém để bảo trì.
+col: maintain a balance; maintain a healthy weight; maintain relationships
 use: Danh từ: maintenance.
 forms: maintaining; maintained; maintains
 syn: look after; keep up

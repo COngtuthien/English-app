@@ -142,6 +142,7 @@ type: word
 vi: bị bỏ hoang
 en: left empty and no longer used or cared for
 ex: Many rice fields were abandoned. || Nhiều ruộng lúa bị bỏ hoang.
+col: abandoned buildings; abandoned land; left abandoned
 forms: abandon
 
 @ food security

@@ -10,6 +10,7 @@ type: word
 vi: mượn
 en: to take something from someone with the intention of giving it back
 ex: Can I borrow your charger for a minute? || Tôi mượn sạc của bạn một phút được không?
+col: borrow money from + person; borrow books from the library
 use: borrow something FROM someone; lend something TO someone.
 mis: Nói "Can you borrow me your pen?" → phải là "Can you lend me your pen?"
 forms: borrowed; borrowing; borrows
@@ -163,6 +164,7 @@ type: word
 vi: (không khí) cực kỳ sôi động, phấn khích
 en: (of an atmosphere) full of excitement
 ex: When the band came on stage, the atmosphere was electric. || Khi ban nhạc lên sân khấu, bầu không khí cực kỳ sôi động.
+col: electric car; electric motorbike; electric vehicle
 use: Nghĩa bóng hay đi với "atmosphere".
 syn: thrilling; buzzing
 
@@ -244,6 +246,7 @@ type: word
 vi: phụ đề
 en: words on the screen that translate or show what people are saying in a film
 ex: Watching films with English subtitles helps my listening. || Xem phim có phụ đề tiếng Anh giúp kỹ năng nghe của tôi.
+col: with subtitles; turn on the subtitles; English subtitles
 
 @ insight into
 type: collocation
@@ -257,6 +260,7 @@ type: word
 vi: đa năng, linh hoạt
 en: able to do many different things well
 ex: She's a versatile singer who can perform jazz and pop. || Cô ấy là ca sĩ đa năng, hát được cả jazz và pop.
+col: versatile ingredient; versatile tool; highly versatile
 syn: adaptable; all-round
 
 @ convincing
@@ -298,6 +302,7 @@ type: word
 vi: kén chọn (đặc biệt về ăn uống)
 en: difficult to please, especially about food
 ex: My son is a fussy eater who won't touch vegetables. || Con trai tôi kén ăn, không chịu đụng đến rau.
+col: fussy eater; fussy about food
 syn: picky
 
 @ overpowering

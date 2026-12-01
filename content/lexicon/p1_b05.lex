@@ -26,6 +26,7 @@ type: phrasal
 vi: cắt giảm
 en: to reduce the amount of something you do or use
 ex: I'm trying to cut back on caffeine. || Tôi đang cố cắt giảm caffeine.
+col: cut back on spending; cut back on sugar
 forms: cutting back; cut back on
 
 @ passive user
@@ -93,6 +94,7 @@ type: word
 vi: trận mưa như trút
 en: a sudden, very heavy fall of rain
 ex: We got caught in a downpour on the way home. || Chúng tôi bị mắc mưa như trút trên đường về.
+col: a sudden downpour; a heavy downpour; caught in a downpour
 syn: cloudburst; heavy shower
 
 @ crisp
@@ -106,6 +108,7 @@ type: word
 vi: nóng như thiêu đốt
 en: extremely hot
 ex: It was a scorching day, so we stayed inside. || Hôm đó nóng như thiêu đốt nên chúng tôi ở trong nhà.
+col: scorching heat; scorching summer; scorching hot
 syn: boiling; blazing
 
 @ keep someone motivated
@@ -128,6 +131,7 @@ type: word
 vi: dễ cáu kỉnh
 en: becoming annoyed very easily
 ex: I get irritable when I'm hungry. || Tôi dễ cáu khi đói.
+col: feel irritable; become irritable; tired and irritable
 syn: grumpy; short-tempered
 
 @ glance at
@@ -224,12 +228,14 @@ type: word
 vi: tinh thần đồng đội, làm việc nhóm
 en: the ability to work well together as a group
 ex: The project succeeded thanks to good teamwork. || Dự án thành công nhờ tinh thần làm việc nhóm tốt.
+col: good teamwork; require teamwork; teamwork skills
 
 @ discipline
 type: word
 vi: tính kỷ luật
 en: the ability to control your behaviour and keep working towards a goal
 ex: Learning a language takes discipline. || Học ngôn ngữ đòi hỏi tính kỷ luật.
+col: self-discipline; strict discipline; maintain discipline
 use: Tính từ: disciplined.
 
 @ flexibility
@@ -258,6 +264,7 @@ type: word
 vi: giải đấu
 en: a competition with many players or teams
 ex: Our school hosted a badminton tournament. || Trường chúng tôi tổ chức một giải cầu lông.
+col: win a tournament; take part in a tournament; football tournament
 
 @ go wild
 type: idiom

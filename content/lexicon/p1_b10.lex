@@ -129,6 +129,7 @@ type: word
 vi: ấm cúng
 en: warm and comfortable
 ex: The café is small but cosy. || Quán cà phê nhỏ nhưng ấm cúng.
+col: cosy atmosphere; cosy café; small and cosy
 use: Anh–Mỹ viết "cozy".
 
 @ dangerous
@@ -167,6 +168,7 @@ type: word
 vi: thận trọng, hợp lý
 en: showing good judgement
 ex: It's sensible to meet new online friends in a public place. || Gặp bạn mới quen trên mạng ở nơi công cộng là điều hợp lý.
+col: sensible decision; sensible approach; seem sensible
 
 @ sing along
 type: phrasal

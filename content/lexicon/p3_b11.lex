@@ -66,6 +66,7 @@ type: word
 vi: có sức cạnh tranh
 en: able to compete well with others
 ex: Vietnamese coffee brands are increasingly competitive. || Các thương hiệu cà phê Việt ngày càng có sức cạnh tranh.
+col: highly competitive; competitive market; competitive prices
 
 @ patriotism
 type: word
@@ -115,6 +116,7 @@ type: word
 vi: động lực
 en: the desire to do something
 ex: Small rewards can increase motivation. || Những phần thưởng nhỏ có thể tăng động lực.
+col: lack of motivation; a strong motivation; increase motivation
 
 @ monotonous
 type: word
@@ -170,6 +172,7 @@ type: word
 vi: khuyến khích
 en: to make someone more likely to do something
 ex: Low taxes encourage businesses to invest. || Thuế thấp khuyến khích doanh nghiệp đầu tư.
+col: encourage someone to + V; strongly encourage; encourage creativity
 
 @ tax rate
 type: collocation
@@ -220,6 +223,7 @@ type: word
 vi: quá tải
 en: having too much work or too many things
 ex: The curriculum is already overloaded. || Chương trình học đã quá tải.
+col: overloaded with work; overloaded with information; feel overloaded
 
 @ cross-curricular
 type: word
@@ -238,6 +242,7 @@ type: word
 vi: hấp dẫn, dễ bị cám dỗ
 en: attractive and making you want to do something
 ex: It's tempting to skip breakfast when you're late. || Rất dễ bị cám dỗ bỏ bữa sáng khi bị muộn.
+col: very tempting; tempting offer; it is tempting to + V
 
 @ droughts
 type: word

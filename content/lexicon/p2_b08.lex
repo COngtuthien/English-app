@@ -59,6 +59,7 @@ type: word
 vi: chứng mất trí nhớ (sa sút trí tuệ)
 en: a serious illness that affects memory and thinking, usually in old people
 ex: Caring for a parent with dementia is exhausting. || Chăm sóc cha mẹ mắc chứng mất trí nhớ rất mệt mỏi.
+col: suffer from dementia; early signs of dementia; people with dementia
 
 @ disoriented
 type: word
@@ -153,6 +154,7 @@ type: word
 vi: trân trọng
 en: to value something very much
 ex: I treasure the time I spend with my grandparents. || Tôi trân trọng khoảng thời gian bên ông bà.
+col: treasure the memories; treasure a gift; treasure the time together
 
 @ retired
 type: word

@@ -80,6 +80,7 @@ type: word
 vi: làm thủ công
 en: made by hand, not by machine
 ex: She sells handmade jewellery. || Cô ấy bán trang sức thủ công.
+col: handmade gift; handmade products; handmade card
 syn: hand-crafted
 
 @ woodblock prints

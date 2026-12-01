@@ -10,6 +10,7 @@ type: word
 vi: ý chí, sức mạnh ý chí
 en: the ability to control yourself and do difficult things
 ex: Giving up sugar takes a lot of willpower. || Bỏ đường đòi hỏi nhiều ý chí.
+col: a lot of willpower; lack willpower; sheer willpower
 syn: self-control; determination
 
 @ slip up

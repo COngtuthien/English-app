@@ -57,6 +57,7 @@ type: word
 vi: sự ổn định
 en: the state of being steady and unlikely to change
 ex: Owning a home gives families stability. || Sở hữu nhà mang lại sự ổn định cho các gia đình.
+col: financial stability; political stability; job stability
 
 @ property prices
 type: collocation
@@ -82,6 +83,7 @@ type: phrasal
 vi: đẩy lên (giá)
 en: to make prices or amounts higher
 ex: High demand pushes up prices. || Nhu cầu cao đẩy giá lên.
+col: push up prices; push up costs; push up demand
 
 @ architectural value
 type: collocation
@@ -217,6 +219,7 @@ type: word
 vi: kiều hối
 en: money sent home by people working abroad
 ex: Remittances are an important source of income for many families. || Kiều hối là nguồn thu nhập quan trọng với nhiều gia đình.
+col: send remittances; remittances from abroad; rely on remittances
 forms: remittance
 
 @ brain drain

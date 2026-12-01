@@ -18,6 +18,7 @@ type: phrasal
 vi: tìm đến (để nhờ giúp đỡ, xin lời khuyên)
 en: to go to someone for help, advice or support
 ex: When I'm stressed, I turn to my best friend. || Khi căng thẳng, tôi tìm đến bạn thân.
+col: turn to someone for help; turn to technology
 forms: turned to; turns to; turning to
 syn: rely on; go to someone for help
 
@@ -51,6 +52,7 @@ type: phrasal
 vi: mong chờ
 en: to feel happy and excited about something that is going to happen
 ex: I'm really looking forward to the summer holidays. || Tôi rất mong chờ kỳ nghỉ hè.
+col: look forward to + V-ing; really look forward to + N
 use: "to" là giới từ: look forward to + N/V-ing.
 mis: Nói "look forward to see you" → phải là "seeing".
 forms: looking forward to; looked forward to
@@ -61,6 +63,7 @@ type: phrasal
 vi: giống (bố mẹ, người thân lớn tuổi)
 en: to look or behave like an older member of your family
 ex: She takes after her grandmother – they're both very artistic. || Cô ấy giống bà – cả hai đều rất có khiếu nghệ thuật.
+col: take after your mother; take after a parent
 forms: takes after; took after; taking after
 syn: resemble; be like
 
@@ -69,6 +72,7 @@ type: word
 vi: thoải mái, dễ tính, không căng thẳng
 en: relaxed and calm; not easily worried
 ex: My boss is very laid-back about dress codes. || Sếp tôi rất thoải mái về quy định trang phục.
+col: laid-back atmosphere; laid-back attitude; laid-back lifestyle
 syn: easy-going; relaxed
 
 @ the value of hard work
@@ -93,6 +97,7 @@ type: phrasal
 vi: cập nhật (tin tức, chuyện của nhau); làm bù
 en: to learn the latest news about someone; to do something you did not have time to do earlier
 ex: We met for coffee to catch up on each other's news. || Chúng tôi gặp nhau uống cà phê để cập nhật tin tức của nhau.
+col: catch up on sleep; catch up on news; catch up on work
 forms: catching up on; caught up on
 syn: get up to date with
 
@@ -122,6 +127,7 @@ type: phrasal
 vi: đi chơi, tụ tập (thân mật)
 en: to spend time somewhere or with someone in a relaxed way
 ex: We usually hang out at the park after school. || Chúng tôi thường đi chơi ở công viên sau giờ học.
+col: hang out with friends; hang out at + place
 use: Văn nói, thân mật; không dùng trong Writing Task 2.
 forms: hanging out; hung out; hangs out
 syn: spend time together; chill (thân mật)
@@ -138,6 +144,7 @@ type: word
 vi: dè dặt, kín đáo
 en: not showing your feelings or opinions easily; shy with new people
 ex: She seems reserved, but she's very funny once you know her. || Cô ấy có vẻ dè dặt, nhưng rất hài hước khi bạn đã quen.
+col: quiet and reserved; a reserved personality
 syn: shy; quiet; introverted
 
 @ break the ice
@@ -199,6 +206,7 @@ type: phrasal
 vi: cởi mở, chia sẻ cảm xúc
 en: to talk honestly about your feelings
 ex: It took him a long time to open up about his problems. || Anh ấy mất nhiều thời gian mới cởi mở về những vấn đề của mình.
+col: open up to someone; open up opportunities; open up about + N
 forms: opened up; opening up; opens up
 syn: talk openly; confide in someone
 
@@ -223,6 +231,7 @@ type: phrasal
 vi: thư giãn (sau khi làm việc)
 en: to relax after a period of work or excitement
 ex: I like to wind down with a book before bed. || Tôi thích thư giãn với một cuốn sách trước khi ngủ.
+col: wind down after work; wind down before bed; help you wind down
 forms: winding down; wound down; winds down
 syn: unwind; relax
 
@@ -254,6 +263,7 @@ type: phrasal
 vi: thức khuya
 en: to not go to bed until late
 ex: I stayed up all night to finish my essay. || Tôi thức cả đêm để làm xong bài luận.
+col: stay up late; stay up all night
 forms: stayed up; staying up; stays up
 syn: stay awake
 
@@ -382,6 +392,7 @@ type: phrasal
 vi: đăng ký
 en: to agree to take part in a course or activity
 ex: I've signed up for a cooking class. || Tôi đã đăng ký một lớp nấu ăn.
+col: sign up for a course; sign up for a newsletter
 use: sign up for + N.
 forms: signed up; signing up
 syn: enrol; register

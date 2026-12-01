@@ -3,6 +3,7 @@ type: phrasal
 vi: đầu tư vào
 en: to spend money, time or effort on something to make it better or more successful
 ex: The government plans to invest in renewable energy. || Chính phủ dự định đầu tư vào năng lượng tái tạo.
+col: invest in education; invest in infrastructure; invest heavily in + N
 forms: investing in; invested in
 
 @ urban congestion
@@ -62,6 +63,7 @@ type: word
 vi: gìn giữ, bảo tồn
 en: to keep something in its original state or prevent it from being lost
 ex: We must preserve our cultural heritage. || Chúng ta phải gìn giữ di sản văn hóa.
+col: preserve traditions; preserve the environment; preserve historic buildings
 use: Danh từ: preservation.
 forms: preserved; preserving
 
@@ -141,6 +143,7 @@ type: word
 vi: thực tế, khả thi
 en: sensible and possible to achieve
 ex: Set realistic goals for your studies. || Hãy đặt mục tiêu thực tế cho việc học.
+col: realistic goal; realistic expectations; be realistic about + N
 
 @ long-term needs
 type: collocation

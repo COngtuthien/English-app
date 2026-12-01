@@ -80,6 +80,7 @@ type: word
 vi: hủy
 en: to decide that a planned event will not happen
 ex: The flight was cancelled because of the storm. || Chuyến bay bị hủy vì bão.
+col: cancel a booking; cancel a flight; cancel plans
 forms: cancelled; cancelling; canceled
 
 @ switch off the lights
@@ -118,6 +119,7 @@ type: phrasal
 vi: hiểu được, lý giải được
 en: to understand something that is complicated or confusing
 ex: Writing helps me make sense of my feelings. || Viết giúp tôi hiểu được cảm xúc của mình.
+col: make sense of information; make sense of a situation
 
 @ be reminded of
 type: collocation
@@ -167,6 +169,7 @@ type: phrasal
 vi: vứt bỏ đồ đạc
 en: to get rid of things you no longer want
 ex: We throw things away too easily these days. || Ngày nay chúng ta vứt bỏ đồ đạc quá dễ dàng.
+col: throw away rubbish; throw food away
 forms: throw away; threw it away
 
 @ infectious
@@ -218,4 +221,5 @@ type: phrasal
 vi: nổi bật
 en: to be easy to notice because of being different or better
 ex: Her bright yellow coat made her stand out in the crowd. || Chiếc áo khoác vàng rực khiến cô ấy nổi bật giữa đám đông.
+col: stand out from the crowd; really stand out; stand out as + N
 forms: stands out; stood out

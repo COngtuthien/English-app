@@ -3,6 +3,7 @@ type: word
 vi: sự trì hoãn
 en: the habit of delaying things you should do
 ex: Procrastination is a common problem among students. || Trì hoãn là vấn đề phổ biến ở sinh viên.
+col: avoid procrastination; a habit of procrastination
 use: Động từ: procrastinate.
 
 @ put off
@@ -10,6 +11,7 @@ type: phrasal
 vi: hoãn lại, trì hoãn
 en: to delay doing something until later
 ex: Don't put off your homework until Sunday night. || Đừng để bài tập đến tối Chủ nhật mới làm.
+col: put off a decision; put off doing something; keep putting things off
 forms: putting off; put it off
 syn: postpone; delay
 
@@ -31,6 +33,7 @@ type: word
 vi: cuốn hút, lôi cuốn
 en: interesting and attractive, so that you want to continue
 ex: The teacher has a very engaging style. || Giáo viên có phong cách rất lôi cuốn.
+col: engaging content; highly engaging; an engaging story
 
 @ feel far less anxious
 type: collocation
@@ -108,6 +111,7 @@ type: word
 vi: sự đáng tin cậy
 en: the quality of being able to be trusted
 ex: Customers value the reliability of the service. || Khách hàng coi trọng sự đáng tin cậy của dịch vụ.
+col: reliability of + N; improve reliability; reliability and safety
 
 @ leave school
 type: collocation
@@ -143,6 +147,7 @@ type: word
 vi: thành tựu
 en: something good that you have succeeded in doing
 ex: Graduating at forty-six was a remarkable achievement. || Tốt nghiệp ở tuổi bốn mươi sáu là một thành tựu đáng nể.
+col: a sense of achievement; a great achievement; academic achievement
 
 @ grind to a halt
 type: idiom

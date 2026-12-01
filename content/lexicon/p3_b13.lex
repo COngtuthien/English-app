@@ -42,6 +42,7 @@ type: word
 vi: việc nhà, việc vặt nhàm chán
 en: a routine task, especially an unpleasant one
 ex: Washing up is my least favourite chore. || Rửa bát là việc nhà tôi ghét nhất.
+col: household chores; do the chores; a daily chore
 forms: chores
 
 @ creative outlet
@@ -74,6 +75,7 @@ type: word
 vi: mang tính giáo dục
 en: providing knowledge or useful information
 ex: The trip was fun and educational. || Chuyến đi vừa vui vừa mang tính giáo dục.
+col: educational value; educational programmes; highly educational
 
 @ distressed
 type: word
@@ -92,6 +94,7 @@ type: word
 vi: vốn
 en: money used to start or grow a business
 ex: Young farmers often lack capital. || Nông dân trẻ thường thiếu vốn.
+col: raise capital; start-up capital; lack of capital
 
 @ business
 type: word
@@ -204,6 +207,7 @@ type: word
 vi: bực bội
 en: annoyed because you cannot do or get what you want
 ex: I get frustrated when the internet is slow. || Tôi bực bội khi mạng chậm.
+col: feel frustrated; frustrated with/by + N; get frustrated
 
 @ anxious
 type: word

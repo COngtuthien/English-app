@@ -3,6 +3,7 @@ type: phrasal
 vi: mòn, hỏng (do dùng nhiều)
 en: to become thin, weak or useless because of long use
 ex: My trainers wore out after a year of running. || Đôi giày thể thao của tôi mòn hỏng sau một năm chạy bộ.
+col: wear out quickly; worn-out shoes; wear yourself out
 forms: wore out; worn out; wearing out
 
 @ nothing to wear
@@ -142,6 +143,7 @@ type: word
 vi: đúng giờ
 en: arriving or doing something at the expected time
 ex: Japanese trains are famously punctual. || Tàu hỏa Nhật Bản nổi tiếng đúng giờ.
+col: always punctual; be punctual for + N
 use: Danh từ: punctuality.
 
 @ allow extra time
@@ -161,5 +163,6 @@ type: phrasal
 vi: đến, xuất hiện
 en: to arrive, especially when not exactly on time or expected
 ex: He turned up an hour late. || Anh ấy đến muộn một tiếng.
+col: turn up late; turn up on time; fail to turn up
 forms: turned up; turns up
 syn: show up; arrive

@@ -51,6 +51,7 @@ type: word
 vi: biết nghĩ cho người khác, chu đáo
 en: careful not to cause problems or hurt others
 ex: It's considerate to keep the music down at night. || Vặn nhỏ nhạc vào ban đêm là biết nghĩ cho người khác.
+col: considerate of others; kind and considerate; a considerate neighbour
 
 @ friendly
 type: word
@@ -82,6 +83,7 @@ type: word
 vi: chu đáo, ân cần
 en: showing that you think about other people's needs
 ex: What a thoughtful gift! || Thật là một món quà chu đáo!
+col: a thoughtful gift; thoughtful gesture; kind and thoughtful
 
 @ handwritten
 type: word

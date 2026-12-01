@@ -3,6 +3,7 @@ type: word
 vi: thu hút
 en: to make people want to come to a place or take part in something
 ex: The festival attracts thousands of visitors every year. || Lễ hội thu hút hàng nghìn du khách mỗi năm.
+col: attract tourists; attract investment; attract attention
 forms: attracted; attracts; attracting
 
 @ fall
@@ -49,6 +50,7 @@ type: word
 vi: khoản chi phí
 en: an amount of money spent on something
 ex: Rent is the biggest monthly expense for most students. || Tiền thuê nhà là khoản chi hàng tháng lớn nhất đối với hầu hết sinh viên.
+col: at the expense of + N; living expenses; extra expense
 forms: expenses
 
 @ share

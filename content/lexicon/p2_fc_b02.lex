@@ -3,6 +3,7 @@ type: word
 vi: thỏa mãn, chiều theo (sở thích)
 en: to allow yourself to enjoy something you like
 ex: On holiday I indulge my love of reading. || Khi đi nghỉ tôi thỏa thích đọc sách.
+col: indulge in + N; indulge yourself
 forms: indulged; indulging
 
 @ local history
@@ -177,6 +178,7 @@ type: phrasal
 vi: sống chậm lại, chậm lại
 en: to become less busy or less active
 ex: After retiring, my father learned to slow down and enjoy life. || Sau khi nghỉ hưu, bố tôi học cách sống chậm lại và tận hưởng cuộc sống.
+col: slow down the pace; slow down growth; slow down and relax
 forms: slowed down; slowing down
 
 @ spend hours

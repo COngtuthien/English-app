@@ -101,6 +101,7 @@ type: word
 vi: những hạn chế
 en: weaknesses or limits on what something can do
 ex: The study has several limitations. || Nghiên cứu có một số hạn chế.
+col: have limitations; serious limitations; understand the limitations of + N
 forms: limitation
 
 @ commercial agriculture
@@ -146,6 +147,7 @@ type: word
 vi: được cá nhân hóa
 en: designed for a particular person, based on their information
 ex: Personalised adverts follow us online. || Quảng cáo cá nhân hóa bám theo chúng ta trên mạng.
+col: personalised service; personalised advertising; personalised learning
 forms: personalized
 
 @ factual

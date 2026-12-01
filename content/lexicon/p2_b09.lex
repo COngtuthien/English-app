@@ -66,6 +66,7 @@ type: word
 vi: ướt sũng
 en: completely wet
 ex: We got soaked in the storm. || Chúng tôi ướt sũng trong cơn bão.
+col: soaked to the skin; completely soaked; get soaked
 
 @ blow it
 type: idiom
@@ -188,6 +189,7 @@ type: word
 vi: trải nghiệm
 en: something that happens to you and affects how you feel or think
 ex: Living abroad was an unforgettable experience. || Sống ở nước ngoài là một trải nghiệm khó quên.
+col: an unforgettable experience; a memorable experience; a once-in-a-lifetime experience
 
 @ wardrobe
 type: word

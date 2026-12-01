@@ -55,6 +55,7 @@ type: word
 vi: người đi bộ
 en: people walking, especially in a town
 ex: The street is now reserved for pedestrians. || Con phố giờ dành riêng cho người đi bộ.
+col: safe for pedestrians; pedestrian crossing; pedestrians and cyclists
 forms: pedestrian
 
 @ playground

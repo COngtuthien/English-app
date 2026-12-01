@@ -28,12 +28,14 @@ type: word
 vi: sự nỗ lực
 en: the physical or mental energy needed to do something
 ex: Praise effort rather than talent. || Hãy khen nỗ lực thay vì tài năng.
+col: make an effort; put effort into + N; a real effort
 
 @ encouragement
 type: word
 vi: sự động viên
 en: words or actions that give someone confidence
 ex: A little encouragement can make a big difference. || Một chút động viên có thể tạo ra khác biệt lớn.
+col: words of encouragement; constant encouragement; need encouragement
 
 @ specific
 type: word
@@ -64,6 +66,7 @@ type: word
 vi: tự lập, độc lập
 en: able to do things without help from others
 ex: Living abroad made me more independent. || Sống ở nước ngoài giúp tôi tự lập hơn.
+col: financially independent; independent of + N; become independent
 
 @ focused on
 type: collocation
@@ -158,6 +161,7 @@ type: word
 vi: vệ sinh
 en: keeping yourself and things clean to prevent disease
 ex: Hospitals must maintain high standards of hygiene. || Bệnh viện phải duy trì tiêu chuẩn vệ sinh cao.
+col: personal hygiene; good hygiene; food hygiene
 
 @ change habits
 type: collocation

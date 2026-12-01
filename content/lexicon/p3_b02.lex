@@ -83,6 +83,7 @@ type: word
 vi: tự động hóa
 en: to make a process work by machines or computers instead of people
 ex: Many factory jobs have been automated. || Nhiều công việc nhà máy đã được tự động hóa.
+col: automate tasks; automate production; fully automated
 use: Danh từ: automation.
 
 @ lose the ability to
@@ -193,4 +194,5 @@ type: word
 vi: phát triển, thay đổi dần
 en: to change and develop gradually
 ex: Languages constantly evolve. || Ngôn ngữ liên tục thay đổi.
+col: evolve over time; evolve into + N; constantly evolve
 forms: evolved; evolving

@@ -144,6 +144,7 @@ type: word
 vi: đường tắt
 en: a quicker or shorter way to get somewhere
 ex: We took a shortcut through the park. || Chúng tôi đi đường tắt qua công viên.
+col: take a shortcut; a shortcut to success
 
 @ panic
 type: word

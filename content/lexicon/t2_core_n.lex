@@ -48,6 +48,7 @@ type: word
 vi: sự tài trợ
 en: financial support from a company in return for advertising
 ex: The festival depends on sponsorship. || Lễ hội phụ thuộc vào tài trợ.
+col: corporate sponsorship; sponsorship deal; seek sponsorship
 
 @ unaffordable
 type: word
@@ -149,6 +150,7 @@ type: word
 vi: các biện pháp hạn chế
 en: rules that limit what people can do
 ex: There are strict restrictions on smoking indoors. || Có những hạn chế nghiêm ngặt về hút thuốc trong nhà.
+col: impose restrictions; strict restrictions; lift restrictions
 forms: restriction
 
 @ collisions

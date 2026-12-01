@@ -29,6 +29,7 @@ type: word
 vi: đồ cũ, đã qua sử dụng
 en: previously owned by someone else
 ex: Second-hand bookshops are full of hidden treasures. || Các hiệu sách cũ đầy những báu vật ẩn giấu.
+col: second-hand clothes; second-hand shop; buy second-hand
 
 @ fit
 type: word
@@ -125,6 +126,7 @@ type: word
 vi: trung thành
 en: always supporting a person or organisation
 ex: Dogs are famously loyal to their owners. || Chó nổi tiếng trung thành với chủ.
+col: loyal customer; loyal friend; remain loyal to + N
 
 @ adopt
 type: word
@@ -165,6 +167,7 @@ type: word
 vi: năng động, nhiều năng lượng
 en: having a lot of energy
 ex: Border collies are very energetic dogs. || Chó Border collie là giống chó rất năng động.
+col: energetic personality; feel energetic; young and energetic
 
 @ annoy the neighbours
 type: collocation
@@ -254,6 +257,7 @@ type: word
 vi: thư giãn
 en: making you feel calm and comfortable
 ex: A walk by the lake is very relaxing. || Đi dạo bên hồ rất thư giãn.
+col: relaxing atmosphere; relaxing holiday; find something relaxing
 
 @ elegant
 type: word

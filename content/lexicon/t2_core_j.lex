@@ -80,6 +80,7 @@ type: word
 vi: răn đe, ngăn chặn
 en: to make someone decide not to do something
 ex: Cameras deter thieves. || Camera răn đe kẻ trộm.
+col: deter crime; deter people from + V-ing; deter visitors
 
 @ justice
 type: word
@@ -185,6 +186,7 @@ type: word
 vi: an ninh mạng
 en: protection of computer systems from attacks
 ex: Banks invest heavily in cybersecurity. || Ngân hàng đầu tư mạnh vào an ninh mạng.
+col: cybersecurity threats; improve cybersecurity; a career in cybersecurity
 
 @ reaction times
 type: collocation

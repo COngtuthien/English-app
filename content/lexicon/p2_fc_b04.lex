@@ -83,6 +83,7 @@ type: word
 vi: điểm đến
 en: the place where someone is going
 ex: Hoi An is a popular destination for tourists. || Hội An là điểm đến được du khách ưa chuộng.
+col: tourist destination; popular destination; holiday destination
 
 @ Mid-Autumn Festival
 type: collocation
@@ -146,6 +147,7 @@ type: word
 vi: thương lượng, mặc cả
 en: to discuss something in order to reach an agreement, such as a price
 ex: You can usually negotiate the price at markets. || Ở chợ bạn thường có thể mặc cả giá.
+col: negotiate a price; negotiate a contract; negotiate with + person
 
 @ second life
 type: collocation

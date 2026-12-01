@@ -39,6 +39,7 @@ type: word
 vi: gợi nhiều suy ngẫm
 en: making people think seriously about a subject
 ex: It was a thought-provoking documentary about poverty. || Đó là một phim tài liệu gợi nhiều suy ngẫm về đói nghèo.
+col: thought-provoking film; thought-provoking question; thought-provoking book
 
 @ change the feel of
 type: collocation
@@ -78,6 +79,7 @@ type: word
 vi: độc đáo, duy nhất
 en: being the only one of its kind; very special
 ex: Each handmade bowl is unique. || Mỗi chiếc bát làm thủ công đều độc nhất.
+col: unique opportunity; unique experience; unique to + N
 use: unique to + nơi = chỉ có ở. Không dùng "very unique" trong văn trang trọng.
 
 @ trendy
@@ -133,6 +135,7 @@ type: word
 vi: đơn giản, dễ hiểu
 en: easy to understand or do
 ex: The instructions are fairly straightforward. || Hướng dẫn khá đơn giản.
+col: fairly straightforward; a straightforward process; a straightforward answer
 
 @ reach a high level
 type: collocation
@@ -178,6 +181,7 @@ type: word
 vi: sự gắn bó, kết nối
 en: a relationship or link with someone or something
 ex: Growing up on a farm gave him a strong connection to nature. || Lớn lên ở trang trại cho anh ấy sự gắn bó mạnh mẽ với thiên nhiên.
+col: emotional connection; a strong connection with + N; feel a connection to + N
 
 @ traditional games
 type: collocation
@@ -198,6 +202,7 @@ type: word
 vi: sáng tạo
 en: good at producing new and original ideas
 ex: You have to be creative when you don't have much money. || Bạn phải sáng tạo khi không có nhiều tiền.
+col: creative thinking; creative industries; creative solution
 
 @ educational resources
 type: collocation
@@ -236,6 +241,7 @@ type: word
 vi: quyết tâm
 en: having made a firm decision to do something
 ex: She was determined to win the race. || Cô ấy quyết tâm chiến thắng cuộc đua.
+col: determined to + V; fiercely determined; a determined effort
 
 @ end up
 type: phrasal
@@ -249,6 +255,7 @@ type: word
 vi: trách nhiệm
 en: something it is your duty to deal with
 ex: Children have fewer responsibilities than adults. || Trẻ em có ít trách nhiệm hơn người lớn.
+col: take responsibility for + N; social responsibility; a sense of responsibility
 forms: responsibilities
 
 @ fall asleep
@@ -319,6 +326,7 @@ type: phrasal
 vi: day dứt, nghĩ mãi về
 en: to keep thinking about something unpleasant
 ex: Don't dwell on your mistakes. || Đừng day dứt mãi về những sai lầm của bạn.
+col: dwell on the past; dwell on mistakes; dwell on negative thoughts
 
 @ learn from something
 type: phrasal

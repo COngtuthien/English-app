@@ -94,12 +94,14 @@ type: phrasal
 vi: vứt bỏ, loại bỏ
 en: to throw something away or remove it
 ex: I got rid of all my old clothes. || Tôi đã vứt bỏ toàn bộ quần áo cũ.
+col: get rid of old things; get rid of a habit; get rid of waste
 
 @ resource
 type: word
 vi: tài nguyên, nguồn lực
 en: something that can be used to help achieve something
 ex: Water is a precious resource. || Nước là một tài nguyên quý giá.
+col: natural resources; limited resources; a valuable resource
 
 @ separate
 type: word
@@ -179,9 +181,11 @@ type: word
 vi: đương đầu, trụ được
 en: to deal successfully with something difficult
 ex: I don't know how I'll cope without you. || Tôi không biết mình sẽ xoay xở thế nào khi không có bạn.
+col: cope with stress; cope with pressure; learn to cope
 
 @ plan ahead
 type: phrasal
 vi: lên kế hoạch trước
 en: to make plans for the future in advance
 ex: If you plan ahead, exam season is less stressful. || Nếu lên kế hoạch trước, mùa thi sẽ bớt căng thẳng.
+col: plan ahead carefully; plan ahead for + N

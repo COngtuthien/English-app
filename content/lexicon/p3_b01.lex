@@ -15,6 +15,7 @@ type: phrasal
 vi: đóng góp lại (cho cộng đồng)
 en: to do something good for society in return for what you have received
 ex: Many successful people want to give something back to their hometown. || Nhiều người thành đạt muốn đóng góp lại cho quê hương.
+col: give something back to the community; give back to society
 forms: give back; giving something back
 
 @ overwhelmed
@@ -22,6 +23,7 @@ type: word
 vi: bị choáng ngợp, quá tải
 en: having too much to deal with
 ex: New students often feel overwhelmed in their first week. || Sinh viên mới thường cảm thấy choáng ngợp trong tuần đầu.
+col: feel overwhelmed; overwhelmed by work; completely overwhelmed
 
 @ scam
 type: word
@@ -115,6 +117,7 @@ type: word
 vi: khả năng tiếp cận
 en: how easy it is to reach, enter or use a place or service
 ex: Better roads improved the accessibility of mountain villages. || Đường sá tốt hơn cải thiện khả năng tiếp cận các bản làng vùng núi.
+col: improve accessibility; accessibility for disabled people
 
 @ viral
 type: word

@@ -92,6 +92,7 @@ type: word
 vi: sự ẩn danh
 en: the state of not being known by name
 ex: Anonymity protects whistle-blowers. || Ẩn danh bảo vệ người tố giác.
+col: online anonymity; hide behind anonymity; protect anonymity
 
 @ harass
 type: word
@@ -111,6 +112,7 @@ type: word
 vi: bắt nạt trực tuyến
 en: using the internet or phones to hurt, threaten or embarrass someone
 ex: Cyberbullying can seriously harm teenagers. || Bắt nạt trực tuyến có thể gây hại nghiêm trọng cho thanh thiếu niên.
+col: victims of cyberbullying; tackle cyberbullying; suffer cyberbullying
 
 @ identity theft
 type: collocation

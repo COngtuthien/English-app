@@ -42,6 +42,7 @@ type: word
 vi: thương hiệu
 en: a product name made by a particular company
 ex: Advertising often decides which brand we buy. || Quảng cáo thường quyết định chúng ta mua thương hiệu nào.
+col: brand loyalty; brand image; a well-known brand
 forms: brands
 
 @ briefing
@@ -98,6 +99,7 @@ type: word
 vi: dân chủ, mở cho mọi người
 en: (here) available to everyone, not only a privileged group
 ex: The internet has made publishing more democratic. || Internet khiến việc xuất bản trở nên dân chủ hơn.
+col: democratic society; democratic process; democratic rights
 
 @ digital illustrations
 type: collocation
@@ -130,6 +132,7 @@ type: word
 vi: đáng xấu hổ, gây ngượng
 en: making you feel uncomfortable or ashamed
 ex: Wearing shorts in a temple can be embarrassing. || Mặc quần đùi vào chùa có thể gây ngượng.
+col: embarrassing moment; deeply embarrassing; an embarrassing mistake
 
 @ essentials
 type: word
@@ -199,6 +202,7 @@ type: word
 vi: không liên quan
 en: not connected with or important to something
 ex: Old texts can feel irrelevant to teenagers. || Văn bản cũ có thể khiến thanh thiếu niên thấy không liên quan.
+col: irrelevant information; irrelevant to + N; largely irrelevant
 
 @ life satisfaction
 type: collocation
