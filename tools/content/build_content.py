@@ -687,6 +687,11 @@ def main():
     quality_audit.write_docs(ROOT, report, complete, lessons, warnings, qstats, targets, problems, topics)
     if not args.quiet:
         print(f"Quality warnings: {len(warnings)} {dict(qstats)}")
+        if args.missing:  # authoring aid: what to clean up or review
+            for lid, kind, msg in warnings:
+                print("WARN", lid, kind, msg)
+            if unused:
+                print("UNUSED lexicon entries:", "; ".join(unused))
 
     fatal = bool(errors) or (problems and not args.allow_incomplete)
     if args.check:
