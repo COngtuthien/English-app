@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T16:35:15 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T18:52:42 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -44,7 +44,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Festivals | speaking | 3 | 2 | 2 | 0 | 0 | 7 | speaking |
 | Gifts | speaking | 3 | 2 | 0 | 0 | 0 | 5 | speaking |
 | Personal preferences | speaking | 3 | 0 | 0 | 0 | 0 | 3 | speaking |
-| Environment | both | 3 | 1 | 6 | 4 | 3 | 17 | broad |
+| Environment | both | 3 | 1 | 6 | 4 | 5 | 19 | broad |
 | Community | both | 2 | 1 | 4 | 0 | 0 | 7 | speaking |
 | People & personalities | speaking | 0 | 11 | 0 | 0 | 0 | 11 | speaking |
 | Places & buildings | speaking | 0 | 5 | 0 | 0 | 0 | 5 | speaking |
@@ -53,8 +53,8 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Media & news | both | 0 | 2 | 3 | 1 | 4 | 10 | broad |
 | Education | writing | 0 | 1 | 7 | 4 | 8 | 20 | broad |
 | Artificial intelligence | writing | 0 | 0 | 5 | 0 | 5 | 10 | broad |
-| Climate change | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
-| Health | both | 0 | 1 | 7 | 2 | 6 | 16 | broad |
+| Climate change | writing | 0 | 0 | 5 | 0 | 3 | 8 | broad |
+| Health | both | 0 | 1 | 7 | 2 | 8 | 18 | broad |
 | Employment | writing | 0 | 0 | 4 | 0 | 4 | 8 | broad |
 | Economy | writing | 0 | 0 | 5 | 3 | 2 | 10 | broad |
 | Government | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
@@ -68,7 +68,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Housing | writing | 0 | 0 | 3 | 1 | 3 | 7 | broad |
 | Children | writing | 0 | 1 | 4 | 1 | 2 | 8 | broad |
 | Science | both | 0 | 0 | 3 | 1 | 2 | 6 | broad |
-| Energy | writing | 0 | 0 | 2 | 3 | 0 | 5 | mixed |
+| Energy | writing | 0 | 0 | 2 | 3 | 1 | 6 | broad |
 | Equality | writing | 0 | 0 | 4 | 1 | 3 | 8 | broad |
 | Social development | writing | 0 | 2 | 0 | 1 | 4 | 7 | broad |
 | Consumerism | writing | 0 | 1 | 4 | 1 | 2 | 8 | broad |
@@ -91,13 +91,13 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 
 ## Task 2 essay types
 
-* advdis: 14
-* cause: 11
-* discuss: 20
+* advdis: 15
+* cause: 13
+* discuss: 21
 * mixed: 2
-* opinion: 23
+* opinion: 24
 * posneg: 12
-* problem: 11
+* problem: 12
 * twopart: 10
 
 ## Part 3 question types
