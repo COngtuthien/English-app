@@ -1,7 +1,8 @@
 # Build report – IELTS Vocabulary Master 1.1.0 RC2 (testing candidate 2)
 
 _Built 2026-12-01 on branch `feature/advanced-speaking-writing` (local only). Not merged, not tagged, not pushed,
-not published as a GitHub Release. The exact source commit is recorded in `TEST_REPORT.md` and in the final report._
+not published as a GitHub Release. Source: commit `75b6cc2` – the APK was built from that exact working tree
+(the commit only added these report files on top)._
 
 | Item | Value |
 |---|---|
