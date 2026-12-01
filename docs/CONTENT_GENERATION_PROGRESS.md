@@ -1,11 +1,11 @@
 # Content generation progress
 
-_Generated 2026-12-01T15:51:15. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
+_Generated 2026-12-01T15:55:29. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
 
 | Kind | Complete | Target | Remaining |
 |---|---:|---:|---:|
 | Speaking Part 1 | 250 | 250 | 0 |
-| Speaking Part 2 | 87 | 100 | 13 |
+| Speaking Part 2 | 94 | 100 | 6 |
 | Speaking Part 3 | 150 | 150 | 0 |
 | Writing Task 1 | 42 | 60 | 18 |
 | Writing Task 2 | 67 | 120 | 53 |
@@ -44,6 +44,7 @@ _Generated 2026-12-01T15:51:15. Each `.lsn` file is one authored batch; this tab
 | content/speaking/p2_b13_core.lsn | 0 | 6 | 0 | 0 | 0 | 6 |
 | content/speaking/p2_b14_core.lsn | 0 | 6 | 0 | 0 | 0 | 6 |
 | content/speaking/p2_b15_core.lsn | 0 | 7 | 0 | 0 | 0 | 7 |
+| content/speaking/p2_b16_core.lsn | 0 | 7 | 0 | 0 | 0 | 7 |
 | content/speaking/p2_people.lsn | 0 | 1 | 0 | 0 | 0 | 1 |
 | content/speaking/p3_b01.lsn | 0 | 0 | 10 | 0 | 0 | 10 |
 | content/speaking/p3_b02.lsn | 0 | 0 | 8 | 0 | 0 | 8 |

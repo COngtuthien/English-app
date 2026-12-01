@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T15:51:15 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T15:55:29 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -13,7 +13,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Family | both | 6 | 2 | 3 | 0 | 2 | 13 | broad |
 | Friends | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
 | Daily routine | speaking | 9 | 0 | 0 | 0 | 0 | 9 | speaking |
-| Hobbies | speaking | 8 | 1 | 0 | 0 | 0 | 9 | speaking |
+| Hobbies | speaking | 8 | 2 | 0 | 0 | 0 | 10 | speaking |
 | Reading | speaking | 7 | 2 | 3 | 1 | 0 | 13 | broad |
 | Music | speaking | 8 | 1 | 1 | 0 | 0 | 10 | speaking |
 | Movies | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
@@ -23,10 +23,10 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Technology | both | 6 | 2 | 6 | 2 | 2 | 18 | broad |
 | Mobile phones | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
 | Social media | both | 7 | 0 | 2 | 0 | 0 | 9 | speaking |
-| Weather | speaking | 7 | 0 | 1 | 0 | 0 | 8 | speaking |
+| Weather | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
 | Sports | both | 7 | 2 | 3 | 0 | 3 | 15 | broad |
-| Exercise | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
-| Transport | both | 7 | 1 | 3 | 5 | 2 | 18 | broad |
+| Exercise | speaking | 6 | 1 | 0 | 0 | 0 | 7 | speaking |
+| Transport | both | 7 | 2 | 3 | 5 | 2 | 19 | broad |
 | Public places | speaking | 6 | 1 | 0 | 1 | 0 | 8 | broad |
 | Holidays | speaking | 7 | 0 | 0 | 0 | 0 | 7 | speaking |
 | Travel | both | 6 | 1 | 2 | 0 | 0 | 9 | speaking |
@@ -51,7 +51,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Objects & possessions | speaking | 4 | 3 | 0 | 0 | 0 | 7 | speaking |
 | Experiences & events | speaking | 0 | 12 | 0 | 0 | 0 | 12 | speaking |
 | Media & news | both | 0 | 2 | 3 | 1 | 4 | 10 | broad |
-| Education | writing | 0 | 0 | 7 | 3 | 5 | 15 | broad |
+| Education | writing | 0 | 1 | 7 | 3 | 5 | 16 | broad |
 | Artificial intelligence | writing | 0 | 0 | 5 | 0 | 4 | 9 | broad |
 | Climate change | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Health | both | 0 | 0 | 7 | 2 | 6 | 15 | broad |
@@ -70,8 +70,8 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Science | both | 0 | 0 | 3 | 1 | 2 | 6 | broad |
 | Energy | writing | 0 | 0 | 2 | 3 | 0 | 5 | mixed |
 | Equality | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
-| Social development | writing | 0 | 1 | 0 | 0 | 0 | 1 | thin |
-| Consumerism | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
+| Social development | writing | 0 | 2 | 0 | 0 | 0 | 2 | thin |
+| Consumerism | writing | 0 | 1 | 4 | 0 | 2 | 7 | broad |
 | Migration | writing | 0 | 1 | 2 | 0 | 0 | 3 | speaking |
 | Public policy | writing | 0 | 1 | 0 | 0 | 2 | 3 | mixed |
 | Agriculture & food production | writing | 0 | 1 | 1 | 1 | 0 | 3 | mixed |
