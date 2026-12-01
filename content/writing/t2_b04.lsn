@@ -1,0 +1,408 @@
+### T2 t2-ai-translators
+topic: ai
+qtype: opinion
+title: Will AI make human translators unnecessary?
+title_vi: AI có khiến người dịch thuật trở nên không cần thiết?
+q: Some people believe that artificial intelligence will soon make human translators and interpreters unnecessary. To what extent do you agree or disagree?
+vi: Một số người tin rằng trí tuệ nhân tạo sẽ sớm khiến người biên dịch và phiên dịch trở nên không cần thiết. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion (To what extent). Từ khóa: "soon" (sớm – mốc thời gian), "unnecessary" (hoàn toàn không cần), "translators AND interpreters" (dịch viết và dịch nói). Quan điểm hợp lý: đồng ý một phần – AI thay thế dịch thông thường nhưng không thay thế được dịch có rủi ro cao hoặc cần hiểu văn hóa.
+idea: Đồng ý: AI dịch nhanh, rẻ, đủ tốt cho email, thực đơn, hướng dẫn du lịch.
+idea: Không đồng ý: văn bản pháp lý, y tế cần chính xác tuyệt đối và có người chịu trách nhiệm; văn học, quảng cáo cần sắc thái văn hóa; phiên dịch ngoại giao cần đọc tình huống.
+idea: Vai trò mới: người dịch hiệu đính bản dịch máy.
+thesis: "While AI will take over much routine translation, I disagree that human translators will become unnecessary, because high-stakes and culturally sensitive work still needs human judgement and accountability."
+plan: Mở bài | Paraphrase + quan điểm: đồng ý một phần nhỏ, phần lớn không đồng ý.
+plan: Thân bài 1 | Thừa nhận: AI đã thay thế dịch thông thường.
+plan: Thân bài 2 | Lý do con người vẫn cần: rủi ro cao, trách nhiệm pháp lý, sắc thái văn hóa.
+plan: Kết bài | Nghề thay đổi chứ không biến mất.
+para: Thân bài 1 | It is undeniable that AI has already replaced humans in many everyday translation tasks. | AI thay thế dịch thông thường. | Nhanh, miễn phí, đủ chính xác cho nhu cầu hằng ngày nên nhu cầu thuê người cho việc này giảm mạnh. | Du khách dùng ứng dụng đọc thực đơn; doanh nghiệp nhỏ dịch email. | Thừa nhận phần đúng của đề, cho thấy quan điểm cân bằng.
+para: Thân bài 2 | However, translation in high-stakes or culturally sensitive situations still requires human expertise. | Con người cần cho việc rủi ro cao. | Sai một từ trong hợp đồng hay chẩn đoán có thể gây hậu quả nghiêm trọng, cần người chịu trách nhiệm; văn học, quảng cáo cần hiểu ngụ ý văn hóa. | Khẩu hiệu quảng cáo dịch sát nghĩa trở nên buồn cười hoặc xúc phạm. | Lý do chính cho phần "không đồng ý" của thesis.
+ans:
+Machine translation has improved dramatically in recent years, leading some people to predict that human translators and interpreters will soon [[become obsolete]]. || Dịch máy đã cải thiện đáng kể trong những năm gần đây, khiến một số người dự đoán rằng người biên dịch và phiên dịch sẽ sớm trở nên lỗi thời. || Mở bài paraphrase đề: "make unnecessary" → "become obsolete".
+{thesis}Although AI will undoubtedly [[take over]] much routine translation, I disagree that human professionals will become unnecessary, since important and culturally sensitive work still depends on human judgement. || Mặc dù AI chắc chắn sẽ đảm nhận phần lớn công việc dịch thông thường, tôi không đồng ý rằng người làm nghề sẽ trở nên không cần thiết, vì những công việc quan trọng và nhạy cảm về văn hóa vẫn phụ thuộc vào sự phán đoán của con người. || Thesis nêu rõ mức độ: đồng ý phần nhỏ (routine), không đồng ý phần chính.
+
+{topic}It is undeniable that AI has already replaced humans in many everyday translation tasks. || Không thể phủ nhận rằng AI đã thay thế con người trong nhiều nhiệm vụ dịch thuật hằng ngày. || Câu chủ đề thừa nhận phần đúng.
+Tourists can point their phones at a menu and read it instantly in their own language, and small businesses can translate routine emails without paying anyone. || Du khách có thể hướng điện thoại vào thực đơn và đọc ngay bằng ngôn ngữ của mình, và doanh nghiệp nhỏ có thể dịch email thông thường mà không cần trả tiền cho ai. || Hai ví dụ cụ thể, dễ hình dung.
+For these purposes, a translation that is fast, free and roughly accurate is perfectly adequate, so demand for human translators in this area has inevitably fallen sharply. || Với những mục đích này, một bản dịch nhanh, miễn phí và tương đối chính xác là hoàn toàn đủ, nên nhu cầu thuê người dịch trong lĩnh vực này tất yếu đã giảm mạnh. || Giải thích vì sao AI thắng ở phân khúc này.
+
+{topic}However, translation in [[high-stakes]] or culturally sensitive situations still requires human expertise. || Tuy nhiên, dịch thuật trong những tình huống có rủi ro cao hoặc nhạy cảm về văn hóa vẫn đòi hỏi chuyên môn của con người. || Câu chủ đề chuyển sang lập luận chính.
+A single mistranslated word in a legal contract or a medical report could have serious consequences, and in such cases someone must be [[held accountable]] for the accuracy of the text. || Chỉ một từ dịch sai trong hợp đồng pháp lý hay báo cáo y tế cũng có thể gây ra hậu quả nghiêm trọng, và trong những trường hợp như vậy phải có người chịu trách nhiệm về độ chính xác của văn bản. || Lý do 1: rủi ro và trách nhiệm.
+Moreover, language is full of [[cultural nuances]] that machines often miss. || Hơn nữa, ngôn ngữ chứa đầy những sắc thái văn hóa mà máy móc thường bỏ sót. || Lý do 2: văn hóa.
+An advertising slogan translated [[word for word]] can sound ridiculous or even offensive in another culture, and a skilled interpreter at a business negotiation reads tone and body language as well as words. || Một khẩu hiệu quảng cáo dịch từng chữ có thể nghe buồn cười hoặc thậm chí xúc phạm ở một nền văn hóa khác, và một phiên dịch viên giỏi trong cuộc đàm phán kinh doanh đọc được cả giọng điệu và ngôn ngữ cơ thể chứ không chỉ lời nói. || Hai ví dụ cho biên dịch và phiên dịch – bao quát cả hai đối tượng trong đề.
+
+{conclusion}[[In conclusion]], while AI will continue to handle everyday translation, I believe human translators and interpreters will remain essential for work where accuracy, responsibility and cultural understanding matter most. || Tóm lại, dù AI sẽ tiếp tục xử lý việc dịch thuật hằng ngày, tôi tin người biên dịch và phiên dịch vẫn sẽ thiết yếu cho những công việc mà độ chính xác, trách nhiệm và sự thấu hiểu văn hóa quan trọng nhất. || Nhắc lại quan điểm với ba tiêu chí từ thân bài 2.
+Rather than disappearing, the profession is likely to [[evolve]], with translators increasingly checking and improving machine output. || Thay vì biến mất, nghề này có khả năng sẽ thay đổi, với việc người dịch ngày càng kiểm tra và cải thiện bản dịch của máy. || Câu kết dự báo – nâng tầm lập luận.
+parans: Mở bài: paraphrase đề và nêu quan điểm có mức độ (đồng ý với phần dịch thông thường, không đồng ý với kết luận chung).
+parans: Thân bài 1: thừa nhận AI đã thay thế dịch hằng ngày với hai ví dụ và lý do kinh tế.
+parans: Thân bài 2: hai lý do con người vẫn cần – trách nhiệm trong lĩnh vực rủi ro cao và sắc thái văn hóa; ví dụ bao quát cả biên dịch và phiên dịch.
+parans: Kết bài: tái khẳng định quan điểm và dự báo nghề nghiệp sẽ thay đổi thay vì biến mất.
+why: Bài viết trả lời đúng "to what extent" bằng cách tách hai loại công việc, nên quan điểm vừa rõ ràng vừa thực tế. Thân bài 1 thừa nhận sức mạnh của AI khiến lập luận ở thân bài 2 đáng tin hơn. Các ví dụ (thực đơn, hợp đồng, khẩu hiệu, đàm phán) cụ thể và giả định hợp lý, không bịa số liệu.
+gram: leading some people to + V | Mệnh đề phân từ chỉ kết quả. | Prices rose sharply, leading many families to cut spending.
+gram: It is undeniable that + mệnh đề | Thừa nhận một sự thật trước khi phản biện. | It is undeniable that cars are convenient.
+gram: someone must be held accountable for + N | Bị động với "hold accountable". | Companies must be held accountable for pollution.
+gram: Rather than + V-ing, S + be likely to + V | Dự báo thay thế. | Rather than closing, the shop is likely to move online.
+alt: become unnecessary => become obsolete / be made redundant
+alt: translators and interpreters => language professionals
+alt: artificial intelligence => machine translation / AI tools
+mis: Viết "AI will replace all jobs of translator" – vừa sai ngữ pháp vừa khái quát quá mức.
+mis: Chỉ bàn về biên dịch (translators) mà quên phiên dịch (interpreters).
+mis: Đưa tỷ lệ chính xác của AI (ví dụ 95%) như sự thật mà không có nguồn.
+prac: Tự viết (40 phút): "Some people think that computers will soon replace teachers in schools. To what extent do you agree or disagree?"
+
+### T2 t2-env-plastic-waste
+topic: environment
+qtype: problem
+title: Plastic waste – problems and solutions
+title_vi: Rác thải nhựa – vấn đề và giải pháp
+q: The amount of plastic waste produced by households has increased greatly in recent years. What problems does this cause, and what measures can be taken to reduce it?
+vi: Lượng rác thải nhựa từ các hộ gia đình đã tăng mạnh trong những năm gần đây. Điều này gây ra những vấn đề gì, và có thể áp dụng biện pháp nào để giảm thiểu nó?
+ask: Dạng Problem – Solution. Hai nhiệm vụ: (1) vấn đề do rác nhựa gây ra, (2) biện pháp giảm. Lưu ý "households" – tập trung vào rác sinh hoạt, không phải công nghiệp. Mỗi giải pháp nên gắn với một vấn đề hoặc nguyên nhân.
+idea: Vấn đề: ô nhiễm biển, sông, động vật nuốt phải; vi nhựa vào chuỗi thức ăn; bãi rác quá tải, đốt rác gây ô nhiễm không khí.
+idea: Giải pháp: thuế/cấm túi nilon dùng một lần; trách nhiệm nhà sản xuất (bao bì); hệ thống phân loại – tái chế; khuyến khích mang hộp, chai riêng.
+idea: Lưu ý: tái chế không đủ – cần giảm từ đầu nguồn.
+thesis: "This causes serious environmental and health problems, but they can be reduced through a combination of regulation on producers and changes in household habits."
+plan: Mở bài | Paraphrase + nêu hai phần trả lời.
+plan: Thân bài 1 | Vấn đề: môi trường biển, vi nhựa, bãi rác.
+plan: Thân bài 2 | Giải pháp: chính sách (thuế, trách nhiệm nhà sản xuất) + hộ gia đình.
+plan: Kết bài | Tóm tắt; nhấn mạnh giảm từ nguồn.
+para: Thân bài 1 | The most visible problem is the damage plastic causes to rivers and oceans. | Ô nhiễm nước và sức khỏe. | Nhựa không phân hủy, trôi ra biển, động vật nuốt phải; vỡ thành vi nhựa đi vào chuỗi thức ăn; bãi rác quá tải. | Rùa biển nhầm túi nilon với sứa. | Nêu vấn đề – phần 1 của đề.
+para: Thân bài 2 | Governments can tackle the problem most effectively by targeting the source of plastic. | Giải pháp chính sách + hộ gia đình. | Thuế/cấm đồ nhựa dùng một lần, buộc nhà sản xuất chịu trách nhiệm bao bì; phân loại rác dễ dàng, mang đồ dùng cá nhân. | Phí túi nilon ở siêu thị khiến người mua mang túi riêng. | Giải pháp – phần 2 của đề.
+ans:
+Over the past few decades, plastic packaging has become a part of almost everything households buy, from vegetables to takeaway coffee. || Trong vài thập kỷ qua, bao bì nhựa đã trở thành một phần của hầu hết mọi thứ các hộ gia đình mua, từ rau củ đến cà phê mang đi. || Mở bài nêu bối cảnh bằng ví dụ quen thuộc.
+{thesis}This growth in plastic waste causes serious environmental and health problems, but these can be reduced through regulations aimed at producers combined with changes in everyday habits. || Sự gia tăng rác thải nhựa này gây ra những vấn đề nghiêm trọng về môi trường và sức khỏe, nhưng có thể giảm thiểu nhờ các quy định nhắm vào nhà sản xuất kết hợp với thay đổi thói quen hằng ngày. || Thesis trả lời cả hai câu hỏi và báo trước cấu trúc.
+
+{topic}The most visible problem is the damage that plastic causes to rivers and oceans. || Vấn đề dễ thấy nhất là thiệt hại mà nhựa gây ra cho sông ngòi và đại dương. || Câu chủ đề nêu vấn đề chính.
+Because most plastic does not [[biodegrade]], bags and bottles that are not collected properly are washed into the sea, where turtles and seabirds often mistake them for food. || Vì phần lớn nhựa không tự phân hủy, những túi và chai không được thu gom đúng cách bị cuốn ra biển, nơi rùa và chim biển thường nhầm chúng là thức ăn. || Giải thích nguyên nhân – hậu quả với ví dụ.
+Over time, larger items break down into [[microplastics]], which have been found in fish and drinking water, raising concerns about long-term effects on human health. || Theo thời gian, các vật lớn vỡ thành vi nhựa, thứ đã được tìm thấy trong cá và nước uống, làm dấy lên lo ngại về tác động lâu dài đến sức khỏe con người. || Mở rộng sang sức khỏe – dùng "raising concerns" để thận trọng về mức độ.
+On land, [[landfill sites]] are filling up rapidly, and burning waste releases [[toxic smoke]] into the air. || Trên đất liền, các bãi chôn lấp đang đầy lên nhanh chóng, và việc đốt rác thải khói độc vào không khí. || Vấn đề thứ ba – hoàn thiện bức tranh.
+
+{topic}Governments can tackle the problem most effectively by targeting the source of the plastic. || Chính phủ có thể giải quyết vấn đề hiệu quả nhất bằng cách nhắm vào nguồn gốc của nhựa. || Câu chủ đề giải pháp – nhấn mạnh "source".
+Charging customers for plastic bags or banning certain [[single-use]] items, such as straws and cutlery, sends a clear signal, and supermarkets that have introduced bag charges have seen many shoppers start bringing their own bags. || Thu phí túi nilon với khách hàng hoặc cấm một số đồ dùng một lần, như ống hút và dao nĩa, gửi đi một tín hiệu rõ ràng, và các siêu thị đã áp dụng phí túi nilon chứng kiến nhiều người mua sắm bắt đầu mang túi riêng. || Giải pháp 1 với ví dụ, không bịa số liệu.
+Manufacturers could also be made responsible for collecting and recycling their packaging, which would encourage them to use less of it in the first place. || Nhà sản xuất cũng có thể bị buộc chịu trách nhiệm thu gom và tái chế bao bì của họ, điều sẽ khuyến khích họ dùng ít bao bì hơn ngay từ đầu. || Giải pháp 2 – trách nhiệm nhà sản xuất, giải thích cơ chế.
+At household level, local authorities should make [[waste sorting]] simple, with separate bins and regular collection, so that recycling becomes a habit rather than a burden. || Ở cấp hộ gia đình, chính quyền địa phương nên làm cho việc phân loại rác trở nên đơn giản, với thùng rác riêng và thu gom thường xuyên, để tái chế trở thành thói quen thay vì gánh nặng. || Giải pháp 3 gắn với hộ gia đình – đúng trọng tâm "households".
+
+{conclusion}[[In conclusion]], household plastic waste pollutes the environment and may threaten human health, while overloading waste systems. || Tóm lại, rác thải nhựa từ hộ gia đình gây ô nhiễm môi trường và có thể đe dọa sức khỏe con người, đồng thời làm quá tải hệ thống xử lý rác. || Tóm tắt vấn đề.
+The most effective response is to [[cut plastic at the source]] through charges and producer responsibility, supported by easy recycling for families. || Biện pháp hiệu quả nhất là cắt giảm nhựa từ nguồn thông qua thu phí và trách nhiệm của nhà sản xuất, được hỗ trợ bởi việc tái chế dễ dàng cho các gia đình. || Tóm tắt giải pháp theo thứ tự ưu tiên.
+parans: Mở bài: bối cảnh bằng ví dụ bao bì quen thuộc; thesis trả lời cả hai câu hỏi.
+parans: Thân bài 1: ba vấn đề theo phạm vi – biển (động vật), sức khỏe (vi nhựa), đất liền (bãi rác, khói độc).
+parans: Thân bài 2: ba giải pháp từ nguồn đến hộ gia đình – phí/cấm đồ dùng một lần, trách nhiệm nhà sản xuất, phân loại rác dễ dàng.
+parans: Kết bài: tóm tắt vấn đề và giải pháp, nhấn mạnh giảm từ nguồn.
+why: Bài viết trả lời đầy đủ hai phần của đề với cấu trúc rõ ràng. Các vấn đề được sắp xếp theo phạm vi và mỗi vấn đề có cơ chế nguyên nhân – kết quả. Giải pháp được sắp xếp từ chính sách đến hành vi và luôn quay về trọng tâm "households". Ngôn ngữ thận trọng ("raising concerns", "may threaten") tránh khẳng định khoa học quá mức.
+gram: Because + mệnh đề, N that are not + V3 + are + V3 | Câu phức nhiều tầng mô tả chuỗi nguyên nhân. | Because the roads are narrow, cars that are parked badly are often damaged.
+gram: raising concerns about + N | Mệnh đề phân từ diễn tả hệ quả một cách thận trọng. | The report found high levels of lead, raising concerns about children's health.
+gram: be made responsible for + V-ing | Bị buộc chịu trách nhiệm. | Landlords should be made responsible for repairs.
+gram: so that + S + becomes X rather than Y | Mục đích + đối lập. | Lessons should be short so that learning becomes fun rather than tiring.
+alt: increased greatly => grown dramatically / risen sharply
+alt: measures => steps / policies / actions
+alt: households => families / homes
+mis: Chỉ viết về vấn đề hoặc chỉ về giải pháp – thiếu một nửa nhiệm vụ.
+mis: Đưa giải pháp không liên quan đến hộ gia đình (ví dụ chỉ nói về nhà máy).
+mis: Viết "plastic wastes" – "waste" thường không đếm được: "plastic waste".
+prac: Tự viết (40 phút): "Food waste is a growing problem in many countries. What are the causes of this problem, and what can be done to solve it?"
+
+### T2 t2-health-who-pays
+topic: health
+qtype: discuss
+title: Should healthcare be free for everyone?
+title_vi: Y tế có nên miễn phí cho mọi người?
+q: Some people think that the government should provide free healthcare for everyone, while others believe that individuals should pay for their own medical treatment. Discuss both views and give your own opinion.
+vi: Một số người cho rằng chính phủ nên cung cấp dịch vụ y tế miễn phí cho tất cả mọi người, trong khi những người khác tin rằng cá nhân nên tự chi trả cho việc chữa bệnh của mình. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss both views + opinion. Phải trình bày công bằng cả hai quan điểm (mỗi bên một đoạn) và nêu rõ ý kiến riêng trong mở bài và kết bài. Có thể chọn quan điểm trung gian (y tế cơ bản miễn phí, dịch vụ thêm tự trả) nhưng phải nhất quán.
+idea: Miễn phí: sức khỏe là quyền cơ bản; người nghèo không bị từ chối điều trị; phòng bệnh sớm, giảm chi phí dài hạn.
+idea: Tự trả: tránh lạm dụng dịch vụ, giảm gánh nặng thuế, khuyến khích sống lành mạnh; nhà nước có ngân sách hạn chế.
+idea: Trung gian: bảo hiểm y tế bắt buộc, nhà nước trợ giá cho người nghèo.
+thesis: "I believe essential healthcare should be free or heavily subsidised, while individuals contribute through insurance and pay for non-essential services."
+plan: Mở bài | Paraphrase + quan điểm trung gian nghiêng về hỗ trợ của nhà nước.
+plan: Thân bài 1 | Quan điểm tự chi trả và lý do.
+plan: Thân bài 2 | Quan điểm miễn phí và lý do – bên mình nghiêng về.
+plan: Kết bài | Tóm tắt + mô hình kết hợp.
+para: Thân bài 1 | Those who believe individuals should pay argue that free healthcare places an enormous burden on public finances. | Lập luận tự chi trả. | Ngân sách có hạn, chi phí tăng do dân số già; khi miễn phí, người dân có thể lạm dụng dịch vụ; trách nhiệm cá nhân với sức khỏe. | Người đi khám vì cảm lạnh nhẹ làm phòng chờ quá tải. | Trình bày công bằng quan điểm thứ hai.
+para: Thân bài 2 | On the other hand, supporters of free healthcare see access to medical treatment as a basic right. | Lập luận miễn phí. | Bệnh tật không do lựa chọn; chi phí điều trị có thể khiến gia đình phá sản; phòng bệnh sớm rẻ hơn. | Gia đình phải bán đất để chữa bệnh ung thư. | Trình bày quan điểm thứ nhất và dẫn tới ý kiến riêng.
+ans:
+How medical care should be paid for is one of the most debated questions in public policy. || Chi phí chăm sóc y tế nên được chi trả như thế nào là một trong những câu hỏi gây tranh luận nhiều nhất trong chính sách công. || Mở bài nêu tầm quan trọng của vấn đề.
+{thesis}While there are reasonable arguments on both sides, I believe that essential treatment should be free or heavily [[subsidised]], with individuals contributing through insurance and paying for non-essential services. || Dù có những lập luận hợp lý ở cả hai phía, tôi tin rằng điều trị thiết yếu nên được miễn phí hoặc trợ giá mạnh, với việc cá nhân đóng góp qua bảo hiểm và tự chi trả cho các dịch vụ không thiết yếu. || Thesis nêu quan điểm trung gian rõ ràng – không mơ hồ.
+
+{topic}Those who believe individuals should pay argue that completely free healthcare places an enormous [[burden on]] [[public finances]]. || Những người tin rằng cá nhân nên tự chi trả lập luận rằng y tế hoàn toàn miễn phí đặt gánh nặng rất lớn lên tài chính công. || Câu chủ đề trình bày quan điểm thứ hai.
+As populations age and treatments become more advanced, costs rise every year, and governments must either raise taxes or cut spending elsewhere, such as on education. || Khi dân số già đi và phương pháp điều trị ngày càng tiên tiến, chi phí tăng mỗi năm, và chính phủ phải hoặc tăng thuế hoặc cắt giảm chi tiêu ở nơi khác, như giáo dục. || Lý do 1: tài chính, có chuỗi nhân quả.
+They also point out that when a service costs nothing, some people may [[overuse]] it, visiting doctors for minor problems and making waiting times longer for patients who are seriously ill. || Họ cũng chỉ ra rằng khi một dịch vụ không tốn tiền, một số người có thể lạm dụng nó, đi khám vì những vấn đề nhỏ và khiến thời gian chờ dài hơn cho những bệnh nhân bệnh nặng. || Lý do 2: lạm dụng dịch vụ.
+In their view, paying at least part of the cost encourages people to [[take responsibility for]] their own health. || Theo họ, việc trả ít nhất một phần chi phí khuyến khích mọi người có trách nhiệm với sức khỏe của chính mình. || Lý do 3: trách nhiệm cá nhân.
+
+{topic}On the other hand, supporters of free healthcare see [[access to]] medical treatment as a basic right rather than a product. || Mặt khác, những người ủng hộ y tế miễn phí coi việc được tiếp cận điều trị y tế là quyền cơ bản chứ không phải một món hàng. || Câu chủ đề trình bày quan điểm thứ nhất – đặt ở đoạn sau vì đây là bên người viết nghiêng về.
+Nobody chooses to develop cancer or to be injured in an accident, and the cost of treating such conditions can force ordinary families to sell their land or fall into debt. || Không ai chọn mắc ung thư hay bị thương trong tai nạn, và chi phí điều trị những tình trạng này có thể buộc các gia đình bình thường phải bán đất hoặc rơi vào nợ nần. || Lý do đạo đức + hậu quả kinh tế cụ thể.
+Free care also means that people seek help early, when conditions are cheaper and easier to treat, which can save public money [[in the long run]]. || Y tế miễn phí cũng có nghĩa là mọi người tìm kiếm sự giúp đỡ sớm, khi bệnh còn rẻ và dễ điều trị hơn, điều có thể tiết kiệm tiền công về lâu dài. || Phản bác trực tiếp lập luận tài chính của bên kia.
+For me, this second argument is decisive, because a system that makes the poor delay treatment ultimately costs society more. || Với tôi, lập luận thứ hai này mang tính quyết định, vì một hệ thống khiến người nghèo trì hoãn điều trị rốt cuộc sẽ khiến xã hội tốn kém hơn. || Câu thể hiện ý kiến riêng ngay trong thân bài.
+
+{conclusion}[[In conclusion]], although concerns about cost and overuse are understandable, I believe governments should guarantee free or low-cost essential healthcare. || Tóm lại, mặc dù lo ngại về chi phí và lạm dụng là dễ hiểu, tôi tin chính phủ nên đảm bảo y tế thiết yếu miễn phí hoặc chi phí thấp. || Nhắc lại quan điểm, thừa nhận bên kia.
+A mixed system, in which compulsory insurance covers serious treatment and patients pay for extras, offers a fair balance between [[affordability]] and responsibility. || Một hệ thống kết hợp, trong đó bảo hiểm bắt buộc chi trả điều trị nghiêm trọng và bệnh nhân tự trả cho dịch vụ thêm, mang lại sự cân bằng công bằng giữa khả năng chi trả và trách nhiệm. || Kết bài cụ thể hóa mô hình trong thesis.
+parans: Mở bài: nêu tầm quan trọng của vấn đề và quan điểm trung gian nghiêng về hỗ trợ của nhà nước.
+parans: Thân bài 1: ba lý do của phe "tự chi trả" – tài chính công, lạm dụng dịch vụ, trách nhiệm cá nhân – trình bày công bằng.
+parans: Thân bài 2: phe "miễn phí" – quyền cơ bản, nguy cơ phá sản, phát hiện sớm tiết kiệm chi phí; câu cuối nêu ý kiến riêng.
+parans: Kết bài: nhắc lại quan điểm, đề xuất mô hình kết hợp cân bằng hai phía.
+why: Bài viết đáp ứng đủ ba yêu cầu của dạng Discuss: hai quan điểm được phát triển đầy đủ ở hai đoạn riêng, và ý kiến cá nhân xuất hiện nhất quán ở mở bài, cuối thân bài 2 và kết bài. Lập luận "phát hiện sớm tiết kiệm chi phí" phản bác trực tiếp lý do tài chính của phe kia, tạo liên kết logic giữa hai đoạn.
+gram: How + S + should be + V3 + is one of the most + adj + N | Mệnh đề danh từ làm chủ ngữ. | How schools should be funded is one of the most difficult questions.
+gram: either raise X or cut Y | Cấu trúc lựa chọn song song. | Families must either earn more or spend less.
+gram: For me, this argument is decisive, because + mệnh đề | Đưa ý kiến cá nhân trong đoạn thân bài. | For me, safety is decisive, because accidents are irreversible.
+gram: a system in which + mệnh đề | Mệnh đề quan hệ với giới từ – văn phong học thuật. | a model in which students choose their own projects
+alt: free healthcare => publicly funded medical care
+alt: pay for their own medical treatment => cover their own medical costs
+alt: individuals => patients / citizens
+mis: Chỉ trình bày một quan điểm hoặc không nêu ý kiến riêng.
+mis: Ý kiến ở mở bài và kết bài mâu thuẫn nhau.
+mis: Viết "healthcares" – "healthcare" không đếm được.
+prac: Tự viết (40 phút): "Some people think that university education should be free for all students, while others think students should pay. Discuss both views and give your own opinion."
+
+### T2 t2-health-loneliness
+topic: health
+qtype: cause
+title: Why do young adults feel lonely?
+title_vi: Vì sao người trẻ cảm thấy cô đơn?
+q: Despite being more connected than ever through technology, many young adults say they often feel lonely. What are the reasons for this, and what can be done to address the problem?
+vi: Dù được kết nối hơn bao giờ hết nhờ công nghệ, nhiều người trẻ nói rằng họ thường cảm thấy cô đơn. Nguyên nhân của tình trạng này là gì, và có thể làm gì để giải quyết vấn đề?
+ask: Dạng Cause – Solution. Hai nhiệm vụ: nguyên nhân và giải pháp. Chú ý nghịch lý trong đề ("despite being more connected") – nguyên nhân nên giải thích vì sao kết nối công nghệ không thay thế được kết nối thực.
+idea: Nguyên nhân: tương tác trực tuyến hời hợt; so sánh bản thân với cuộc sống "hoàn hảo" trên mạng; sống xa gia đình vì học/làm; làm việc từ xa, ít không gian cộng đồng.
+idea: Giải pháp: không gian cộng đồng (câu lạc bộ, thể thao), nơi làm việc tạo gắn kết, giáo dục sử dụng mạng xã hội lành mạnh; dịch vụ hỗ trợ tâm lý.
+thesis: "This is mainly because online contact is often shallow and lifestyles have become more isolated, but communities, employers and individuals can all help to rebuild real-world connections."
+plan: Mở bài | Nêu nghịch lý + trả lời hai phần.
+plan: Thân bài 1 | Nguyên nhân: tương tác hời hợt, so sánh xã hội, lối sống cô lập.
+plan: Thân bài 2 | Giải pháp: cộng đồng, nơi làm việc, cá nhân.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | One major reason is that much online communication is shallow. | Nguyên nhân. | Thích, bình luận không thay thế trò chuyện sâu; so sánh với cuộc sống được tô vẽ khiến tự ti; di chuyển đến thành phố, làm từ xa – ít gặp người. | Người trẻ chuyển lên thành phố, làm việc ở nhà, có hàng trăm bạn trên mạng nhưng không ai để gọi khi ốm. | Giải thích nghịch lý của đề.
+para: Thân bài 2 | Addressing loneliness requires creating more opportunities for face-to-face contact. | Giải pháp. | Không gian cộng đồng giá rẻ (thư viện, câu lạc bộ, thể thao); doanh nghiệp tổ chức hoạt động gắn kết; cá nhân giới hạn mạng xã hội, chủ động liên lạc. | Câu lạc bộ chạy bộ miễn phí cuối tuần. | Giải pháp tương ứng với từng nguyên nhân.
+ans:
+It seems paradoxical that a generation with constant access to messaging apps and social media should report feeling lonely so often. || Có vẻ nghịch lý khi một thế hệ luôn có thể dùng ứng dụng nhắn tin và mạng xã hội lại thường xuyên cho biết họ cảm thấy cô đơn. || Mở bài nhấn vào nghịch lý của đề.
+{thesis}In my view, this is mainly because online contact is often [[superficial]] and modern lifestyles have become more isolated, but communities, employers and individuals can all help to rebuild real connections. || Theo tôi, điều này chủ yếu là vì liên lạc trực tuyến thường hời hợt và lối sống hiện đại trở nên cô lập hơn, nhưng cộng đồng, người sử dụng lao động và cá nhân đều có thể góp phần xây dựng lại các mối kết nối thực sự. || Thesis tóm tắt nguyên nhân và các bên tham gia giải pháp.
+
+{topic}One major reason is that much online communication lacks depth. || Một lý do lớn là phần lớn giao tiếp trực tuyến thiếu chiều sâu. || Câu chủ đề nguyên nhân 1.
+Liking a friend's photo or sending a quick emoji is not the same as a long conversation in which people share their worries, so young adults may have hundreds of online contacts but nobody to call when they are ill. || Thích một bức ảnh của bạn hay gửi một biểu tượng cảm xúc nhanh không giống như một cuộc trò chuyện dài trong đó mọi người chia sẻ nỗi lo, nên người trẻ có thể có hàng trăm người liên hệ trên mạng nhưng không có ai để gọi khi ốm. || Giải thích + ví dụ minh họa nghịch lý.
+Social media can also make loneliness worse by encouraging constant [[social comparison]], as users see carefully edited images of others enjoying parties and holidays. || Mạng xã hội cũng có thể khiến sự cô đơn trầm trọng hơn khi khuyến khích việc so sánh bản thân liên tục, khi người dùng nhìn thấy những hình ảnh được chỉnh sửa cẩn thận về người khác đang vui tiệc và du lịch. || Nguyên nhân 2: so sánh xã hội.
+In addition, many young people move to big cities for study or work, far from family and childhood friends, and the rise of [[remote work]] has removed one of the last places where adults regularly meet new people. || Thêm vào đó, nhiều người trẻ chuyển đến thành phố lớn để học hoặc làm việc, xa gia đình và bạn bè thời thơ ấu, và sự gia tăng của làm việc từ xa đã lấy đi một trong những nơi cuối cùng mà người trưởng thành thường xuyên gặp gỡ người mới. || Nguyên nhân 3: lối sống – nối với bối cảnh xã hội.
+
+{topic}Tackling loneliness therefore requires more opportunities for [[face-to-face]] contact. || Vì vậy, giải quyết sự cô đơn đòi hỏi nhiều cơ hội gặp gỡ trực tiếp hơn. || Câu chủ đề giải pháp – "therefore" nối logic với nguyên nhân.
+Local authorities could support affordable [[shared spaces]], such as libraries with evening events, community sports leagues and free weekend running clubs, where people can meet regularly without spending much money. || Chính quyền địa phương có thể hỗ trợ các không gian chung giá rẻ, như thư viện có sự kiện buổi tối, giải thể thao cộng đồng và câu lạc bộ chạy bộ miễn phí cuối tuần, nơi mọi người có thể gặp nhau thường xuyên mà không tốn nhiều tiền. || Giải pháp 1: cộng đồng – ví dụ cụ thể.
+Employers also have a role, since organising team activities and bringing remote staff together in person from time to time can help new employees build friendships. || Người sử dụng lao động cũng có vai trò, vì tổ chức hoạt động nhóm và thỉnh thoảng đưa nhân viên làm từ xa gặp mặt trực tiếp có thể giúp nhân viên mới xây dựng tình bạn. || Giải pháp 2: nơi làm việc – đối ứng nguyên nhân làm việc từ xa.
+Finally, individuals can make small changes, such as limiting time spent [[scrolling]] and making the effort to arrange a meal with a friend rather than simply messaging. || Cuối cùng, cá nhân có thể thực hiện những thay đổi nhỏ, như hạn chế thời gian lướt mạng và chủ động hẹn ăn với một người bạn thay vì chỉ nhắn tin. || Giải pháp 3: cá nhân – đối ứng nguyên nhân 1 và 2.
+
+{conclusion}[[In conclusion]], young adults feel lonely despite being digitally connected because online interaction is often shallow and modern life separates people physically. || Tóm lại, người trẻ cảm thấy cô đơn dù được kết nối số vì tương tác trực tuyến thường hời hợt và cuộc sống hiện đại khiến con người tách biệt về mặt vật lý. || Tóm tắt nguyên nhân.
+By creating places and occasions for people to meet in person, society can help technology [[complement]] real relationships rather than replace them. || Bằng cách tạo ra không gian và dịp để mọi người gặp mặt trực tiếp, xã hội có thể giúp công nghệ bổ trợ cho các mối quan hệ thực thay vì thay thế chúng. || Câu kết nâng tầm: công nghệ "bổ trợ" chứ không "thay thế".
+parans: Mở bài: khai thác nghịch lý trong đề; thesis nêu hai nguyên nhân chính và các bên giải quyết.
+parans: Thân bài 1: ba nguyên nhân – giao tiếp hời hợt, so sánh xã hội, lối sống cô lập (di cư, làm việc từ xa).
+parans: Thân bài 2: ba giải pháp theo ba bên – chính quyền, doanh nghiệp, cá nhân – mỗi giải pháp đối ứng một nguyên nhân.
+parans: Kết bài: tóm tắt và kết luận về vai trò bổ trợ của công nghệ.
+why: Bài viết giải thích thẳng vào nghịch lý của đề thay vì liệt kê nguyên nhân chung chung. Giải pháp được thiết kế đối ứng từng nguyên nhân (làm việc từ xa → doanh nghiệp tổ chức gặp mặt; lướt mạng → cá nhân hạn chế), tạo mạch lập luận chặt chẽ. Không đưa số liệu khảo sát không kiểm chứng.
+gram: It seems paradoxical that + S + should + V | "should" sau tính từ đánh giá – văn phong trang trọng. | It is surprising that he should resign so suddenly.
+gram: X is not the same as Y | So sánh để làm rõ khái niệm. | Hearing is not the same as listening.
+gram: one of the last places where + mệnh đề | Mệnh đề quan hệ chỉ nơi chốn. | Markets are one of the last places where people bargain.
+gram: help + O + V + rather than + V | Giúp điều gì xảy ra thay vì điều khác. | Good teachers help students think rather than memorise.
+alt: more connected than ever => constantly in touch online
+alt: feel lonely => experience loneliness / feel isolated
+alt: address the problem => tackle the issue / reduce loneliness
+mis: Chỉ đổ lỗi "because of social media" mà bỏ qua yếu tố lối sống.
+mis: Đưa giải pháp không liên quan tới nguyên nhân đã nêu.
+mis: Viết "lonely feeling" lặp lại – dùng "loneliness", "isolation".
+prac: Tự viết (40 phút): "Many people today have fewer close friends than in the past. Why is this happening, and how can people build stronger friendships?"
+
+### T2 t2-crime-parents-responsible
+topic: crime
+qtype: opinion
+title: Should parents be punished for their children's crimes?
+title_vi: Cha mẹ có nên bị phạt vì tội của con?
+q: Some people believe that when young people commit crimes, their parents should be punished. To what extent do you agree or disagree?
+vi: Một số người tin rằng khi người trẻ phạm tội, cha mẹ của họ nên bị trừng phạt. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion. Từ khóa: "young people" (cần giới hạn độ tuổi – trẻ vị thành niên), "parents should be PUNISHED" (trừng phạt, không chỉ "chịu trách nhiệm"). Quan điểm hợp lý: phần lớn không đồng ý với trừng phạt tự động, nhưng đồng ý cha mẹ cần tham gia vào việc khắc phục.
+idea: Đồng ý: cha mẹ có trách nhiệm giám sát; phạt sẽ khiến cha mẹ quan tâm hơn.
+idea: Không đồng ý: thanh thiếu niên có ý chí riêng; nhiều cha mẹ đã cố gắng; phạt tiền làm gia đình nghèo khó khăn hơn; trẻ có thể dùng điều đó để trả đũa cha mẹ.
+idea: Dung hòa: yêu cầu cha mẹ tham gia chương trình nuôi dạy con, bồi thường khi có sơ suất rõ ràng.
+thesis: "I mostly disagree: parents should only be penalised when there is clear neglect, and in most cases they should be supported rather than punished."
+plan: Mở bài | Paraphrase + không đồng ý phần lớn.
+plan: Thân bài 1 | Lập luận ủng hộ và giới hạn của nó.
+plan: Thân bài 2 | Lý do chính không đồng ý: ý chí riêng, phạt không công bằng và phản tác dụng.
+plan: Kết bài | Hỗ trợ và chỉ phạt khi sơ suất nghiêm trọng.
+para: Thân bài 1 | Supporters of this idea argue that parents are responsible for supervising their children. | Lập luận ủng hộ + giới hạn. | Cha mẹ bỏ mặc con có thể góp phần gây ra hành vi phạm tội; nguy cơ bị phạt có thể khiến họ quan tâm hơn. Đồng ý trong trường hợp sơ suất rõ ràng. | Cha mẹ để con mười ba tuổi đi chơi đêm liên tục, không biết con ở đâu. | Thừa nhận phần đúng, giới hạn phạm vi.
+para: Thân bài 2 | However, punishing parents automatically would be both unfair and counterproductive. | Không đồng ý. | Thanh thiếu niên có quyết định riêng, chịu ảnh hưởng bạn bè; nhiều cha mẹ đã làm hết sức; phạt tiền khiến gia đình nghèo thêm áp lực – yếu tố gây phạm tội. | Bà mẹ đơn thân làm hai công việc. | Lý do chính của thesis.
+ans:
+Youth crime is a serious concern in many societies, and some people argue that the parents of [[young offenders]] should face punishment for their children's actions. || Tội phạm thanh thiếu niên là mối lo ngại nghiêm trọng ở nhiều xã hội, và một số người cho rằng cha mẹ của những người phạm tội trẻ tuổi nên chịu hình phạt vì hành động của con mình. || Mở bài paraphrase đề.
+{thesis}I mostly disagree with this view, since parents should only be penalised in cases of clear [[neglect]], and in most situations they need support rather than punishment. || Tôi phần lớn không đồng ý với quan điểm này, vì cha mẹ chỉ nên bị xử phạt trong trường hợp bỏ bê rõ ràng, và trong hầu hết tình huống họ cần được hỗ trợ hơn là trừng phạt. || Thesis nêu mức độ và ngoại lệ.
+
+{topic}Supporters of this idea argue that parents are legally and morally responsible for supervising their children. || Những người ủng hộ ý kiến này lập luận rằng cha mẹ có trách nhiệm pháp lý và đạo đức trong việc giám sát con cái. || Câu chủ đề trình bày lập luận ủng hộ.
+If a mother or father allows a thirteen-year-old to stay out every night without knowing where the child is, it is reasonable to say that their lack of care has contributed to any crime that follows. || Nếu một người mẹ hay người cha để đứa con mười ba tuổi đi chơi mỗi đêm mà không biết con ở đâu, thì hợp lý khi nói rằng sự thiếu quan tâm của họ đã góp phần vào bất kỳ hành vi phạm tội nào xảy ra sau đó. || Ví dụ minh họa trường hợp sơ suất – số tuổi viết chữ.
+Supporters also claim that the threat of a fine would encourage such parents to [[take their duties more seriously|take something seriously]]. || Những người ủng hộ cũng cho rằng nguy cơ bị phạt tiền sẽ khuyến khích những cha mẹ như vậy nghiêm túc hơn với trách nhiệm của mình. || Lý do răn đe.
+In cases of obvious and [[repeated]] neglect, I accept that some form of penalty may be justified. || Trong trường hợp bỏ bê rõ ràng và lặp đi lặp lại, tôi chấp nhận rằng một hình thức xử phạt nào đó có thể là hợp lý. || Giới hạn phạm vi đồng ý – thể hiện "to what extent".
+
+{topic}However, punishing parents automatically would be both unfair and [[counterproductive]]. || Tuy nhiên, trừng phạt cha mẹ một cách tự động sẽ vừa bất công vừa phản tác dụng. || Câu chủ đề lập luận chính.
+Teenagers are capable of making their own decisions, and they are often influenced more by their friends than by their families. || Thanh thiếu niên có khả năng tự đưa ra quyết định, và các em thường chịu ảnh hưởng từ bạn bè nhiều hơn từ gia đình. || Lý do 1: ý chí riêng.
+Many parents of young offenders have done everything they reasonably can; a single mother working two jobs to pay the rent cannot watch her son every hour of the day. || Nhiều cha mẹ của những người phạm tội trẻ tuổi đã làm mọi điều họ có thể làm một cách hợp lý; một người mẹ đơn thân làm hai công việc để trả tiền thuê nhà không thể trông chừng con trai mọi giờ trong ngày. || Lý do 2: không công bằng – ví dụ giả định.
+Fining such a family would only increase its [[financial stress]], which is itself one of the factors that can push young people towards crime. || Phạt tiền một gia đình như vậy chỉ làm tăng áp lực tài chính của họ, điều mà bản thân nó là một trong những yếu tố có thể đẩy người trẻ đến với tội phạm. || Lý do 3: phản tác dụng – vòng lặp nguyên nhân.
+It would be more effective to offer [[parenting programmes]] and youth services that address the causes of the behaviour. || Sẽ hiệu quả hơn nếu cung cấp các chương trình hỗ trợ nuôi dạy con và dịch vụ thanh thiếu niên giải quyết nguyên nhân của hành vi. || Giải pháp thay thế.
+
+{conclusion}[[In conclusion]], while parents who seriously neglect their children may deserve some penalty, I disagree that parents should be punished whenever a young person commits a crime. || Tóm lại, dù những cha mẹ bỏ bê con nghiêm trọng có thể đáng bị xử phạt phần nào, tôi không đồng ý rằng cha mẹ nên bị trừng phạt mỗi khi một người trẻ phạm tội. || Nhắc lại quan điểm có giới hạn.
+Supporting families is a far better way to [[prevent]] youth crime than adding to their difficulties. || Hỗ trợ các gia đình là cách tốt hơn nhiều để phòng ngừa tội phạm thanh thiếu niên so với việc làm tăng thêm khó khăn của họ. || Câu kết cô đọng giải pháp.
+parans: Mở bài: paraphrase đề, thesis nêu "mostly disagree" với ngoại lệ là trường hợp bỏ bê rõ ràng.
+parans: Thân bài 1: trình bày lập luận ủng hộ (trách nhiệm giám sát, răn đe) với ví dụ, rồi giới hạn sự đồng ý vào trường hợp bỏ bê lặp lại.
+parans: Thân bài 2: ba lý do không đồng ý – ý chí riêng của thanh thiếu niên, bất công với cha mẹ đã cố gắng, phạt tiền phản tác dụng – và đề xuất giải pháp thay thế.
+parans: Kết bài: tóm tắt quan điểm và khẳng định hỗ trợ hiệu quả hơn trừng phạt.
+why: Bài viết trả lời chính xác "to what extent" bằng cách xác định rõ khi nào đồng ý (bỏ bê nghiêm trọng) và khi nào không. Lập luận "phạt tiền làm tăng áp lực tài chính – yếu tố gây phạm tội" tạo một vòng nhân quả thuyết phục, cho thấy chính sách có thể phản tác dụng. Ví dụ là tình huống giả định, không phải số liệu bịa.
+gram: face punishment for + N | Đối mặt với hình phạt vì điều gì. | Drivers face punishment for using phones while driving.
+gram: I accept that + S + may be + adj | Nhượng bộ có giới hạn trong văn học thuật. | I accept that some rules may be necessary.
+gram: which is itself one of the factors that + V | Mệnh đề quan hệ không xác định nhấn mạnh vòng nhân quả. | Stress causes poor sleep, which is itself a cause of stress.
+gram: It would be more effective to + V | Đề xuất phương án tốt hơn. | It would be more effective to teach drivers than to fine them.
+alt: be punished => be penalised / face legal consequences
+alt: young people => teenagers / juveniles / young offenders
+alt: commit crimes => break the law / offend
+mis: Viết "parents must be punish" – thiếu dạng V3: "be punished".
+mis: Không giới hạn "young people" – lẫn với người trưởng thành 25 tuổi.
+mis: Lập luận cảm tính "it is the parents' fault" mà không phân tích.
+prac: Tự viết (40 phút): "Some people think that schools should be held responsible for students' bad behaviour outside school. To what extent do you agree or disagree?"
+
+### T2 t2-economy-gig-work
+topic: economy
+qtype: posneg
+title: The rise of gig work
+title_vi: Sự gia tăng của công việc tự do theo nền tảng
+q: An increasing number of people work for app-based companies, for example as delivery riders or ride-hailing drivers, rather than having a permanent job. Is this a positive or negative development?
+vi: Ngày càng nhiều người làm việc cho các công ty dựa trên ứng dụng, chẳng hạn như tài xế giao hàng hay tài xế xe công nghệ, thay vì có một công việc cố định. Đây là xu hướng tích cực hay tiêu cực?
+ask: Dạng Positive/Negative development. Cần đánh giá rõ ràng và giải thích vì sao mặt này nặng ký hơn. Từ khóa: "app-based companies", "rather than having a permanent job" (so sánh với việc làm ổn định).
+idea: Tích cực: linh hoạt giờ giấc, thu nhập nhanh, dễ tham gia, công việc phụ cho sinh viên.
+idea: Tiêu cực: không bảo hiểm, không lương hưu, thu nhập không ổn định, rủi ro tai nạn, thuật toán quyết định thu nhập.
+idea: Đánh giá: tích cực như công việc tạm thời, tiêu cực nếu là nguồn thu nhập lâu dài duy nhất – cần luật bảo vệ.
+thesis: "Although gig work offers valuable flexibility, I consider it a largely negative development when it replaces secure employment, because workers carry most of the risks."
+plan: Mở bài | Paraphrase + đánh giá chủ yếu tiêu cực.
+plan: Thân bài 1 | Mặt tích cực: linh hoạt, dễ tiếp cận.
+plan: Thân bài 2 | Mặt tiêu cực nặng hơn: thiếu bảo đảm, rủi ro dồn lên người lao động.
+plan: Kết bài | Cần quy định bảo vệ.
+para: Thân bài 1 | There is no doubt that app-based work offers real benefits. | Lợi ích. | Tự chọn giờ làm, phù hợp sinh viên và người cần thu nhập thêm; không cần bằng cấp; người mất việc có thu nhập ngay. | Sinh viên giao đồ ăn buổi tối. | Thừa nhận mặt tích cực.
+para: Thân bài 2 | However, when this kind of work becomes a person's main source of income, the disadvantages become serious. | Tác hại. | Không bảo hiểm y tế, lương hưu, nghỉ phép; thu nhập phụ thuộc thuật toán, có thể bị khóa tài khoản; rủi ro tai nạn giao thông do áp lực tốc độ. | Tài xế bị tai nạn không có thu nhập trong thời gian điều trị. | Lý do đánh giá tiêu cực.
+ans:
+In many cities, it has become common to see delivery riders and ride-hailing drivers working for companies that operate entirely through smartphone apps. || Ở nhiều thành phố, việc thấy tài xế giao hàng và tài xế xe công nghệ làm việc cho các công ty hoạt động hoàn toàn qua ứng dụng điện thoại đã trở nên phổ biến. || Mở bài mô tả hiện tượng bằng hình ảnh quen thuộc.
+{thesis}Although this kind of [[gig work]] offers valuable flexibility, I believe it is a largely negative development when it replaces secure employment, because workers end up carrying most of the risks. || Mặc dù loại công việc tự do theo nền tảng này mang lại sự linh hoạt quý giá, tôi tin đây là xu hướng chủ yếu tiêu cực khi nó thay thế việc làm ổn định, vì người lao động rốt cuộc phải gánh phần lớn rủi ro. || Thesis đánh giá rõ ràng có điều kiện "when it replaces".
+
+{topic}There is no doubt that app-based work offers real benefits. || Không nghi ngờ gì việc làm qua ứng dụng mang lại những lợi ích thực sự. || Câu chủ đề mặt tích cực.
+Workers can choose when and how long they work, which suits students, parents with young children and people who want to [[top up]] their income in the evenings. || Người lao động có thể chọn khi nào và làm bao lâu, điều phù hợp với sinh viên, cha mẹ có con nhỏ và những người muốn kiếm thêm thu nhập vào buổi tối. || Lợi ích 1: linh hoạt – các nhóm hưởng lợi.
+Because these jobs require few formal qualifications, they also provide an immediate source of income for people who have lost their jobs or recently moved to a city. || Vì những công việc này đòi hỏi ít bằng cấp chính thức, chúng cũng mang lại nguồn thu nhập tức thời cho những người vừa mất việc hoặc mới chuyển đến thành phố. || Lợi ích 2: dễ tiếp cận.
+For consumers, the result is cheaper and more convenient services. || Với người tiêu dùng, kết quả là dịch vụ rẻ hơn và tiện lợi hơn. || Lợi ích cho xã hội.
+
+{topic}However, when this kind of work becomes someone's main source of income, the disadvantages become serious. || Tuy nhiên, khi loại công việc này trở thành nguồn thu nhập chính của một người, những bất lợi trở nên nghiêm trọng. || Câu chủ đề – điều kiện khiến đánh giá chuyển sang tiêu cực.
+Most gig workers are classified as [[self-employed]], so they usually receive no health insurance, paid holidays or pension contributions. || Hầu hết người làm việc tự do theo nền tảng được xếp vào diện tự doanh, nên họ thường không nhận được bảo hiểm y tế, ngày nghỉ có lương hay đóng góp lương hưu. || Bất lợi 1: thiếu phúc lợi.
+A rider who is injured in a traffic accident may therefore have no income at all while recovering. || Vì vậy, một tài xế bị thương trong tai nạn giao thông có thể hoàn toàn không có thu nhập trong thời gian hồi phục. || Ví dụ minh họa hậu quả.
+Moreover, earnings are controlled by [[algorithms]] that can change pay rates or [[deactivate]] accounts with little explanation, leaving workers with almost no [[bargaining power]]. || Hơn nữa, thu nhập bị kiểm soát bởi các thuật toán có thể thay đổi mức trả công hoặc khóa tài khoản mà gần như không giải thích, khiến người lao động hầu như không có sức thương lượng. || Bất lợi 2: mất quyền kiểm soát.
+In effect, the companies gain flexibility while the workers absorb the [[financial insecurity]]. || Về thực chất, các công ty có được sự linh hoạt trong khi người lao động gánh chịu sự bấp bênh tài chính. || Câu đúc kết lý do tiêu cực nặng hơn.
+
+{conclusion}[[In conclusion]], app-based work can be a useful option for people who need flexible or temporary income, but it is a negative trend when it replaces secure jobs. || Tóm lại, công việc qua ứng dụng có thể là lựa chọn hữu ích cho những người cần thu nhập linh hoạt hoặc tạm thời, nhưng là xu hướng tiêu cực khi nó thay thế những công việc ổn định. || Nhắc lại đánh giá có điều kiện.
+Governments should therefore require these companies to provide basic protections, such as accident insurance and transparent pay, so that flexibility does not come at the cost of security. || Vì vậy, chính phủ nên yêu cầu các công ty này cung cấp những bảo vệ cơ bản, như bảo hiểm tai nạn và cách trả công minh bạch, để sự linh hoạt không phải đánh đổi bằng sự an toàn. || Đề xuất chính sách nhất quán với lập luận.
+parans: Mở bài: mô tả hiện tượng; thesis đánh giá chủ yếu tiêu cực với điều kiện "khi thay thế việc làm ổn định".
+parans: Thân bài 1: ba lợi ích – linh hoạt, dễ tiếp cận, dịch vụ rẻ cho người tiêu dùng.
+parans: Thân bài 2: ba bất lợi – thiếu phúc lợi, phụ thuộc thuật toán, rủi ro dồn lên người lao động; câu cuối giải thích vì sao mặt tiêu cực nặng hơn.
+parans: Kết bài: nhắc lại đánh giá có điều kiện và đề xuất quy định bảo vệ.
+why: Dạng Positive/Negative đòi hỏi phải kết luận rõ ràng – bài viết làm điều đó và giải thích tiêu chí đánh giá (ai gánh rủi ro). Thân bài 1 công bằng với mặt tích cực, nhưng thân bài 2 có câu đúc kết "companies gain flexibility while workers absorb the insecurity" cho thấy vì sao tiêu cực nặng hơn. Không dùng số liệu bịa.
+gram: it has become common to + V | Mô tả xu hướng xã hội. | It has become common to pay by phone.
+gram: end up + V-ing | Rốt cuộc phải. | Small farmers end up selling at a loss.
+gram: leaving + O + with + N | Mệnh đề phân từ chỉ kết quả. | The storm destroyed the bridge, leaving villagers with no way out.
+gram: so that X does not come at the cost of Y | Mục đích + "at the cost of". | Growth should not come at the cost of the environment.
+alt: an increasing number of people => more and more people / a growing share of workers
+alt: permanent job => secure employment / a full-time contract
+alt: development => trend / change
+mis: Không nêu rõ tích cực hay tiêu cực – lỗi phổ biến nhất của dạng bài này.
+mis: Viết "gig economy workers is" – sai hòa hợp chủ vị.
+mis: Đưa con số thu nhập cụ thể không có nguồn.
+prac: Tự viết (40 phút): "More and more people are choosing to work as freelancers rather than for one company. Is this a positive or negative development?"
+
+### T2 t2-global-multinationals
+topic: globalization
+qtype: advdis
+title: Multinational companies in developing countries
+title_vi: Các công ty đa quốc gia ở các nước đang phát triển
+q: Many multinational companies are setting up factories and offices in developing countries. Do the advantages of this trend outweigh the disadvantages?
+vi: Nhiều công ty đa quốc gia đang mở nhà máy và văn phòng ở các nước đang phát triển. Lợi ích của xu hướng này có lớn hơn bất lợi không?
+ask: Dạng Advantages outweigh disadvantages. Phải so sánh và kết luận bên nào lớn hơn, không chỉ liệt kê. Viết từ góc nhìn nước sở tại (developing countries).
+idea: Lợi ích: việc làm, chuyển giao công nghệ, kỹ năng quản lý, xuất khẩu, thuế.
+idea: Bất lợi: lương thấp, điều kiện làm việc, ô nhiễm nếu quy định lỏng lẻo, lợi nhuận chuyển về nước mẹ, doanh nghiệp nội địa bị cạnh tranh.
+idea: Kết luận: lợi lớn hơn nếu nước sở tại có quy định tốt và đầu tư vào kỹ năng.
+thesis: "I believe the advantages generally outweigh the disadvantages, provided that host governments enforce labour and environmental standards."
+plan: Mở bài | Paraphrase + lợi lớn hơn, có điều kiện.
+plan: Thân bài 1 | Bất lợi: lao động giá rẻ, môi trường, lợi nhuận ra nước ngoài.
+plan: Thân bài 2 | Lợi ích lớn hơn: việc làm, kỹ năng, chuyển giao công nghệ, doanh nghiệp nội địa tham gia chuỗi cung ứng.
+plan: Kết bài | Kết luận và điều kiện.
+para: Thân bài 1 | Critics point out that multinationals often move to developing countries mainly because labour is cheap and regulations are weak. | Bất lợi. | Lương thấp, giờ làm dài; ô nhiễm nếu quy định lỏng; lợi nhuận chuyển ra nước ngoài; có thể rời đi khi chi phí tăng. | Nhà máy xả thải xuống sông. | Trình bày công bằng mặt trái.
+para: Thân bài 2 | Nevertheless, the benefits for host countries are significant and long-lasting. | Lợi ích nặng ký hơn. | Hàng triệu việc làm chính thức; kỹ năng quản lý và công nghệ lan tỏa; doanh nghiệp nội địa trở thành nhà cung cấp; tạo nguồn thu xuất khẩu. | Kỹ sư làm cho công ty điện tử nước ngoài rồi mở công ty riêng. | Lý do kết luận lợi lớn hơn.
+ans:
+Over the past three decades, many multinational corporations have moved parts of their production and services to developing countries such as Vietnam. || Trong ba thập kỷ qua, nhiều tập đoàn đa quốc gia đã chuyển một phần hoạt động sản xuất và dịch vụ sang các nước đang phát triển như Việt Nam. || Mở bài nêu bối cảnh – số "three decades" viết bằng chữ.
+{thesis}Although this trend has some drawbacks, I believe its advantages generally outweigh them, provided that [[host governments]] enforce labour and environmental standards. || Dù xu hướng này có một số mặt trái, tôi tin lợi ích của nó nhìn chung lớn hơn, với điều kiện chính phủ nước sở tại thực thi các tiêu chuẩn lao động và môi trường. || Thesis kết luận rõ + điều kiện.
+
+{topic}Critics point out that multinationals often choose developing countries mainly because labour is cheap and regulations are weak. || Những người chỉ trích chỉ ra rằng các công ty đa quốc gia thường chọn các nước đang phát triển chủ yếu vì lao động rẻ và quy định lỏng lẻo. || Câu chủ đề mặt trái.
+As a result, factory workers may face long hours and low wages, and some plants have been accused of releasing untreated waste into rivers. || Kết quả là công nhân nhà máy có thể phải làm việc nhiều giờ với mức lương thấp, và một số nhà máy đã bị cáo buộc xả chất thải chưa qua xử lý xuống sông. || Bất lợi 1–2: lao động và môi trường – "have been accused" thận trọng.
+Furthermore, much of the profit is sent back to the company's home country, and a firm may simply [[relocate]] to a cheaper country when wages rise, leaving thousands of people unemployed. || Hơn nữa, phần lớn lợi nhuận được chuyển về nước mẹ, và một công ty có thể đơn giản chuyển sang một nước rẻ hơn khi lương tăng, khiến hàng nghìn người thất nghiệp. || Bất lợi 3–4: lợi nhuận và tính bấp bênh.
+
+{topic}Nevertheless, the benefits for host countries are significant and long-lasting. || Tuy vậy, lợi ích đối với nước sở tại là đáng kể và lâu dài. || Câu chủ đề lợi ích – "long-lasting" đối lập với tính tạm thời của bất lợi.
+Foreign investment creates large numbers of [[formal jobs]], which usually pay more than agricultural work and offer [[social insurance]]. || Đầu tư nước ngoài tạo ra số lượng lớn việc làm chính thức, thường trả lương cao hơn làm nông và có bảo hiểm xã hội. || Lợi ích 1: việc làm – so sánh với lựa chọn thay thế thực tế.
+More importantly, local employees gain skills in management, engineering and quality control that stay in the country even if the company leaves. || Quan trọng hơn, nhân viên địa phương có được kỹ năng quản lý, kỹ thuật và kiểm soát chất lượng, những kỹ năng ở lại trong nước ngay cả khi công ty rời đi. || Lợi ích 2: kỹ năng – trả lời trực tiếp bất lợi "relocate".
+Many engineers who once worked for foreign electronics firms have gone on to start their own companies, and local suppliers that meet international standards can join [[global supply chains]]. || Nhiều kỹ sư từng làm cho các công ty điện tử nước ngoài đã tiếp tục thành lập công ty riêng, và các nhà cung cấp địa phương đáp ứng tiêu chuẩn quốc tế có thể tham gia chuỗi cung ứng toàn cầu. || Lợi ích 3: hiệu ứng lan tỏa.
+This [[knowledge transfer]] is what allows a developing economy to move beyond cheap assembly work over time. || Sự chuyển giao tri thức này chính là điều cho phép một nền kinh tế đang phát triển dần vượt khỏi công việc lắp ráp giá rẻ. || Câu đúc kết vì sao lợi ích lớn hơn.
+
+{conclusion}[[In conclusion]], while multinational companies can exploit cheap labour and weak regulation, the jobs, skills and technology they bring generally outweigh these disadvantages. || Tóm lại, dù các công ty đa quốc gia có thể khai thác lao động giá rẻ và quy định lỏng lẻo, việc làm, kỹ năng và công nghệ họ mang lại nhìn chung lớn hơn những bất lợi này. || Kết luận so sánh rõ ràng.
+To make sure the balance remains positive, governments should [[enforce]] fair working conditions and environmental rules while investing in the education of their workforce. || Để đảm bảo cán cân vẫn tích cực, chính phủ nên thực thi điều kiện làm việc công bằng và quy định môi trường, đồng thời đầu tư vào giáo dục lực lượng lao động. || Điều kiện từ thesis được cụ thể hóa.
+parans: Mở bài: bối cảnh và kết luận "lợi lớn hơn" có điều kiện.
+parans: Thân bài 1: bốn bất lợi – lao động, môi trường, lợi nhuận ra nước ngoài, nguy cơ rời đi – trình bày thận trọng.
+parans: Thân bài 2: ba lợi ích – việc làm chính thức, kỹ năng ở lại, hiệu ứng lan tỏa – và câu đúc kết giải thích vì sao lợi ích lâu dài hơn.
+parans: Kết bài: so sánh rõ ràng và điều kiện chính sách.
+why: Dạng "outweigh" cần so sánh, không chỉ liệt kê: bài viết đặt bất lợi trước rồi dùng lợi ích "lâu dài" (kỹ năng ở lại kể cả khi công ty rời đi) để trả lời trực tiếp bất lợi "relocate" – tạo sự so sánh có trọng lượng. Ngôn ngữ thận trọng ("have been accused") khi nói về sai phạm.
+gram: provided that + S + V | Điều kiện trong thesis. | The plan will work provided that funding is available.
+gram: have been accused of + V-ing | Bị động thận trọng khi nêu cáo buộc. | The company has been accused of avoiding tax.
+gram: skills that stay ... even if + mệnh đề | Mệnh đề quan hệ + điều kiện nhượng bộ. | knowledge that remains even if the teacher leaves
+gram: This X is what allows Y to + V | Câu chẻ nhấn mạnh nguyên nhân. | Hard work is what allows small firms to survive.
+alt: multinational companies => global corporations / foreign firms
+alt: developing countries => emerging economies / host countries
+alt: outweigh => are greater than / matter more than
+mis: Liệt kê ưu – nhược điểm mà không kết luận bên nào lớn hơn.
+mis: Viết từ góc nhìn công ty thay vì nước đang phát triển.
+mis: Viết "advantages outweighs" – chủ ngữ số nhiều: "outweigh".
+prac: Tự viết (40 phút): "More and more foreign students are studying at universities in developed countries. Do the advantages of this outweigh the disadvantages?"
+
+### T2 t2-science-private-funding
+topic: science
+qtype: twopart
+title: Privately funded scientific research
+title_vi: Nghiên cứu khoa học do tư nhân tài trợ
+q: A growing share of scientific research is now funded by private companies rather than governments. Why is this happening? Is it a positive or negative development?
+vi: Ngày càng nhiều nghiên cứu khoa học được các công ty tư nhân tài trợ thay vì chính phủ. Tại sao điều này xảy ra? Đây là xu hướng tích cực hay tiêu cực?
+ask: Dạng Two-part question (nguyên nhân + đánh giá). Trả lời cả hai câu hỏi, mỗi câu một đoạn thân bài. Đánh giá cần rõ ràng: có thể "tích cực có điều kiện" hoặc "tiêu cực nếu…".
+idea: Nguyên nhân: ngân sách nhà nước hạn chế; công ty công nghệ, dược có lợi nhuận lớn; nghiên cứu ứng dụng mang lại sản phẩm thương mại.
+idea: Tích cực: nhiều vốn hơn, tốc độ nhanh, sản phẩm thực tế.
+idea: Tiêu cực: chỉ nghiên cứu lĩnh vực có lợi nhuận; xung đột lợi ích; kết quả bất lợi có thể bị giấu; nghiên cứu cơ bản bị bỏ quên.
+thesis: "This shift is driven by tight public budgets and highly profitable industries, and I see it as a mixed development that is only positive if governments continue to fund independent research."
+plan: Mở bài | Paraphrase + trả lời ngắn hai câu hỏi.
+plan: Thân bài 1 | Nguyên nhân.
+plan: Thân bài 2 | Đánh giá: lợi ích và rủi ro, kết luận có điều kiện.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The main reason for this trend is that public research budgets have not kept pace with the cost of modern science. | Nguyên nhân. | Thiết bị đắt, chính phủ ưu tiên y tế, hạ tầng; công ty công nghệ và dược có lợi nhuận lớn, coi nghiên cứu là đầu tư cạnh tranh. | Công ty công nghệ đầu tư vào AI. | Trả lời câu hỏi 1.
+para: Thân bài 2 | This development brings clear benefits but also serious risks. | Đánh giá. | Lợi: vốn lớn, đưa phát minh ra thị trường nhanh. Rủi ro: chỉ chọn lĩnh vực có lời (bệnh hiếm, nước nghèo bị bỏ qua), xung đột lợi ích, kết quả xấu có thể không công bố. | Thuốc cho bệnh hiếm ít được đầu tư. | Trả lời câu hỏi 2 và dẫn tới kết luận có điều kiện.
+ans:
+In many fields, from artificial intelligence to medicine, an increasing proportion of research is now paid for by private companies rather than by the state. || Trong nhiều lĩnh vực, từ trí tuệ nhân tạo đến y học, một tỷ lệ ngày càng lớn nghiên cứu hiện được các công ty tư nhân chi trả thay vì nhà nước. || Mở bài paraphrase: "funded" → "paid for".
+{thesis}This shift is driven by tight public budgets and the huge profits of certain industries, and I see it as a mixed development that is positive only if governments continue to support independent research. || Sự chuyển dịch này được thúc đẩy bởi ngân sách công eo hẹp và lợi nhuận khổng lồ của một số ngành, và tôi coi đây là xu hướng lẫn lộn, chỉ tích cực nếu chính phủ tiếp tục hỗ trợ nghiên cứu độc lập. || Thesis trả lời cả hai câu hỏi.
+
+{topic}The main reason for this trend is that public research budgets have not [[kept pace with]] the rising cost of modern science. || Lý do chính của xu hướng này là ngân sách nghiên cứu công không theo kịp chi phí ngày càng tăng của khoa học hiện đại. || Câu chủ đề nguyên nhân chính.
+Advanced laboratories, powerful computers and large [[clinical trials]] are extremely expensive, and governments must balance research against urgent demands such as healthcare, pensions and infrastructure. || Phòng thí nghiệm tiên tiến, máy tính cực mạnh và các thử nghiệm lâm sàng quy mô lớn vô cùng tốn kém, và chính phủ phải cân đối nghiên cứu với các nhu cầu cấp bách như y tế, lương hưu và hạ tầng. || Giải thích vì sao nhà nước không đủ khả năng.
+At the same time, technology and pharmaceutical firms earn enormous profits and see research as an investment that keeps them ahead of their [[competitors]]. || Đồng thời, các công ty công nghệ và dược phẩm thu lợi nhuận khổng lồ và coi nghiên cứu là khoản đầu tư giúp họ đi trước các đối thủ cạnh tranh. || Nguyên nhân 2 – phía doanh nghiệp.
+For these companies, a successful discovery can be turned into a product and [[patented]], which makes the [[financial return]] potentially very large. || Với các công ty này, một phát hiện thành công có thể được biến thành sản phẩm và đăng ký bằng sáng chế, điều khiến lợi nhuận tài chính tiềm năng rất lớn. || Giải thích động cơ lợi nhuận.
+
+{topic}This development brings clear benefits but also serious risks. || Xu hướng này mang lại những lợi ích rõ ràng nhưng cũng có những rủi ro nghiêm trọng. || Câu chủ đề đánh giá.
+On the positive side, private money increases the total amount spent on research, and companies are often efficient at turning discoveries into useful products quickly. || Về mặt tích cực, tiền tư nhân làm tăng tổng số tiền chi cho nghiên cứu, và các công ty thường hiệu quả trong việc nhanh chóng biến phát hiện thành sản phẩm hữu ích. || Lợi ích.
+However, businesses naturally focus on areas that promise profits, so research into rare diseases or problems mainly affecting poor countries may be [[neglected]]. || Tuy nhiên, doanh nghiệp đương nhiên tập trung vào những lĩnh vực hứa hẹn lợi nhuận, nên nghiên cứu về bệnh hiếm hay những vấn đề chủ yếu ảnh hưởng đến các nước nghèo có thể bị bỏ quên. || Rủi ro 1: lệch hướng nghiên cứu.
+There is also a [[conflict of interest]] when a company funds research into its own products, as unfavourable results might not be published. || Cũng có xung đột lợi ích khi một công ty tài trợ nghiên cứu về chính sản phẩm của mình, vì kết quả bất lợi có thể không được công bố. || Rủi ro 2: minh bạch – "might" thận trọng.
+For these reasons, I believe private funding is only beneficial when it exists alongside strong public funding for [[basic research]]. || Vì những lý do này, tôi tin tài trợ tư nhân chỉ có lợi khi tồn tại song song với nguồn tài trợ công mạnh cho nghiên cứu cơ bản. || Kết luận đánh giá trong thân bài.
+
+{conclusion}[[In conclusion]], companies are funding more research because public budgets are stretched and scientific discoveries can be highly profitable. || Tóm lại, các công ty tài trợ nhiều nghiên cứu hơn vì ngân sách công eo hẹp và phát minh khoa học có thể mang lại lợi nhuận cao. || Tóm tắt câu trả lời 1.
+While this brings more money and faster innovation, governments must continue to fund independent research so that science serves the public interest, not only commercial goals. || Dù điều này mang lại nhiều tiền hơn và đổi mới nhanh hơn, chính phủ phải tiếp tục tài trợ nghiên cứu độc lập để khoa học phục vụ lợi ích công cộng, chứ không chỉ mục tiêu thương mại. || Tóm tắt câu trả lời 2 – nhất quán với thesis.
+parans: Mở bài: paraphrase hiện tượng; thesis trả lời ngắn gọn cả hai câu hỏi.
+parans: Thân bài 1: hai nguyên nhân – ngân sách công không theo kịp chi phí và động cơ lợi nhuận của doanh nghiệp (cạnh tranh, bằng sáng chế).
+parans: Thân bài 2: cân nhắc lợi ích (vốn, tốc độ) và hai rủi ro (lệch hướng nghiên cứu, xung đột lợi ích); kết luận có điều kiện.
+parans: Kết bài: tóm tắt hai câu trả lời, nhấn mạnh vai trò của nghiên cứu công độc lập.
+why: Với đề hai câu hỏi, bài viết dành mỗi thân bài cho một câu, giúp giám khảo thấy rõ cả hai đã được trả lời đầy đủ. Đánh giá "tích cực có điều kiện" được lập luận bằng hai rủi ro cụ thể. Ngôn ngữ thận trọng ("may be neglected", "might not be published") phù hợp khi bàn về khả năng chứ không khẳng định.
+gram: This shift is driven by + N | Bị động nêu động lực của thay đổi. | The rise in prices is driven by demand.
+gram: have not kept pace with + N | Không theo kịp. | Wages have not kept pace with inflation.
+gram: balance X against Y | Cân đối giữa hai thứ. | Parents must balance work against family time.
+gram: only beneficial when + S + exists alongside + N | Điều kiện trong đánh giá. | Technology is only useful when it exists alongside good teaching.
+alt: a growing share of => an increasing proportion of
+alt: funded by => paid for by / financed by
+alt: positive or negative development => beneficial or harmful trend
+mis: Chỉ trả lời một trong hai câu hỏi.
+mis: Không đưa ra đánh giá rõ ràng ở câu hỏi thứ hai.
+mis: Viết "researches" – "research" thường không đếm được.
+prac: Tự viết (40 phút): "In many countries, sports facilities are now built and run by private companies. Why is this happening? Is it a positive or negative development?"

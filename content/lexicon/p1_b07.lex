@@ -205,9 +205,11 @@ forms: overwatered
 
 @ neglect
 type: word
-vi: sự bỏ bê
-en: the state of not being looked after properly
+vi: (động từ) bỏ bê, xem nhẹ; (danh từ) sự bỏ bê
+en: to fail to give enough care or attention to someone or something; the state of not being cared for
 ex: The old house had suffered years of neglect. || Ngôi nhà cũ đã chịu nhiều năm bị bỏ bê.
+col: years of neglect; neglect your health; child neglect
+forms: neglected; neglecting; neglects
 
 @ cool down
 type: phrasal
