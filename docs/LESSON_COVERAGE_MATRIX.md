@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T18:52:42 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T18:56:24 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -54,15 +54,15 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Education | writing | 0 | 1 | 7 | 4 | 8 | 20 | broad |
 | Artificial intelligence | writing | 0 | 0 | 5 | 0 | 5 | 10 | broad |
 | Climate change | writing | 0 | 0 | 5 | 0 | 3 | 8 | broad |
-| Health | both | 0 | 1 | 7 | 2 | 8 | 18 | broad |
-| Employment | writing | 0 | 0 | 4 | 0 | 4 | 8 | broad |
-| Economy | writing | 0 | 0 | 5 | 3 | 2 | 10 | broad |
+| Health | both | 0 | 1 | 7 | 2 | 9 | 19 | broad |
+| Employment | writing | 0 | 0 | 4 | 0 | 7 | 11 | broad |
+| Economy | writing | 0 | 0 | 5 | 3 | 3 | 11 | broad |
 | Government | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Public spending | writing | 0 | 0 | 3 | 0 | 2 | 5 | mixed |
 | Crime | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
 | Advertising | both | 0 | 1 | 2 | 1 | 6 | 10 | broad |
 | Tourism | writing | 0 | 1 | 4 | 3 | 3 | 11 | broad |
-| Culture | writing | 0 | 1 | 5 | 2 | 2 | 10 | broad |
+| Culture | writing | 0 | 1 | 5 | 2 | 3 | 11 | broad |
 | Globalization | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
 | Urbanization | writing | 0 | 1 | 3 | 4 | 2 | 10 | broad |
 | Housing | writing | 0 | 0 | 3 | 1 | 3 | 7 | broad |
@@ -92,12 +92,12 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 ## Task 2 essay types
 
 * advdis: 15
-* cause: 13
-* discuss: 21
-* mixed: 2
-* opinion: 24
-* posneg: 12
-* problem: 12
+* cause: 14
+* discuss: 22
+* mixed: 3
+* opinion: 25
+* posneg: 13
+* problem: 13
 * twopart: 10
 
 ## Part 3 question types

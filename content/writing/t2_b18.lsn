@@ -1,0 +1,318 @@
+### T2 t2-health-apps-wearables
+topic: health
+qtype: posneg
+title: Monitoring health with apps and smartwatches
+title_vi: Theo dõi sức khỏe bằng ứng dụng và đồng hồ thông minh
+q: More and more people use mobile apps and smartwatches to monitor their health, such as their sleep, heart rate and daily steps. Is this a positive or negative development?
+vi: Ngày càng nhiều người dùng ứng dụng di động và đồng hồ thông minh để theo dõi sức khỏe, như giấc ngủ, nhịp tim và số bước đi mỗi ngày. Đây là xu hướng tích cực hay tiêu cực?
+ask: Dạng Positive/Negative. Tích cực: nâng cao nhận thức, tạo động lực, phát hiện bất thường sớm, dữ liệu cho bác sĩ. Tiêu cực: lo âu vì số liệu, độ chính xác hạn chế, tự chẩn đoán sai, quyền riêng tư dữ liệu sức khỏe. Đánh giá: tích cực nếu dùng như công cụ hỗ trợ, không thay thế bác sĩ.
+idea: Đếm bước, nhắc vận động → động lực.
+idea: Cảnh báo nhịp tim bất thường → đi khám sớm.
+idea: Lo lắng khi điểm giấc ngủ thấp; ám ảnh con số.
+idea: Thiết bị tiêu dùng không chính xác như thiết bị y tế.
+idea: Dữ liệu sức khỏe có thể bị chia sẻ cho công ty khác.
+thesis: "I believe this is mainly a positive development, as it encourages healthier habits and earlier medical advice, provided that people treat the data as a guide rather than a diagnosis."
+plan: Mở bài | Paraphrase + đánh giá.
+plan: Thân bài 1 | Tích cực.
+plan: Thân bài 2 | Tiêu cực + điều kiện.
+plan: Kết bài | Đánh giá.
+para: Thân bài 1 | The main benefit is that these devices make people more aware of their own health. | Tích cực. | Nhận thức, động lực; cảnh báo sớm; dữ liệu cho bác sĩ. | Đồng hồ cảnh báo nhịp tim bất thường. | Lý do tích cực.
+para: Thân bài 2 | However, there are some drawbacks. | Tiêu cực + điều kiện. | Lo âu vì con số; độ chính xác; tự chẩn đoán; quyền riêng tư; dùng như công cụ hướng dẫn. | Lo lắng vì "điểm giấc ngủ" thấp. | Đánh giá cân bằng.
+ans:
+Not long ago, people only learned about their heart rate or blood pressure during a visit to the doctor, but now millions check these figures on their wrists every day. || Cách đây không lâu, người ta chỉ biết nhịp tim hay huyết áp của mình khi đi khám bác sĩ, nhưng giờ hàng triệu người kiểm tra những chỉ số này trên cổ tay mỗi ngày. || Mở bài so sánh xưa – nay.
+{thesis}I believe this is mainly a positive development, as it encourages healthier habits and earlier medical advice, provided that people treat the data as a guide rather than a [[diagnosis]]. || Tôi tin đây chủ yếu là xu hướng tích cực, vì nó khuyến khích thói quen lành mạnh hơn và việc tìm lời khuyên y tế sớm hơn, với điều kiện mọi người coi dữ liệu là sự hướng dẫn chứ không phải chẩn đoán. || Thesis đánh giá + điều kiện.
+
+{topic}The main benefit is that these devices make people more aware of their own health. || Lợi ích chính là những thiết bị này khiến mọi người ý thức hơn về sức khỏe của chính mình. || Câu chủ đề tích cực.
+Seeing that you have walked only two thousand steps by evening, or that you slept for five hours, can be a powerful [[motivation]] to change your [[routine]]. || Thấy rằng đến tối bạn mới đi được hai nghìn bước, hay chỉ ngủ năm tiếng, có thể là động lực mạnh mẽ để thay đổi nếp sinh hoạt. || Lợi ích 1: động lực.
+Some smartwatches can also warn users about an unusually high or irregular heart rate, encouraging them to see a doctor before a minor problem becomes serious. || Một số đồng hồ thông minh còn có thể cảnh báo người dùng về nhịp tim cao bất thường hoặc không đều, khuyến khích họ đi khám trước khi một vấn đề nhỏ trở nên nghiêm trọng. || Lợi ích 2: cảnh báo sớm.
+In addition, patients with [[chronic]] conditions can share long-term records with their doctors, giving a clearer picture than a single check-up. || Ngoài ra, bệnh nhân mắc bệnh mãn tính có thể chia sẻ dữ liệu lâu dài với bác sĩ, cho bức tranh rõ ràng hơn so với một lần khám. || Lợi ích 3: dữ liệu cho bác sĩ.
+
+{topic}However, there are some [[drawbacks|drawback]]. || Tuy nhiên, cũng có một số nhược điểm. || Câu chủ đề tiêu cực.
+Constantly checking numbers can make some people [[anxious]]; a user who receives a poor "sleep score" may worry so much that they sleep even worse the next night. || Liên tục kiểm tra các con số có thể khiến một số người lo lắng; một người dùng nhận "điểm giấc ngủ" thấp có thể lo đến mức đêm sau ngủ còn tệ hơn. || Tiêu cực 1: lo âu.
+Consumer devices are also less [[accurate]] than medical equipment, so they may give false alarms or, more dangerously, false reassurance. || Thiết bị tiêu dùng cũng kém chính xác hơn thiết bị y tế, nên có thể đưa ra cảnh báo sai hoặc, nguy hiểm hơn, sự yên tâm sai lầm. || Tiêu cực 2: độ chính xác.
+Furthermore, health data is highly [[sensitive]], and users may not realise that companies can store it or share it with others. || Hơn nữa, dữ liệu sức khỏe rất nhạy cảm, và người dùng có thể không nhận ra rằng các công ty có thể lưu trữ hoặc chia sẻ nó với bên khác. || Tiêu cực 3: quyền riêng tư.
+These risks can be reduced if people use the devices to motivate themselves while relying on doctors for medical decisions, and if governments set clear rules on [[data protection]]. || Những rủi ro này có thể được giảm bớt nếu mọi người dùng thiết bị để tạo động lực cho bản thân trong khi dựa vào bác sĩ cho các quyết định y tế, và nếu chính phủ đặt ra quy định rõ ràng về bảo vệ dữ liệu. || Điều kiện.
+
+{conclusion}[[In conclusion]], health apps and smartwatches help people become more active and seek advice earlier, which I consider a positive change. || Tóm lại, ứng dụng sức khỏe và đồng hồ thông minh giúp mọi người năng động hơn và tìm lời khuyên sớm hơn, điều tôi coi là thay đổi tích cực. || Đánh giá chung.
+As long as users understand their [[limitations]] and their data is protected, these devices can be valuable partners in looking after our health. || Miễn là người dùng hiểu những hạn chế của chúng và dữ liệu được bảo vệ, những thiết bị này có thể là người bạn đồng hành quý giá trong việc chăm sóc sức khỏe. || Điều kiện.
+parans: Mở bài: so sánh xưa – nay; thesis đánh giá tích cực kèm điều kiện (hướng dẫn, không phải chẩn đoán).
+parans: Thân bài 1: ba lợi ích – động lực thay đổi thói quen, cảnh báo sớm, dữ liệu dài hạn cho bác sĩ.
+parans: Thân bài 2: ba nhược điểm – lo âu, độ chính xác, quyền riêng tư; điều kiện sử dụng và bảo vệ dữ liệu.
+parans: Kết bài: đánh giá chung và điều kiện.
+why: Bài viết đánh giá có điều kiện rõ ràng, nêu một rủi ro tinh tế ("false reassurance" – yên tâm sai lầm) và vấn đề dữ liệu sức khỏe. Các nhận định dùng "can", "may"; con số "two thousand steps", "five hours" chỉ là ví dụ minh họa (viết bằng chữ, không phải thống kê).
+gram: Not long ago, ... but now ... | Đối lập xưa – nay. | Not long ago, few people owned cars, but now traffic jams are common.
+gram: worry so much that + mệnh đề | Lo đến mức. | She worried so much that she couldn't eat.
+gram: rely on X for Y | Dựa vào X cho Y. | Rely on doctors for medical advice.
+alt: monitor their health => track their health
+alt: smartwatches => wearable devices
+alt: positive or negative => beneficial or harmful
+mis: Coi dữ liệu đồng hồ như kết quả xét nghiệm y khoa.
+mis: Viết "health datas" – "data" là danh từ không đếm được trong cách dùng phổ biến.
+mis: Đưa số liệu về độ chính xác không có nguồn.
+prac: Tự viết (40 phút): "More and more people use apps to track their spending. Is this a positive or negative development?"
+
+### T2 t2-job-security-vs-salary
+topic: employment
+qtype: discuss
+title: Job security or a high salary?
+title_vi: Công việc ổn định hay lương cao?
+q: Some people think that job security is the most important thing when choosing a job, while others believe that a high salary matters more. Discuss both views and give your own opinion.
+vi: Một số người cho rằng sự ổn định là điều quan trọng nhất khi chọn việc, trong khi những người khác tin rằng mức lương cao quan trọng hơn. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss both views. Ổn định: an tâm, kế hoạch dài hạn (vay mua nhà, nuôi con), sức khỏe tinh thần. Lương cao: tiết kiệm nhanh, cơ hội, tự do tài chính, phản ánh giá trị kỹ năng. Ý kiến: tùy giai đoạn cuộc đời và hoàn cảnh; ngoài ra còn yếu tố khác (học hỏi, ý nghĩa).
+idea: Ổn định: thu nhập đều, bảo hiểm, ít căng thẳng.
+idea: Ổn định quan trọng khi có gia đình, khoản vay.
+idea: Lương cao: tích lũy nhanh, đầu tư, giúp gia đình.
+idea: Lương cao thường đi kèm áp lực, rủi ro bị sa thải.
+idea: Ý kiến: người trẻ có thể ưu tiên học hỏi, lương; sau đó ưu tiên ổn định.
+thesis: "In my opinion, the right choice depends largely on a person's stage of life, although for most people a reasonable level of security is the foundation on which other goals are built."
+plan: Mở bài | Paraphrase + ý kiến.
+plan: Thân bài 1 | Quan điểm ổn định.
+plan: Thân bài 2 | Quan điểm lương cao + ý kiến.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | Those who prioritise job security value peace of mind and the ability to plan for the future. | Quan điểm 1. | An tâm, lập kế hoạch dài hạn; sức khỏe tinh thần; người có gia đình, khoản vay. | Vay mua nhà cần thu nhập ổn định. | Trình bày công bằng.
+para: Thân bài 2 | On the other hand, many people believe that a high salary is worth more than security. | Quan điểm 2 + ý kiến. | Tiết kiệm nhanh, đầu tư; phản ánh giá trị; lương cao đi kèm áp lực; ý kiến theo giai đoạn cuộc đời. | Người trẻ chọn startup lương cao. | Ý kiến có tiêu chí.
+ans:
+When choosing a career, many people face a difficult [[trade-off]] between a stable job with modest pay and a riskier position that offers much more money. || Khi chọn nghề, nhiều người đối mặt với sự đánh đổi khó khăn giữa một công việc ổn định với mức lương khiêm tốn và một vị trí rủi ro hơn nhưng trả nhiều tiền hơn. || Mở bài nêu sự đánh đổi.
+{thesis}In my opinion, the right choice depends largely on a person's stage of life, although for most people a reasonable level of security is the foundation on which other goals are built. || Theo tôi, lựa chọn đúng phụ thuộc phần lớn vào giai đoạn cuộc đời của mỗi người, dù với hầu hết mọi người, một mức độ ổn định hợp lý là nền tảng để xây dựng các mục tiêu khác. || Thesis: tùy giai đoạn + nền tảng ổn định.
+
+{topic}Those who prioritise [[job security]] value peace of mind and the ability to plan for the future. || Những người ưu tiên sự ổn định trong công việc coi trọng sự an tâm và khả năng lập kế hoạch cho tương lai. || Câu chủ đề quan điểm 1.
+A secure job with a regular income and benefits such as health insurance allows people to take out a [[mortgage]], start a family and make long-term commitments without constant worry about losing their job. || Một công việc ổn định với thu nhập đều đặn và các phúc lợi như bảo hiểm y tế cho phép mọi người vay mua nhà, lập gia đình và thực hiện các cam kết dài hạn mà không phải lo lắng thường trực về việc mất việc. || Lý do 1: kế hoạch dài hạn.
+Insecure employment, in contrast, can cause stress that affects both [[mental health]] and family life. || Ngược lại, việc làm bấp bênh có thể gây căng thẳng ảnh hưởng đến cả sức khỏe tinh thần lẫn đời sống gia đình. || Lý do 2: sức khỏe tinh thần.
+In uncertain economic times, a steady job may also be worth more than a high salary that could disappear suddenly. || Trong thời kỳ kinh tế bất ổn, một công việc vững vàng cũng có thể đáng giá hơn một mức lương cao có thể biến mất đột ngột. || Lý do 3: bối cảnh kinh tế.
+
+{topic}On the other hand, many people believe that a high salary is worth more than security. || Mặt khác, nhiều người tin rằng lương cao đáng giá hơn sự ổn định. || Câu chủ đề quan điểm 2.
+A well-paid job allows them to save quickly, invest, support relatives and achieve [[financial independence]] earlier in life. || Một công việc lương cao cho phép họ tiết kiệm nhanh, đầu tư, hỗ trợ người thân và đạt được sự độc lập tài chính sớm hơn trong đời. || Lý do 1: tài chính.
+High pay can also be seen as a fair reward for rare skills and hard work, and it may open doors to further opportunities. || Lương cao cũng có thể được coi là phần thưởng xứng đáng cho kỹ năng hiếm và sự chăm chỉ, và có thể mở ra những cơ hội khác. || Lý do 2: ghi nhận.
+However, such jobs often come with long hours, intense pressure and less protection if the company struggles. || Tuy nhiên, những công việc như vậy thường đi kèm giờ làm dài, áp lực cao và ít được bảo vệ nếu công ty gặp khó khăn. || Mặt trái.
+I believe young people without dependants can reasonably take more risks in exchange for higher pay and valuable experience, while those with families usually benefit more from [[stability]]. || Tôi tin rằng người trẻ chưa có người phụ thuộc có thể chấp nhận nhiều rủi ro hơn để đổi lấy lương cao và kinh nghiệm quý giá, trong khi những người đã có gia đình thường được lợi nhiều hơn từ sự ổn định. || Ý kiến theo giai đoạn.
+
+{conclusion}[[In conclusion]], job security offers peace of mind and the ability to plan, while a high salary offers faster financial progress but often greater risk and pressure. || Tóm lại, sự ổn định mang lại sự an tâm và khả năng lập kế hoạch, trong khi lương cao mang lại tiến bộ tài chính nhanh hơn nhưng thường đi kèm rủi ro và áp lực lớn hơn. || Tóm tắt hai quan điểm.
+The best choice depends on each person's [[circumstances]], although a basic level of security is something everyone needs. || Lựa chọn tốt nhất phụ thuộc vào hoàn cảnh của mỗi người, dù một mức độ ổn định cơ bản là điều mà ai cũng cần. || Ý kiến cuối.
+parans: Mở bài: sự đánh đổi; thesis nêu ý kiến theo giai đoạn cuộc đời và vai trò nền tảng của sự ổn định.
+parans: Thân bài 1: quan điểm ổn định – kế hoạch dài hạn (vay mua nhà, gia đình), sức khỏe tinh thần, bối cảnh kinh tế bất ổn.
+parans: Thân bài 2: quan điểm lương cao – độc lập tài chính, ghi nhận kỹ năng; mặt trái; ý kiến theo giai đoạn cuộc đời.
+parans: Kết bài: tóm tắt và ý kiến cuối.
+why: Bài viết không chọn một phía tuyệt đối mà đưa ra tiêu chí rõ ràng (giai đoạn cuộc đời, có người phụ thuộc hay không) – ý kiến có chiều sâu và thực tế. Từ vựng chính xác (trade-off, mortgage, dependants); không có số liệu bịa.
+gram: the foundation on which + S + be + V3 | Nền tảng để. | Trust is the foundation on which relationships are built.
+gram: take out a mortgage | Vay thế chấp mua nhà. | They took out a mortgage to buy a flat.
+gram: in exchange for + N | Để đổi lấy. | He accepted lower pay in exchange for more free time.
+alt: job security => stable employment
+alt: a high salary => good pay / a well-paid job
+alt: matters more => is more important
+mis: Chỉ trình bày một quan điểm.
+mis: Viết "a high salary job" – đúng là "a high-paying job" hoặc "a job with a high salary".
+mis: Nêu mức lương cụ thể như số liệu thật.
+prac: Tự viết (40 phút): "Some people think that it is better to work for a large company, while others prefer to work for a small one. Discuss both views and give your own opinion."
+
+### T2 t2-young-entrepreneurs
+topic: economy
+qtype: cause
+title: Why more young people start their own businesses
+title_vi: Vì sao nhiều người trẻ khởi nghiệp
+q: More and more young people want to start their own business rather than work for a company. What are the reasons for this, and what difficulties might they face?
+vi: Ngày càng nhiều người trẻ muốn tự khởi nghiệp thay vì làm việc cho một công ty. Lý do của xu hướng này là gì, và họ có thể gặp những khó khăn nào?
+ask: Dạng Causes – Problems. Lý do: muốn tự chủ, ý nghĩa; công nghệ giảm chi phí khởi nghiệp (bán hàng online, mạng xã hội); hình mẫu thành công; thị trường việc làm thiếu hấp dẫn. Khó khăn: thiếu vốn, thiếu kinh nghiệm quản lý, rủi ro thất bại, áp lực, thu nhập bấp bênh.
+idea: Tự làm chủ, linh hoạt, theo đuổi đam mê.
+idea: Bán hàng qua mạng, mạng xã hội – vốn ban đầu thấp.
+idea: Câu chuyện khởi nghiệp thành công truyền cảm hứng.
+idea: Khó khăn: vốn, kinh nghiệm quản lý, pháp lý, thuế.
+idea: Khó khăn: nhiều doanh nghiệp mới thất bại; áp lực tinh thần; gia đình phản đối.
+thesis: "Young people are drawn to starting businesses mainly by the desire for independence and by technology that has made it cheaper to begin, but they often struggle with limited capital, lack of experience and the high risk of failure."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Lý do.
+plan: Thân bài 2 | Khó khăn.
+plan: Kết bài | Tóm tắt + gợi ý.
+para: Thân bài 1 | The main reason is the desire for independence. | Lý do. | Tự chủ, ý nghĩa; công nghệ giảm chi phí; hình mẫu; việc làm thiếu hấp dẫn. | Bán đồ thủ công qua mạng xã hội từ phòng ngủ. | Giải thích động cơ.
+para: Thân bài 2 | However, starting a business is far from easy. | Khó khăn. | Thiếu vốn; thiếu kinh nghiệm quản lý, pháp lý; rủi ro thất bại; áp lực, thu nhập bấp bênh. | Doanh thu tháng đầu không đủ trả tiền thuê. | Phân tích thực tế.
+ans:
+For many young people today, the dream is no longer a secure position in a large corporation but a small business of their own, such as an online shop, a café or a technology start-up. || Với nhiều người trẻ ngày nay, ước mơ không còn là một vị trí ổn định trong một tập đoàn lớn mà là một doanh nghiệp nhỏ của riêng mình, như một cửa hàng trực tuyến, một quán cà phê hay một công ty khởi nghiệp công nghệ. || Mở bài nêu xu hướng.
+{thesis}They are drawn to this mainly by the desire for independence and by technology that has made it cheaper to begin, but they often struggle with limited [[capital]], lack of experience and the high risk of failure. || Họ bị thu hút chủ yếu bởi mong muốn được tự chủ và bởi công nghệ đã giúp việc bắt đầu rẻ hơn, nhưng họ thường gặp khó khăn với vốn hạn chế, thiếu kinh nghiệm và nguy cơ thất bại cao. || Thesis trả lời hai phần.
+
+{topic}The main reason is the desire for independence. || Lý do chính là mong muốn được tự chủ. || Câu chủ đề lý do.
+Many young people want to be their own boss, choose their working hours and build something that reflects their own ideas and values, rather than following instructions in a large organisation. || Nhiều người trẻ muốn làm chủ chính mình, tự chọn giờ làm và xây dựng điều gì đó phản ánh ý tưởng và giá trị của riêng họ, thay vì làm theo chỉ dẫn trong một tổ chức lớn. || Lý do 1: tự chủ.
+Technology has also lowered the barriers to [[entrepreneurship]]: a person can now sell [[handmade]] products through [[social media]] or an online marketplace from their bedroom, with very little [[start-up]] money. || Công nghệ cũng đã hạ thấp rào cản khởi nghiệp: giờ đây một người có thể bán sản phẩm thủ công qua mạng xã hội hay sàn thương mại điện tử ngay từ phòng ngủ, với rất ít vốn ban đầu. || Lý do 2: công nghệ.
+Success stories of young founders, widely shared online, make the path seem achievable. || Những câu chuyện thành công của các nhà sáng lập trẻ, được chia sẻ rộng rãi trên mạng, khiến con đường này có vẻ khả thi. || Lý do 3: hình mẫu.
+In addition, some graduates find that available jobs offer low pay and little [[job satisfaction]], which pushes them to create their own opportunities. || Ngoài ra, một số người tốt nghiệp thấy rằng những công việc sẵn có trả lương thấp và ít mang lại sự hài lòng, điều thúc đẩy họ tự tạo cơ hội cho mình. || Lý do 4: thị trường việc làm.
+
+{topic}However, starting a business is far from easy. || Tuy nhiên, khởi nghiệp không hề dễ dàng. || Câu chủ đề khó khăn.
+The first challenge is money: banks are often unwilling to lend to young people with no track record, so many rely on savings or family loans. || Thách thức đầu tiên là tiền: ngân hàng thường không sẵn lòng cho người trẻ chưa có thành tích vay vốn, nên nhiều người dựa vào tiền tiết kiệm hoặc vay gia đình. || Khó khăn 1: vốn.
+Young [[entrepreneurs]] may also lack experience in management, accounting, tax and legal requirements, and mistakes in these areas can be costly. || Các doanh nhân trẻ cũng có thể thiếu kinh nghiệm về quản lý, kế toán, thuế và các yêu cầu pháp lý, và sai lầm ở những lĩnh vực này có thể rất tốn kém. || Khó khăn 2: kinh nghiệm.
+Many new businesses fail within their first few years, and the uncertainty of an irregular income can create considerable stress, especially if relatives disapprove of the decision. || Nhiều doanh nghiệp mới thất bại trong vài năm đầu, và sự bấp bênh của thu nhập không đều có thể gây căng thẳng đáng kể, đặc biệt nếu người thân không tán thành quyết định đó. || Khó khăn 3: rủi ro, áp lực.
+
+{conclusion}[[In conclusion]], young people want to start businesses because they value independence, technology has made it easier to begin and successful founders inspire them. || Tóm lại, người trẻ muốn khởi nghiệp vì họ coi trọng sự tự chủ, công nghệ đã giúp việc bắt đầu dễ dàng hơn và những nhà sáng lập thành công truyền cảm hứng cho họ. || Tóm tắt lý do.
+Nevertheless, a lack of funding and experience means many will struggle, so [[mentoring]] programmes and access to small loans could help more of them succeed. || Tuy vậy, việc thiếu vốn và kinh nghiệm khiến nhiều người sẽ gặp khó khăn, nên các chương trình cố vấn và khả năng tiếp cận các khoản vay nhỏ có thể giúp nhiều người trong số họ thành công hơn. || Tóm tắt khó khăn + gợi ý.
+parans: Mở bài: ước mơ thay đổi từ tập đoàn sang doanh nghiệp riêng; thesis nêu lý do và khó khăn.
+parans: Thân bài 1: bốn lý do – tự chủ, công nghệ hạ rào cản, hình mẫu thành công, việc làm thiếu hấp dẫn.
+parans: Thân bài 2: ba khó khăn – vốn, kinh nghiệm quản lý và pháp lý, rủi ro thất bại và áp lực.
+parans: Kết bài: tóm tắt và gợi ý hỗ trợ.
+why: Bài viết trả lời đủ hai câu hỏi với lý do cụ thể, phù hợp bối cảnh (bán hàng qua mạng xã hội), và khó khăn thực tế. Nhận định "nhiều doanh nghiệp mới thất bại trong vài năm đầu" được nêu khái quát, không kèm số liệu.
+gram: no longer X but Y | Không còn là X mà là Y. | The goal is no longer profit but sustainability.
+gram: lowered the barriers to + N | Hạ thấp rào cản đối với. | The internet lowered the barriers to publishing.
+gram: unwilling to + V | Không sẵn lòng. | Many landlords are unwilling to rent to students.
+alt: start their own business => become entrepreneurs / set up a company
+alt: difficulties => challenges / obstacles
+alt: work for a company => be employed
+mis: Chỉ nêu lý do mà quên khó khăn.
+mis: Viết "open their own business" – tự nhiên hơn: "start/set up their own business".
+mis: Nêu tỷ lệ thất bại cụ thể không có nguồn.
+prac: Tự viết (40 phút): "More and more people are choosing to become freelancers. What are the reasons for this, and what difficulties might they face?"
+
+### T2 t2-factory-automation
+topic: employment
+qtype: problem
+title: Robots replacing factory workers
+title_vi: Robot thay thế công nhân nhà máy
+q: In many countries, robots and automated machines are replacing workers in factories. What problems does this cause, and what can be done to deal with them?
+vi: Ở nhiều quốc gia, robot và máy móc tự động đang thay thế công nhân trong các nhà máy. Điều này gây ra những vấn đề gì, và có thể làm gì để giải quyết chúng?
+ask: Dạng Problem – Solution. Vấn đề: mất việc của lao động ít kỹ năng, đặc biệt người lớn tuổi; khó chuyển nghề; bất bình đẳng tăng (chủ sở hữu lợi, công nhân thiệt); địa phương phụ thuộc nhà máy suy giảm. Giải pháp: đào tạo lại, giáo dục kỹ năng mới, hỗ trợ thu nhập khi chuyển đổi, chuyển đổi dần, chia sẻ lợi ích.
+idea: Công nhân dây chuyền lắp ráp mất việc.
+idea: Người trung niên khó học lại.
+idea: Lợi nhuận tăng cho chủ, lương công nhân giảm.
+idea: Thị trấn phụ thuộc một nhà máy suy tàn.
+idea: Giải pháp: đào tạo lại vận hành, bảo trì robot; trợ cấp; hợp tác doanh nghiệp – trường nghề.
+thesis: "Automation threatens the jobs of many low-skilled workers and may widen inequality, but its negative effects can be reduced through retraining, temporary income support and education that prepares people for new kinds of work."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Vấn đề.
+plan: Thân bài 2 | Giải pháp.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The most immediate problem is job loss among workers with limited skills. | Vấn đề. | Mất việc ở dây chuyền; người lớn tuổi khó chuyển nghề; bất bình đẳng; địa phương suy giảm. | Công nhân 45 tuổi lắp ráp điện thoại. | Phân tích hậu quả.
+para: Thân bài 2 | Several measures can help workers and communities adapt. | Giải pháp. | Đào tạo lại (vận hành, bảo trì máy); hỗ trợ thu nhập; giáo dục kỹ năng số; doanh nghiệp chia sẻ trách nhiệm. | Khóa học bảo trì robot do nhà máy tài trợ. | Giải pháp đa tầng.
+ans:
+Robots that can assemble products, weld metal and pack goods faster than any human are becoming common in factories, allowing companies to produce more at a lower cost. || Robot có thể lắp ráp sản phẩm, hàn kim loại và đóng gói hàng hóa nhanh hơn bất kỳ con người nào đang trở nên phổ biến trong các nhà máy, cho phép doanh nghiệp sản xuất nhiều hơn với chi phí thấp hơn. || Mở bài nêu bối cảnh.
+{thesis}However, [[automation]] threatens the jobs of many low-skilled workers and may widen inequality, but I believe its negative effects can be reduced through retraining, temporary income support and education that prepares people for new kinds of work. || Tuy nhiên, tự động hóa đe dọa việc làm của nhiều lao động ít kỹ năng và có thể làm gia tăng bất bình đẳng, nhưng tôi tin rằng tác động tiêu cực của nó có thể được giảm bớt thông qua đào tạo lại, hỗ trợ thu nhập tạm thời và giáo dục chuẩn bị cho con người những loại công việc mới. || Thesis: vấn đề + ba giải pháp.
+
+{topic}The most immediate problem is job loss among workers with limited skills. || Vấn đề cấp bách nhất là mất việc làm của những lao động có kỹ năng hạn chế. || Câu chủ đề vấn đề.
+Repetitive tasks on assembly lines are the easiest to automate, so the people who do them are often the first to be made [[redundant]]. || Những công việc lặp lại trên dây chuyền lắp ráp dễ tự động hóa nhất, nên những người làm các việc này thường là những người đầu tiên bị cho thôi việc. || Vấn đề 1: mất việc.
+Middle-aged workers face particular difficulties, because they may have worked in the same role for decades and find it hard to learn new skills or move to another city for work. || Lao động trung niên đặc biệt gặp khó khăn, vì họ có thể đã làm cùng một vị trí trong nhiều thập kỷ và khó học kỹ năng mới hay chuyển đến thành phố khác để làm việc. || Vấn đề 2: khó chuyển đổi.
+Meanwhile, the profits from higher [[productivity]] mainly go to company owners, which could increase the gap between rich and poor. || Trong khi đó, lợi nhuận từ năng suất cao hơn chủ yếu thuộc về chủ doanh nghiệp, điều có thể làm gia tăng khoảng cách giàu nghèo. || Vấn đề 3: bất bình đẳng.
+Towns that depend on a single factory may also suffer, as unemployed families spend less in local shops. || Những thị trấn phụ thuộc vào một nhà máy duy nhất cũng có thể chịu ảnh hưởng, khi các gia đình thất nghiệp chi tiêu ít hơn ở các cửa hàng địa phương. || Vấn đề 4: địa phương.
+
+{topic}Several measures can help workers and communities [[adapt]]. || Một số biện pháp có thể giúp người lao động và cộng đồng thích nghi. || Câu chủ đề giải pháp.
+The most important is [[retraining]]: governments and companies could fund courses that teach factory workers to operate, programme and maintain the new machines, so that some of them can move into these better-paid roles. || Quan trọng nhất là đào tạo lại: chính phủ và doanh nghiệp có thể tài trợ các khóa học dạy công nhân vận hành, lập trình và bảo trì máy móc mới, để một số người có thể chuyển sang những vị trí lương cao hơn này. || Giải pháp 1: đào tạo lại.
+While people are retraining or looking for work, [[unemployment benefits]] and job-search support can prevent families from falling into poverty. || Trong khi mọi người đang học lại hoặc tìm việc, trợ cấp thất nghiệp và hỗ trợ tìm việc có thể ngăn các gia đình rơi vào nghèo đói. || Giải pháp 2: hỗ trợ thu nhập.
+In the long term, schools should focus more on skills that machines find difficult, such as problem-solving, communication and creativity. || Về lâu dài, trường học nên tập trung hơn vào những kỹ năng mà máy móc khó làm được, như giải quyết vấn đề, giao tiếp và sáng tạo. || Giải pháp 3: giáo dục.
+Companies that benefit from automation should also share responsibility, for example by introducing machines gradually and helping [[affected]] staff find new positions. || Các doanh nghiệp hưởng lợi từ tự động hóa cũng nên chia sẻ trách nhiệm, chẳng hạn bằng cách đưa máy móc vào dần dần và giúp nhân viên bị ảnh hưởng tìm vị trí mới. || Giải pháp 4: trách nhiệm doanh nghiệp.
+
+{conclusion}[[In conclusion]], factory automation can cause job losses, especially for older and less skilled workers, and may increase inequality and harm local communities. || Tóm lại, tự động hóa nhà máy có thể gây mất việc, đặc biệt với lao động lớn tuổi và ít kỹ năng, và có thể làm tăng bất bình đẳng cũng như gây hại cho cộng đồng địa phương. || Tóm tắt vấn đề.
+Retraining, a strong safety net, forward-looking education and responsible business practices can help ensure that the benefits of [[technological progress]] are more widely shared. || Đào tạo lại, mạng lưới an sinh vững chắc, nền giáo dục hướng tới tương lai và cách làm kinh doanh có trách nhiệm có thể giúp đảm bảo lợi ích của tiến bộ công nghệ được chia sẻ rộng rãi hơn. || Tóm tắt giải pháp.
+parans: Mở bài: bối cảnh robot trong nhà máy; thesis nêu vấn đề và ba hướng giải pháp.
+parans: Thân bài 1: bốn vấn đề – mất việc với công việc lặp lại, khó khăn của lao động trung niên, bất bình đẳng, thị trấn phụ thuộc nhà máy.
+parans: Thân bài 2: bốn giải pháp – đào tạo lại, trợ cấp và hỗ trợ tìm việc, giáo dục kỹ năng con người, trách nhiệm doanh nghiệp.
+parans: Kết bài: tóm tắt vấn đề và giải pháp.
+why: Bài viết phân tích vấn đề ở nhiều cấp độ (cá nhân, nhóm tuổi, xã hội, địa phương) và giải pháp ở cả ngắn hạn (trợ cấp, đào tạo lại) lẫn dài hạn (giáo dục), kèm vai trò doanh nghiệp. Không có số liệu bịa; nhận định dùng "may", "could".
+gram: are often the first to be + V3 | Thường là những người đầu tiên bị. | Junior staff are often the first to be laid off.
+gram: skills that machines find difficult | Mệnh đề quan hệ với "find + adj". | tasks that children find boring
+gram: help ensure that + mệnh đề | Giúp đảm bảo rằng. | Clear rules help ensure that everyone is treated fairly.
+alt: replacing workers => taking over jobs from workers
+alt: automated machines => automation
+alt: deal with them => tackle these problems
+mis: Phản đối công nghệ tuyệt đối "we should ban robots".
+mis: Viết "robots are replacing the workers' jobs" – có thể, nhưng "replacing workers" ngắn gọn hơn.
+mis: Đưa số liệu việc làm bị mất không có nguồn.
+prac: Tự viết (40 phút): "In many countries, self-driving vehicles may soon replace taxi and truck drivers. What problems might this cause, and what can be done to deal with them?"
+
+### T2 t2-after-hours-messages
+topic: employment
+qtype: mixed
+title: Work messages after working hours
+title_vi: Tin nhắn công việc ngoài giờ làm
+q: Many employees are expected to reply to work emails and messages in the evenings and at weekends. Why does this happen, and should there be laws to prevent it?
+vi: Nhiều nhân viên bị kỳ vọng phải trả lời email và tin nhắn công việc vào buổi tối và cuối tuần. Tại sao điều này xảy ra, và có nên có luật để ngăn chặn nó không?
+ask: Dạng hỗn hợp (lý do + ý kiến). Lý do: điện thoại thông minh, nhóm chat công việc, văn hóa "luôn sẵn sàng", cạnh tranh, làm việc với múi giờ khác. Ý kiến: luật "quyền ngắt kết nối" có điều kiện – bảo vệ sức khỏe, nhưng cần linh hoạt cho tình huống khẩn cấp và ngành đặc thù; kết hợp chính sách công ty.
+idea: Lý do: nhóm chat công việc trên điện thoại cá nhân.
+idea: Lý do: sếp nhắn tối, nhân viên sợ bị đánh giá thấp nếu không trả lời.
+idea: Lý do: làm việc với đối tác khác múi giờ.
+idea: Ý kiến: nghỉ ngơi cần thiết, tránh kiệt sức; luật bảo vệ người yếu thế.
+idea: Ngoại lệ: y tế, cấp cứu, sự cố; trả lương làm thêm giờ.
+thesis: "This happens mainly because smartphones and a culture of constant availability have blurred working hours, and I believe a 'right to disconnect' law is justified, as long as it allows exceptions for genuine emergencies."
+plan: Mở bài | Paraphrase + thesis hai phần.
+plan: Thân bài 1 | Lý do.
+plan: Thân bài 2 | Ý kiến về luật + ngoại lệ.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The main reason is technology. | Lý do. | Điện thoại, nhóm chat; văn hóa luôn sẵn sàng, sợ bị đánh giá; múi giờ khác. | Sếp nhắn lúc mười giờ tối. | Giải thích nguyên nhân.
+para: Thân bài 2 | In my opinion, laws giving workers a right to disconnect would be beneficial. | Ý kiến. | Bảo vệ sức khỏe, tránh kiệt sức; cá nhân khó từ chối nên cần luật; ngoại lệ khẩn cấp, ngành đặc thù, trả lương. | Bác sĩ trực, sự cố hệ thống. | Lập trường có điều kiện.
+ans:
+For many office workers, the working day no longer ends when they leave the office, because messages from managers and colleagues keep arriving on their phones until late at night. || Với nhiều nhân viên văn phòng, ngày làm việc không còn kết thúc khi họ rời văn phòng, vì tin nhắn từ quản lý và đồng nghiệp tiếp tục đến điện thoại của họ cho tới tận khuya. || Mở bài nêu hiện tượng.
+{thesis}This happens mainly because smartphones and a culture of constant availability have blurred working hours, and I believe a "[[right to disconnect]]" law is justified, as long as it allows exceptions for genuine emergencies. || Điều này xảy ra chủ yếu vì điện thoại thông minh và văn hóa luôn sẵn sàng đã làm mờ ranh giới giờ làm việc, và tôi tin rằng luật về "quyền ngắt kết nối" là hợp lý, miễn là có ngoại lệ cho những tình huống khẩn cấp thực sự. || Thesis trả lời hai phần.
+
+{topic}The main reason is technology. || Lý do chính là công nghệ. || Câu chủ đề lý do.
+Since almost every employee now has a smartphone, and many companies use [[group chats|group chat]] instead of formal emails, it takes a manager only a few seconds to send a request at ten o'clock at night. || Vì gần như mọi nhân viên giờ đều có điện thoại thông minh, và nhiều công ty dùng nhóm chat thay cho email chính thức, quản lý chỉ mất vài giây để gửi một yêu cầu lúc mười giờ tối. || Lý do 1: công nghệ.
+This has created a culture in which being [[available]] at all times is seen as a sign of commitment, so employees fear that ignoring messages will make them look lazy or harm their chances of promotion. || Điều này đã tạo ra một văn hóa trong đó việc luôn sẵn sàng được coi là dấu hiệu của sự tận tâm, nên nhân viên sợ rằng phớt lờ tin nhắn sẽ khiến họ trông lười biếng hoặc ảnh hưởng đến cơ hội thăng tiến. || Lý do 2: văn hóa.
+In addition, companies that work with international partners may need responses from staff outside normal hours because of [[time differences]]. || Ngoài ra, các công ty làm việc với đối tác quốc tế có thể cần nhân viên phản hồi ngoài giờ làm bình thường do chênh lệch múi giờ. || Lý do 3: toàn cầu hóa.
+
+{topic}In my opinion, laws giving workers a right to disconnect would be [[beneficial]]. || Theo tôi, luật trao cho người lao động quyền ngắt kết nối sẽ có lợi. || Câu chủ đề ý kiến.
+Rest is essential for health, and people who are never able to switch off are more likely to suffer from stress and [[burnout]], which in the end reduces their productivity. || Nghỉ ngơi là thiết yếu cho sức khỏe, và những người không bao giờ có thể "tắt máy" dễ bị căng thẳng và kiệt sức hơn, điều cuối cùng làm giảm năng suất làm việc của họ. || Lý do 1: sức khỏe.
+Because individual employees, especially junior ones, rarely feel able to refuse their managers, a legal rule protects them in a way that personal choice cannot. || Vì từng nhân viên, đặc biệt là người mới, hiếm khi cảm thấy có thể từ chối quản lý, một quy định pháp luật bảo vệ họ theo cách mà lựa chọn cá nhân không làm được. || Lý do 2: cán cân quyền lực.
+However, such laws must be [[flexible]]. || Tuy nhiên, những luật như vậy phải linh hoạt. || Giới hạn.
+Some jobs, such as doctors on call or engineers responsible for essential systems, genuinely require contact outside normal hours, and in these cases workers should be fairly paid for being available. || Một số công việc, như bác sĩ trực hay kỹ sư phụ trách các hệ thống thiết yếu, thực sự cần liên lạc ngoài giờ, và trong những trường hợp này người lao động nên được trả lương công bằng cho việc sẵn sàng. || Ngoại lệ.
+
+{conclusion}[[In conclusion]], employees are increasingly contacted after work because smartphones make it easy and workplace culture rewards constant availability. || Tóm lại, nhân viên ngày càng bị liên lạc sau giờ làm vì điện thoại thông minh khiến việc đó trở nên dễ dàng và văn hóa nơi làm việc đề cao sự sẵn sàng liên tục. || Tóm tắt lý do.
+I believe a right-to-disconnect law, with sensible exceptions and fair pay for on-call work, would protect workers' health and help restore a healthy [[work-life balance]]. || Tôi tin rằng luật quyền ngắt kết nối, với các ngoại lệ hợp lý và trả lương công bằng cho công việc trực, sẽ bảo vệ sức khỏe người lao động và giúp khôi phục sự cân bằng lành mạnh giữa công việc và cuộc sống. || Ý kiến cuối.
+parans: Mở bài: hiện tượng tin nhắn đến khuya; thesis trả lời lý do và ý kiến về luật.
+parans: Thân bài 1: ba lý do – công nghệ (điện thoại, nhóm chat), văn hóa luôn sẵn sàng, chênh lệch múi giờ.
+parans: Thân bài 2: ý kiến ủng hộ luật – sức khỏe và kiệt sức, cán cân quyền lực; giới hạn và ngoại lệ cho ngành đặc thù kèm trả lương.
+parans: Kết bài: tóm tắt lý do và ý kiến có điều kiện.
+why: Bài viết xử lý câu hỏi hỗn hợp bằng một thân bài cho mỗi phần, có lập luận sắc bén về cán cân quyền lực (nhân viên mới khó từ chối – nên cần luật thay vì lựa chọn cá nhân) và ngoại lệ hợp lý. Không có số liệu bịa.
+gram: it takes + O + only a few seconds to + V | Chỉ mất vài giây để. | It takes me only a minute to reply.
+gram: a culture in which + mệnh đề | Văn hóa mà trong đó. | a culture in which mistakes are punished
+gram: protects them in a way that + N + cannot | Bảo vệ theo cách mà... không làm được. | Laws protect workers in a way that promises cannot.
+alt: reply to work messages => respond to work communications
+alt: in the evenings and at weekends => outside working hours
+alt: laws to prevent it => legal limits
+mis: Chỉ trả lời phần ý kiến mà bỏ qua "why".
+mis: Viết "answer the messages of work" – tự nhiên hơn: "reply to work messages".
+mis: Ủng hộ cấm tuyệt đối mà không xét ngành đặc thù.
+prac: Tự viết (40 phút): "Many students receive messages from teachers and classmates late at night. Why does this happen, and should schools set rules to prevent it?"
+
+### T2 t2-free-museums
+topic: culture
+qtype: opinion
+title: Should museums be free?
+title_vi: Bảo tàng có nên miễn phí?
+q: Some people believe that museums and art galleries should be free for everyone to visit. To what extent do you agree or disagree?
+vi: Một số người tin rằng bảo tàng và phòng trưng bày nghệ thuật nên miễn phí cho tất cả mọi người. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion. Đồng ý phần lớn. Lý do: văn hóa và giáo dục là quyền, người thu nhập thấp được tiếp cận, khách đến nhiều lần, lợi ích xã hội. Giới hạn: chi phí vận hành, bảo tồn; nguồn thu thay thế (ngân sách, tài trợ, quyên góp, triển lãm đặc biệt có phí, du khách nước ngoài). Đề xuất: miễn phí bộ sưu tập thường trực.
+idea: Bảo tàng lưu giữ di sản chung của cả cộng đồng.
+idea: Phí vào cửa ngăn gia đình nghèo, học sinh.
+idea: Miễn phí → ghé lại nhiều lần, ở lâu hơn.
+idea: Giới hạn: tiền bảo trì, nhân viên, bảo tồn hiện vật.
+idea: Đề xuất: miễn phí khu thường trực; triển lãm đặc biệt có phí; hộp quyên góp.
+thesis: "I largely agree that the main collections of public museums should be free, because access to culture should not depend on income, although charging for special exhibitions is a reasonable way to help cover costs."
+plan: Mở bài | Paraphrase + đồng ý phần lớn.
+plan: Thân bài 1 | Lý do đồng ý.
+plan: Thân bài 2 | Giới hạn + nguồn thu thay thế.
+plan: Kết bài | Nhắc lại.
+para: Thân bài 1 | The strongest argument for free entry is that museums belong to everyone. | Lý do đồng ý. | Di sản chung; công bằng tiếp cận; khách quay lại nhiều lần; lợi ích giáo dục. | Học sinh ghé bảo tàng sau giờ học. | Chứng minh lập trường.
+para: Thân bài 2 | However, running a museum is expensive. | Giới hạn + giải pháp. | Chi phí bảo tồn, nhân viên; nguồn thu khác: ngân sách, tài trợ, quyên góp, triển lãm đặc biệt, cửa hàng. | Triển lãm tạm thời có phí. | Thể hiện mức độ đồng ý.
+ans:
+Museums and galleries hold some of a nation's most precious treasures, from ancient artefacts to famous paintings, yet in many places visitors must pay a significant fee to see them. || Bảo tàng và phòng trưng bày lưu giữ một số báu vật quý giá nhất của một quốc gia, từ cổ vật đến những bức tranh nổi tiếng, vậy mà ở nhiều nơi du khách phải trả một khoản phí đáng kể để chiêm ngưỡng chúng. || Mở bài nêu nghịch lý.
+{thesis}I largely agree that the main collections of public museums should be free, because access to culture should not depend on income, although charging for special exhibitions is a reasonable way to help cover costs. || Tôi phần lớn đồng ý rằng các bộ sưu tập chính của bảo tàng công lập nên miễn phí, vì việc tiếp cận văn hóa không nên phụ thuộc vào thu nhập, dù thu phí cho các triển lãm đặc biệt là cách hợp lý để bù đắp chi phí. || Thesis: mức độ đồng ý + giới hạn.
+
+{topic}The strongest argument for free entry is that museums belong to everyone. || Lập luận mạnh nhất ủng hộ miễn phí vào cửa là bảo tàng thuộc về tất cả mọi người. || Câu chủ đề.
+The objects they display are part of our shared [[cultural heritage]], and public museums are often funded partly by taxes, so it seems unfair to make citizens pay again to see them. || Những hiện vật được trưng bày là một phần di sản văn hóa chung của chúng ta, và bảo tàng công lập thường được tài trợ một phần bằng tiền thuế, nên bắt người dân trả tiền lần nữa để xem chúng có vẻ không công bằng. || Lý do 1: di sản chung.
+Entrance fees can also [[deter]] low-income families, students and elderly people, who may then miss out on valuable learning experiences. || Phí vào cửa cũng có thể khiến các gia đình thu nhập thấp, học sinh sinh viên và người cao tuổi ngần ngại, những người khi đó có thể bỏ lỡ những trải nghiệm học tập quý giá. || Lý do 2: công bằng tiếp cận.
+When entry is free, people are more likely to [[drop in]] for half an hour, return several times and gradually develop a real interest in history or art. || Khi vào cửa miễn phí, mọi người có nhiều khả năng ghé vào nửa tiếng, quay lại nhiều lần và dần dần nảy sinh hứng thú thực sự với lịch sử hay nghệ thuật. || Lý do 3: thói quen thăm bảo tàng.
+A pupil who can visit a museum after school without asking parents for money, for example, may be inspired in ways that a textbook cannot achieve. || Chẳng hạn, một học sinh có thể ghé bảo tàng sau giờ học mà không phải xin tiền cha mẹ có thể được truyền cảm hứng theo những cách mà sách giáo khoa không làm được. || Ví dụ.
+
+{topic}However, running a museum is expensive. || Tuy nhiên, vận hành một bảo tàng rất tốn kém. || Câu chủ đề giới hạn.
+Ancient objects need careful [[conservation]], buildings must be maintained and staff must be paid, so free entry requires a reliable source of income. || Hiện vật cổ cần được bảo tồn cẩn thận, tòa nhà phải được bảo trì và nhân viên phải được trả lương, nên miễn phí vào cửa đòi hỏi một nguồn thu ổn định. || Lý do giới hạn.
+This can come from government funding, private [[sponsorship]] and voluntary donations, as well as from cafés and gift shops. || Nguồn thu này có thể đến từ ngân sách nhà nước, tài trợ tư nhân và quyên góp tự nguyện, cũng như từ quán cà phê và cửa hàng quà lưu niệm. || Nguồn thu thay thế.
+Charging a fee for temporary exhibitions, which are often costly to organise, would also allow museums to keep their permanent collections free while still raising [[revenue]]. || Thu phí cho các triển lãm tạm thời, vốn thường tốn kém để tổ chức, cũng sẽ cho phép bảo tàng giữ miễn phí bộ sưu tập thường trực trong khi vẫn tạo được nguồn thu. || Giải pháp kết hợp.
+
+{conclusion}[[In conclusion]], I believe public museums should allow everyone to see their main collections free of charge, as culture and history belong to the whole community. || Tóm lại, tôi tin rằng các bảo tàng công lập nên cho phép mọi người xem bộ sưu tập chính miễn phí, vì văn hóa và lịch sử thuộc về cả cộng đồng. || Nhắc lại lập trường.
+With public funding, donations and fees for special exhibitions, this goal is both fair and financially [[sustainable]]. || Với ngân sách công, quyên góp và phí cho các triển lãm đặc biệt, mục tiêu này vừa công bằng vừa bền vững về tài chính. || Tính khả thi.
+parans: Mở bài: nghịch lý báu vật chung nhưng phải trả phí; thesis đồng ý phần lớn kèm giới hạn.
+parans: Thân bài 1: ba lý do – di sản chung đã được tài trợ bằng thuế, công bằng tiếp cận, thói quen ghé thăm thường xuyên; ví dụ học sinh.
+parans: Thân bài 2: giới hạn chi phí vận hành và các nguồn thu thay thế; giải pháp thu phí triển lãm đặc biệt.
+parans: Kết bài: nhắc lại lập trường và tính khả thi.
+why: Bài viết đồng ý có mức độ, lập luận về công bằng ("trả tiền hai lần") thuyết phục, và giải quyết phản biện chi phí bằng mô hình thu phí chọn lọc cụ thể. Không có số liệu bịa.
+gram: yet + mệnh đề | Vậy mà (đối lập). | The tickets are expensive, yet the show is always full.
+gram: miss out on + N | Bỏ lỡ. | Children without internet miss out on online lessons.
+gram: in ways that + N + cannot achieve | Theo cách mà... không đạt được. | Travel teaches in ways that books cannot achieve.
+alt: free for everyone => free of charge
+alt: museums and art galleries => cultural institutions
+alt: visit => enter
+mis: Đồng ý tuyệt đối mà không giải thích nguồn tài chính.
+mis: Viết "museums should be free of fee" – đúng là "free of charge".
+mis: Nêu số lượt khách tăng cụ thể không có nguồn.
+prac: Tự viết (40 phút): "Some people believe that public libraries should stay open 24 hours a day. To what extent do you agree or disagree?"
