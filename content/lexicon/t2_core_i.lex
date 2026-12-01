@@ -150,6 +150,7 @@ type: word
 vi: sự phát hành, phân phối
 en: the process of supplying goods or films to shops or cinemas
 ex: The film had worldwide distribution. || Bộ phim được phát hành toàn cầu.
+col: the distribution of + N; uneven distribution; income distribution
 
 @ special effects
 type: collocation
@@ -236,6 +237,7 @@ type: word
 vi: chân thực, đích thực
 en: real and true to the original
 ex: The film offers an authentic picture of village life. || Bộ phim mang đến hình ảnh chân thực về cuộc sống làng quê.
+col: authentic food; authentic experience; feel authentic
 
 @ overtime
 type: word

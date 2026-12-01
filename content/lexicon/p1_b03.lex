@@ -41,6 +41,7 @@ type: word
 vi: thiết thực, tiện dụng
 en: useful and suitable for a particular purpose
 ex: A backpack is more practical than a suitcase for this trip. || Ba lô thiết thực hơn vali cho chuyến đi này.
+col: practical skills; practical experience; practical solution
 syn: convenient; useful; handy
 
 @ skim
@@ -48,6 +49,7 @@ type: word
 vi: đọc lướt
 en: to read something quickly to get the main idea
 ex: I skimmed the article before the meeting. || Tôi đọc lướt bài báo trước cuộc họp.
+col: skim through a text; skim the headlines; skim and scan
 use: Trong IELTS Reading: skim (lướt ý chính) vs scan (tìm thông tin cụ thể).
 forms: skimmed; skimming; skims
 syn: glance through; scan
@@ -65,6 +67,7 @@ type: word
 vi: thông tin sai lệch
 en: false or inaccurate information, especially when it spreads widely
 ex: Misinformation spreads quickly on social media. || Thông tin sai lệch lan truyền nhanh trên mạng xã hội.
+col: spread misinformation; online misinformation; combat misinformation
 use: Danh từ không đếm được. Gần nghĩa: disinformation (thông tin sai cố ý).
 syn: fake news; false information
 
@@ -81,6 +84,7 @@ type: word
 vi: sự kiên nhẫn
 en: the ability to wait or continue doing something without getting annoyed
 ex: Teaching young children requires a lot of patience. || Dạy trẻ nhỏ đòi hỏi rất nhiều kiên nhẫn.
+col: lose patience; have the patience to; require patience
 use: Tính từ: patient. have the patience to do something.
 
 @ be forgotten
@@ -109,6 +113,7 @@ type: word
 vi: làm xao nhãng
 en: to take someone's attention away from what they are doing
 ex: Notifications constantly distract me from my work. || Thông báo liên tục làm tôi xao nhãng khỏi công việc.
+col: distract someone from + N; easily distracted
 use: distract someone from something. Danh từ: distraction.
 forms: distracts; distracted; distracting
 
@@ -141,6 +146,7 @@ type: word
 vi: trân trọng, đánh giá cao
 en: to recognise the value or quality of something
 ex: You appreciate your health more as you get older. || Bạn trân trọng sức khỏe nhiều hơn khi lớn tuổi.
+col: really appreciate; appreciate the help; appreciate the value of
 forms: appreciated; appreciates; appreciating
 syn: value; recognise
 
@@ -258,6 +264,7 @@ type: word
 vi: thuyết phục, chân thật
 en: making you believe that something is true or real
 ex: His performance as a doctor was very convincing. || Vai bác sĩ của anh ấy rất thuyết phục.
+col: convincing argument; convincing evidence; not very convincing
 syn: believable; persuasive
 
 @ sweet and sour
@@ -312,6 +319,7 @@ type: word
 vi: quan tâm đến sức khỏe
 en: careful about your health, especially what you eat
 ex: Health-conscious customers are buying more organic food. || Khách hàng quan tâm đến sức khỏe mua nhiều thực phẩm hữu cơ hơn.
+col: health-conscious consumers; increasingly health-conscious
 
 @ junk food
 type: collocation

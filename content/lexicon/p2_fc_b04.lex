@@ -62,6 +62,7 @@ type: word
 vi: thất vọng
 en: unhappy because something was not as good as you hoped or did not happen
 ex: I was disappointed with my exam results. || Tôi thất vọng với kết quả thi của mình.
+col: deeply disappointed; disappointed with/in + N; disappointed that
 use: Người cảm thấy: disappointed; sự việc gây thất vọng: disappointing.
 
 @ get off work
@@ -157,6 +158,7 @@ type: word
 vi: bãi chôn lấp rác
 en: a place where rubbish is buried in the ground
 ex: Most plastic waste ends up in landfill. || Phần lớn rác nhựa cuối cùng nằm ở bãi chôn lấp.
+col: end up in landfill; landfill site; send to landfill
 
 @ bag a bargain
 type: idiom

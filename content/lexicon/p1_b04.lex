@@ -51,6 +51,7 @@ type: phrasal
 vi: dựa vào, phụ thuộc vào
 en: to need or depend on someone or something
 ex: Many students rely on part-time jobs to pay their rent. || Nhiều sinh viên dựa vào việc làm thêm để trả tiền nhà.
+col: rely heavily on; rely on public transport; rely on technology
 forms: relies on; relied on; relying on
 syn: depend on; count on
 
@@ -59,6 +60,7 @@ type: phrasal
 vi: truyền lại
 en: to give knowledge, skills or objects to someone younger or newer
 ex: Traditional crafts are passed on from parents to children. || Các nghề thủ công truyền thống được truyền lại từ cha mẹ sang con cái.
+col: pass on knowledge; pass on traditions; pass on to the next generation
 forms: passed on; passing on; passes on
 syn: hand down; transmit
 
@@ -114,6 +116,7 @@ type: collocation
 vi: mua sắm bốc đồng
 en: something you buy suddenly without planning
 ex: Supermarkets put sweets near the tills to encourage impulse purchases. || Siêu thị đặt kẹo gần quầy thanh toán để khuyến khích mua sắm bốc đồng.
+col: make impulse purchases; avoid impulse buying
 forms: impulse purchases; impulse buying
 syn: buying on impulse
 
@@ -183,6 +186,7 @@ type: collocation
 vi: thời gian sử dụng màn hình
 en: the amount of time spent using phones, computers or watching TV
 ex: Doctors recommend limiting children's screen time. || Bác sĩ khuyên nên hạn chế thời gian dùng màn hình của trẻ.
+col: limit screen time; reduce screen time; excessive screen time
 
 @ turn off notifications
 type: collocation
@@ -211,6 +215,7 @@ type: word
 vi: biến đổi hoàn toàn
 en: to change something completely, usually in a positive way
 ex: The internet has transformed the way we work. || Internet đã thay đổi hoàn toàn cách chúng ta làm việc.
+col: completely transformed; transformed into + N
 use: Danh từ: transformation. Mạnh hơn "change".
 forms: transformed; transforms; transforming
 syn: revolutionise; reshape
@@ -220,6 +225,7 @@ type: collocation
 vi: người bản xứ
 en: someone who learned a language as their first language
 ex: Talking to native speakers improved my listening skills. || Nói chuyện với người bản xứ cải thiện kỹ năng nghe của tôi.
+col: talk to native speakers; sound like a native speaker
 forms: native speakers
 
 @ get distracted
@@ -305,6 +311,7 @@ type: word
 vi: tiện lợi
 en: easy to use or suitable for your plans
 ex: Online banking is very convenient. || Ngân hàng trực tuyến rất tiện lợi.
+col: convenient location; convenient time; more convenient
 use: Danh từ: convenience. Không nói "I'm convenient" khi muốn nói mình rảnh – dùng "It's convenient for me".
 
 @ interrupt
@@ -332,6 +339,7 @@ type: word
 vi: phong cảnh
 en: the natural features of an area, such as mountains and forests
 ex: The scenery in Ha Giang is breathtaking. || Phong cảnh ở Hà Giang đẹp đến nghẹt thở.
+col: beautiful scenery; stunning scenery; mountain scenery
 use: Danh từ không đếm được (không nói "sceneries").
 
 @ get in and out

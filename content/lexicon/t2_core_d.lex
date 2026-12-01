@@ -28,12 +28,14 @@ type: collocation
 vi: khí thải carbon
 en: carbon dioxide released into the air, mainly from burning fuel
 ex: Countries have promised to cut carbon emissions. || Các quốc gia đã cam kết cắt giảm khí thải carbon.
+col: reduce carbon emissions; cut carbon emissions; carbon emissions targets
 
 @ sustainable
 type: word
 vi: bền vững
 en: able to continue for a long time without harming the environment or running out
 ex: We need more sustainable forms of transport. || Chúng ta cần những hình thức giao thông bền vững hơn.
+col: sustainable development; sustainable farming; environmentally sustainable
 use: Danh từ: sustainability.
 
 @ off the beaten track
@@ -53,6 +55,7 @@ type: word
 vi: cơ sở hạ tầng
 en: the basic systems a country needs, such as roads, water and electricity
 ex: Poor infrastructure limits economic growth. || Cơ sở hạ tầng kém hạn chế tăng trưởng kinh tế.
+col: transport infrastructure; invest in infrastructure; public infrastructure
 
 @ preserve
 type: word
@@ -67,6 +70,7 @@ type: word
 vi: quá tải, quá đông
 en: containing too many people
 ex: Popular beaches become overcrowded in summer. || Các bãi biển nổi tiếng trở nên quá tải vào mùa hè.
+col: overcrowded cities; overcrowded classrooms; overcrowded prisons
 
 @ leave the area
 type: collocation

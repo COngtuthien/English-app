@@ -34,6 +34,7 @@ type: collocation
 vi: gần như tăng gấp đôi
 en: to increase to nearly twice the original amount
 ex: Rice exports almost doubled over the decade. || Xuất khẩu gạo gần như tăng gấp đôi trong thập kỷ.
+col: almost doubled in size; almost doubled over the period
 forms: almost doubled; nearly doubled
 
 @ nearly triple
@@ -62,6 +63,7 @@ type: phrasal
 vi: chiếm (tỷ lệ)
 en: to form a particular part or amount of something
 ex: Tourism accounts for 10% of the country's income. || Du lịch chiếm 10% thu nhập của quốc gia.
+col: account for + % of; account for the largest share
 use: Động từ chuẩn cho biểu đồ tròn và bảng tỷ lệ.
 forms: accounted for; accounts for; accounting for
 syn: make up; represent; constitute
@@ -158,6 +160,7 @@ type: phrasal
 vi: chuyển đổi thành
 en: to change something so that it has a different use
 ex: The factory was converted into apartments. || Nhà máy được chuyển đổi thành căn hộ.
+col: be converted into flats; converted into a museum
 forms: converted into; converting into
 syn: turn into; transform into
 
@@ -166,5 +169,6 @@ type: word
 vi: thu hẹp, giảm đi
 en: to become smaller in size or amount
 ex: The share of income spent on food shrank steadily. || Tỷ lệ thu nhập chi cho thực phẩm thu hẹp dần.
+col: shrank considerably; shrank by half
 use: shrink – shrank – shrunk.
 forms: shrank; shrunk; shrinking

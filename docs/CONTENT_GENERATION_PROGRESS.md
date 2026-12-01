@@ -1,6 +1,6 @@
 # Content generation progress
 
-_Generated 2026-12-01T18:59:43. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
+_Generated 2026-12-01T19:00:39. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
 
 | Kind | Complete | Target | Remaining |
 |---|---:|---:|---:|

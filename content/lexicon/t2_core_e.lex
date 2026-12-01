@@ -142,6 +142,7 @@ type: word
 vi: bổ trợ, bổ sung
 en: to add something that makes another thing better or more complete
 ex: Online lessons can complement classroom teaching. || Bài học trực tuyến có thể bổ trợ cho việc dạy trên lớp.
+col: complement each other; perfect complement to + N
 use: Đừng nhầm với "compliment" (khen ngợi).
 
 @ young offenders

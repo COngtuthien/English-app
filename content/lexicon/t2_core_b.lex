@@ -64,6 +64,7 @@ type: word
 vi: thuật toán
 en: a set of rules a computer follows to make decisions or solve a problem
 ex: Social media algorithms decide which posts we see. || Thuật toán mạng xã hội quyết định những bài đăng chúng ta thấy.
+col: social media algorithms; recommendation algorithm
 forms: algorithms
 
 @ verify
@@ -112,6 +113,7 @@ type: collocation
 vi: khói thải (xe cộ)
 en: the gases that come out of a vehicle's engine
 ex: Exhaust fumes are a major cause of urban air pollution. || Khói thải là nguyên nhân chính gây ô nhiễm không khí đô thị.
+col: breathe in exhaust fumes; traffic exhaust fumes
 
 @ air quality
 type: collocation

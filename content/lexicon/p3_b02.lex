@@ -56,6 +56,7 @@ type: collocation
 vi: làm việc từ xa
 en: doing your job from home or another place outside the office
 ex: Remote work has become normal in the tech industry. || Làm việc từ xa đã trở nên bình thường trong ngành công nghệ.
+col: shift to remote work; remote work policy
 syn: working from home; telework
 
 @ repetitive tasks
@@ -75,6 +76,7 @@ type: collocation
 vi: tư duy phản biện
 en: the ability to analyse information carefully and form your own judgement
 ex: Schools should teach critical thinking, not just facts. || Trường học nên dạy tư duy phản biện, không chỉ dữ kiện.
+col: develop critical thinking; critical thinking skills
 
 @ automate
 type: word
@@ -146,6 +148,7 @@ type: word
 vi: việc chăm sóc trẻ
 en: looking after children while their parents are working
 ex: The cost of childcare is a major concern for young parents. || Chi phí chăm sóc trẻ là mối lo lớn với các bậc cha mẹ trẻ.
+col: affordable childcare; childcare costs; childcare centre
 
 @ supportive
 type: word
@@ -170,6 +173,7 @@ type: word
 vi: hiển hiện, dễ thấy
 en: able to be seen or noticed
 ex: The effects of climate change are becoming more visible. || Tác động của biến đổi khí hậu ngày càng hiển hiện rõ hơn.
+col: clearly visible; visible effects; become visible
 
 @ commercialised
 type: word

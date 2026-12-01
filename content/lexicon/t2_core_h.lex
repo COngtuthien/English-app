@@ -151,6 +151,7 @@ type: word
 vi: có lợi
 en: having a good effect
 ex: Regular exercise is beneficial to health. || Tập thể dục thường xuyên có lợi cho sức khỏe.
+col: beneficial to/for + N; mutually beneficial; highly beneficial
 
 @ talents
 type: word
@@ -219,6 +220,7 @@ type: collocation
 vi: sức khỏe cộng đồng
 en: the health of the population as a whole
 ex: Clean water is essential for public health. || Nước sạch thiết yếu cho sức khỏe cộng đồng.
+col: improve public health; public health campaign; threat to public health
 
 @ sedentary
 type: word

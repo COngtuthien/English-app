@@ -210,6 +210,7 @@ type: word
 vi: lo lắng, bồn chồn
 en: worried and nervous
 ex: She felt anxious before the interview. || Cô ấy lo lắng trước buổi phỏng vấn.
+col: feel anxious; anxious about + N; anxious to + V
 
 @ advertising revenue
 type: collocation

@@ -92,6 +92,7 @@ type: collocation
 vi: tiếng mẹ đẻ
 en: the first language that you learned as a child
 ex: Her mother tongue is Vietnamese, but she grew up in France. || Tiếng mẹ đẻ của cô ấy là tiếng Việt, nhưng cô ấy lớn lên ở Pháp.
+col: speak your mother tongue; lose your mother tongue
 syn: native language; first language
 
 @ fluent
@@ -99,6 +100,7 @@ type: word
 vi: lưu loát, trôi chảy
 en: able to speak a language easily and well
 ex: He's fluent in English and Japanese. || Anh ấy nói lưu loát tiếng Anh và tiếng Nhật.
+col: fluent in + language; fluent English; become fluent
 use: Danh từ: fluency.
 
 @ get in
@@ -188,6 +190,7 @@ type: phrasal
 vi: nghĩ ra, bịa ra
 en: to invent something such as a game, story or excuse
 ex: The children made up their own rules. || Bọn trẻ tự nghĩ ra luật chơi.
+col: make up + % of; be made up of
 forms: made up; making up
 
 @ creative

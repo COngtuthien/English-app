@@ -106,6 +106,7 @@ type: word
 vi: quý giá
 en: very valuable or important
 ex: Time with family is precious. || Thời gian bên gia đình thật quý giá.
+col: precious time; precious memories; precious resources
 
 @ composition
 type: word
@@ -144,6 +145,7 @@ type: word
 vi: biểu tượng
 en: something that represents an idea or quality
 ex: The dove is a symbol of peace. || Chim bồ câu là biểu tượng của hòa bình.
+col: a symbol of + N; national symbol; status symbol
 
 @ enclosure
 type: word

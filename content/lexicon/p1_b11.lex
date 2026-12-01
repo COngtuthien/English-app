@@ -73,6 +73,7 @@ type: collocation
 vi: loài có nguy cơ tuyệt chủng
 en: types of animals or plants that may soon disappear
 ex: The tiger is an endangered species. || Hổ là loài có nguy cơ tuyệt chủng.
+col: protect endangered species; critically endangered species
 
 @ carpenter
 type: word

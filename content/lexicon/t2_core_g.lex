@@ -100,6 +100,7 @@ type: word
 vi: khan hiếm
 en: not available in large amounts
 ex: Land is scarce in big cities. || Đất đai khan hiếm ở các thành phố lớn.
+col: scarce resources; water is scarce; increasingly scarce
 
 @ density
 type: word
@@ -149,6 +150,7 @@ type: collocation
 vi: dân số già hóa
 en: a population in which the proportion of older people is growing
 ex: An ageing population puts pressure on healthcare. || Dân số già hóa gây áp lực lên y tế.
+col: rapidly ageing population; cope with an ageing population
 
 @ retirees
 type: word

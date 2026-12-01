@@ -63,6 +63,7 @@ type: word
 vi: thỏa hiệp, nhượng bộ
 en: to accept less than you want in order to reach an agreement
 ex: Living with others means learning to compromise. || Sống với người khác nghĩa là học cách thỏa hiệp.
+col: reach a compromise; make compromises; a fair compromise
 
 @ socially isolated
 type: collocation

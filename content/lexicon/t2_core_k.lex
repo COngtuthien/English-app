@@ -28,6 +28,7 @@ type: word
 vi: sự bảo tồn
 en: the protection of buildings, nature or culture from damage
 ex: The money is spent on conservation of old buildings. || Tiền được chi cho việc bảo tồn các công trình cổ.
+col: wildlife conservation; conservation efforts; nature conservation
 
 @ proof of residence
 type: collocation

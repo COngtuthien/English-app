@@ -25,6 +25,7 @@ type: word
 vi: lớn hơn, nặng hơn (về tầm quan trọng)
 en: to be greater or more important than something else
 ex: The benefits of exercise far outweigh the risks. || Lợi ích của tập thể dục lớn hơn nhiều so với rủi ro.
+col: the benefits outweigh the costs; far outweigh
 use: Từ khóa của dạng đề "Do the advantages outweigh the disadvantages?". Không dùng "outweigh than".
 mis: Viết "the advantages are outweigh the disadvantages" – "outweigh" là động từ, không cần "are".
 forms: outweighs; outweighed
@@ -100,6 +101,7 @@ type: word
 vi: giải quyết, xử lý (vấn đề khó)
 en: to make a determined effort to deal with a difficult problem
 ex: Governments must work together to tackle climate change. || Các chính phủ phải hợp tác để giải quyết biến đổi khí hậu.
+col: tackle a problem; tackle climate change; tackle poverty
 forms: tackling; tackled
 syn: address; deal with; combat
 
@@ -108,6 +110,7 @@ type: collocation
 vi: nhà ở xã hội
 en: houses or flats owned by the government or a non-profit organisation and rented cheaply
 ex: The city plans to build ten thousand units of social housing. || Thành phố dự định xây mười nghìn căn nhà ở xã hội.
+col: build social housing; social housing scheme
 syn: public housing; affordable housing
 
 @ largely agree
@@ -123,6 +126,7 @@ type: collocation
 vi: cân bằng công việc – cuộc sống
 en: the right amount of time spent on work compared with time for family and personal life
 ex: Flexible hours help employees achieve a better work-life balance. || Giờ làm linh hoạt giúp nhân viên đạt sự cân bằng công việc – cuộc sống tốt hơn.
+col: achieve a work-life balance; healthy work-life balance; poor work-life balance
 
 @ unpaid leave
 type: collocation

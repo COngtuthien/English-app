@@ -84,6 +84,7 @@ type: word
 vi: phàn nàn
 en: to say that you are unhappy or not satisfied with something
 ex: Customers complained about the long queues. || Khách hàng phàn nàn về hàng dài chờ đợi.
+col: complain about + N; complain to + person
 use: complain about + N/V-ing; complain to + người. Danh từ: complaint.
 forms: complained; complains; complaining
 
@@ -151,6 +152,7 @@ type: word
 vi: sự trung thành
 en: the quality of staying firm in your support for someone
 ex: Loyalty is the most important thing in a friendship. || Lòng trung thành là điều quan trọng nhất trong tình bạn.
+col: brand loyalty; customer loyalty; loyalty to + N
 use: Tính từ: loyal (to someone).
 syn: faithfulness; commitment
 
@@ -189,6 +191,7 @@ type: word
 vi: hời hợt, bề ngoài
 en: not deep or serious; only concerned with obvious things
 ex: Social media friendships can be quite superficial. || Tình bạn trên mạng xã hội có thể khá hời hợt.
+col: superficial relationships; superficial knowledge; at a superficial level
 syn: shallow; surface-level
 
 @ open up
@@ -204,6 +207,7 @@ type: word
 vi: dễ đoán, đều đặn
 en: happening in a way you expect; not changing
 ex: Some people like a predictable routine. || Một số người thích một thói quen dễ đoán.
+col: predictable routine; highly predictable; predictable outcome
 syn: regular; routine
 
 @ head to
@@ -241,6 +245,7 @@ type: word
 vi: làm việc hiệu quả, năng suất
 en: achieving a lot in a period of time
 ex: I'm most productive in the early morning. || Tôi làm việc hiệu quả nhất vào sáng sớm.
+col: highly productive; productive day; productive land
 use: Danh từ: productivity.
 syn: efficient; effective
 
@@ -257,6 +262,7 @@ type: word
 vi: cứng nhắc
 en: not able to be changed; too strict
 ex: A rigid timetable leaves no room for rest. || Một thời gian biểu cứng nhắc không chừa chỗ để nghỉ ngơi.
+col: rigid rules; rigid schedule; rigid hierarchy
 syn: inflexible; strict
 
 @ stay on track
@@ -278,6 +284,7 @@ type: phrasal
 vi: cắt giảm
 en: to do or use less of something
 ex: I'm trying to cut down on sugar. || Tôi đang cố cắt giảm đường.
+col: cut down on sugar; cut down on spending; cut down on screen time
 forms: cut down on; cutting down on
 syn: reduce; limit
 
@@ -338,6 +345,7 @@ type: word
 vi: có tác dụng chữa lành, giúp thư giãn tinh thần
 en: helping you to feel calm and relaxed
 ex: Gardening can be very therapeutic. || Làm vườn có thể giúp thư giãn tinh thần rất tốt.
+col: therapeutic effect; therapeutic activity
 syn: relaxing; calming
 
 @ obsessed with
@@ -410,6 +418,7 @@ type: word
 vi: thư giãn
 en: to relax after a period of work or worry
 ex: I play the piano to unwind. || Tôi chơi piano để thư giãn.
+col: unwind after work; a chance to unwind; help you unwind
 syn: relax; wind down; chill out
 
 @ spare the time

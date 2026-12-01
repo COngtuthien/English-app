@@ -52,6 +52,7 @@ type: word
 vi: hạn chế, nhược điểm
 en: a disadvantage
 ex: The only drawback is the price. || Hạn chế duy nhất là giá cả.
+col: main drawback; serious drawback; the drawbacks of + N
 
 @ flag down
 type: phrasal

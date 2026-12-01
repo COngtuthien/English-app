@@ -186,6 +186,7 @@ type: collocation
 vi: năng lực hiểu biết truyền thông
 en: the ability to understand, question and evaluate media messages
 ex: Media literacy should be taught in schools. || Năng lực hiểu biết truyền thông nên được dạy ở trường.
+col: teach media literacy; improve media literacy
 
 @ news outlet
 type: collocation

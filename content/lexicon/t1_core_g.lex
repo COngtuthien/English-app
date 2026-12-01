@@ -86,6 +86,7 @@ type: collocation
 vi: mạng xã hội
 en: websites and apps for sharing content and communicating with others
 ex: Teenagers spend hours on social media. || Thanh thiếu niên dành hàng giờ trên mạng xã hội.
+col: on social media; social media platforms; post on social media
 
 @ industrial
 type: word

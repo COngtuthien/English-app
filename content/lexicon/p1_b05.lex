@@ -3,6 +3,7 @@ type: word
 vi: kỳ thực tập
 en: a period of work experience for students or graduates
 ex: She did a three-month internship at a law firm. || Cô ấy thực tập ba tháng tại một công ty luật.
+col: do an internship; summer internship; paid internship
 use: do an internship; an intern = thực tập sinh.
 
 @ network
@@ -147,6 +148,7 @@ type: word
 vi: chính xác
 en: correct and exact
 ex: The weather forecast was surprisingly accurate. || Dự báo thời tiết chính xác đến bất ngờ.
+col: accurate information; highly accurate; accurate figures
 use: Danh từ: accuracy. Trạng từ: accurately.
 syn: correct; precise
 
@@ -176,6 +178,7 @@ type: collocation
 vi: nhớ nhà
 en: to feel sad because you are away from home
 ex: Many international students get homesick in their first year. || Nhiều du học sinh nhớ nhà trong năm đầu tiên.
+col: feel homesick; get homesick
 forms: homesick
 
 @ permanently
@@ -234,6 +237,7 @@ type: word
 vi: sự linh hoạt
 en: the ability to change easily to suit different situations
 ex: Remote work offers more flexibility. || Làm việc từ xa mang lại sự linh hoạt hơn.
+col: greater flexibility; flexibility in + N; offer flexibility
 
 @ compete against yourself
 type: collocation

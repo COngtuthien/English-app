@@ -73,6 +73,7 @@ type: word
 vi: sự cải tạo, phục hồi
 en: helping someone return to a normal, law-abiding life
 ex: Prisons should focus on rehabilitation. || Nhà tù nên tập trung vào cải tạo.
+col: rehabilitation programmes; offender rehabilitation; focus on rehabilitation
 
 @ deter
 type: word

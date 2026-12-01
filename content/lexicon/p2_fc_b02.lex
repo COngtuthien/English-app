@@ -16,6 +16,7 @@ type: word
 vi: sống động, rõ nét
 en: producing very clear, strong images in your mind
 ex: She gave a vivid description of the festival. || Cô ấy mô tả lễ hội rất sống động.
+col: vivid memory; vivid colours; vivid description
 syn: lively; clear; colourful
 
 @ family tree
@@ -49,6 +50,7 @@ type: collocation
 vi: học phí
 en: money paid for teaching at a college or university
 ex: Tuition fees have risen sharply in recent years. || Học phí đã tăng mạnh trong những năm gần đây.
+col: pay tuition fees; university tuition fees; rising tuition fees
 
 @ set yourself a target
 type: collocation
@@ -76,6 +78,7 @@ type: word
 vi: tính tự kỷ luật
 en: the ability to make yourself do things you know you should do
 ex: Studying online requires a lot of self-discipline. || Học trực tuyến đòi hỏi rất nhiều tính tự kỷ luật.
+col: require self-discipline; lack self-discipline; strong self-discipline
 
 @ training schedule
 type: collocation

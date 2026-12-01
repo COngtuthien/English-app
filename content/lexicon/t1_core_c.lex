@@ -125,6 +125,7 @@ type: word
 vi: tỷ lệ
 en: a part of a whole, often expressed as a percentage
 ex: A large proportion of the budget was spent on housing. || Một tỷ lệ lớn ngân sách được chi cho nhà ở.
+col: a large proportion of; the proportion of + N; in proportion to
 
 @ give a breakdown of
 type: collocation

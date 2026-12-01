@@ -174,6 +174,7 @@ type: word
 vi: dễ lan tỏa (cảm xúc, nụ cười)
 en: (of a feeling) spreading quickly to other people
 ex: Her laughter is so infectious. || Tiếng cười của cô ấy rất dễ lan tỏa.
+col: infectious laugh; infectious enthusiasm
 syn: contagious
 
 @ grateful
@@ -181,6 +182,7 @@ type: word
 vi: biết ơn
 en: feeling thankful for something
 ex: I'm grateful for all your help. || Tôi biết ơn mọi sự giúp đỡ của bạn.
+col: deeply grateful; grateful for + N; grateful to + person
 use: grateful to someone for something. Danh từ: gratitude.
 
 @ live in the moment
@@ -195,6 +197,7 @@ type: word
 vi: hoàn cảnh
 en: the conditions that affect a situation or a person's life
 ex: She stayed positive despite difficult circumstances. || Cô ấy vẫn lạc quan dù hoàn cảnh khó khăn.
+col: under the circumstances; personal circumstances; in difficult circumstances
 
 @ photo walk
 type: collocation

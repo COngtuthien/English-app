@@ -3,6 +3,7 @@ type: word
 vi: linh hoạt
 en: able to change or be changed easily to suit different situations
 ex: A motorbike is the most flexible way to get around Hanoi. || Xe máy là cách linh hoạt nhất để di chuyển ở Hà Nội.
+col: flexible working hours; flexible approach; flexible schedule
 use: Danh từ: flexibility.
 
 @ weave through traffic
@@ -16,6 +17,7 @@ type: collocation
 vi: giờ cao điểm
 en: the busy time of day when many people are travelling to or from work
 ex: Avoid the main roads during rush hour. || Tránh các tuyến đường chính vào giờ cao điểm.
+col: during rush hour; rush-hour traffic; morning rush hour
 
 @ have a long way to go
 type: idiom
@@ -29,6 +31,7 @@ type: word
 vi: đáng tin cậy
 en: able to be trusted to work well or behave as expected
 ex: The trains here are cheap and reliable. || Tàu ở đây rẻ và đáng tin cậy.
+col: reliable source; reliable information; highly reliable
 use: Danh từ: reliability.
 
 @ cover
@@ -50,6 +53,7 @@ type: collocation
 vi: ùn tắc giao thông
 en: a situation in which roads are blocked by too many vehicles
 ex: Traffic congestion costs the city millions of dollars a year. || Ùn tắc giao thông khiến thành phố tốn hàng triệu đô mỗi năm.
+col: reduce traffic congestion; severe traffic congestion; cause traffic congestion
 syn: traffic jams; gridlock
 
 @ air pollution
@@ -57,6 +61,7 @@ type: collocation
 vi: ô nhiễm không khí
 en: harmful substances in the air
 ex: Air pollution in big cities causes breathing problems. || Ô nhiễm không khí ở các thành phố lớn gây ra các vấn đề hô hấp.
+col: reduce air pollution; severe air pollution; levels of air pollution
 
 @ environmentally conscious
 type: collocation
@@ -70,6 +75,7 @@ type: word
 vi: thiết yếu
 en: absolutely necessary
 ex: A good map is essential when hiking. || Một tấm bản đồ tốt là thiết yếu khi đi bộ đường dài.
+col: essential for + N; absolutely essential; essential services
 syn: vital; indispensable
 
 @ breathtaking
@@ -234,6 +240,7 @@ type: phrasal
 vi: kiệt sức (vì làm việc quá nhiều)
 en: to become extremely tired and unable to work well because of too much stress
 ex: Teachers who work too many hours often burn out. || Giáo viên làm việc quá nhiều giờ thường bị kiệt sức.
+col: suffer from burnout; risk of burnout; prevent burnout
 use: Danh từ: burnout.
 forms: burnt out; burned out; burning out; burnout
 
@@ -262,6 +269,7 @@ type: word
 vi: đủ khả năng (chi trả)
 en: to have enough money or time to do something
 ex: I can't afford a new car right now. || Hiện tại tôi không đủ tiền mua ô tô mới.
+col: can't afford to + V; afford a house; can afford the cost
 use: can/can't afford + N / to V. Tính từ: affordable.
 
 @ local food
@@ -339,6 +347,7 @@ type: collocation
 vi: giao thông công cộng
 en: buses, trains and other vehicles that everyone can use
 ex: Investing in public transport can reduce traffic jams. || Đầu tư vào giao thông công cộng có thể giảm ùn tắc.
+col: use public transport; improve public transport; free public transport
 
 @ broaden your horizons
 type: idiom

@@ -87,6 +87,7 @@ type: word
 vi: lao dốc, giảm mạnh đột ngột
 en: to fall suddenly and by a large amount
 ex: Visitor numbers plunged during the storm season. || Lượng khách lao dốc vào mùa bão.
+col: plunged to + number; plunged by + amount
 forms: plunged; plunging
 
 @ strong recovery

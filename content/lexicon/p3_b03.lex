@@ -104,6 +104,7 @@ type: collocation
 vi: khả năng duy trì sự chú ý
 en: the length of time someone can concentrate on something
 ex: Short videos may be reducing young people's attention span. || Video ngắn có thể đang làm giảm khả năng tập trung của người trẻ.
+col: short attention span; improve your attention span
 
 @ temptation
 type: word
@@ -134,6 +135,7 @@ type: word
 vi: sự kỳ thị, định kiến
 en: strong negative feelings that society has about a particular situation or quality
 ex: There is still a stigma attached to mental illness. || Vẫn còn sự kỳ thị đối với bệnh tâm thần.
+col: remove the stigma; social stigma; stigma attached to + N
 
 @ vintage
 type: word
@@ -158,6 +160,7 @@ type: word
 vi: vừa túi tiền, giá phải chăng
 en: cheap enough for people to be able to pay for it
 ex: The city needs more affordable housing. || Thành phố cần thêm nhà ở giá phải chăng.
+col: affordable housing; affordable prices; more affordable
 
 @ last mile
 type: collocation

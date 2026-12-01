@@ -50,6 +50,7 @@ type: word
 vi: miễn cưỡng, ngần ngại
 en: not wanting to do something
 ex: He was reluctant to leave the beach. || Anh ấy ngần ngại rời bãi biển.
+col: reluctant to + V; extremely reluctant; reluctant agreement
 use: reluctant to + V. Danh từ: reluctance.
 
 @ dependent on
@@ -57,6 +58,7 @@ type: collocation
 vi: phụ thuộc vào
 en: needing something in order to function
 ex: Many farmers are dependent on the weather. || Nhiều nông dân phụ thuộc vào thời tiết.
+col: heavily dependent on; financially dependent on
 use: Danh từ: dependence on.
 
 @ pendulum
@@ -98,6 +100,7 @@ type: word
 vi: vô giá
 en: extremely valuable or important
 ex: Those family photos are priceless to me. || Những bức ảnh gia đình đó vô giá với tôi.
+col: priceless memories; priceless experience
 mis: "priceless" không có nghĩa là "không có giá trị" – nghĩa là cực kỳ quý giá.
 
 @ reliability
@@ -132,6 +135,7 @@ type: word
 vi: sự kiên trì
 en: continuing to do something even when it is difficult
 ex: Success in IELTS takes persistence. || Thành công với IELTS đòi hỏi sự kiên trì.
+col: patience and persistence; show persistence
 syn: perseverance; determination
 
 @ achievement

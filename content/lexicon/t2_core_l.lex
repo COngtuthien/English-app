@@ -149,6 +149,7 @@ type: collocation
 vi: an ninh lương thực
 en: a situation in which everyone has reliable access to enough food
 ex: Climate change threatens food security. || Biến đổi khí hậu đe dọa an ninh lương thực.
+col: threaten food security; improve food security; national food security
 
 @ traditional knowledge
 type: collocation

@@ -163,6 +163,7 @@ type: word
 vi: nguồn thu, doanh thu
 en: income, especially money the government receives from taxes
 ex: Tax revenue pays for public services. || Nguồn thu từ thuế chi trả cho dịch vụ công.
+col: tax revenue; advertising revenue; generate revenue
 
 @ encourage
 type: word

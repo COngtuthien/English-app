@@ -80,6 +80,7 @@ type: word
 vi: đều đặn, ổn định
 en: at a regular and even rate
 ex: The population grew steadily throughout the period. || Dân số tăng đều trong suốt giai đoạn.
+col: rise steadily; increase steadily; grow steadily
 
 @ surge
 type: word

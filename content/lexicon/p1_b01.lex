@@ -99,6 +99,7 @@ type: word
 vi: đầy thử thách, khó nhưng thú vị
 en: difficult in a way that tests your ability, often in a positive way
 ex: Learning a new language is challenging but rewarding. || Học một ngôn ngữ mới đầy thử thách nhưng đáng giá.
+col: challenging task; challenging situation; find something challenging
 use: Mang sắc thái tích cực hơn "difficult". Hay đi với "but rewarding".
 syn: demanding; tough; testing
 
@@ -186,6 +187,7 @@ type: collocation
 vi: kỹ năng mềm
 en: personal skills such as communication, teamwork and time management
 ex: Employers increasingly value soft skills as much as qualifications. || Nhà tuyển dụng ngày càng coi trọng kỹ năng mềm ngang với bằng cấp.
+col: develop soft skills; employers value soft skills
 syn: people skills; interpersonal skills
 
 @ meet a deadline
@@ -202,6 +204,7 @@ type: phrasal
 vi: theo kịp
 en: to move or progress at the same speed as someone or something
 ex: It's hard to keep up with all the changes in technology. || Thật khó để theo kịp mọi thay đổi trong công nghệ.
+col: keep up with the news; keep up with technology; keep up with demand
 forms: keeping up with; kept up with; keeps up with
 syn: stay on top of; not fall behind
 
@@ -210,6 +213,7 @@ type: phrasal
 vi: giải quyết, xử lý
 en: to take action to solve a problem or complete a task
 ex: She deals with customer complaints every day. || Cô ấy xử lý các khiếu nại của khách hàng mỗi ngày.
+col: deal with a problem; deal with stress; deal with complaints
 forms: dealing with; dealt with; deals with
 syn: handle; cope with; tackle
 
@@ -247,6 +251,7 @@ type: phrasal
 vi: thả lỏng, không nghĩ về công việc
 en: to stop thinking about work or problems and relax
 ex: I find it hard to switch off after a busy day. || Tôi thấy khó thả lỏng sau một ngày bận rộn.
+col: switch off completely; switch off from work
 use: Nghĩa đen là "tắt (thiết bị)"; nghĩa bóng = thư giãn tinh thần.
 syn: unwind; relax; wind down
 
@@ -287,6 +292,7 @@ type: collocation
 vi: cơ hội việc làm
 en: chances to get a job
 ex: Big cities offer more job opportunities for graduates. || Các thành phố lớn mang lại nhiều cơ hội việc làm hơn cho sinh viên mới tốt nghiệp.
+col: create job opportunities; limited job opportunities; better job opportunities
 forms: job opportunity; employment opportunities
 syn: job openings; career opportunities
 
@@ -393,6 +399,7 @@ type: word
 vi: điều xa xỉ
 en: something pleasant and expensive that you do not really need
 ex: For students, eating out is a luxury. || Với sinh viên, ăn ngoài là một điều xa xỉ.
+col: a luxury item; luxury goods; can't afford the luxury of
 use: Tính từ: luxurious (sang trọng).
 syn: treat; indulgence
 

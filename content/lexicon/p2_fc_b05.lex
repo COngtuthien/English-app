@@ -67,6 +67,7 @@ type: word
 vi: lòng biết ơn
 en: the feeling of being thankful
 ex: She expressed her gratitude to the doctors. || Cô ấy bày tỏ lòng biết ơn tới các bác sĩ.
+col: express gratitude; deep gratitude; a sense of gratitude
 
 @ catch someone's attention
 type: collocation
@@ -118,6 +119,7 @@ type: collocation
 vi: quan điểm, góc nhìn
 en: a particular way of thinking about something
 ex: From a business point of view, the plan makes sense. || Từ góc độ kinh doanh, kế hoạch là hợp lý.
+col: from my point of view; a different point of view; see someone's point of view
 
 @ change someone's mind
 type: idiom

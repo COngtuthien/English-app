@@ -75,6 +75,7 @@ type: word
 vi: khoản đầu tư
 en: something you buy because you expect it to increase in value
 ex: Some people buy gold as an investment. || Một số người mua vàng như một khoản đầu tư.
+col: make an investment; long-term investment; investment in + N
 
 @ in a complete panic
 type: collocation

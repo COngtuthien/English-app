@@ -28,6 +28,7 @@ type: word
 vi: trò lừa đảo
 en: a dishonest plan to get money from people
 ex: Older people are often targeted by phone scams. || Người lớn tuổi thường là mục tiêu của các vụ lừa đảo qua điện thoại.
+col: online scams; fall for a scam; phone scams
 forms: scams; scammer
 
 @ wary of
@@ -166,6 +167,7 @@ type: collocation
 vi: áp lực xã hội
 en: pressure to behave in a particular way because of what other people expect
 ex: Social pressure makes many young couples spend too much on weddings. || Áp lực xã hội khiến nhiều cặp đôi trẻ chi quá nhiều cho đám cưới.
+col: under social pressure; give in to social pressure
 syn: peer pressure (áp lực từ bạn bè)
 
 @ obliged
@@ -266,4 +268,5 @@ type: word
 vi: cô lập, cô đơn
 en: feeling alone and without contact with other people
 ex: Many elderly people feel isolated after retirement. || Nhiều người cao tuổi cảm thấy cô lập sau khi nghỉ hưu.
+col: feel isolated; socially isolated; isolated communities
 use: Danh từ: isolation.
