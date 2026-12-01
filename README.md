@@ -237,7 +237,8 @@ open it again – the import is redone and no progress is lost.
 
 **Lưu ý:** bài mẫu do AI hỗ trợ biên soạn để luyện tập, đã qua kiểm tra tự động nhưng **chưa được giáo viên IELTS
 duyệt và không phải điểm chấm chính thức**. Phiên bản 1.1.0 hiện là **bản thử nghiệm (release candidate)**, chưa
-phát hành chính thức.
+phát hành chính thức. **iOS:** bản 1.1.0 build được và qua test tự động trên máy ảo iPhone (CI), nhưng phần Speaking/Writing
+và ghi âm chưa được kiểm tra trên iOS; Android là nền tảng chính của bản này.
 
 ## 🛠️ Technology stack
 
@@ -297,9 +298,15 @@ different signature – so use it only for development. On Windows, `scripts\set
 <details>
 <summary><b>iOS</b></summary>
 
-The 1.0.x vocabulary app builds for iOS 14+ (Xcode on macOS, or the unsigned IPA from the
-[Build iOS workflow](https://github.com/COngtuthien/English-app/actions/workflows/ios.yml)). The 1.1.0 Speaking &
-Writing features have **not yet been validated on iOS**.
+The app builds for iOS 14+ (Xcode on macOS, or the unsigned IPA from the
+[Build iOS workflow](https://github.com/COngtuthien/English-app/actions/workflows/ios.yml)).
+
+**iOS status for 1.1.0 (2026-12-02):** on pull request #1 the CI **unsigned iOS build** and the **integration test on
+an iPhone simulator** both passed (the first attempt was cancelled by GitHub because no macOS runner was available,
+the re-run passed). The simulator test covers the vocabulary journey (first launch, flashcards, search, quiz, backup);
+the new Speaking & Writing screens and microphone recording have **not been tested on iOS** – neither on a simulator
+by hand nor on a real iPhone – and no signed iOS build is distributed. Android is the supported platform for 1.1.0;
+iOS is best-effort until it is validated.
 
 </details>
 
@@ -323,8 +330,8 @@ Checked against the source code and the built APK (`aapt2 dump permissions`):
 |---|---|
 | Latest published stable | **v1.0.5** ([GitHub Release](https://github.com/COngtuthien/English-app/releases/tag/v1.0.5)) |
 | In progress | **1.1.0 RC4** (versionCode 10) on branch `feature/advanced-speaking-writing` – not merged, not tagged, not published |
-| Tested | Android 16 emulator only (upgrades from 1.0.5 / 1.1.0+7 / RC2 / RC3, interrupted import, offline) |
-| Pending | Testing on a physical phone (incl. listening to recordings), human review of a content sample, owner approval |
+| Tested | Android 16 emulator (upgrades from 1.0.5 / 1.1.0+7 / RC2 / RC3, interrupted import, offline); iOS: CI build + simulator integration test only |
+| Pending | Testing on a physical phone (incl. listening to recordings), Speaking & Writing on iOS, human review of a content sample, approval for the v1.1.0 release |
 
 See [`docs/RELEASE_READINESS.md`](docs/RELEASE_READINESS.md) and [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
@@ -341,7 +348,8 @@ check that needs the platform SQLite); integration test – **passed** on the An
 Tests cover the FSRS scheduler, flashcard sessions, repositories against the real bundled databases, lesson-pack
 import and validation, upgrade migrations, recovery from a corrupted lesson database, history of removed lessons,
 widget flows and layouts at large font sizes. Device results are in `release/1.1.0/candidate-4/TEST_REPORT.md`.
-**No physical-device testing has been done for 1.1.0 yet.**
+CI on pull request #1: Android build (analyze, tests, release APK, no-INTERNET check) passed; iOS unsigned build and
+iPhone-simulator integration test passed. **No physical-device testing (Android or iPhone) has been done for 1.1.0 yet.**
 
 ## 🗺️ Roadmap
 
