@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T20:46:52 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T20:51:03 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
