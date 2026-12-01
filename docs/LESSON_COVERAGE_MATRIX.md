@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T16:23:50 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T16:27:32 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -10,7 +10,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Studies | both | 8 | 3 | 0 | 1 | 0 | 12 | broad |
 | Hometown | speaking | 7 | 0 | 0 | 0 | 0 | 7 | speaking |
 | Accommodation | speaking | 8 | 1 | 0 | 0 | 0 | 9 | speaking |
-| Family | both | 6 | 2 | 3 | 0 | 2 | 13 | broad |
+| Family | both | 6 | 2 | 3 | 0 | 3 | 14 | broad |
 | Friends | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
 | Daily routine | speaking | 9 | 0 | 0 | 0 | 0 | 9 | speaking |
 | Hobbies | speaking | 8 | 2 | 0 | 0 | 0 | 10 | speaking |
@@ -70,13 +70,13 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Science | both | 0 | 0 | 3 | 1 | 2 | 6 | broad |
 | Energy | writing | 0 | 0 | 2 | 3 | 0 | 5 | mixed |
 | Equality | writing | 0 | 0 | 4 | 1 | 2 | 7 | broad |
-| Social development | writing | 0 | 2 | 0 | 1 | 0 | 3 | mixed |
+| Social development | writing | 0 | 2 | 0 | 1 | 2 | 5 | mixed |
 | Consumerism | writing | 0 | 1 | 4 | 1 | 2 | 8 | broad |
 | Migration | writing | 0 | 1 | 2 | 2 | 5 | 10 | broad |
-| Public policy | writing | 0 | 1 | 0 | 1 | 5 | 7 | broad |
+| Public policy | writing | 0 | 1 | 0 | 1 | 7 | 9 | broad |
 | Agriculture & food production | writing | 0 | 1 | 1 | 5 | 5 | 12 | broad |
 | Water & resources | writing | 0 | 1 | 1 | 3 | 0 | 5 | mixed |
-| Generations & social change | both | 0 | 0 | 4 | 1 | 0 | 5 | mixed |
+| Generations & social change | both | 0 | 0 | 4 | 1 | 1 | 6 | broad |
 
 ## Task 1 visual types
 
@@ -91,14 +91,14 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 
 ## Task 2 essay types
 
-* advdis: 11
-* cause: 10
-* discuss: 17
+* advdis: 12
+* cause: 11
+* discuss: 18
 * mixed: 2
 * opinion: 19
-* posneg: 10
+* posneg: 11
 * problem: 9
-* twopart: 7
+* twopart: 9
 
 ## Part 3 question types
 

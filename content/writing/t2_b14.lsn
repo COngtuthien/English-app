@@ -1,0 +1,313 @@
+### T2 t2-surveillance-cameras
+topic: public_policy
+qtype: twopart
+title: More surveillance cameras in public places
+title_vi: Ngày càng nhiều camera giám sát ở nơi công cộng
+q: Governments in many cities are installing more surveillance cameras in public places. Why is this happening? Is it a positive or negative development?
+vi: Chính quyền ở nhiều thành phố đang lắp đặt thêm camera giám sát ở nơi công cộng. Tại sao điều này xảy ra? Đây là xu hướng tích cực hay tiêu cực?
+ask: Dạng hai câu hỏi (nguyên nhân + đánh giá). Nguyên nhân: phòng chống tội phạm, quản lý giao thông, công nghệ rẻ hơn và thông minh hơn. Đánh giá: tích cực có điều kiện – an toàn hơn nhưng rủi ro về quyền riêng tư và lạm dụng dữ liệu; cần quy định chặt.
+idea: Nguyên nhân: răn đe và điều tra tội phạm.
+idea: Nguyên nhân: giám sát giao thông, phạt vi phạm tự động.
+idea: Nguyên nhân: camera rẻ, kết nối internet, nhận diện khuôn mặt.
+idea: Tích cực: an toàn, bằng chứng cho cảnh sát, cứu hộ nhanh.
+idea: Tiêu cực: quyền riêng tư, dữ liệu bị lạm dụng, cảm giác bị theo dõi.
+thesis: "This trend is driven by the desire to prevent crime and manage traffic, as well as by cheaper technology, and I believe it is positive overall, provided that strict rules protect people's privacy."
+plan: Mở bài | Paraphrase + thesis trả lời hai câu hỏi.
+plan: Thân bài 1 | Nguyên nhân.
+plan: Thân bài 2 | Đánh giá: lợi ích và rủi ro.
+plan: Kết bài | Tóm tắt + điều kiện.
+para: Thân bài 1 | There are several reasons for the spread of cameras. | Nguyên nhân. | Phòng chống tội phạm; quản lý giao thông; công nghệ rẻ, thông minh. | Camera giúp tìm ra kẻ cướp giật. | Giải thích nguyên nhân.
+para: Thân bài 2 | In my view, this development is largely positive, but it carries real risks. | Đánh giá. | Lợi ích: an toàn, bằng chứng, phản ứng nhanh; rủi ro: quyền riêng tư, lạm dụng dữ liệu, hiệu ứng ớn lạnh; điều kiện: luật rõ ràng. | Dữ liệu chỉ lưu trong thời gian giới hạn. | Đánh giá có điều kiện.
+ans:
+From busy shopping streets to quiet residential lanes, closed-circuit cameras have become a familiar part of city life in many countries. || Từ những con phố mua sắm đông đúc đến những con ngõ dân cư yên tĩnh, camera giám sát đã trở thành một phần quen thuộc của cuộc sống đô thị ở nhiều quốc gia. || Mở bài bằng hình ảnh.
+{thesis}This trend is driven by the desire to prevent crime and manage traffic, as well as by cheaper technology, and I believe it is positive overall, provided that strict rules protect people's [[privacy]]. || Xu hướng này được thúc đẩy bởi mong muốn phòng ngừa tội phạm và quản lý giao thông, cùng với công nghệ rẻ hơn, và tôi tin rằng nhìn chung nó tích cực, với điều kiện có những quy định nghiêm ngặt bảo vệ quyền riêng tư của người dân. || Thesis trả lời hai câu hỏi.
+
+{topic}There are several reasons for the spread of [[surveillance]] cameras. || Có một số lý do cho sự lan rộng của camera giám sát. || Câu chủ đề nguyên nhân.
+The most obvious is crime prevention, since people are less likely to commit theft or violence when they know they are being recorded, and footage can help the police to identify [[suspects|suspects (people)]]. || Lý do rõ ràng nhất là phòng ngừa tội phạm, vì con người ít có khả năng trộm cắp hay gây bạo lực khi biết mình đang bị ghi hình, và đoạn phim có thể giúp cảnh sát nhận dạng nghi phạm. || Nguyên nhân 1.
+Cameras are also used to [[monitor]] traffic, detect accidents quickly and fine drivers who break the rules. || Camera cũng được dùng để theo dõi giao thông, phát hiện tai nạn nhanh chóng và phạt người lái xe vi phạm luật. || Nguyên nhân 2.
+Finally, the technology has become much cheaper and more powerful, so a city can now connect thousands of cameras to a central control room at a [[reasonable cost]]. || Cuối cùng, công nghệ đã trở nên rẻ hơn và mạnh hơn nhiều, nên giờ đây một thành phố có thể kết nối hàng nghìn camera với một phòng điều khiển trung tâm với chi phí hợp lý. || Nguyên nhân 3.
+
+{topic}In my view, this development is largely positive, but it carries real risks. || Theo tôi, xu hướng này phần lớn tích cực, nhưng nó mang theo những rủi ro thực sự. || Câu chủ đề đánh giá.
+Most people feel safer walking home at night in a well-monitored street, and when a crime does happen, recorded evidence can make investigations faster and fairer. || Hầu hết mọi người cảm thấy an toàn hơn khi đi bộ về nhà buổi tối trên một con phố được giám sát tốt, và khi tội phạm xảy ra, bằng chứng được ghi lại có thể giúp việc điều tra nhanh hơn và công bằng hơn. || Lợi ích.
+However, the same systems could be [[misused]] to track innocent citizens, and personal data might be stolen or sold if it is not stored securely. || Tuy nhiên, chính những hệ thống này có thể bị lạm dụng để theo dõi những công dân vô tội, và dữ liệu cá nhân có thể bị đánh cắp hoặc bán đi nếu không được lưu trữ an toàn. || Rủi ro 1.
+There is also a danger that constant observation will make people afraid to express themselves freely in public. || Cũng có nguy cơ việc bị quan sát liên tục khiến con người ngại tự do thể hiện bản thân ở nơi công cộng. || Rủi ro 2.
+For these reasons, clear laws should limit how long footage is kept, who can access it and for what purposes it may be used. || Vì những lý do này, luật pháp rõ ràng cần giới hạn thời gian lưu giữ đoạn phim, ai được truy cập và được sử dụng cho mục đích gì. || Điều kiện.
+
+{conclusion}[[In conclusion]], cities are adding surveillance cameras mainly to fight crime and manage traffic, helped by cheaper and smarter technology. || Tóm lại, các thành phố bổ sung camera giám sát chủ yếu để chống tội phạm và quản lý giao thông, nhờ công nghệ rẻ hơn và thông minh hơn. || Tóm tắt nguyên nhân.
+I consider this a positive development as long as strong [[safeguards]] prevent the misuse of the data that these cameras collect. || Tôi coi đây là xu hướng tích cực miễn là có những biện pháp bảo vệ mạnh mẽ ngăn chặn việc lạm dụng dữ liệu mà các camera này thu thập. || Đánh giá + điều kiện.
+parans: Mở bài: hình ảnh camera khắp nơi; thesis trả lời cả nguyên nhân và đánh giá.
+parans: Thân bài 1: ba nguyên nhân – phòng chống tội phạm, quản lý giao thông, công nghệ rẻ và mạnh.
+parans: Thân bài 2: đánh giá – lợi ích an toàn và điều tra; hai rủi ro (lạm dụng dữ liệu, ngại thể hiện); điều kiện pháp lý.
+parans: Kết bài: tóm tắt và đánh giá có điều kiện.
+why: Bài viết trả lời đủ hai câu hỏi, đánh giá tích cực nhưng có điều kiện cụ thể (giới hạn thời gian lưu, quyền truy cập, mục đích). Rủi ro về quyền riêng tư được nêu nghiêm túc, không phiến diện. Không có số liệu bịa.
+gram: are less likely to + V when + mệnh đề | Ít có khả năng... khi. | People are less likely to litter when bins are nearby.
+gram: when a crime does happen, ... | "Do" nhấn mạnh trong mệnh đề. | When it does rain, the streets flood.
+gram: for what purposes it may be used | Câu hỏi gián tiếp với giới từ. | The law states for what purposes data may be collected.
+alt: surveillance cameras => CCTV / security cameras
+alt: public places => streets and squares
+alt: positive development => beneficial trend
+mis: Chỉ trả lời một câu hỏi.
+mis: Viết "camera" số ít khi nói chung – "cameras".
+mis: Khẳng định "cameras stop all crime" – quá tuyệt đối.
+prac: Tự viết (40 phút): "Many schools now use cameras in classrooms. Why is this happening? Is it a positive or negative development?"
+
+### T2 t2-driving-age
+topic: public_policy
+qtype: advdis
+title: Raising the minimum driving age
+title_vi: Nâng tuổi tối thiểu được cấp bằng lái xe
+q: Some countries are considering raising the minimum age for getting a car driving licence to 21. Do the advantages of this outweigh the disadvantages?
+vi: Một số quốc gia đang cân nhắc nâng độ tuổi tối thiểu được cấp bằng lái ô tô lên 21. Ưu điểm của việc này có lớn hơn nhược điểm không?
+ask: Dạng Advantages/Disadvantages. Ưu: tài xế trẻ thiếu kinh nghiệm, dễ liều lĩnh → giảm tai nạn. Nhược: hạn chế đi lại, việc làm, học tập của người trẻ ở nông thôn; không giải quyết gốc rễ (thiếu kinh nghiệm vẫn tồn tại ở tuổi 21); bất công với tài xế trẻ có trách nhiệm. Lập trường: nhược lớn hơn; nên dùng bằng lái theo cấp độ.
+idea: Ưu: người trẻ dễ chạy nhanh, dễ bị bạn bè tác động.
+idea: Nhược: người trẻ ở vùng ít phương tiện công cộng phụ thuộc vào xe.
+idea: Nhược: kinh nghiệm chỉ có khi lái – tuổi 21 vẫn là người mới.
+idea: Giải pháp thay thế: bằng lái theo cấp độ – hạn chế lái đêm, chở bạn bè.
+thesis: "Although a higher minimum age might prevent some accidents, I believe the disadvantages outweigh the advantages, and that a graduated licensing system would be a fairer solution."
+plan: Mở bài | Paraphrase + lập trường.
+plan: Thân bài 1 | Ưu điểm.
+plan: Thân bài 2 | Nhược điểm + giải pháp thay thế.
+plan: Kết bài | Khẳng định.
+para: Thân bài 1 | Supporters of this policy focus on road safety. | Ưu điểm. | Tài xế trẻ thiếu kinh nghiệm, dễ chạy nhanh, bị bạn bè ảnh hưởng; tuổi lớn hơn chín chắn hơn. | Thanh niên lái xe đêm chở bạn bè. | Thừa nhận lợi ích.
+para: Thân bài 2 | However, the disadvantages of such a law would be considerable. | Nhược điểm + thay thế. | Hạn chế đi lại, việc làm ở nông thôn; không giải quyết thiếu kinh nghiệm; bất công; bằng lái theo cấp độ. | Thanh niên nông thôn cần xe để đi làm ca đêm. | Chứng minh lập trường.
+ans:
+Young drivers are often seen as a danger on the roads, which is why some governments are considering raising the minimum driving age to 21. || Tài xế trẻ thường bị coi là mối nguy trên đường, đó là lý do một số chính phủ đang cân nhắc nâng tuổi tối thiểu được lái xe lên 21. || Mở bài nêu bối cảnh.
+{thesis}Although a higher minimum age might prevent some accidents, I believe the disadvantages outweigh the advantages, and that a [[graduated licensing]] system would be a fairer solution. || Dù tuổi tối thiểu cao hơn có thể ngăn được một số tai nạn, tôi tin rằng nhược điểm lớn hơn ưu điểm, và hệ thống cấp bằng lái theo cấp độ sẽ là giải pháp công bằng hơn. || Thesis: lập trường + giải pháp thay thế.
+
+{topic}Supporters of this policy focus on [[road safety]]. || Những người ủng hộ chính sách này tập trung vào an toàn giao thông. || Câu chủ đề ưu điểm.
+Newly qualified drivers in their late teens are often [[inexperienced]] and more willing to take risks, such as speeding or using their phones at the wheel. || Những tài xế mới có bằng ở tuổi cuối thiếu niên thường thiếu kinh nghiệm và sẵn sàng chấp nhận rủi ro hơn, như chạy quá tốc độ hay dùng điện thoại khi đang lái xe. || Lý do 1.
+They may also be influenced by [[peer pressure]] when driving with friends late at night. || Họ cũng có thể bị ảnh hưởng bởi áp lực bạn bè khi lái xe cùng bạn vào đêm khuya. || Lý do 2.
+Supporters argue that waiting a few more years would allow young people to become more mature and responsible before they control a powerful vehicle. || Những người ủng hộ cho rằng chờ thêm vài năm sẽ giúp người trẻ chín chắn và có trách nhiệm hơn trước khi điều khiển một phương tiện mạnh mẽ. || Lý do 3.
+
+{topic}However, the disadvantages of such a law would be considerable. || Tuy nhiên, những nhược điểm của luật như vậy sẽ rất đáng kể. || Câu chủ đề nhược điểm.
+In rural areas with little [[public transport]], many young people need a car to get to college, to work or to care for relatives, so a ban until 21 could limit their education and job opportunities. || Ở các vùng nông thôn ít phương tiện công cộng, nhiều người trẻ cần ô tô để đến trường, đi làm hay chăm sóc người thân, nên lệnh cấm đến 21 tuổi có thể hạn chế cơ hội học tập và việc làm của họ. || Nhược điểm 1: cơ hội.
+Furthermore, the law would not solve the real problem, which is lack of experience: a 21-year-old who has never driven is still a beginner. || Hơn nữa, luật này sẽ không giải quyết được vấn đề thực sự, tức là thiếu kinh nghiệm: một người 21 tuổi chưa từng lái xe vẫn là người mới. || Nhược điểm 2: không giải quyết gốc rễ.
+It would also be unfair to the many careful young drivers who have done nothing wrong. || Nó cũng sẽ bất công với nhiều tài xế trẻ cẩn thận chưa từng làm gì sai. || Nhược điểm 3: bất công.
+A graduated system, in which new drivers face [[restrictions]] such as no night driving or limits on passengers for their first year, would reduce the risks without taking away their [[independence]]. || Một hệ thống theo cấp độ, trong đó tài xế mới bị hạn chế như không lái xe ban đêm hay giới hạn số người chở trong năm đầu, sẽ giảm rủi ro mà không tước đi sự độc lập của họ. || Giải pháp thay thế.
+
+{conclusion}[[In conclusion]], raising the driving age to 21 might reduce some accidents caused by young drivers, but it would harm young people's opportunities and fail to address [[inexperience]]. || Tóm lại, nâng tuổi lái xe lên 21 có thể giảm một số tai nạn do tài xế trẻ gây ra, nhưng sẽ gây hại cho cơ hội của người trẻ và không giải quyết được sự thiếu kinh nghiệm. || Khẳng định lập trường.
+Gradually increasing young drivers' freedom as they gain experience is a more effective and fairer approach. || Tăng dần sự tự do cho tài xế trẻ khi họ tích lũy kinh nghiệm là cách tiếp cận hiệu quả và công bằng hơn. || Giải pháp.
+parans: Mở bài: bối cảnh; thesis nêu nhược điểm lớn hơn và giải pháp thay thế.
+parans: Thân bài 1: ba lý do ủng hộ – thiếu kinh nghiệm và liều lĩnh, áp lực bạn bè, sự chín chắn.
+parans: Thân bài 2: ba nhược điểm – hạn chế cơ hội ở nông thôn, không giải quyết gốc rễ, bất công; giải pháp bằng lái theo cấp độ.
+parans: Kết bài: khẳng định và nhắc lại giải pháp.
+why: Bài viết chỉ ra điểm yếu logic của chính sách (tuổi không thay thế kinh nghiệm) – lập luận sắc bén – và đề xuất giải pháp thay thế cụ thể thay vì chỉ phản đối. Số "21" được dịch nhất quán; không có số liệu tai nạn bịa.
+gram: which is why + mệnh đề | Đó là lý do. | Prices are high, which is why many people rent.
+gram: in which + S + face + N | Mệnh đề quan hệ với giới từ. | a system in which new drivers face limits
+gram: without taking away + N | Mà không tước đi. | We can reduce risk without taking away freedom.
+alt: raising the minimum age => increasing the legal age
+alt: driving licence => permission to drive
+alt: outweigh => are greater than
+mis: Không nói rõ bên nào lớn hơn.
+mis: Viết "driving license" – Anh–Anh là "licence" (danh từ).
+mis: Đưa số liệu tai nạn không có nguồn.
+prac: Tự viết (40 phút): "Some people think that the legal age for buying alcohol should be raised to 21. Do the advantages of this outweigh the disadvantages?"
+
+### T2 t2-paid-parental-leave
+topic: family
+qtype: twopart
+title: Paying parents to stay at home with babies
+title_vi: Trả tiền cho cha mẹ ở nhà chăm con nhỏ
+q: Some governments pay parents to stay at home and look after their babies during the first year. Why do governments do this? Is it a good use of public money?
+vi: Một số chính phủ trả tiền cho cha mẹ để ở nhà chăm sóc con trong năm đầu đời. Tại sao chính phủ làm vậy? Đây có phải là cách sử dụng tiền công hợp lý không?
+ask: Dạng hai câu hỏi (lý do + đánh giá). Lý do: lợi ích cho sự phát triển của trẻ, sức khỏe mẹ, khuyến khích sinh con khi tỷ lệ sinh giảm, giữ chân người lao động. Đánh giá: hợp lý, đặc biệt khi chia sẻ cho cả bố; lưu ý chi phí và thiết kế để không làm phụ nữ bị tụt lại.
+idea: Lý do: năm đầu quan trọng cho gắn kết cha mẹ – con.
+idea: Lý do: mẹ hồi phục sau sinh; nuôi con bằng sữa mẹ.
+idea: Lý do: tỷ lệ sinh thấp, chi phí nuôi con cao.
+idea: Đánh giá: đầu tư dài hạn; giảm gánh nặng cho gia đình.
+idea: Lưu ý: chi phí lớn; nếu chỉ mẹ nghỉ → bất bình đẳng sự nghiệp.
+thesis: "Governments offer this support to protect children's early development and to encourage people to have families, and I believe it is a good use of public money, especially if fathers are encouraged to share it."
+plan: Mở bài | Paraphrase + thesis hai phần.
+plan: Thân bài 1 | Lý do.
+plan: Thân bài 2 | Đánh giá + điều kiện.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | Governments have several reasons for introducing this policy. | Lý do. | Năm đầu quan trọng cho phát triển; sức khỏe mẹ; khuyến khích sinh con khi tỷ lệ sinh giảm. | Cặp vợ chồng trẻ hoãn sinh con vì chi phí. | Giải thích động cơ chính sách.
+para: Thân bài 2 | In my view, this is money well spent. | Đánh giá. | Đầu tư dài hạn vào sức khỏe, giáo dục; giảm áp lực tài chính; cần chia sẻ cho bố để không làm tụt hậu sự nghiệp phụ nữ; chi phí lớn nhưng xứng đáng. | Phần nghỉ dành riêng cho bố. | Đánh giá có điều kiện.
+ans:
+In a growing number of countries, new parents can take months off work after the birth of a child while still receiving part of their income from the state. || Ở ngày càng nhiều quốc gia, các bậc cha mẹ mới có thể nghỉ làm nhiều tháng sau khi sinh con mà vẫn nhận một phần thu nhập từ nhà nước. || Mở bài nêu bối cảnh.
+{thesis}Governments offer this support to protect children's early development and to encourage people to have families, and I believe it is a good use of public money, especially if fathers are encouraged to share it. || Chính phủ đưa ra sự hỗ trợ này để bảo vệ sự phát triển sớm của trẻ và khuyến khích mọi người lập gia đình, và tôi tin rằng đây là cách sử dụng tiền công hợp lý, đặc biệt nếu các ông bố được khuyến khích cùng chia sẻ. || Thesis trả lời hai câu hỏi.
+
+{topic}Governments have several reasons for introducing this policy. || Chính phủ có một số lý do để áp dụng chính sách này. || Câu chủ đề lý do.
+The first year of life is a crucial period for a baby's [[emotional development]], and having a parent at home helps to build a strong bond and a sense of security. || Năm đầu đời là giai đoạn then chốt đối với sự phát triển cảm xúc của trẻ, và có cha hoặc mẹ ở nhà giúp xây dựng sự gắn kết bền chặt và cảm giác an toàn. || Lý do 1: trẻ em.
+Paid leave also gives mothers time to recover from childbirth without worrying about losing their income. || Nghỉ có lương cũng cho các bà mẹ thời gian hồi phục sau sinh mà không phải lo mất thu nhập. || Lý do 2: sức khỏe mẹ.
+In addition, many countries face falling [[birth rates]], and young couples often delay having children because of the cost, so financial support is a way of making parenthood more [[affordable]]. || Ngoài ra, nhiều quốc gia đối mặt với tỷ lệ sinh giảm, và các cặp vợ chồng trẻ thường hoãn sinh con vì chi phí, nên hỗ trợ tài chính là một cách giúp việc làm cha mẹ trở nên dễ chi trả hơn. || Lý do 3: dân số.
+
+{topic}In my view, this is money well spent. || Theo tôi, đây là khoản tiền được chi xứng đáng. || Câu chủ đề đánh giá.
+Children who receive close care in their early months are more likely to grow into healthy, confident adults, so the policy can be seen as a [[long-term]] investment in the future workforce. || Trẻ được chăm sóc gần gũi trong những tháng đầu đời có nhiều khả năng lớn lên thành người trưởng thành khỏe mạnh, tự tin, nên chính sách này có thể được xem là khoản đầu tư dài hạn cho lực lượng lao động tương lai. || Lý do ủng hộ 1.
+It also reduces the financial stress that many families experience when a new baby arrives. || Nó cũng giảm áp lực tài chính mà nhiều gia đình trải qua khi có em bé mới. || Lý do ủng hộ 2.
+However, if only mothers take the leave, it can reinforce the idea that childcare is women's work and slow down their careers. || Tuy nhiên, nếu chỉ các bà mẹ nghỉ, điều đó có thể củng cố quan niệm rằng chăm con là việc của phụ nữ và làm chậm sự nghiệp của họ. || Rủi ro.
+For this reason, the best schemes reserve part of the leave for fathers, which encourages a more equal division of [[parenting]]. || Vì lý do này, những chương trình tốt nhất dành riêng một phần thời gian nghỉ cho các ông bố, điều khuyến khích sự phân chia việc nuôi dạy con công bằng hơn. || Điều kiện thiết kế.
+Although such schemes are expensive, the benefits for children, families and society justify the [[expenditure]]. || Mặc dù những chương trình như vậy tốn kém, lợi ích cho trẻ em, gia đình và xã hội xứng đáng với khoản chi tiêu. || Cân nhắc chi phí.
+
+{conclusion}[[In conclusion]], governments pay parents to stay at home in order to support children's development, protect mothers' health and encourage people to have children. || Tóm lại, chính phủ trả tiền cho cha mẹ ở nhà để hỗ trợ sự phát triển của trẻ, bảo vệ sức khỏe bà mẹ và khuyến khích mọi người sinh con. || Tóm tắt lý do.
+I believe this is a worthwhile use of public money, particularly when the leave is shared between both parents and helps to promote [[gender equality]]. || Tôi tin đây là cách sử dụng tiền công đáng giá, đặc biệt khi thời gian nghỉ được chia sẻ giữa cả cha và mẹ và góp phần thúc đẩy bình đẳng giới. || Đánh giá + điều kiện.
+parans: Mở bài: bối cảnh; thesis trả lời cả lý do và đánh giá.
+parans: Thân bài 1: ba lý do – phát triển cảm xúc của trẻ, sức khỏe bà mẹ, tỷ lệ sinh giảm.
+parans: Thân bài 2: đánh giá tích cực (đầu tư dài hạn, giảm áp lực tài chính), một rủi ro (phụ nữ chậm sự nghiệp) và điều kiện thiết kế (dành phần nghỉ cho bố); cân nhắc chi phí.
+parans: Kết bài: tóm tắt lý do và đánh giá có điều kiện.
+why: Bài viết trả lời đủ hai câu hỏi, đánh giá có chiều sâu: thừa nhận rủi ro bất bình đẳng giới và đưa ra thiết kế chính sách giải quyết. Các nhận định về phát triển trẻ dùng "more likely" thận trọng; không có số liệu bịa.
+gram: while still + V-ing | Trong khi vẫn. | She studied abroad while still working part-time.
+gram: can be seen as + N | Có thể được xem là. | Education can be seen as an investment.
+gram: reserve + N + for + N | Dành riêng cái gì cho ai. | The bank reserves some seats for elderly customers.
+alt: pay parents => provide paid parental leave
+alt: look after their babies => care for their newborns
+alt: a good use of public money => a worthwhile way to spend taxes
+mis: Chỉ trả lời câu hỏi thứ hai.
+mis: Viết "maternity leave" khi nói về cả cha và mẹ – nên dùng "parental leave".
+mis: Đưa số liệu về tỷ lệ sinh không có nguồn.
+prac: Tự viết (40 phút): "Some governments give free school meals to all children. Why do governments do this? Is it a good use of public money?"
+
+### T2 t2-rich-poor-gap
+topic: social_development
+qtype: cause
+title: The growing gap between rich and poor
+title_vi: Khoảng cách giàu nghèo ngày càng lớn
+q: In many countries, the gap between the rich and the poor is growing. What are the causes of this, and what can be done to reduce it?
+vi: Ở nhiều quốc gia, khoảng cách giữa người giàu và người nghèo đang ngày càng lớn. Nguyên nhân của tình trạng này là gì, và có thể làm gì để thu hẹp nó?
+ask: Dạng Causes – Solutions. Nguyên nhân: thu nhập từ tài sản tăng nhanh hơn lương; công nghệ thưởng cho lao động kỹ năng cao; tiếp cận giáo dục không đều; thừa kế. Giải pháp: giáo dục chất lượng cho mọi người, thuế lũy tiến công bằng, lương tối thiểu và an sinh, nhà ở giá rẻ.
+idea: Người có tài sản (nhà đất, cổ phiếu) giàu lên nhanh hơn người làm công.
+idea: Công nghệ tạo lương cao cho người kỹ năng cao, thay thế việc làm phổ thông.
+idea: Con nhà giàu có giáo dục tốt hơn → bất bình đẳng truyền đời.
+idea: Giải pháp: đầu tư trường công, học bổng; thuế lũy tiến; lương tối thiểu; nhà ở xã hội.
+thesis: "The widening gap is caused mainly by the faster growth of wealth than wages, technological change and unequal access to education, and it can be narrowed through fair taxation, better public education and stronger social protection."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Nguyên nhân.
+plan: Thân bài 2 | Giải pháp đối ứng.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | Several factors explain why inequality is rising. | Nguyên nhân. | Tài sản tăng nhanh hơn lương; công nghệ ưu ái kỹ năng cao; bất bình đẳng giáo dục truyền đời. | Giá nhà tăng làm chủ nhà giàu lên, người thuê nghèo đi. | Giải thích cơ chế.
+para: Thân bài 2 | Governments can take several steps to reduce this gap. | Giải pháp. | Giáo dục công chất lượng; thuế lũy tiến công bằng; lương tối thiểu, an sinh, nhà ở xã hội. | Học bổng cho học sinh nghèo giỏi. | Giải pháp đối ứng.
+ans:
+In many societies, the wealthiest families are becoming richer much faster than everyone else, while millions of workers struggle to cover basic costs such as rent and food. || Ở nhiều xã hội, những gia đình giàu nhất đang giàu lên nhanh hơn nhiều so với phần còn lại, trong khi hàng triệu người lao động chật vật trang trải những chi phí cơ bản như tiền thuê nhà và thức ăn. || Mở bài nêu hiện tượng.
+{thesis}The widening gap is caused mainly by the faster growth of wealth than wages, technological change and unequal access to education, and it can be narrowed through fair taxation, better public education and stronger [[social protection]]. || Khoảng cách ngày càng rộng chủ yếu do tài sản tăng nhanh hơn tiền lương, thay đổi công nghệ và sự bất bình đẳng trong tiếp cận giáo dục, và nó có thể được thu hẹp thông qua thuế công bằng, giáo dục công tốt hơn và an sinh xã hội mạnh hơn. || Thesis tóm tắt nguyên nhân và giải pháp.
+
+{topic}Several factors explain why [[inequality]] is rising. || Một số yếu tố giải thích vì sao bất bình đẳng đang gia tăng. || Câu chủ đề nguyên nhân.
+Firstly, people who already own [[assets]] such as property and shares often see their wealth grow faster than ordinary salaries, so rising house prices make homeowners richer while renters fall further behind. || Thứ nhất, những người đã sở hữu tài sản như nhà đất và cổ phiếu thường thấy của cải tăng nhanh hơn lương thông thường, nên giá nhà tăng khiến chủ nhà giàu lên trong khi người thuê ngày càng tụt lại phía sau. || Nguyên nhân 1.
+Secondly, technology tends to reward highly skilled workers with high salaries while replacing many routine jobs, which pushes down wages at the bottom. || Thứ hai, công nghệ có xu hướng trả lương cao cho lao động kỹ năng cao trong khi thay thế nhiều công việc lặp lại, kéo lương ở nhóm dưới cùng xuống thấp. || Nguyên nhân 2.
+Finally, children from wealthy families usually attend better schools and receive extra tuition, which means that [[disadvantage]] is often passed from one generation to the next. || Cuối cùng, trẻ em từ các gia đình giàu thường học ở trường tốt hơn và được học thêm, nghĩa là sự thiệt thòi thường bị truyền từ thế hệ này sang thế hệ khác. || Nguyên nhân 3.
+
+{topic}Governments can take several steps to reduce this gap. || Chính phủ có thể thực hiện một số bước để thu hẹp khoảng cách này. || Câu chủ đề giải pháp.
+The most important is to invest in high-quality [[public education]], including scholarships for talented students from poor families, so that a child's future does not depend on their parents' income. || Quan trọng nhất là đầu tư vào giáo dục công chất lượng cao, bao gồm học bổng cho học sinh giỏi từ gia đình nghèo, để tương lai của một đứa trẻ không phụ thuộc vào thu nhập của cha mẹ. || Giải pháp 1 – đối ứng nguyên nhân 3.
+In addition, a fair [[progressive tax]] system, in which those who earn and own more pay a higher share, can fund public services without placing a heavy burden on low-income households. || Ngoài ra, một hệ thống thuế lũy tiến công bằng, trong đó những người kiếm và sở hữu nhiều hơn đóng tỷ lệ cao hơn, có thể tài trợ cho dịch vụ công mà không đặt gánh nặng lớn lên các hộ thu nhập thấp. || Giải pháp 2 – đối ứng nguyên nhân 1.
+Finally, a decent [[minimum wage]], retraining for workers whose jobs are replaced by technology and affordable housing schemes would give poorer families a fairer chance. || Cuối cùng, mức lương tối thiểu hợp lý, đào tạo lại cho người lao động bị công nghệ thay thế và các chương trình nhà ở giá rẻ sẽ cho các gia đình nghèo hơn một cơ hội công bằng hơn. || Giải pháp 3 – đối ứng nguyên nhân 2.
+
+{conclusion}[[In conclusion]], the gap between rich and poor is growing because wealth increases faster than wages, technology favours the highly skilled and educational opportunities are unequal. || Tóm lại, khoảng cách giàu nghèo đang gia tăng vì của cải tăng nhanh hơn tiền lương, công nghệ ưu ái người có kỹ năng cao và cơ hội giáo dục không đồng đều. || Tóm tắt nguyên nhân.
+Better public education, fair taxation and stronger support for low-paid workers offer the best chance of creating a more [[equitable]] society. || Giáo dục công tốt hơn, thuế công bằng và hỗ trợ mạnh hơn cho người lao động thu nhập thấp là cơ hội tốt nhất để tạo ra một xã hội công bằng hơn. || Tóm tắt giải pháp.
+parans: Mở bài: hiện tượng giàu nhanh – nghèo chật vật; thesis nêu ba nguyên nhân và ba giải pháp.
+parans: Thân bài 1: ba nguyên nhân – tài sản tăng nhanh hơn lương, công nghệ ưu ái kỹ năng cao, bất bình đẳng giáo dục truyền đời.
+parans: Thân bài 2: ba giải pháp, mỗi giải pháp đối ứng một nguyên nhân – giáo dục công, thuế lũy tiến, lương tối thiểu và đào tạo lại.
+parans: Kết bài: tóm tắt nguyên nhân và giải pháp.
+why: Bài viết giải thích cơ chế kinh tế rõ ràng (tài sản vs lương, công nghệ, giáo dục truyền đời) và mỗi giải pháp đối ứng với một nguyên nhân – mạch lạc cao. Thuật ngữ chính xác (progressive tax, social protection); không có số liệu bịa.
+gram: fall further behind | Ngày càng tụt lại phía sau. | Students who miss classes fall further behind.
+gram: is passed from one generation to the next | Được truyền từ thế hệ này sang thế hệ khác. | The recipe was passed from one generation to the next.
+gram: so that + S + does not depend on + N | Để không phụ thuộc vào. | Fund schools fairly so that quality does not depend on location.
+alt: the gap between the rich and the poor => income inequality / the wealth gap
+alt: reduce it => narrow it / close it
+alt: growing => widening
+mis: Liệt kê giải pháp không gắn với nguyên nhân.
+mis: Viết "the riches" thay vì "the rich".
+mis: Đưa số liệu bất bình đẳng không có nguồn.
+prac: Tự viết (40 phút): "In many countries, the gap between urban and rural incomes is growing. What are the causes of this, and what can be done to reduce it?"
+
+### T2 t2-charity-or-government
+topic: social_development
+qtype: discuss
+title: Who should help the poor: government or charities?
+title_vi: Ai nên giúp người nghèo: chính phủ hay tổ chức từ thiện?
+q: Some people believe that helping poor people is mainly the responsibility of the government, while others think that charities and individuals should do more. Discuss both views and give your own opinion.
+vi: Một số người tin rằng giúp đỡ người nghèo chủ yếu là trách nhiệm của chính phủ, trong khi những người khác cho rằng các tổ chức từ thiện và cá nhân nên làm nhiều hơn. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss both views. Quan điểm chính phủ: quy mô, nguồn lực ổn định, công bằng, quyền chứ không phải lòng tốt. Quan điểm từ thiện: linh hoạt, nhanh, gần cộng đồng, hiểu nhu cầu địa phương. Ý kiến: chính phủ chịu trách nhiệm chính; từ thiện bổ sung.
+idea: Chính phủ: ngân sách lớn, hệ thống an sinh, y tế, giáo dục.
+idea: Chính phủ: hỗ trợ là quyền, không phụ thuộc vào lòng hảo tâm.
+idea: Từ thiện: phản ứng nhanh khi thiên tai; tiếp cận nhóm bị bỏ sót.
+idea: Từ thiện: tình nguyện viên địa phương hiểu nhu cầu.
+idea: Ý kiến: nhà nước nền tảng, từ thiện bổ sung, có phối hợp.
+thesis: "In my opinion, the government must take the main responsibility, but charities and individuals play a valuable complementary role."
+plan: Mở bài | Paraphrase + ý kiến.
+plan: Thân bài 1 | Quan điểm chính phủ.
+plan: Thân bài 2 | Quan điểm từ thiện + ý kiến.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | Those who believe the government should lead point to its scale and reliability. | Quan điểm 1. | Ngân sách và hệ thống quy mô lớn; ổn định, không phụ thuộc kinh tế hay lòng hảo tâm; hỗ trợ là quyền. | Bảo hiểm y tế, trợ cấp cho người già. | Trình bày công bằng.
+para: Thân bài 2 | On the other hand, many people argue that charities and individuals can often help more effectively. | Quan điểm 2 + ý kiến. | Linh hoạt, nhanh; gần cộng đồng; huy động tình nguyện; ý kiến: nhà nước nền tảng, từ thiện bổ sung. | Nhóm thiện nguyện phát gạo sau lũ. | Ý kiến có lý lẽ.
+ans:
+Poverty remains a serious problem even in wealthy countries, and there is considerable debate about who should carry the main responsibility for tackling it. || Nghèo đói vẫn là một vấn đề nghiêm trọng ngay cả ở các nước giàu, và có nhiều tranh luận về việc ai nên gánh trách nhiệm chính trong việc giải quyết nó. || Mở bài nêu bối cảnh.
+{thesis}In my opinion, the government must take the main responsibility, but charities and individuals play a valuable [[complementary]] role. || Theo tôi, chính phủ phải gánh trách nhiệm chính, nhưng các tổ chức từ thiện và cá nhân đóng vai trò bổ sung quý giá. || Thesis rõ ràng.
+
+{topic}Those who believe the government should lead point to its scale and reliability. || Những người tin rằng chính phủ nên dẫn dắt chỉ ra quy mô và sự đáng tin cậy của nó. || Câu chủ đề quan điểm 1.
+Only the state has the [[resources]] to provide healthcare, education, pensions and unemployment benefits for millions of people at the same time. || Chỉ nhà nước mới có đủ nguồn lực để cung cấp y tế, giáo dục, lương hưu và trợ cấp thất nghiệp cho hàng triệu người cùng lúc. || Lý do 1: quy mô.
+Its support is also more stable, because it does not depend on how generous people feel in a particular year or on whether a disaster attracts media attention. || Sự hỗ trợ của nhà nước cũng ổn định hơn, vì nó không phụ thuộc vào việc mọi người cảm thấy hào phóng đến đâu trong một năm nào đó hay một thảm họa có thu hút sự chú ý của truyền thông hay không. || Lý do 2: ổn định.
+Furthermore, many people believe that basic support should be a [[right]] for every citizen rather than an act of [[charity]] that depends on others' kindness. || Hơn nữa, nhiều người tin rằng sự hỗ trợ cơ bản nên là quyền của mọi công dân chứ không phải một hành động từ thiện phụ thuộc vào lòng tốt của người khác. || Lý do 3: nguyên tắc.
+
+{topic}On the other hand, many people argue that charities and individuals can often help more effectively. || Mặt khác, nhiều người cho rằng tổ chức từ thiện và cá nhân thường có thể giúp đỡ hiệu quả hơn. || Câu chủ đề quan điểm 2.
+Charities are usually more [[flexible]] than government departments and can respond quickly, for example by delivering food and clothes to families within days of a flood. || Các tổ chức từ thiện thường linh hoạt hơn các cơ quan nhà nước và có thể phản ứng nhanh, chẳng hạn mang thực phẩm và quần áo đến các gia đình chỉ vài ngày sau lũ. || Lý do 1.
+Local [[volunteers]] also understand their communities and can reach people who are missed by official programmes, such as elderly people living alone. || Tình nguyện viên địa phương cũng hiểu cộng đồng của họ và có thể tiếp cận những người bị các chương trình chính thức bỏ sót, như người già sống một mình. || Lý do 2.
+In my view, the two approaches work best together: the government should provide a reliable [[safety net]] for everyone, while charities fill the gaps and respond to emergencies, ideally in [[coordination]] with public services. || Theo tôi, hai cách tiếp cận hiệu quả nhất khi kết hợp với nhau: chính phủ nên cung cấp một mạng lưới an sinh đáng tin cậy cho mọi người, trong khi các tổ chức từ thiện lấp đầy những khoảng trống và ứng phó tình huống khẩn cấp, lý tưởng nhất là phối hợp với dịch vụ công. || Ý kiến cá nhân.
+
+{conclusion}[[In conclusion]], although charities and individuals can respond quickly and reach people who are overlooked, they cannot replace the scale and stability of government support. || Tóm lại, dù tổ chức từ thiện và cá nhân có thể phản ứng nhanh và tiếp cận những người bị bỏ quên, họ không thể thay thế quy mô và sự ổn định của hỗ trợ từ chính phủ. || Tóm tắt.
+The state should therefore remain mainly responsible for helping the poor, with charities acting as an important partner rather than a substitute. || Vì vậy nhà nước vẫn nên chịu trách nhiệm chính trong việc giúp người nghèo, với các tổ chức từ thiện đóng vai trò đối tác quan trọng chứ không phải người thay thế. || Ý kiến cuối.
+parans: Mở bài: bối cảnh tranh luận; thesis nêu ý kiến rõ.
+parans: Thân bài 1: quan điểm chính phủ – quy mô, ổn định, hỗ trợ là quyền.
+parans: Thân bài 2: quan điểm từ thiện – linh hoạt, gần cộng đồng; ý kiến kết hợp với phân vai rõ ràng.
+parans: Kết bài: tóm tắt và khẳng định vai trò chính của nhà nước.
+why: Bài viết trình bày công bằng cả hai quan điểm với lý do cụ thể, ý kiến không chỉ "cả hai" mà phân vai rõ (nhà nước: mạng lưới an sinh; từ thiện: lấp khoảng trống, khẩn cấp). Ví dụ minh họa (phát đồ sau lũ) thực tế, không có số liệu bịa.
+gram: point to + N | Viện dẫn, chỉ ra. | Supporters point to lower costs.
+gram: within days of + N | Chỉ vài ngày sau. | Aid arrived within days of the storm.
+gram: rather than a substitute | Chứ không phải người/vật thay thế. | Apps should be a tool rather than a substitute for teachers.
+alt: helping poor people => reducing poverty / supporting those in need
+alt: responsibility => duty
+alt: charities => non-profit organisations
+mis: Chỉ trình bày một quan điểm.
+mis: Viết "the poors" – đúng là "the poor" hoặc "poor people".
+mis: Nêu tên tổ chức hay số liệu không chắc chắn.
+prac: Tự viết (40 phút): "Some people believe that protecting the environment is mainly the government's responsibility, while others think individuals should do more. Discuss both views and give your own opinion."
+
+### T2 t2-elderly-care-homes
+topic: generations
+qtype: posneg
+title: Elderly people living in care homes
+title_vi: Người cao tuổi sống ở viện dưỡng lão
+q: In many countries, more elderly people now live in care homes rather than with their families. Is this a positive or negative development?
+vi: Ở nhiều quốc gia, ngày càng nhiều người cao tuổi sống ở viện dưỡng lão thay vì sống cùng gia đình. Đây là xu hướng tích cực hay tiêu cực?
+ask: Dạng Positive/Negative. Tích cực: chăm sóc y tế chuyên nghiệp, an toàn, bạn bè cùng lứa, giảm gánh nặng cho con cái đi làm. Tiêu cực: cô đơn, cảm giác bị bỏ rơi, chất lượng không đều, chi phí. Đánh giá: tích cực khi là lựa chọn tốt và gia đình vẫn gắn bó; tiêu cực nếu là cách "gửi đi".
+idea: Tích cực: nhân viên y tế 24 giờ, người bị bệnh mãn tính được chăm sóc tốt hơn.
+idea: Tích cực: hoạt động xã hội, bạn bè; con cái bớt áp lực.
+idea: Tiêu cực: xa gia đình, cảm giác bị bỏ rơi, nhất là ở văn hóa coi trọng chữ hiếu.
+idea: Tiêu cực: viện dưỡng lão chất lượng kém, chi phí cao.
+idea: Đánh giá: phụ thuộc vào chất lượng và mối liên hệ gia đình.
+thesis: "I believe this can be a positive development when care homes offer high-quality professional support and families stay closely involved, but it is negative when it simply replaces family care."
+plan: Mở bài | Paraphrase + đánh giá có điều kiện.
+plan: Thân bài 1 | Tích cực.
+plan: Thân bài 2 | Tiêu cực.
+plan: Kết bài | Đánh giá.
+para: Thân bài 1 | There are clear benefits for many older people and their families. | Tích cực. | Chăm sóc y tế chuyên nghiệp, an toàn; hoạt động xã hội; giảm áp lực cho con cái. | Người bị sa sút trí tuệ cần chăm sóc 24 giờ. | Lý do tích cực.
+para: Thân bài 2 | However, the move can also have serious emotional costs. | Tiêu cực. | Cô đơn, cảm giác bị bỏ rơi; chất lượng không đồng đều; chi phí; điều kiện: gia đình thường xuyên thăm. | Người già ít được thăm trở nên trầm cảm. | Đánh giá cân bằng.
+ans:
+As people live longer and more adults work full-time, a growing number of families are choosing [[residential care]] for their elderly parents instead of caring for them at home. || Khi con người sống lâu hơn và nhiều người trưởng thành làm việc toàn thời gian, ngày càng nhiều gia đình chọn dịch vụ chăm sóc nội trú cho cha mẹ già thay vì chăm sóc họ tại nhà. || Mở bài nêu bối cảnh.
+{thesis}I believe this can be a positive development when care homes offer high-quality professional support and families stay closely involved, but it is negative when it simply replaces family care. || Tôi tin đây có thể là xu hướng tích cực khi viện dưỡng lão cung cấp sự hỗ trợ chuyên nghiệp chất lượng cao và gia đình vẫn gắn bó chặt chẽ, nhưng sẽ tiêu cực khi nó chỉ đơn thuần thay thế sự chăm sóc của gia đình. || Thesis đánh giá có điều kiện.
+
+{topic}There are clear benefits for many older people and their families. || Có những lợi ích rõ ràng cho nhiều người cao tuổi và gia đình họ. || Câu chủ đề tích cực.
+Good care homes have trained staff available day and night, which is especially important for people with [[chronic illnesses]] or [[dementia]] who need constant attention that relatives cannot always provide. || Viện dưỡng lão tốt có nhân viên được đào tạo túc trực cả ngày lẫn đêm, điều đặc biệt quan trọng với những người mắc bệnh mãn tính hay sa sút trí tuệ cần được chăm sóc liên tục mà người thân không phải lúc nào cũng đáp ứng được. || Lợi ích 1: y tế.
+Residents can also take part in activities and make friends of their own age, which may reduce the [[isolation]] that many elderly people feel when they stay alone at home while their children are at work. || Người ở viện cũng có thể tham gia các hoạt động và kết bạn cùng lứa tuổi, điều có thể giảm sự cô lập mà nhiều người cao tuổi cảm thấy khi ở nhà một mình trong lúc con cái đi làm. || Lợi ích 2: xã hội.
+For adult children, professional care reduces the physical and emotional strain of looking after a parent while also working and raising their own families. || Đối với con cái đã trưởng thành, chăm sóc chuyên nghiệp giảm bớt căng thẳng về thể chất và tinh thần khi vừa chăm sóc cha mẹ vừa đi làm và nuôi dạy gia đình riêng. || Lợi ích 3: gia đình.
+
+{topic}However, the move can also have serious emotional costs. || Tuy nhiên, việc chuyển vào viện cũng có thể gây ra những tổn thất tinh thần nghiêm trọng. || Câu chủ đề tiêu cực.
+Many older people feel [[abandoned]] when they leave the home where they raised their children, especially in cultures where caring for one's parents is considered a moral duty. || Nhiều người cao tuổi cảm thấy bị bỏ rơi khi rời ngôi nhà nơi họ đã nuôi dạy con cái, đặc biệt ở những nền văn hóa coi việc chăm sóc cha mẹ là một bổn phận đạo đức. || Tiêu cực 1: cảm xúc.
+If relatives rarely visit, residents may become lonely and depressed despite the professional care they receive. || Nếu người thân hiếm khi đến thăm, người ở viện có thể trở nên cô đơn và trầm cảm dù được chăm sóc chuyên nghiệp. || Tiêu cực 2: cô đơn.
+Moreover, the quality of care homes varies widely, and good ones can be very expensive, so some families may have to choose cheaper places with poorly trained staff. || Hơn nữa, chất lượng các viện dưỡng lão rất khác nhau, và những nơi tốt có thể rất đắt, nên một số gia đình có thể phải chọn những nơi rẻ hơn với nhân viên được đào tạo kém. || Tiêu cực 3: chất lượng và chi phí.
+
+{conclusion}[[In conclusion]], moving into a care home can improve elderly people's health, safety and social life, but it can also leave them feeling lonely and [[neglected]]. || Tóm lại, chuyển vào viện dưỡng lão có thể cải thiện sức khỏe, sự an toàn và đời sống xã hội của người cao tuổi, nhưng cũng có thể khiến họ cảm thấy cô đơn và bị bỏ mặc. || Tóm tắt hai mặt.
+I consider the trend positive only when care homes are well regulated and families continue to visit regularly, so that professional care [[supplements]] family love rather than replacing it. || Tôi coi xu hướng này là tích cực chỉ khi các viện dưỡng lão được quản lý tốt và gia đình tiếp tục thăm nom thường xuyên, để sự chăm sóc chuyên nghiệp bổ sung cho tình yêu thương gia đình chứ không thay thế nó. || Đánh giá có điều kiện.
+parans: Mở bài: bối cảnh tuổi thọ và công việc; thesis đánh giá có điều kiện rõ ràng.
+parans: Thân bài 1: ba lợi ích – y tế chuyên nghiệp, đời sống xã hội, giảm áp lực cho con cái.
+parans: Thân bài 2: ba tiêu cực – cảm giác bị bỏ rơi (yếu tố văn hóa), cô đơn khi ít được thăm, chất lượng và chi phí.
+parans: Kết bài: tóm tắt hai mặt và điều kiện để xu hướng tích cực.
+why: Bài viết đánh giá có điều kiện rõ ràng ngay từ thesis và nhất quán đến kết bài; nhắc yếu tố văn hóa (bổn phận chăm sóc cha mẹ) phù hợp người học Việt Nam. Ngôn ngữ thận trọng ("may", "can"); không có số liệu bịa.
+gram: As + S + V, ... | Khi (xu hướng song song). | As prices rise, people spend less.
+gram: despite the + N + they receive | Mặc dù được nhận. | Despite the help they receive, many still struggle.
+gram: supplements X rather than replacing it | Bổ sung chứ không thay thế. | Online learning should supplement teaching rather than replace it.
+alt: care homes => nursing homes / residential care
+alt: elderly people => older people / senior citizens
+alt: live with their families => be cared for at home
+mis: Đánh giá một chiều "care homes are bad because children must care for parents".
+mis: Viết "old people house" – đúng là "care home" hoặc "nursing home".
+mis: Không nêu đánh giá tích cực hay tiêu cực.
+prac: Tự viết (40 phút): "In many countries, more young children now spend most of the day in childcare centres rather than with their families. Is this a positive or negative development?"
