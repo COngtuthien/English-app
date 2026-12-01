@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T15:39:38 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T15:43:23 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -15,7 +15,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Daily routine | speaking | 9 | 0 | 0 | 0 | 0 | 9 | speaking |
 | Hobbies | speaking | 8 | 1 | 0 | 0 | 0 | 9 | speaking |
 | Reading | speaking | 7 | 2 | 3 | 1 | 0 | 13 | broad |
-| Music | speaking | 8 | 0 | 1 | 0 | 0 | 9 | speaking |
+| Music | speaking | 8 | 1 | 1 | 0 | 0 | 10 | speaking |
 | Movies | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
 | Food | speaking | 8 | 1 | 0 | 1 | 0 | 10 | broad |
 | Cooking | speaking | 6 | 0 | 1 | 0 | 0 | 7 | speaking |
@@ -31,18 +31,18 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Holidays | speaking | 7 | 0 | 0 | 0 | 0 | 7 | speaking |
 | Travel | both | 6 | 0 | 2 | 0 | 0 | 8 | speaking |
 | Clothes | speaking | 9 | 1 | 0 | 0 | 0 | 10 | speaking |
-| Photography | speaking | 6 | 0 | 1 | 0 | 0 | 7 | speaking |
+| Photography | speaking | 6 | 1 | 1 | 0 | 0 | 8 | speaking |
 | Animals | speaking | 7 | 0 | 1 | 0 | 0 | 8 | speaking |
 | Plants | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
-| Art | both | 7 | 0 | 3 | 0 | 0 | 10 | speaking |
+| Art | both | 7 | 1 | 3 | 0 | 0 | 11 | speaking |
 | Languages | speaking | 7 | 0 | 1 | 0 | 0 | 8 | speaking |
-| Childhood | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
+| Childhood | speaking | 6 | 1 | 0 | 0 | 0 | 7 | speaking |
 | Memories | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
 | Happiness | speaking | 2 | 0 | 4 | 0 | 0 | 6 | speaking |
 | Time management | speaking | 5 | 2 | 0 | 0 | 0 | 7 | speaking |
 | Neighbours | speaking | 2 | 1 | 1 | 0 | 0 | 4 | speaking |
 | Festivals | speaking | 3 | 1 | 2 | 0 | 0 | 6 | speaking |
-| Gifts | speaking | 3 | 1 | 0 | 0 | 0 | 4 | speaking |
+| Gifts | speaking | 3 | 2 | 0 | 0 | 0 | 5 | speaking |
 | Personal preferences | speaking | 3 | 0 | 0 | 0 | 0 | 3 | speaking |
 | Environment | both | 3 | 1 | 6 | 3 | 2 | 15 | broad |
 | Community | both | 2 | 0 | 4 | 0 | 0 | 6 | speaking |
@@ -50,7 +50,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Places & buildings | speaking | 0 | 5 | 0 | 0 | 0 | 5 | speaking |
 | Objects & possessions | speaking | 4 | 3 | 0 | 0 | 0 | 7 | speaking |
 | Experiences & events | speaking | 0 | 12 | 0 | 0 | 0 | 12 | speaking |
-| Media & news | both | 0 | 1 | 3 | 1 | 4 | 9 | broad |
+| Media & news | both | 0 | 2 | 3 | 1 | 4 | 10 | broad |
 | Education | writing | 0 | 0 | 7 | 3 | 5 | 15 | broad |
 | Artificial intelligence | writing | 0 | 0 | 5 | 0 | 4 | 9 | broad |
 | Climate change | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
