@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T16:11:08 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T16:15:45 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -72,9 +72,9 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Equality | writing | 0 | 0 | 4 | 1 | 2 | 7 | broad |
 | Social development | writing | 0 | 2 | 0 | 1 | 0 | 3 | mixed |
 | Consumerism | writing | 0 | 1 | 4 | 1 | 2 | 8 | broad |
-| Migration | writing | 0 | 1 | 2 | 2 | 0 | 5 | mixed |
+| Migration | writing | 0 | 1 | 2 | 2 | 5 | 10 | broad |
 | Public policy | writing | 0 | 1 | 0 | 1 | 2 | 4 | mixed |
-| Agriculture & food production | writing | 0 | 1 | 1 | 5 | 0 | 7 | broad |
+| Agriculture & food production | writing | 0 | 1 | 1 | 5 | 1 | 8 | broad |
 | Water & resources | writing | 0 | 1 | 1 | 3 | 0 | 5 | mixed |
 | Generations & social change | both | 0 | 0 | 4 | 1 | 0 | 5 | mixed |
 
@@ -91,13 +91,13 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 
 ## Task 2 essay types
 
-* advdis: 8
-* cause: 8
-* discuss: 13
+* advdis: 9
+* cause: 9
+* discuss: 14
 * mixed: 2
-* opinion: 15
-* posneg: 7
-* problem: 7
+* opinion: 16
+* posneg: 8
+* problem: 8
 * twopart: 7
 
 ## Part 3 question types
