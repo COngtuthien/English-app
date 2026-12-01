@@ -354,8 +354,9 @@ def chart_values(ch, out: set, years: set):
     for k in ("years",):
         for y in ch.get(k, []):
             years.add(float(y))
-    for s in ch.get("stages", []):
-        pass
+    for s in ch.get("stages", []):  # numbers written in process stages are part of the visual
+        for txt in (s.get("label", ""), s.get("detail", "")):
+            out.update(float(x) for x in re.findall(r"(?<![\w.])(\d+(?:\.\d+)?)", str(txt)))
 
 
 def validate_chart(ch, where, errors):
