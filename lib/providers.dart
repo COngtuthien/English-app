@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'dart:io';
+
 import 'data/db/app_database.dart';
+import 'data/lessons/content_sync.dart';
+import 'data/lessons/lesson_repository.dart';
 import 'data/models/models.dart';
 import 'data/repositories/achievement_repository.dart';
 import 'data/repositories/learning_repository.dart';
@@ -27,6 +31,11 @@ final backupServiceProvider = Provider((ref) => BackupService(ref.watch(database
 final quizEngineProvider = Provider((ref) => QuizEngine(ref.watch(vocabRepoProvider)));
 final ttsProvider = Provider<TtsService>((ref) => TtsService());
 final notificationProvider = Provider<NotificationService>((ref) => NotificationService());
+
+/// Directory holding content packs imported by the user (overridden in main()).
+final contentPacksDirProvider = Provider<Directory?>((ref) => null);
+final lessonRepoProvider = Provider((ref) => LessonRepository(ref.watch(databaseProvider).db, ref.watch(schedulerProvider)));
+final contentSyncProvider = Provider((ref) => ContentSync(ref.watch(databaseProvider).db, importedDir: ref.watch(contentPacksDirProvider)));
 
 /// Initial settings loaded before the UI starts (overridden in main()).
 final initialSettingsProvider = Provider<AppSettings>((ref) => const AppSettings());

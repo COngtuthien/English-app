@@ -1,0 +1,400 @@
+### P3 p3-happiness-measure-01
+topic: happiness
+qtype: evaluate
+q: Should governments try to measure people's happiness rather than just economic growth?
+vi: Chính phủ có nên cố gắng đo lường hạnh phúc của người dân thay vì chỉ đo tăng trưởng kinh tế không?
+ask: Câu hỏi đánh giá chính sách. GDP không phản ánh chất lượng sống (sức khỏe, thời gian rảnh, môi trường); nhưng hạnh phúc khó đo, chủ quan. Đề xuất dùng cả hai.
+idea: GDP tăng nhưng ô nhiễm, làm việc quá giờ.
+idea: Chỉ số hạnh phúc: sức khỏe, giáo dục, quan hệ, môi trường.
+idea: Khó đo vì chủ quan, khác văn hóa.
+persp: Một số quốc gia đã dùng chỉ số hạnh phúc trong chính sách.
+persp: Người nghèo vẫn cần tăng trưởng để thoát nghèo.
+frame: Limitation of GDP → Value of happiness → Difficulty → Balance
+plan: Hạn chế GDP | Không đo chất lượng sống.
+plan: Giá trị | Hướng chính sách vào cuộc sống thực.
+plan: Khó khăn | Chủ quan.
+plan: Kết luận | Dùng cả hai.
+counter: Có người cho rằng hạnh phúc là chuyện cá nhân; nhưng chính sách ảnh hưởng nhiều đến điều kiện sống.
+ans:
+I think it would be useful to measure both. || Tôi nghĩ đo cả hai sẽ hữu ích.
+Economic growth only tells us how much a country produces, not how well people are actually living. || Tăng trưởng kinh tế chỉ cho biết một quốc gia sản xuất được bao nhiêu, chứ không cho biết người dân thực sự sống tốt đến đâu.
+A city could become richer while people work longer hours, breathe dirtier air and have less time with their families, and the [[GDP]] figures would still look positive. || Một thành phố có thể giàu lên trong khi người dân làm việc nhiều giờ hơn, hít thở không khí bẩn hơn và có ít thời gian bên gia đình hơn, mà số liệu GDP vẫn trông tích cực.
+Measuring things like health, free time and [[life satisfaction]] would encourage governments to focus on what really matters to people. || Đo lường những thứ như sức khỏe, thời gian rảnh và mức độ hài lòng với cuộc sống sẽ khuyến khích chính phủ tập trung vào điều thực sự quan trọng với người dân.
+The difficulty is that happiness is [[subjective]], and people from different cultures may answer survey questions in very different ways. || Khó khăn là hạnh phúc mang tính chủ quan, và người từ các nền văn hóa khác nhau có thể trả lời câu hỏi khảo sát theo những cách rất khác nhau.
+So I'd see happiness data as a [[complement]] to economic data rather than a replacement – especially in developing countries, where growth is still essential for reducing poverty. || Vì vậy tôi coi dữ liệu về hạnh phúc là sự bổ sung cho dữ liệu kinh tế chứ không phải thay thế – đặc biệt ở các nước đang phát triển, nơi tăng trưởng vẫn thiết yếu cho việc giảm nghèo.
+why: Câu trả lời đưa quan điểm cân bằng ngay đầu, chỉ ra hạn chế của GDP bằng ví dụ cụ thể, nêu lợi ích của đo hạnh phúc, thừa nhận khó khăn và kết luận "bổ sung, không thay thế" phù hợp bối cảnh nước đang phát triển.
+gram: only tells us X, not Y | Đối lập thông tin. | Grades only tell us what students remember, not what they understand.
+gram: see X as a complement to Y rather than a replacement | Coi là bổ sung thay vì thay thế. | I see apps as a complement to teachers rather than a replacement.
+alt: life satisfaction => how happy people are with their lives
+alt: subjective => based on personal feelings
+mis: Trả lời "happiness is more important than money" – không trả lời về đo lường.
+mis: Nói "measure the happy" – danh từ là "happiness".
+prac: Trả lời "Should schools measure students' well-being as well as their grades?" với hạn chế, giá trị, khó khăn và kết luận.
+
+### P3 p3-happiness-comparison-01
+topic: happiness
+qtype: explain
+q: Why do people often compare themselves with others?
+vi: Tại sao mọi người thường so sánh bản thân với người khác?
+ask: Câu hỏi giải thích tâm lý. Nêu lý do (bản năng xã hội, đánh giá bản thân), yếu tố hiện đại (mạng xã hội), văn hóa (áp lực "con nhà người ta"); tác động và cách hạn chế.
+idea: Con người tự đánh giá thông qua người khác.
+idea: Mạng xã hội chỉ cho thấy khoảnh khắc đẹp nhất.
+idea: Văn hóa so sánh con cái ở Việt Nam ("con nhà người ta").
+persp: So sánh có thể tạo động lực.
+persp: So sánh quá mức gây bất hạnh.
+frame: Nature → Modern factor → Cultural factor → Effect
+plan: Bản chất | Tự đánh giá qua người khác.
+plan: Hiện đại | Mạng xã hội.
+plan: Văn hóa | "Con nhà người ta".
+plan: Tác động | Động lực vs bất hạnh.
+counter: Có người cho rằng so sánh luôn có hại; nhưng so sánh với người giỏi hơn đôi khi tạo động lực.
+ans:
+I think it's partly human nature – we judge how well we're doing by looking at the people around us, because there's no [[absolute]] measure of success. || Tôi nghĩ một phần là bản chất con người – chúng ta đánh giá mình đang làm tốt đến đâu bằng cách nhìn những người xung quanh, vì không có thước đo thành công tuyệt đối nào.
+But modern life makes it much worse. || Nhưng cuộc sống hiện đại khiến điều đó tệ hơn nhiều.
+On social media, we constantly see other people's holidays, promotions and perfect meals, so it's easy to feel that everyone else is doing better, even though we're only seeing their [[highlights]]. || Trên mạng xã hội, chúng ta liên tục thấy kỳ nghỉ, sự thăng chức và những bữa ăn hoàn hảo của người khác, nên rất dễ cảm thấy ai cũng đang làm tốt hơn mình, dù chúng ta chỉ đang nhìn thấy những khoảnh khắc đẹp nhất của họ.
+In Vietnam, there's also a cultural side. || Ở Việt Nam, còn có một khía cạnh văn hóa.
+Many of us grew up hearing about "other people's children" – the cousin who got better grades or the neighbour's son who became a doctor – so comparison becomes a [[habit]] from an early age. || Nhiều người trong chúng ta lớn lên với câu chuyện về "con nhà người ta" – người anh họ điểm cao hơn hay cậu con trai nhà hàng xóm trở thành bác sĩ – nên so sánh trở thành thói quen từ khi còn nhỏ.
+A little comparison can be [[motivating]], but too much of it can make people [[miserable]], so I think it's healthier to compare yourself with who you were a year ago. || Một chút so sánh có thể tạo động lực, nhưng quá nhiều có thể khiến con người khổ sở, nên tôi nghĩ lành mạnh hơn là so sánh bản thân với chính mình một năm trước.
+why: Câu trả lời giải thích ba tầng nguyên nhân (bản chất – hiện đại – văn hóa), có ví dụ văn hóa Việt rất đặc trưng ("con nhà người ta"), cân bằng tác động và kết thúc bằng lời khuyên sâu sắc.
+gram: judge X by looking at Y | Đánh giá bằng cách. | We judge a restaurant by looking at reviews.
+gram: even though we're only + V-ing | Nhượng bộ với hiện tại tiếp diễn. | People feel jealous, even though they're only seeing part of the story.
+alt: highlights => best moments
+alt: miserable => very unhappy
+mis: Trả lời "because people are jealous" – quá đơn giản.
+mis: Nói "compare with others people" – đúng là "other people".
+prac: Trả lời "Why do people care so much about what others think of them?" với ba tầng nguyên nhân và lời khuyên.
+
+### P3 p3-art-public-01
+topic: art
+qtype: evaluate
+q: What is the value of public art, such as street murals and sculptures?
+vi: Nghệ thuật công cộng như tranh tường và tượng điêu khắc có giá trị gì?
+ask: Câu hỏi đánh giá. Giá trị: làm đẹp không gian, bản sắc, tiếp cận nghệ thuật miễn phí, du lịch; có thể nêu tranh cãi (chi phí, thị hiếu).
+idea: Ai cũng thưởng thức được, không cần vé.
+idea: Làm sống lại khu phố cũ; thu hút du khách.
+idea: Thể hiện lịch sử, bản sắc địa phương.
+persp: Tranh cãi về chi phí và thẩm mỹ.
+persp: Graffiti không phép bị coi là phá hoại.
+frame: Access → Place → Identity → Controversy
+plan: Tiếp cận | Miễn phí cho mọi người.
+plan: Không gian | Làm đẹp, du lịch.
+plan: Bản sắc | Kể chuyện lịch sử.
+plan: Tranh cãi | Chi phí, thẩm mỹ; nên tham khảo người dân.
+counter: Có người cho rằng tiền nên dành cho việc khác; nhưng nghệ thuật công cộng thường chi phí thấp mà lợi ích rộng.
+ans:
+I think its biggest value is that it's [[accessible]] to everyone. || Tôi nghĩ giá trị lớn nhất của nó là ai cũng có thể tiếp cận.
+Many people never go to galleries, either because of the cost or because they feel those places aren't for them, but anyone can enjoy a mural on their way to work. || Nhiều người không bao giờ đến phòng tranh, vì chi phí hoặc vì cảm thấy những nơi đó không dành cho mình, nhưng ai cũng có thể thưởng thức một bức tranh tường trên đường đi làm.
+Public art can also [[transform]] a dull or [[neglected]] area. || Nghệ thuật công cộng cũng có thể biến đổi một khu vực tẻ nhạt hay bị bỏ quên.
+In Hanoi, for example, the ceramic mosaic along the river dyke has turned a plain concrete wall into a landmark that tourists come to photograph. || Ví dụ ở Hà Nội, con đường gốm sứ dọc đê sông Hồng đã biến một bức tường bê tông trơn thành một địa danh mà du khách đến chụp ảnh.
+It can also tell the story of a place – its history, its heroes or its traditions – which strengthens local [[identity]]. || Nó cũng có thể kể câu chuyện của một nơi chốn – lịch sử, anh hùng hay truyền thống của nơi đó – điều củng cố bản sắc địa phương.
+Of course, people don't always agree on what's beautiful, and some projects are criticised as a waste of money, so I think residents should have a say in what gets created in their neighbourhood. || Tất nhiên, mọi người không phải lúc nào cũng đồng ý về cái đẹp, và một số dự án bị chỉ trích là lãng phí tiền, nên tôi nghĩ người dân nên có tiếng nói về những gì được tạo ra trong khu phố của họ.
+why: Câu trả lời nêu ba giá trị (tiếp cận – không gian – bản sắc) theo mức độ quan trọng, có ví dụ thực tế ở Hà Nội (con đường gốm sứ), thừa nhận tranh cãi và đề xuất giải pháp dân chủ.
+gram: either because X or because Y | Hai lý do song song. | They didn't come, either because of the rain or because they were tired.
+gram: have turned X into Y | Biến X thành Y. | The volunteers have turned the empty lot into a garden.
+alt: dull => boring / grey
+alt: have a say => be consulted
+mis: Nói "public art is beautiful" mà không phân tích giá trị.
+mis: Nói "the arts in public" – đúng là "public art".
+prac: Trả lời "What is the value of free public concerts?" theo ba giá trị và một tranh cãi.
+
+### P3 p3-art-digital-01
+topic: art
+qtype: compare
+q: How has technology changed the way people create and enjoy art?
+vi: Công nghệ đã thay đổi cách con người sáng tạo và thưởng thức nghệ thuật như thế nào?
+ask: Câu hỏi so sánh thay đổi. Sáng tạo: công cụ số, AI, phần mềm; thưởng thức: bảo tàng trực tuyến, mạng xã hội. Đánh giá: dân chủ hóa nhưng có thể làm giảm trải nghiệm trực tiếp.
+idea: Ai cũng có thể vẽ trên máy tính bảng, chỉnh ảnh, làm nhạc.
+idea: Xem tranh bảo tàng nổi tiếng trực tuyến miễn phí.
+idea: Nghệ sĩ bán tác phẩm qua mạng, không cần phòng tranh.
+persp: Xem qua màn hình không thay được trải nghiệm thật.
+persp: Bản quyền, AI sao chép phong cách.
+frame: Creation → Enjoyment → Evaluation
+plan: Sáng tạo | Công cụ số, chi phí thấp.
+plan: Thưởng thức | Trực tuyến, mạng xã hội.
+plan: Lợi ích | Dân chủ hóa.
+plan: Hạn chế | Trải nghiệm trực tiếp, bản quyền.
+counter: Có người cho rằng nghệ thuật số không phải nghệ thuật thật; nhưng công cụ chỉ thay đổi, sáng tạo vẫn là của con người.
+ans:
+Technology has made both creating and enjoying art much more [[democratic]]. || Công nghệ đã khiến cả việc sáng tạo lẫn thưởng thức nghệ thuật trở nên dân chủ hơn nhiều.
+In the past, you needed expensive paints, studio space or musical instruments, whereas now a teenager with a tablet can draw [[digital illustrations]] or produce music in their bedroom. || Trước đây, bạn cần màu vẽ đắt tiền, không gian xưởng hay nhạc cụ, trong khi giờ đây một thiếu niên với chiếc máy tính bảng có thể vẽ minh họa kỹ thuật số hay sản xuất âm nhạc ngay trong phòng ngủ.
+Artists can also sell their work directly online, so they no longer depend on galleries to reach an audience. || Nghệ sĩ cũng có thể bán tác phẩm trực tiếp trên mạng, nên họ không còn phụ thuộc vào phòng tranh để tiếp cận công chúng.
+As for enjoying art, many major museums now offer [[virtual tours]], which means someone in a small Vietnamese town can explore collections in Paris or New York for free. || Về việc thưởng thức nghệ thuật, nhiều bảo tàng lớn giờ có các chuyến tham quan ảo, nghĩa là một người ở một thị trấn nhỏ ở Việt Nam có thể khám phá các bộ sưu tập ở Paris hay New York miễn phí.
+The downside is that seeing a painting on a phone screen isn't the same as standing in front of the real thing, where you can appreciate its size and [[texture]]. || Mặt trái là xem một bức tranh trên màn hình điện thoại không giống như đứng trước tác phẩm thật, nơi bạn có thể cảm nhận kích thước và chất liệu của nó.
+There are also new questions about [[copyright]], especially now that AI can copy an artist's style in seconds. || Cũng có những câu hỏi mới về bản quyền, đặc biệt khi AI giờ có thể sao chép phong cách của một nghệ sĩ chỉ trong vài giây.
+why: Câu trả lời có luận điểm tổng quát ngay đầu (dân chủ hóa), so sánh quá khứ – hiện tại cho cả sáng tạo và thưởng thức với ví dụ cụ thể, và nêu hai hạn chế (trải nghiệm thật, bản quyền) – toàn diện và cập nhật.
+gram: no longer depend on + N | Không còn phụ thuộc vào. | Farmers no longer depend on the weather alone.
+gram: which means (that) + mệnh đề | Có nghĩa là. | The museum is online, which means anyone can visit.
+alt: democratic => available to everyone
+alt: texture => surface / brushwork
+mis: Trả lời một chiều "technology destroys art".
+mis: Nói "enjoy art online" mà không giải thích thay đổi so với trước.
+prac: Trả lời "How has technology changed the way people listen to music?" so sánh quá khứ – hiện tại và nêu hạn chế.
+
+### P3 p3-art-children-talent-01
+topic: art
+qtype: opinion
+q: Is artistic talent something people are born with, or can it be learned?
+vi: Năng khiếu nghệ thuật là bẩm sinh hay có thể học được?
+ask: Câu hỏi quan điểm kinh điển (nature vs nurture). Kết hợp: một số người có năng khiếu tự nhiên, nhưng kỹ năng chủ yếu đến từ luyện tập, môi trường, giáo viên.
+idea: Một số trẻ có cảm thụ màu sắc, âm nhạc tự nhiên.
+idea: Kỹ thuật vẽ, chơi đàn cần luyện tập nhiều năm.
+idea: Môi trường gia đình, cơ hội tiếp xúc quan trọng.
+persp: Nhiều người tin "mình không có khiếu" nên bỏ cuộc sớm.
+persp: Nghệ sĩ nổi tiếng đều luyện tập rất nhiều.
+frame: Both → Practice → Belief → Conclusion
+plan: Quan điểm | Cả hai, luyện tập quan trọng hơn.
+plan: Bẩm sinh | Cảm thụ tự nhiên.
+plan: Học được | Luyện tập, giáo viên.
+plan: Niềm tin | "Không có khiếu" là rào cản.
+counter: Có người tin năng khiếu là tất cả; nhưng tài năng không luyện tập hiếm khi phát triển.
+ans:
+I think it's a mixture of both, but practice plays a much bigger role than most people believe. || Tôi nghĩ đó là sự pha trộn của cả hai, nhưng luyện tập đóng vai trò lớn hơn nhiều so với những gì hầu hết mọi người nghĩ.
+Some children do seem to have a natural [[eye for]] colour or an [[ear for]] music, and they pick things up very quickly. || Một số trẻ dường như có con mắt tự nhiên về màu sắc hay đôi tai nhạy cảm với âm nhạc, và các em học rất nhanh.
+However, the technical skills needed to paint realistically or play the piano well take years of regular practice, whoever you are. || Tuy nhiên, những kỹ năng kỹ thuật cần thiết để vẽ chân thực hay chơi piano giỏi đòi hỏi nhiều năm luyện tập đều đặn, dù bạn là ai.
+The environment matters too – a child who grows up surrounded by music or has an encouraging teacher has a huge advantage. || Môi trường cũng quan trọng – một đứa trẻ lớn lên giữa âm nhạc hay có một giáo viên biết động viên sẽ có lợi thế rất lớn.
+What worries me is that many people decide very early that they're "not artistic" and give up, when they've simply never had enough [[guidance]] or practice. || Điều khiến tôi lo lắng là nhiều người sớm quyết định rằng mình "không có khiếu nghệ thuật" và bỏ cuộc, trong khi đơn giản là họ chưa bao giờ được hướng dẫn hay luyện tập đủ.
+So I'd say talent might give you a [[head start]], but [[dedication]] is what takes you furthest. || Vì vậy tôi cho rằng năng khiếu có thể giúp bạn khởi đầu thuận lợi hơn, nhưng sự tận tâm mới là điều đưa bạn đi xa nhất.
+why: Câu trả lời cân bằng nhưng có trọng tâm (luyện tập quan trọng hơn), có ba yếu tố (bẩm sinh – luyện tập – môi trường), một nhận xét sâu sắc về niềm tin tự giới hạn, và câu kết cô đọng như châm ngôn.
+gram: whoever you are | Dù bạn là ai. | Success takes effort, whoever you are.
+gram: X might give you a head start, but Y is what + V | Câu đối lập kết luận. | Money might help, but hard work is what matters.
+alt: pick things up => learn quickly
+alt: dedication => commitment / hard work
+mis: Trả lời một chiều "talent is everything".
+mis: Nói "born with talent of art" – đúng là "born with artistic talent".
+prac: Trả lời "Is being good at sports something people are born with?" cân bằng nhưng có trọng tâm.
+
+### P3 p3-reading-children-screens-01
+topic: reading
+qtype: compare
+q: Is reading on a screen as good as reading a printed book?
+vi: Đọc trên màn hình có tốt như đọc sách in không?
+ask: Câu hỏi so sánh. Màn hình: tiện, nhẹ, rẻ, tra từ nhanh; sách in: ít xao nhãng, dễ tập trung, tốt cho mắt, ghi nhớ. Kết luận theo mục đích đọc.
+idea: E-book: mang nhiều sách, chỉnh cỡ chữ, tra từ.
+idea: Sách in: không thông báo, dễ tập trung đọc sâu.
+idea: Đọc trên điện thoại dễ đọc lướt.
+persp: Máy đọc sách chuyên dụng khác điện thoại.
+persp: Học sinh ghi nhớ tốt hơn với tài liệu in (cảm nhận chung).
+frame: Advantages of screens → Advantages of print → Conclusion by purpose
+plan: Màn hình | Tiện, tra cứu.
+plan: Sách in | Tập trung, đọc sâu.
+plan: Phân biệt | Điện thoại vs máy đọc sách.
+plan: Kết luận | Tùy mục đích.
+counter: Có người cho rằng sách in luôn tốt hơn; nhưng e-book giúp người thị lực kém chỉnh cỡ chữ.
+ans:
+It depends on what you're reading and on what kind of screen you use. || Điều đó phụ thuộc vào việc bạn đọc gì và dùng loại màn hình nào.
+Screens have real advantages: you can carry hundreds of books in your pocket, [[adjust]] the font size, and look up unfamiliar words instantly, which is great for language learners like me. || Màn hình có những lợi thế thực sự: bạn có thể mang hàng trăm cuốn sách trong túi, điều chỉnh cỡ chữ và tra từ lạ ngay lập tức, điều rất tuyệt với những người học ngoại ngữ như tôi.
+However, when I read on my phone, I tend to [[skim]] rather than read carefully, partly because notifications keep interrupting me. || Tuy nhiên, khi đọc trên điện thoại, tôi có xu hướng đọc lướt thay vì đọc kỹ, một phần vì các thông báo liên tục làm gián đoạn.
+With a printed book, there's nothing else competing for my attention, so I find it much easier to concentrate on long or difficult texts and remember what I've read. || Với sách in, không có gì khác tranh giành sự chú ý của tôi, nên tôi thấy dễ tập trung hơn nhiều vào những văn bản dài hoặc khó và nhớ được những gì đã đọc.
+A dedicated [[e-reader]] is somewhere in between, since it has no apps or notifications. || Một chiếc máy đọc sách chuyên dụng nằm ở khoảng giữa, vì nó không có ứng dụng hay thông báo.
+So for quick news or looking things up, screens are fine, but for [[deep reading]], like novels or textbooks, I still prefer paper. || Vì vậy để đọc tin nhanh hay tra cứu, màn hình là ổn, nhưng để đọc sâu, như tiểu thuyết hay sách giáo khoa, tôi vẫn thích giấy hơn.
+why: Câu trả lời đặt hai điều kiện ngay đầu (đọc gì, màn hình nào), so sánh công bằng ưu điểm của mỗi loại với trải nghiệm cá nhân, phân biệt điện thoại và máy đọc sách, kết luận theo mục đích – lập luận tinh tế.
+gram: tend to X rather than Y | Có xu hướng X thay vì Y. | I tend to listen rather than speak in meetings.
+gram: there's nothing else competing for + N | Không có gì khác tranh giành. | In the library, there's nothing else competing for my attention.
+alt: skim => read quickly without attention
+alt: deep reading => careful, focused reading
+mis: Trả lời "books are better" mà không có tiêu chí.
+mis: Nói "read on screen" thiếu mạo từ – "read on a screen".
+prac: Trả lời "Is studying online as good as studying in a classroom?" với điều kiện và kết luận theo mục đích.
+
+### P3 p3-reading-libraries-children-01
+topic: reading
+qtype: solution
+q: How can reading be made more appealing to teenagers?
+vi: Làm thế nào để việc đọc sách hấp dẫn hơn với thanh thiếu niên?
+ask: Câu hỏi giải pháp. Cho tự chọn sách, kết nối với sở thích (phim, game), câu lạc bộ sách, người có ảnh hưởng giới thiệu sách, giảm "đọc bắt buộc" khô khan.
+idea: Cho chọn sách theo sở thích; truyện tranh, tiểu thuyết đồ họa cũng được.
+idea: Câu lạc bộ đọc sách, thảo luận với bạn bè.
+idea: Sách gốc của phim/series nổi tiếng.
+persp: Danh sách đọc ở trường thường cũ, khó.
+persp: Thư viện trường cần hiện đại.
+frame: Choice → Connection → Social → Environment
+plan: Lựa chọn | Tự chọn sách.
+plan: Kết nối | Phim, series.
+plan: Xã hội | Câu lạc bộ.
+plan: Môi trường | Thư viện hấp dẫn.
+counter: Có người cho rằng phải đọc văn học kinh điển; nhưng thói quen đọc cần được xây dựng trước.
+ans:
+The first step is to give teenagers more [[freedom of choice]]. || Bước đầu tiên là cho thanh thiếu niên nhiều tự do lựa chọn hơn.
+School reading lists are often full of old classics that feel [[irrelevant]] to their lives, so many students decide that reading is boring before they've found books they might love. || Danh sách đọc ở trường thường đầy những tác phẩm kinh điển cũ có cảm giác không liên quan đến cuộc sống của các em, nên nhiều học sinh kết luận rằng đọc sách nhàm chán trước khi tìm được những cuốn sách mình có thể yêu thích.
+Letting them read fantasy, graphic novels or books about sport is a good starting point. || Cho các em đọc truyện giả tưởng, tiểu thuyết đồ họa hay sách về thể thao là điểm khởi đầu tốt.
+It also helps to connect books with things teenagers already enjoy, for example by encouraging them to read the novel behind a popular film or series. || Kết nối sách với những thứ thanh thiếu niên vốn đã thích cũng giúp ích, ví dụ khuyến khích các em đọc tiểu thuyết gốc của một bộ phim hay series nổi tiếng.
+Reading can also become more [[sociable]] – [[book clubs]] where students discuss stories with friends, or young people recommending books on social media, can make it feel less like homework. || Việc đọc cũng có thể trở nên mang tính giao lưu hơn – câu lạc bộ sách nơi học sinh thảo luận truyện với bạn bè, hay người trẻ giới thiệu sách trên mạng xã hội, có thể khiến nó bớt giống bài tập về nhà.
+Once the habit is [[established]], they'll naturally move on to more challenging books. || Một khi thói quen đã hình thành, các em sẽ tự nhiên chuyển sang những cuốn sách khó hơn.
+why: Câu trả lời xác định gốc vấn đề (danh sách đọc không liên quan), đề xuất ba giải pháp theo thứ tự hợp lý (lựa chọn – kết nối – xã hội), và kết thúc bằng lập luận "thói quen trước, độ khó sau" trả lời trước phản biện.
+gram: before they've found + N | Trước khi đã tìm được. | Many give up before they've found a method that works.
+gram: make it feel less like + N | Khiến nó bớt giống. | Games make learning feel less like work.
+alt: irrelevant => unconnected / not meaningful
+alt: move on to => progress to
+mis: Chỉ nói "parents should force them to read".
+mis: Nói "make teenagers like reading more" – thiếu tân ngữ rõ ràng; "make reading more appealing to teenagers".
+prac: Trả lời "How can science be made more interesting for teenagers?" với ba giải pháp theo thứ tự.
+
+### P3 p3-festivals-commercial-01
+topic: festivals
+qtype: evaluate
+q: Have traditional festivals become too commercial?
+vi: Các lễ hội truyền thống có trở nên quá thương mại hóa không?
+ask: Câu hỏi đánh giá. Dấu hiệu thương mại hóa (khuyến mãi, quà đắt tiền, sự kiện tổ chức vì lợi nhuận); nhưng thương mại cũng giúp duy trì nghề truyền thống. Kết luận cân bằng.
+idea: Tết, Trung thu gắn với khuyến mãi, quà biếu đắt tiền.
+idea: Áp lực chi tiêu cho gia đình.
+idea: Nhưng người làm đèn lồng, bánh truyền thống có thu nhập.
+persp: Ý nghĩa tinh thần (sum họp, tưởng nhớ) vẫn còn.
+persp: Các thế hệ có cách hiểu lễ hội khác nhau.
+frame: Evidence → Cost → Benefit → Conclusion
+plan: Dấu hiệu | Khuyến mãi, quà đắt.
+plan: Tác hại | Áp lực chi tiêu.
+plan: Lợi ích | Nghề truyền thống tồn tại.
+plan: Kết luận | Tùy cách mỗi gia đình đón.
+counter: Có người cho rằng thương mại phá hủy lễ hội; nhưng ý nghĩa vẫn do mỗi gia đình quyết định.
+ans:
+To some extent, yes. || Ở một mức độ nào đó thì có.
+Weeks before Tet, shops are full of special offers, and there's a lot of pressure to buy expensive gift boxes for relatives, bosses and business partners. || Nhiều tuần trước Tết, cửa hàng đầy các chương trình khuyến mãi, và có rất nhiều áp lực phải mua những hộp quà đắt tiền cho họ hàng, sếp và đối tác.
+For some families, that pressure turns a celebration into a financial [[burden]]. || Với một số gia đình, áp lực đó biến dịp lễ thành gánh nặng tài chính.
+The Mid-Autumn Festival has also become strongly linked with [[mooncake]] marketing, sometimes more than with children and lanterns. || Tết Trung thu cũng đã gắn chặt với việc tiếp thị bánh trung thu, đôi khi còn hơn cả với trẻ em và đèn lồng.
+On the other hand, commerce isn't all bad. || Mặt khác, thương mại không hoàn toàn xấu.
+The demand for traditional products keeps crafts alive – lantern makers and families who make traditional cakes depend on these festivals for much of their [[annual income]]. || Nhu cầu về sản phẩm truyền thống giữ cho các nghề thủ công tồn tại – người làm đèn lồng và các gia đình làm bánh truyền thống phụ thuộc vào những lễ hội này cho phần lớn thu nhập hằng năm.
+And in the end, the [[spiritual]] side of a festival – getting together, remembering ancestors – is still there for anyone who [[chooses]] to focus on it. || Và rốt cuộc, khía cạnh tinh thần của lễ hội – sum họp, tưởng nhớ tổ tiên – vẫn còn đó cho bất kỳ ai chọn tập trung vào nó.
+why: Câu trả lời đồng ý có mức độ, đưa bằng chứng cụ thể (hộp quà Tết, bánh trung thu), chỉ ra mặt tích cực bất ngờ của thương mại (giữ nghề truyền thống), và kết luận đặt quyền lựa chọn vào tay mỗi gia đình.
+gram: turn X into Y | Biến X thành Y. | Stress can turn a holiday into a chore.
+gram: for anyone who chooses to + V | Cho bất kỳ ai chọn làm gì. | Help is available for anyone who chooses to ask.
+alt: commercial => focused on making money
+alt: keeps crafts alive => helps traditional skills survive
+mis: Trả lời một chiều "festivals are ruined by money".
+mis: Nói "festival is too commercial" – nên số nhiều khi nói chung.
+prac: Trả lời "Have weddings become too expensive?" với dấu hiệu, tác hại, lợi ích và kết luận.
+
+### P3 p3-shopping-malls-01
+topic: shopping
+qtype: explain
+q: Why have shopping malls become popular places to spend free time?
+vi: Tại sao trung tâm thương mại trở thành nơi phổ biến để dành thời gian rảnh?
+ask: Câu hỏi giải thích. Lý do: tất cả trong một (ăn, xem phim, vui chơi), điều hòa mát, an toàn, thiếu không gian công cộng khác; đánh giá ngắn.
+idea: Thời tiết nóng, mall có điều hòa.
+idea: Đa chức năng: ăn uống, rạp phim, khu trẻ em.
+idea: Thiếu công viên, không gian công cộng chất lượng.
+persp: Khuyến khích tiêu dùng.
+persp: Mall thay thế chợ, quảng trường truyền thống.
+frame: Practical → Variety → Lack of alternatives → Comment
+plan: Thực tế | Mát, an toàn, đỗ xe.
+plan: Đa dạng | Mọi thứ một chỗ.
+plan: Thiếu lựa chọn | Ít không gian công cộng.
+plan: Nhận xét | Thành phố cần thêm công viên.
+counter: Có người cho rằng mall là nơi lý tưởng cho gia đình; nhưng việc giải trí gắn liền với mua sắm có mặt trái.
+ans:
+In a hot country like Vietnam, the most obvious reason is the air conditioning! || Ở một đất nước nóng như Việt Nam, lý do hiển nhiên nhất là điều hòa!
+When it's thirty-five degrees outside, a cool, clean mall is much more [[comfortable]] than walking around the streets. || Khi ngoài trời ba mươi lăm độ, một trung tâm thương mại mát mẻ, sạch sẽ dễ chịu hơn nhiều so với đi dạo ngoài phố.
+Malls also offer everything in one place – restaurants, cinemas, children's play areas and even ice rinks – so a whole family can spend a day there without moving their motorbikes. || Trung tâm thương mại cũng cung cấp mọi thứ ở một nơi – nhà hàng, rạp chiếu phim, khu vui chơi trẻ em và thậm chí sân trượt băng – nên cả gia đình có thể dành cả ngày ở đó mà không cần dắt xe đi đâu.
+But I think there's a less positive reason too: many cities simply don't have enough [[quality]] public spaces, such as parks, libraries or pedestrian streets, where people can relax for free. || Nhưng tôi nghĩ còn có một lý do kém tích cực hơn: nhiều thành phố đơn giản là không có đủ không gian công cộng chất lượng, như công viên, thư viện hay phố đi bộ, nơi mọi người có thể thư giãn miễn phí.
+The problem with malls is that leisure becomes closely tied to spending money, which isn't ideal, especially for families on a tight [[budget]]. || Vấn đề của trung tâm thương mại là giải trí bị gắn chặt với việc tiêu tiền, điều không lý tưởng, đặc biệt với các gia đình có ngân sách eo hẹp.
+So I'd like to see cities invest in more [[attractive]] free spaces that can [[compete with]] malls. || Vì vậy tôi muốn thấy các thành phố đầu tư vào nhiều không gian miễn phí hấp dẫn hơn có thể cạnh tranh với các trung tâm thương mại.
+why: Câu trả lời bắt đầu bằng lý do hài hước nhưng thực tế (điều hòa), mở rộng sang tính đa năng, rồi chỉ ra nguyên nhân sâu xa (thiếu không gian công cộng), đánh giá mặt trái và đề xuất giải pháp – lập luận đi từ bề mặt đến chiều sâu.
+gram: without + V-ing + N | Mà không cần. | You can do everything without leaving the building.
+gram: be closely tied to + N | Gắn chặt với. | Happiness is often closely tied to health.
+alt: obvious => main / clearest
+alt: on a tight budget => without much money
+mis: Chỉ nói "malls are modern and beautiful".
+mis: Nói "shopping mall is popular" – nên số nhiều khi nói chung.
+prac: Trả lời "Why have coffee shops become popular places to work or study?" đi từ lý do bề mặt đến nguyên nhân sâu xa.
+
+### P3 p3-shopping-advertising-children-02
+topic: shopping
+qtype: evaluate
+q: Do people buy things because they need them or because of advertising?
+vi: Mọi người mua đồ vì cần hay vì quảng cáo?
+ask: Câu hỏi đánh giá. Phân biệt hàng thiết yếu (cần) và hàng tùy ý (quảng cáo ảnh hưởng mạnh); quảng cáo ảnh hưởng đến lựa chọn thương hiệu; người tiêu dùng có thể tỉnh táo.
+idea: Thực phẩm, thuốc – mua vì cần.
+idea: Thời trang, mỹ phẩm, đồ công nghệ – quảng cáo tạo nhu cầu.
+idea: Quảng cáo quyết định thương hiệu ngay cả với hàng thiết yếu.
+persp: Người có thu nhập thấp ít bị ảnh hưởng hơn.
+persp: Quảng cáo trên mạng nhắm mục tiêu tinh vi.
+frame: Distinguish → Example → Hidden influence → Advice
+plan: Phân biệt | Thiết yếu vs tùy ý.
+plan: Ví dụ | Mỹ phẩm, điện thoại.
+plan: Ảnh hưởng ẩn | Chọn thương hiệu.
+plan: Lời khuyên | Tự hỏi trước khi mua.
+counter: Có người cho rằng họ không bị quảng cáo ảnh hưởng; nhưng ảnh hưởng thường diễn ra vô thức.
+ans:
+I think it's usually a mixture, and it depends on the product. || Tôi nghĩ thường là sự pha trộn, và nó phụ thuộc vào sản phẩm.
+For [[essentials]] like rice, vegetables or medicine, people buy them because they genuinely need them. || Với những thứ thiết yếu như gạo, rau hay thuốc, mọi người mua vì thực sự cần.
+But for things like fashion, cosmetics or the latest phone, advertising plays a huge role, because it doesn't just inform us about a product – it makes us feel we'll be happier or more attractive if we own it. || Nhưng với những thứ như thời trang, mỹ phẩm hay chiếc điện thoại mới nhất, quảng cáo đóng vai trò rất lớn, vì nó không chỉ cung cấp thông tin về sản phẩm – nó khiến chúng ta cảm thấy mình sẽ hạnh phúc hơn hay hấp dẫn hơn nếu sở hữu nó.
+Even when we buy something we need, advertising often decides which [[brand]] we choose. || Ngay cả khi mua thứ mình cần, quảng cáo thường quyết định chúng ta chọn thương hiệu nào.
+I might need shampoo, but I'll probably pick the one I've seen on TV without really thinking about it. || Tôi có thể cần dầu gội, nhưng có lẽ tôi sẽ chọn loại đã thấy trên ti vi mà không thực sự suy nghĩ.
+Most people believe they're not [[influenced]] by adverts, but that influence is often [[subconscious]]. || Hầu hết mọi người tin rằng họ không bị quảng cáo ảnh hưởng, nhưng ảnh hưởng đó thường là vô thức.
+A simple habit that helps is asking yourself, "Would I still want this if I hadn't seen the advert?" || Một thói quen đơn giản có ích là tự hỏi: "Liệu mình có còn muốn thứ này nếu chưa từng thấy quảng cáo không?"
+why: Câu trả lời phân loại sản phẩm (thiết yếu – tùy ý), giải thích cơ chế cảm xúc của quảng cáo, chỉ ra ảnh hưởng ẩn ngay cả với hàng thiết yếu bằng ví dụ đời thường, và kết thúc bằng câu hỏi tự vấn hữu ích (điều kiện loại 3 trong câu hỏi).
+gram: doesn't just + V – it + V | Không chỉ... mà còn... | Music doesn't just entertain – it heals.
+gram: Would I still + V + if I hadn't + V3? | Điều kiện hỗn hợp trong câu hỏi. | Would I still buy it if it weren't on sale?
+alt: essentials => basic necessities
+alt: subconscious => without us realising
+mis: Trả lời tuyệt đối "people only buy because of advertising".
+mis: Nói "advertising effect people" – nhầm "effect" (danh từ) và "affect" (động từ).
+prac: Trả lời "Do people choose their jobs because of passion or because of money?" phân loại và chỉ ra ảnh hưởng ẩn.
+
+### P3 p3-travel-alone-01
+topic: travel
+qtype: compare
+q: What are the advantages and disadvantages of travelling alone compared with travelling in a group?
+vi: Ưu và nhược điểm của việc du lịch một mình so với đi theo nhóm là gì?
+ask: Câu hỏi so sánh. Một mình: tự do, gặp người mới, trưởng thành; nhược: cô đơn, an toàn, chi phí. Nhóm: vui, chia chi phí, an toàn; nhược: phải thỏa hiệp. Kết luận theo tính cách, mục đích.
+idea: Một mình: tự quyết lịch trình, dễ kết bạn mới, tự lập.
+idea: Một mình: cô đơn, an toàn, phòng đơn đắt.
+idea: Nhóm: vui, chia tiền, an toàn; nhưng tranh cãi, thỏa hiệp.
+persp: Phụ nữ đi một mình có thể lo ngại an toàn hơn.
+persp: Chuyến đi một mình giúp hiểu bản thân.
+frame: Solo pros → Solo cons → Group → Conclusion
+plan: Một mình – ưu | Tự do, gặp người mới.
+plan: Một mình – nhược | Cô đơn, an toàn, chi phí.
+plan: Nhóm | Vui, rẻ, nhưng thỏa hiệp.
+plan: Kết luận | Tùy tính cách, thử cả hai.
+counter: Có người cho rằng đi một mình nguy hiểm; với kế hoạch tốt, rủi ro có thể giảm nhiều.
+ans:
+The biggest advantage of travelling alone is complete [[freedom]]. || Lợi ích lớn nhất của du lịch một mình là tự do hoàn toàn.
+You can change your plans whenever you like, spend three hours in a museum if you want to, and you're much more likely to talk to local people and other travellers, because you're not inside a group bubble. || Bạn có thể thay đổi kế hoạch bất cứ khi nào, dành ba tiếng trong bảo tàng nếu muốn, và bạn có nhiều khả năng nói chuyện với người địa phương và du khách khác hơn, vì bạn không ở trong "bong bóng" của một nhóm.
+It also builds [[confidence]], since you have to solve every problem yourself. || Nó cũng xây dựng sự tự tin, vì bạn phải tự giải quyết mọi vấn đề.
+On the downside, it can get lonely, especially in the evenings, and it's usually more expensive because you can't share taxis or hotel rooms. || Mặt hạn chế, nó có thể cô đơn, đặc biệt vào buổi tối, và thường tốn kém hơn vì bạn không thể chia tiền taxi hay phòng khách sạn.
+Some people, particularly women, also worry more about [[safety]] when they're on their own. || Một số người, đặc biệt là phụ nữ, cũng lo lắng hơn về an toàn khi đi một mình.
+Travelling in a group is cheaper and often more fun, but you constantly have to [[compromise]] – someone always wants to go shopping when you'd rather visit a temple! || Du lịch theo nhóm rẻ hơn và thường vui hơn, nhưng bạn liên tục phải thỏa hiệp – luôn có người muốn đi mua sắm trong khi bạn thích đi thăm chùa hơn!
+I think everyone should try a short trip alone at least once, because you learn a lot about yourself. || Tôi nghĩ ai cũng nên thử một chuyến đi ngắn một mình ít nhất một lần, vì bạn học được rất nhiều điều về bản thân.
+why: Câu trả lời so sánh có cấu trúc (ưu – nhược của đi một mình, rồi đi nhóm), ví dụ cụ thể và hài hước (người muốn đi mua sắm), quan tâm đến vấn đề an toàn của phụ nữ, và kết luận bằng khuyến nghị cá nhân có lý do.
+gram: whenever you like | Bất cứ khi nào bạn muốn. | You can call me whenever you like.
+gram: when you'd rather + V | Khi bạn thích làm gì hơn. | He wants to stay in when I'd rather go out.
+alt: On the downside => The disadvantage is that
+alt: compromise => give and take
+mis: Chỉ nêu ưu điểm của một bên.
+mis: Nói "travel alone is more freedom" – sai cấu trúc; "travelling alone gives you more freedom".
+prac: Trả lời "What are the advantages and disadvantages of living alone compared with living with family?" theo cấu trúc so sánh.
+
+### P3 p3-travel-locals-01
+topic: travel
+qtype: solution
+q: How can tourists show more respect for local cultures when they travel?
+vi: Du khách có thể thể hiện sự tôn trọng văn hóa địa phương nhiều hơn khi đi du lịch như thế nào?
+ask: Câu hỏi giải pháp. Đề xuất hành vi cụ thể: tìm hiểu phong tục trước, trang phục phù hợp ở nơi linh thiêng, học vài câu chào, xin phép khi chụp ảnh, ủng hộ kinh doanh địa phương.
+idea: Tìm hiểu phong tục trước chuyến đi.
+idea: Ăn mặc kín đáo ở chùa, đền.
+idea: Xin phép trước khi chụp ảnh người dân.
+idea: Học "xin chào", "cảm ơn".
+persp: Ngành du lịch, hướng dẫn viên nên hướng dẫn du khách.
+persp: Người địa phương đánh giá cao nỗ lực nhỏ.
+frame: Before → During → Spending → Industry role
+plan: Trước chuyến đi | Tìm hiểu phong tục.
+plan: Trong chuyến đi | Trang phục, chụp ảnh, chào hỏi.
+plan: Chi tiêu | Ủng hộ doanh nghiệp địa phương.
+plan: Ngành du lịch | Hướng dẫn du khách.
+counter: Có người cho rằng du khách không cần quan tâm vì đã trả tiền; nhưng sự tôn trọng giúp trải nghiệm tốt hơn cho cả hai bên.
+ans:
+I think it starts before the trip. || Tôi nghĩ điều đó bắt đầu từ trước chuyến đi.
+Spending even half an hour learning about local [[customs]] – what's considered rude, how to behave in religious places – can prevent a lot of [[embarrassing]] mistakes. || Dành dù chỉ nửa tiếng tìm hiểu phong tục địa phương – điều gì bị coi là bất lịch sự, cách cư xử ở nơi tôn giáo – có thể tránh được rất nhiều lỗi đáng xấu hổ.
+During the trip, small things make a big difference. || Trong chuyến đi, những điều nhỏ tạo ra khác biệt lớn.
+Dressing [[modestly]] when visiting pagodas, asking before taking photos of people, especially elderly people or children, and learning a few words like "hello" and "thank you" all show respect. || Ăn mặc kín đáo khi thăm chùa, hỏi trước khi chụp ảnh người khác, đặc biệt là người già hay trẻ em, và học vài từ như "xin chào" và "cảm ơn" đều thể hiện sự tôn trọng.
+In my experience, local people really appreciate it when visitors make an effort, even if their pronunciation is terrible! || Theo kinh nghiệm của tôi, người dân địa phương thực sự trân trọng khi du khách cố gắng, ngay cả khi phát âm của họ rất tệ!
+Tourists can also show respect by spending money in ways that [[benefit]] local people – eating at family-run restaurants or buying [[handicrafts]] directly from the makers. || Du khách cũng có thể thể hiện sự tôn trọng bằng cách chi tiền theo cách mang lại lợi ích cho người dân địa phương – ăn ở nhà hàng gia đình hay mua đồ thủ công trực tiếp từ người làm ra.
+Tour guides and travel companies have a role too, because a short [[briefing]] at the start of a tour can make a huge difference. || Hướng dẫn viên và công ty lữ hành cũng có vai trò, vì một buổi dặn dò ngắn ở đầu tour có thể tạo ra khác biệt rất lớn.
+why: Câu trả lời tổ chức theo thời gian (trước – trong chuyến đi), đưa nhiều hành vi cụ thể phù hợp bối cảnh Việt Nam (chùa, chụp ảnh người già), có nhận xét hài hước ấm áp, và mở rộng sang chi tiêu có trách nhiệm và vai trò ngành du lịch.
+gram: even if + S + be + adj | Ngay cả khi. | People appreciate it, even if your Vietnamese is poor.
+gram: in ways that + V | Theo cách mà. | Spend money in ways that help the community.
+alt: modestly => in a way that covers shoulders and knees
+alt: briefing => short explanation / introduction
+mis: Chỉ nói "tourists should respect local culture" mà không nêu hành vi cụ thể.
+mis: Nói "respect to local culture" – đúng là "respect for".
+prac: Trả lời "How can foreign workers adapt to the workplace culture in a new country?" theo trình tự thời gian với hành vi cụ thể.

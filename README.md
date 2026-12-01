@@ -4,312 +4,378 @@
 
 # IELTS Vocabulary Master
 
-**A fully offline IELTS vocabulary app for Vietnamese learners, from B2 up to an IELTS 7.5+ target.**
+**An offline IELTS learning companion for Vocabulary, Speaking and Academic Writing – built for Vietnamese learners.**
 
 [![Build Android APK](https://github.com/COngtuthien/English-app/actions/workflows/android-apk.yml/badge.svg)](https://github.com/COngtuthien/English-app/actions/workflows/android-apk.yml)
 [![Build iOS](https://github.com/COngtuthien/English-app/actions/workflows/ios.yml/badge.svg)](https://github.com/COngtuthien/English-app/actions/workflows/ios.yml)
+![Latest stable](https://img.shields.io/badge/latest%20stable-1.0.5-4338CA)
+![Next](https://img.shields.io/badge/1.1.0-release%20candidate-F59E0B)
+![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-3.41-02569B?logo=flutter&logoColor=white)
-![Platforms](https://img.shields.io/badge/platforms-Android%207%2B%20%7C%20iOS%2014%2B-4338CA)
 ![Offline](https://img.shields.io/badge/internet-not%20required-16A34A)
-![Data licence](https://img.shields.io/badge/data-CC%20BY--SA%204.0-lightgrey)
 
-[Features](#-features) ·
+[Download](#%EF%B8%8F-download) ·
 [Screenshots](#-screenshots) ·
-[Vocabulary data](#-vocabulary-data) ·
-[Getting started](#-getting-started) ·
-[Architecture](#-architecture) ·
-[Testing](#-testing) ·
-[Licence](#-licence--attribution) ·
+[Features](#-features) ·
+[Content](#-learning-content) ·
+[Install](#-installation) ·
+[Tiếng Việt](#-giới-thiệu-tiếng-việt) ·
+[Build](#-build-from-source) ·
+[Privacy](#-privacy--permissions) ·
 [Changelog](CHANGELOG.md)
 
 </div>
 
 ---
 
-## ✨ Overview
+IELTS Vocabulary Master is a Flutter app that works **entirely on the phone**: a 10,657-entry IELTS dictionary with
+spaced-repetition flashcards, plus guided Speaking (Parts 1–3) and Academic Writing (Task 1 & 2) lessons with
+bilingual model answers, interactive keywords, practice timers, local recordings and a writing editor. No account,
+no ads, no analytics and – on Android – no internet permission at all.
 
-IELTS Vocabulary Master helps Vietnamese learners build the vocabulary they need for IELTS:
-academic words, collocations, phrasal verbs, idioms and the expressions used in Writing and Speaking.
-Every entry has a Vietnamese meaning, an English definition, pronunciation and at least one example
-sentence. A spaced-repetition scheduler (FSRS) decides what to review and when.
+## ⬇️ Download
 
-The app works **entirely on the device**. It has no account, no ads, no analytics and no network
-permission. The 10,657-entry dictionary ships inside the app, and pronunciation uses the phone's
-built-in offline text-to-speech voices.
+| Version | Status | Download |
+|---|---|---|
+| **1.0.5** | Latest **stable** release (vocabulary, flashcards, quizzes, dictionary) | [**IELTS_Vocabulary_Master_v1.0.5.apk**](https://github.com/COngtuthien/English-app/releases/download/v1.0.5/IELTS_Vocabulary_Master_v1.0.5.apk) · [SHA-256](https://github.com/COngtuthien/English-app/releases/download/v1.0.5/IELTS_Vocabulary_Master_v1.0.5.apk.sha256) · [release notes](https://github.com/COngtuthien/English-app/releases/tag/v1.0.5) |
+| **1.1.0** | **Release candidate (RC4), not published yet** – adds the Speaking & Writing lessons below; waiting for real-device testing and the owner's approval | Not available for download yet. It will appear on the [Releases page](https://github.com/COngtuthien/English-app/releases) once approved. |
 
-| | |
-|---|---|
-| 📚 **10,657 curated entries** | Words, phrasal verbs, idioms, collocations, Writing & Speaking expressions |
-| 🧠 **FSRS spaced repetition** | The modern FSRS-6 algorithm with short learning steps for new words |
-| 🃏 **Swipeable flashcards** | Four card modes, tap to reveal, swipe through the deck |
-| 📝 **9 quiz types** | Plus a mixed test, matching, typing, listening, writing and speaking practice |
-| 🗂️ **50 IELTS topics** | Education, Environment, Technology, Health, Globalisation and more |
-| 📴 **100 % offline** | No internet permission on Android, no ATS exceptions on iOS |
-
----
-
-## 🚀 Features
-
-### Learning
-- **Daily plan**: a daily goal for new words and a review queue from the FSRS scheduler (learning steps of 1 and 10 minutes, then days or weeks).
-- **Flashcards** in four modes: English → Vietnamese, Vietnamese → English, definition → word and cloze (fill the gap).
-- **Card gestures**:
-
-  | Gesture | Action |
-  |---|---|
-  | Tap the card or **“Hiện đáp án”** | Reveal / hide the answer |
-  | Swipe **left** | Next card |
-  | Swipe **right** | Previous card |
-  | **Quên / Khó / Nhớ / Dễ** (Again / Hard / Good / Easy) | Grade the card, save the review and move on |
-
-  The card follows your finger with a slight tilt, then flies off with a light spin while the next card rises from the deck. A short drag springs back.
-- **Choose the session size** before topic lessons, topic flashcards, quizzes, random cards, difficult-word reviews and favourites (presets, a custom number, or *all*).
-- **Topic study**: 50 IELTS topics plus skill groups (Academic English, Writing Task 1 & 2, Speaking, Listening phrases, phrasal verbs, idioms, collocations, confusable words).
-
-### Practice
-- **Vocabulary quiz**: English → Vietnamese, Vietnamese → English, fill in the blank, spelling, definition matching, synonyms, antonyms, collocations and IELTS context, plus a mixed test of all nine.
-- **Matching game**, **typing practice** (active recall and spelling) and **listening practice** (hear a word and recognise it).
-- **Writing**: 141 vocabulary exercises for Task 1 (describing charts) and Task 2 (opinion essays).
-- **Speaking**: 24 phrase packs for Parts 1, 2 and 3.
-
-### Dictionary
-- Search in **English or Vietnamese, with or without diacritics** (`moi truong` finds *environment*), backed by SQLite full-text search.
-- Word pages with UK/US IPA, offline pronunciation (normal and slow), Vietnamese meanings, definitions, examples with translations, collocations, synonyms/antonyms and word families.
-- Favourites, difficult words, recently studied words and words you got wrong.
-
-### Progress
-- Home dashboard: today's goal, streak, words learned, words mastered and 7-day activity.
-- Statistics: a 30-day activity chart, retention and the distribution of your grades.
-- 12 achievements, a study calendar and a local daily reminder notification.
-
-### Personalisation & data
-- Current level, target band, new words per day, review limit, new-word level range, study order, preferred topics, default card mode, UK/US accent and speech rate.
-- Light, dark and system themes.
-- **Backup & restore** to a JSON file, validated before restoring. On iOS the file is also visible in the Files app.
-
----
+All builds are signed with the same key, so a newer version installs **over** an older one and keeps your progress.
 
 ## 📱 Screenshots
 
-> Captured on an Android emulator. The iOS build uses the same Flutter UI.
+> Real screenshots from the Android emulator (Android 16). Speaking & Writing screens are from the 1.1.0 release
+> candidate; the rest of the UI is unchanged since 1.0.5.
+
+**Speaking**
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/home.png" width="200"/><br/><sub><b>Home</b></sub></td>
-    <td align="center"><img src="docs/screenshots/topics.png" width="200"/><br/><sub><b>Topics & skills</b></sub></td>
-    <td align="center"><img src="docs/screenshots/topic_detail.png" width="200"/><br/><sub><b>Topic: Education</b></sub></td>
-    <td align="center"><img src="docs/screenshots/count_picker.png" width="200"/><br/><sub><b>Choose session size</b></sub></td>
+    <td align="center"><img src="docs/screenshots/speaking_hub.png" width="190"/><br/><sub><b>Speaking hub</b></sub></td>
+    <td align="center"><img src="docs/screenshots/speaking_cue_card.png" width="190"/><br/><sub><b>Part 2 cue card + source note</b></sub></td>
+    <td align="center"><img src="docs/screenshots/speaking_model_answer.png" width="190"/><br/><sub><b>Bilingual model answer</b></sub></td>
+    <td align="center"><img src="docs/screenshots/keyword_sheet.png" width="190"/><br/><sub><b>Keyword sheet</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/flashcard_front.png" width="200"/><br/><sub><b>Flashcard (front)</b></sub></td>
-    <td align="center"><img src="docs/screenshots/flashcard_back.png" width="200"/><br/><sub><b>Answer & grading</b></sub></td>
-    <td align="center"><img src="docs/screenshots/flashcard_swipe.png" width="200"/><br/><sub><b>Swipe to the next card</b></sub></td>
-    <td align="center"><img src="docs/screenshots/practice.png" width="200"/><br/><sub><b>Practice hub</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/quiz.png" width="200"/><br/><sub><b>Quiz</b></sub></td>
-    <td align="center"><img src="docs/screenshots/dictionary.png" width="200"/><br/><sub><b>Dictionary search</b></sub></td>
-    <td align="center"><img src="docs/screenshots/word_detail.png" width="200"/><br/><sub><b>Word details</b></sub></td>
-    <td align="center"><img src="docs/screenshots/statistics.png" width="200"/><br/><sub><b>Statistics</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/achievements.png" width="200"/><br/><sub><b>Achievements</b></sub></td>
-    <td align="center"><img src="docs/screenshots/profile.png" width="200"/><br/><sub><b>Profile</b></sub></td>
-    <td align="center"><img src="docs/screenshots/dark_home.png" width="200"/><br/><sub><b>Dark mode</b></sub></td>
-    <td align="center"><img src="docs/screenshots/dark_flashcard.png" width="200"/><br/><sub><b>Dark flashcard</b></sub></td>
+    <td align="center"><img src="docs/screenshots/speaking_practice.png" width="190"/><br/><sub><b>Timed practice + recording</b></sub></td>
+    <td align="center"><img src="docs/screenshots/speaking_history.png" width="190"/><br/><sub><b>History & recordings</b></sub></td>
+    <td align="center"><img src="docs/screenshots/speaking_list.png" width="190"/><br/><sub><b>Part 2 lesson list</b></sub></td>
+    <td align="center"><img src="docs/screenshots/forecast.png" width="190"/><br/><sub><b>Forecast topics</b></sub></td>
   </tr>
 </table>
 
----
+**Academic Writing**
 
-## 📖 Vocabulary data
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/writing_hub.png" width="190"/><br/><sub><b>Writing hub</b></sub></td>
+    <td align="center"><img src="docs/screenshots/writing_task1_chart.png" width="190"/><br/><sub><b>Task 1 chart from data</b></sub></td>
+    <td align="center"><img src="docs/screenshots/writing_task2_outline.png" width="190"/><br/><sub><b>Task 2 outline</b></sub></td>
+    <td align="center"><img src="docs/screenshots/writing_task2_sentences.png" width="190"/><br/><sub><b>Sentence-by-sentence essay</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/writing_editor.png" width="190"/><br/><sub><b>Editor: timer, word count, autosave</b></sub></td>
+    <td align="center"><img src="docs/screenshots/dark_writing_chart.png" width="190"/><br/><sub><b>Dark mode</b></sub></td>
+    <td align="center"><img src="docs/screenshots/practice.png" width="190"/><br/><sub><b>Practice tab</b></sub></td>
+    <td></td>
+  </tr>
+</table>
 
-The database (`assets/db/vocab.db`, about 33 MB) is built from open datasets by
-`tools/data/build_database.py` and checked by `tools/data/validate_database.py` (13 checks; the
-build fails on any error). Every row records where it came from.
+**Vocabulary, flashcards & progress**
 
-| Content | Count |
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="190"/><br/><sub><b>Home</b></sub></td>
+    <td align="center"><img src="docs/screenshots/topics.png" width="190"/><br/><sub><b>Topics & skills</b></sub></td>
+    <td align="center"><img src="docs/screenshots/flashcard_front.png" width="190"/><br/><sub><b>Flashcard</b></sub></td>
+    <td align="center"><img src="docs/screenshots/flashcard_back.png" width="190"/><br/><sub><b>Answer & FSRS grading</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/quiz.png" width="190"/><br/><sub><b>Quiz</b></sub></td>
+    <td align="center"><img src="docs/screenshots/dictionary.png" width="190"/><br/><sub><b>Dictionary search</b></sub></td>
+    <td align="center"><img src="docs/screenshots/word_detail.png" width="190"/><br/><sub><b>Word details</b></sub></td>
+    <td align="center"><img src="docs/screenshots/statistics.png" width="190"/><br/><sub><b>Statistics</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/achievements.png" width="190"/><br/><sub><b>Achievements</b></sub></td>
+    <td align="center"><img src="docs/screenshots/profile.png" width="190"/><br/><sub><b>Profile</b></sub></td>
+    <td align="center"><img src="docs/screenshots/dark_home.png" width="190"/><br/><sub><b>Dark mode</b></sub></td>
+    <td align="center"><img src="docs/screenshots/dark_flashcard.png" width="190"/><br/><sub><b>Dark flashcard</b></sub></td>
+  </tr>
+</table>
+
+## ✨ Features
+
+### Vocabulary
+- **Offline dictionary** of 10,657 IELTS entries – words, phrasal verbs, idioms, collocations, Writing & Speaking
+  expressions – with Vietnamese meanings, English definitions, UK/US IPA, examples, collocations, synonyms/antonyms.
+- Search in **English or Vietnamese, with or without diacritics** (`moi truong` finds *environment*), SQLite FTS4.
+- **Flashcards** in four modes (EN→VI, VI→EN, definition→word, cloze) with tap-to-reveal and swipe navigation.
+- **FSRS-6 spaced repetition** decides what to review and when; daily goal and review queue.
+- **Quizzes**: 9 question types plus a mixed test, matching, typing and listening practice.
+- 50 IELTS topics plus skill groups, favourites, difficult words, statistics, achievements, study calendar, reminder.
+
+### Speaking (1.1.0)
+- **Part 1, Part 2 (cue cards) and Part 3** lessons: question + Vietnamese translation → task analysis →
+  brainstorming → answer directions / one-minute plan → outline → original Band 7–8-*style* model answer.
+- Display as **English, Vietnamese, bilingual or sentence by sentence**, with adjustable font size.
+- **Highlighted keywords**: tap for the Vietnamese meaning, English explanation, example + translation,
+  collocations and usage notes; **save** them as FSRS phrase flashcards (linked words also join the vocabulary queue).
+- **Practice mode**: 1-minute preparation and 2-minute speaking timers, **recording kept only on the device**,
+  playback and deletion, self-check against the four public Speaking criteria (no automatic score), practice history.
+
+### Academic Writing (1.1.0)
+- **Task 1**: line, bar, pie, table, process, map and mixed charts **drawn from data**, with table view and zoom;
+  key features, overview planning, paragraph and sentence analysis; every number in a model answer matches the chart.
+- **Task 2**: question type, thesis, outline, body-paragraph development, model essay with Vietnamese translation,
+  sentence-by-sentence commentary, grammar points, paraphrasing alternatives, common mistakes.
+- **Writing editor**: timer, live word count, **autosaved drafts**, plan panel, rule-based hints (clearly not a score),
+  self-assessment checklist, compare with the model answer, export to a `.txt` file.
+
+### Forecast topics (1.1.0)
+- Bundled, offline topic packs for Sep–Dec 2026 and Jan–Apr 2027, each with **source name, period and check date**.
+- Every item is labelled *reported by candidates*, *third-party prediction* or *practice prompt*.
+- IELTS does not publish its questions: **no forecast topic is guaranteed to appear in a real test**. Questions,
+  model answers and translations are written for this app.
+
+## 📊 Learning content
+
+Counts from the generated content packs of the 1.1.0 release candidate (`assets/content/manifest.json`) and the
+vocabulary database (`assets/db/vocab.db`):
+
+| Module | Lessons |
+|---|---:|
+| Speaking Part 1 | 250 |
+| Speaking Part 2 (cue cards) | 100 |
+| Speaking Part 3 | 150 |
+| Academic Writing Task 1 | 60 |
+| Academic Writing Task 2 | 128 |
+| **Total unique lessons** | **688** |
+| …of which forecast / recent-topic lessons (already included above, not extra) | 52 (P1 12 · P2 26 · T1 6 · T2 8) |
+
+| Other content | Count |
+|---|---:|
+| Vocabulary entries | 10,657 |
+| Model-answer sentences with a Vietnamese translation | 5,048 of 5,048 (100 %) |
+| Writing sentences with sentence-level commentary | 2,161 of 2,161 |
+| Interactive keyword definitions | 2,481 (819 linked to the dictionary; 713 with collocations) |
+
+> **About the model answers.** They are original educational examples written with AI assistance and checked by
+> automated validators (translations, keywords, chart numbers, essay type, duplicates, unsupported statistics). They
+> show Band 7–8-style features but **have not been officially graded**, and no IELTS teacher has reviewed them yet.
+> Details: [`docs/CONTENT_QUALITY_AUDIT.md`](docs/CONTENT_QUALITY_AUDIT.md) ·
+> [`docs/LESSON_COVERAGE_MATRIX.md`](docs/LESSON_COVERAGE_MATRIX.md).
+
+## 🧭 Offline architecture
+
+```mermaid
+flowchart LR
+  UI["Flutter UI · Material 3"] --> P["Riverpod providers"]
+  P --> R["Repositories"]
+  R --> U[("user.db<br/>progress · reviews · bookmarks<br/>saved phrases · drafts · settings")]
+  U -. ATTACH .-> V[("vocab_v1.db<br/>10,657 entries + FTS4<br/>copied from the APK")]
+  U -. ATTACH .-> L[("lessons.db<br/>688 lessons<br/>built from bundled packs")]
+  R --> F[("recordings/<br/>local audio files")]
+```
+
+- **Flutter / Dart** with Riverpod and GoRouter; storage in **SQLite** (`sqflite`).
+- `vocab.db` ships inside the APK and is copied on first launch. `lessons.db` is built from checksummed JSON content
+  packs in the APK; it holds content only and is rebuilt automatically if it is ever unreadable.
+- `user.db` holds everything personal (progress, reviews, bookmarks, saved phrases, drafts, practice history).
+  It is snapshotted before schema upgrades and never reset by content updates.
+- Speaking recordings are audio files in the app's private storage; they are never uploaded and are not included
+  in backups.
+- No mandatory internet access, no account registration, no cloud service.
+
+## 📦 Installation
+
+**Requirements:** Android **7.0 (API 24) or later**. The APK is about 82 MB; on first launch the app also copies its
+33 MB vocabulary database and builds a ~6 MB lesson database, so keep roughly 200 MB free.
+
+1. Download the APK from the table above and check its SHA-256 (optional but recommended).
+2. Open the file on your phone and allow "install unknown apps" for your browser or file manager if asked.
+3. Tap **Install**.
+
+**Updating:** install the new APK **over** the existing app – **do not uninstall first**, uninstalling deletes your
+progress. For extra safety, make a backup first (*Cá nhân → Sao lưu & khôi phục*).
+
+**First launch after installing or updating:** a screen *"Đang chuẩn bị dữ liệu từ vựng và bài học…"* appears while
+the lessons are imported (about 10–25 seconds on the emulator, once). If the app is closed during this step, simply
+open it again – the import is redone and no progress is lost.
+
+## 🚀 Getting started
+
+**Vocabulary → Speaking → Writing → Review**
+
+1. **Vocabulary** – on *Trang chủ*, tap **Học từ mới** for today's words, then **Ôn tập** when reviews are due.
+2. **Speaking** – *Luyện tập → Speaking* → choose **Part 1, Part 2 or Part 3** → open a question → read the analysis
+   and ideas, try answering aloud, then tap **Hiện bài mẫu** and switch between *Tiếng Anh / Tiếng Việt / Song ngữ /
+   Từng câu*. Tap **Luyện nói** for the timer and recording (the microphone permission is asked the first time).
+3. **Keywords** – tap any highlighted phrase → **Lưu vào từ vựng & flashcard**; review them under
+   *Cụm từ đã lưu*.
+4. **Writing** – *Luyện tập → Writing* → Task 1 or Task 2 → study the outline and model answer → **Luyện viết** to
+   write with a timer; drafts save automatically and can be exported as `.txt` from the ⋮ menu.
+5. **Forecast** – *Speaking → Dự đoán & đề gần đây* or *Writing → Xu hướng đề*, filtered by period and part.
+6. **Review** – keep your streak with due flashcards and saved phrases; check the statistics screen for progress.
+
+## 🇻🇳 Giới thiệu tiếng Việt
+
+**IELTS Vocabulary Master** là ứng dụng luyện IELTS **hoạt động hoàn toàn ngoại tuyến** dành cho người Việt:
+
+- **Từ vựng:** 10.657 mục từ IELTS có nghĩa tiếng Việt, định nghĩa tiếng Anh, phiên âm, ví dụ; flashcard và lặp lại
+  ngắt quãng FSRS; quiz nhiều dạng; tra từ không dấu.
+- **Speaking (1.1.0):** 250 câu Part 1, 100 cue card Part 2, 150 câu Part 3 – phân tích đề, ý tưởng, dàn ý, bài mẫu
+  song ngữ, từ khóa bấm được để lưu thành flashcard, hẹn giờ luyện nói và ghi âm chỉ lưu trên máy.
+- **Writing (1.1.0):** 60 bài Task 1 với biểu đồ vẽ từ dữ liệu và 128 bài Task 2 – dàn ý, bài mẫu, giải thích từng
+  câu, trình soạn thảo có hẹn giờ, đếm từ, tự lưu bản nháp và xuất tệp .txt.
+- **Dự đoán đề:** có nguồn và ngày kiểm tra, ghi rõ là đề thí sinh báo cáo hay dự đoán của bên thứ ba – **không đảm
+  bảo sẽ xuất hiện trong kỳ thi thật**.
+
+**Cài đặt / cập nhật:** tải APK, mở và chọn *Cài đặt*. Khi cập nhật, **không gỡ ứng dụng cũ** – cài đè để giữ tiến
+độ. Lần mở đầu tiên sau khi cập nhật, ứng dụng cần khoảng 10–25 giây để nạp bài học. Hướng dẫn chi tiết cho bản ổn
+định: [`release/INSTALL_GUIDE_VI.md`](release/INSTALL_GUIDE_VI.md).
+
+**Lưu ý:** bài mẫu do AI hỗ trợ biên soạn để luyện tập, đã qua kiểm tra tự động nhưng **chưa được giáo viên IELTS
+duyệt và không phải điểm chấm chính thức**. Phiên bản 1.1.0 hiện là **bản thử nghiệm (release candidate)**, chưa
+phát hành chính thức. **iOS:** bản 1.1.0 build được và qua test tự động trên máy ảo iPhone (CI), nhưng phần Speaking/Writing
+và ghi âm chưa được kiểm tra trên iOS; Android là nền tảng chính của bản này.
+
+## 🛠️ Technology stack
+
+| Area | Technology |
 |---|---|
-| Validated entries (words, phrasal verbs, idioms, collocations, expressions) | **10,657** |
-| IELTS topics | 50 |
-| Writing exercises (Task 1 & 2) | 141 |
-| Speaking phrase packs (Parts 1–3) | 24 |
+| Framework | Flutter 3.41 · Dart 3.11 · Material 3 |
+| State & navigation | flutter_riverpod 2 · go_router |
+| Storage | sqflite (SQLite, FTS4) · path_provider |
+| Learning | fsrs (FSRS-6 scheduler) |
+| Charts | fl_chart |
+| Audio | record (local recording) · audioplayers (playback) · flutter_tts (offline device voices) |
+| Other | file_picker (backup / export) · flutter_local_notifications + timezone (daily reminder) · crypto (pack checksums) · intl |
+| Content pipeline | Python 3 (`tools/content/build_content.py`, `tools/data/build_database.py`) |
 
-| Source | Licence | Used for |
-|---|---|---|
-| English Wiktionary (via Wiktextract / kaikki.org) | CC BY-SA 4.0 | Definitions, examples, IPA, synonyms/antonyms, related terms |
-| Vietnamese Wiktionary (via Wiktextract) | CC BY-SA 4.0 | Vietnamese meanings, phrase examples |
-| Tatoeba | CC BY 2.0 FR | Example sentences with human Vietnamese translations |
-| CEFR-J Wordlist 1.5 / Octanove C1–C2 | Citation / CC BY-SA 4.0 | Headwords and CEFR levels |
-| NAWL 1.2 / NGSL 1.2 | CC BY-SA 4.0 | Academic headwords, frequency ranks |
-| ipa-dict | MIT | Fallback UK/US IPA |
-| Curated IELTS content (this repo, `tools/data/curated/`) | CC BY-SA 4.0 | Writing/Speaking expressions, collocations, exercises, topic taxonomy |
+## 🗂️ Project structure
 
-No commercial dictionary content, machine translation or AI-generated definitions were used.
-Full details, citations and download dates are in [`DATASET_SOURCES.md`](DATASET_SOURCES.md), and the
-quality report is in [`release/VOCABULARY_REPORT.md`](release/VOCABULARY_REPORT.md).
+```
+lib/
+├── main.dart, app.dart       # start-up (database copy/attach, lesson import), routes, theme
+├── core/                     # theme, shared widgets, Vietnamese text utilities
+├── data/
+│   ├── db/                   # user.db open/attach/migrations, lesson DB recovery
+│   ├── lessons/              # lesson models, content packs → lessons.db, repository
+│   ├── repositories/         # vocabulary, learning (FSRS), quiz, achievements, settings
+│   └── services/             # TTS, notifications, backup, recording
+├── domain/                   # FSRS wrapper, quiz generation, answer checking
+└── features/                 # screens: home, learn, quiz, dictionary, speaking, writing, lessons, …
+content/                      # lesson sources (.lsn), keyword lexicon (.lex), sources, retired lesson ids
+assets/content/packs/         # generated, checksummed lesson packs (bundled)
+assets/db/vocab.db            # bundled vocabulary database
+tools/content/                # lesson validator, quality audit, pack builder
+tools/data/                   # vocabulary dataset build & validation
+docs/                         # architecture, content audit, coverage matrix, release readiness, screenshots
+test/  integration_test/      # unit, database, widget and end-to-end tests
+release/                      # build/test/content reports per version (APKs are not committed)
+```
 
----
-
-## 🛠️ Getting started
-
-### Requirements
-
-| | Version |
-|---|---|
-| Flutter / Dart | 3.41.4 / 3.11 |
-| Android | JDK 21, Android SDK 36; devices running Android 7.0 (API 24) or later |
-| iOS | macOS with Xcode 16+ and CocoaPods; devices running iOS 14.0 or later |
+## 🔧 Build from source
 
 ```bash
 git clone https://github.com/COngtuthien/English-app.git
 cd English-app
 flutter pub get
-flutter run            # pick an Android device/emulator or an iOS simulator
+flutter run                          # debug build on a device or emulator
+
+python tools/content/build_content.py --check --missing   # validate lesson content
+python tools/content/build_content.py                     # rebuild content packs + reports
+flutter analyze && flutter test
+flutter build apk --release
 ```
 
-### Android
-
-```powershell
-# Windows: installs/checks Flutter, JDK 21, the Android SDK and a local signing key
-powershell -ExecutionPolicy Bypass -File scripts\setup_environment.ps1
-
-# validate data → analyze → test → build → verify signature → copy to release/ + SHA-256
-powershell -ExecutionPolicy Bypass -File scripts\build_release.ps1
-```
-
-On Linux or macOS use `scripts/build_release.sh`. Release signing reads `android/key.properties`,
-which is git-ignored and never committed. Without it, the build is debug-signed.
-
-### iOS
-
-iOS builds need a Mac:
-
-```bash
-flutter build ios --release          # or open ios/Runner.xcworkspace in Xcode
-```
-
-1. Open `ios/Runner.xcworkspace` in Xcode and choose your **Team** under *Signing & Capabilities*. The bundle ID is `com.ieltsvocabulary.master`; change it if it is already taken in your account.
-2. Connect an iPhone and press **Run**, or use *Product → Archive* for TestFlight or the App Store.
-
-**No Mac?** The [**Build iOS** workflow](https://github.com/COngtuthien/English-app/actions/workflows/ios.yml)
-builds an **unsigned `.ipa`** on every push (artifact *IELTS_Vocabulary_Master-ios-unsigned*).
-You can sign and install it with a tool such as Sideloadly or AltStore and a free Apple ID. Apps
-signed with a free Apple ID expire after 7 days and must be re-signed; a paid Apple Developer
-account removes that limit.
+Release signing reads `android/key.properties`, which is git-ignored and never committed. Without it the build is
+**debug-signed**: such an APK cannot be installed over a published (release-signed) version – Android rejects the
+different signature – so use it only for development. On Windows, `scripts\setup_environment.ps1` and
+`scripts\build_release.ps1` automate the setup and the verified release build.
 
 <details>
-<summary><b>iOS-specific notes</b></summary>
+<summary><b>iOS</b></summary>
 
-- Minimum iOS **14.0**, because `file_picker` requires it. Portrait only; full screen on iPad.
-- Pronunciation uses the on-device `AVSpeechSynthesizer` voices through a *playback* audio session, so words are audible even with the silent switch on.
-- The daily reminder is a local notification. Permission is requested only when you turn the reminder on.
-- Backups are saved through the system document picker. `UIFileSharingEnabled` also exposes the app folder in the Files app.
-- No network entitlements and no App Transport Security exceptions.
+The app builds for iOS 14+ (Xcode on macOS, or the unsigned IPA from the
+[Build iOS workflow](https://github.com/COngtuthien/English-app/actions/workflows/ios.yml)).
+
+**iOS status for 1.1.0 (2026-12-02):** on pull request #1 the CI **unsigned iOS build** and the **integration test on
+an iPhone simulator** both passed (the first attempt was cancelled by GitHub because no macOS runner was available,
+the re-run passed). The simulator test covers the vocabulary journey (first launch, flashcards, search, quiz, backup);
+the new Speaking & Writing screens and microphone recording have **not been tested on iOS** – neither on a simulator
+by hand nor on a real iPhone – and no signed iOS build is distributed. Android is the supported platform for 1.1.0;
+iOS is best-effort until it is validated.
 
 </details>
 
-### Rebuilding the vocabulary database (optional)
+## 🔒 Privacy & permissions
 
-```powershell
-scripts\validate_vocabulary.ps1 -Rebuild   # downloads ~3.7 GB of open data into data_sources/ (git-ignored)
-```
+Checked against the source code and the built APK (`aapt2 dump permissions`):
 
-After changing the data, bump `CONTENT_VERSION` in `tools/data/build_database.py` **and**
-`kContentVersion` in `lib/data/db/app_database.dart` so installed apps update their copy.
+| Permission | Why |
+|---|---|
+| `RECORD_AUDIO` | Speaking practice recordings – asked only when you start recording; recordings stay in the app's private storage and can be deleted at any time |
+| `POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED`, `VIBRATE` | Optional local daily study reminder |
+| **no `INTERNET`** | The Android app cannot go online |
 
----
+- No account, no ads, no analytics, no crash reporting, no cloud services, no remote downloads.
+- All progress is stored in local SQLite databases. Backups are JSON files you save yourself (recordings are not
+  included in backups).
 
-## 🏗️ Architecture
+## 🚦 Development & release status
 
-```mermaid
-flowchart LR
-  UI["Flutter UI<br/>25 screens · Material 3"] --> P["Riverpod providers"]
-  P --> R["Repositories<br/>vocabulary · learning · quiz · achievements · settings"]
-  R --> DB[("user.db<br/>progress, reviews, settings")]
-  DB -. "ATTACH (read-only)" .-> C[("vocab_v1.db<br/>10,657 entries + FTS4")]
-  R --> D["Domain<br/>FSRS scheduler · quiz generator · answer checker"]
-  UI --> S["Services<br/>offline TTS · local notifications · backup"]
-```
+| | |
+|---|---|
+| Latest published stable | **v1.0.5** ([GitHub Release](https://github.com/COngtuthien/English-app/releases/tag/v1.0.5)) |
+| In progress | **1.1.0 RC4** (versionCode 10) on branch `feature/advanced-speaking-writing` – not merged, not tagged, not published |
+| Tested | Android 16 emulator (upgrades from 1.0.5 / 1.1.0+7 / RC2 / RC3, interrupted import, offline); iOS: CI build + simulator integration test only |
+| Pending | Testing on a physical phone (incl. listening to recordings), Speaking & Writing on iOS, human review of a content sample, approval for the v1.1.0 release |
 
-- **State**: Riverpod 2. **Navigation**: GoRouter with a 5-tab `StatefulShellRoute`.
-- **Storage**: `sqflite`. The read-only content database is copied from the app bundle on first launch and `ATTACH`ed to the user database, so one SQL query can join content with progress.
-- **Search**: SQLite FTS4 with accent-insensitive Vietnamese matching and relevance ranking.
-- **Scheduling**: [`fsrs`](https://pub.dev/packages/fsrs) (FSRS-6), with UTC timestamps.
-- **Flashcard sessions**: a pure-Dart controller (`FlashcardSession`) owns navigation and grading, so the rules are unit-tested. Reviews are saved in order in the background, so the UI never waits for the database.
-
-<details>
-<summary><b>Project structure</b></summary>
-
-```
-lib/
-├── app.dart                # routes (GoRouter) and theme wiring
-├── main.dart               # bootstrap: database copy/attach, settings
-├── providers.dart          # Riverpod providers
-├── core/                   # theme, shared widgets, Vietnamese text utilities
-├── data/
-│   ├── db/                 # database open/attach/migrations
-│   ├── models/
-│   ├── repositories/       # vocabulary, learning (FSRS), quiz, achievements, settings
-│   └── services/           # TTS, notifications, backup
-├── domain/                 # FSRS scheduler wrapper, quiz generation, answer checking
-└── features/               # one folder per screen group (home, learn, quiz, dictionary, …)
-android/  ios/              # platform projects
-assets/db/vocab.db          # bundled vocabulary database
-tools/data/                 # dataset download, build and validation scripts + curated JSON
-scripts/                    # setup, build, test and data scripts (PowerShell + bash)
-test/  integration_test/    # unit, database, widget and end-to-end tests
-```
-
-More detail: [`ARCHITECTURE.md`](ARCHITECTURE.md).
-
-</details>
-
----
+See [`docs/RELEASE_READINESS.md`](docs/RELEASE_READINESS.md) and [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
 ## ✅ Testing
 
 ```bash
 flutter analyze
 flutter test                                              # unit + database + widget tests
-flutter test integration_test/app_test.dart -d <device>   # end-to-end on a phone, emulator or simulator
+flutter test integration_test/app_test.dart -d <device>   # end-to-end on a device or emulator
 ```
 
-- **Host tests** (90 passing): the FSRS scheduler, the flashcard session controller (navigation, grading, requeue rules), repositories against the real bundled database, Vietnamese search, the quiz generator, the count picker and the flashcard screen (tap, swipe, grade, summary).
-- **Integration test**: onboarding, copying the database, FTS search with the platform's SQLite, studying flashcards (reveal, swipe back and forward, grade), dictionary search, persistence across restarts, a quiz, and backup/restore. It runs in airplane mode on Android and on an iPhone simulator in CI.
-
-### Continuous integration
-
-| Workflow | Runner | What it does |
-|---|---|---|
-| [Build Android APK](.github/workflows/android-apk.yml) | Ubuntu | Validate data → analyze → test → release APK (signed when the keystore secrets are set) → check that there is no `INTERNET` permission → upload the APK |
-| [Build iOS](.github/workflows/ios.yml) | macOS | Release build without code signing → verify the bundle → upload an unsigned IPA; integration test on an iPhone simulator |
-
----
-
-## 🔒 Privacy
-
-- No account, no ads, no analytics, no crash reporting.
-- The Android app has **no `INTERNET` permission**. The iOS app has no network entitlements.
-- All progress stays in the app's local database. Backups are plain JSON files that you save yourself.
-
----
+Latest run (1.1.0 RC4 source): `flutter analyze` – no issues; `flutter test` – **127 passed, 1 skipped** (an FTS4
+check that needs the platform SQLite); integration test – **passed** on the Android emulator in airplane mode.
+Tests cover the FSRS scheduler, flashcard sessions, repositories against the real bundled databases, lesson-pack
+import and validation, upgrade migrations, recovery from a corrupted lesson database, history of removed lessons,
+widget flows and layouts at large font sizes. Device results are in `release/1.1.0/candidate-4/TEST_REPORT.md`.
+CI on pull request #1: Android build (analyze, tests, release APK, no-INTERNET check) passed; iOS unsigned build and
+iPhone-simulator integration test passed. **No physical-device testing (Android or iPhone) has been done for 1.1.0 yet.**
 
 ## 🗺️ Roadmap
 
-- More curated Vietnamese meanings for B2–C1 words whose open-data gloss is weak.
-- More example sentences with Vietnamese translations (currently 42.7 % of entries).
-- Larger thin topics (Globalisation, Migration, Population, Urbanisation).
-- Licensed human pronunciation audio as an alternative to device TTS.
+- Human (IELTS teacher) review of the Speaking & Writing content, starting with a sample.
+- More offline content packs (new forecast periods, more Task 2 topics).
+- Richer collocation and synonym support in the keyword lexicon.
+- Better offline practice tools (e.g. comparing a recording with model-answer keywords).
+- iOS validation and distribution of the 1.1.0 features.
 
----
+## ⚠️ Disclaimer
 
-## 📄 Licence & attribution
+This is an **independent study app**. It is **not affiliated with, endorsed by or connected to** IELTS, the British
+Council, IDP or Cambridge University Press & Assessment. Forecast topics are reports and predictions from third
+parties, **not confirmed future exam questions**. Band-style model answers are learning examples, **not official
+scores**.
 
-- **Vocabulary database**: CC BY-SA 4.0. It contains CC BY-SA material from Wiktionary, Octanove, NAWL and NGSL; CC BY 2.0 FR material from Tatoeba; CEFR-J levels used with citation; and ipa-dict (MIT). See [`DATASET_SOURCES.md`](DATASET_SOURCES.md) for the required citations. The app's *About* screen lists every source.
-- **Font**: [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro), SIL Open Font License 1.1.
-- **App source code**: all rights reserved by the repository owner unless stated otherwise.
+## 📄 License & attribution
+
+- **App source code:** the repository currently has **no LICENSE file**, so no open-source licence is granted; all
+  rights are reserved by the repository owner until the owner chooses a licence.
+- **Vocabulary database:** CC BY-SA 4.0 – contains material from English and Vietnamese Wiktionary (CC BY-SA 4.0),
+  Tatoeba (CC BY 2.0 FR), Octanove, NAWL and NGSL (CC BY-SA 4.0), CEFR-J levels (used with citation) and ipa-dict
+  (MIT). Required citations: [`DATASET_SOURCES.md`](DATASET_SOURCES.md); quality report:
+  [`release/VOCABULARY_REPORT.md`](release/VOCABULARY_REPORT.md).
+- **Font:** [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro), SIL Open Font License 1.1.
 
 <div align="center">
-<sub>Made with Flutter for Vietnamese IELTS learners · Hướng dẫn cài đặt tiếng Việt: <a href="release/INSTALL_GUIDE_VI.md">release/INSTALL_GUIDE_VI.md</a></sub>
+<sub>Made with Flutter for Vietnamese IELTS learners.</sub>
 </div>

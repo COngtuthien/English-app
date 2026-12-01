@@ -4,6 +4,90 @@ All Android APKs are signed with the same release key
 (certificate SHA-256 `e7f0e58a4854d365fecf97fff7d82bfaee4739a0b8d6a6ac466e440ebccdc2b2`),
 so every version installs as an update over the previous one and keeps learning progress.
 
+## [Unreleased] – 1.1.0 RC4 · versionCode 10 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+### Added
+- Task 2 **128** (+8): water scarcity, water pricing, public vs private water supply, household energy use, fossil
+  fuel transition, social media and mental health / relationships / oversharing – 688 lessons in total.
+- 147 more keywords with collocations (713 entries), matched by headword and sense.
+- Speaking history lists every recording (play / delete), including recordings of lessons removed in a content update.
+- `content/retired.json` + build guards: a shipped lesson id or keyword can no longer disappear silently.
+- `docs/RELEASE_READINESS.md`; redesigned README with new Speaking & Writing screenshots.
+### Fixed
+- Recordings and practice history of the Part 1 question replaced in RC3 showed a raw id and a blank practice screen
+  (recordings could not be played or deleted). They now show the original question; nothing is reassigned or deleted.
+- An unreadable lessons.db, or a bundled pack failing validation, could block start-up; lesson content is now
+  rebuilt or skipped and the app always starts (user data untouched).
+- Hub tiles and the home goal row clipped or overflowed with large system font sizes.
+- Content QA: 10 formulaic Part 2 openings, essay-style "Firstly/Secondly" in 5 Speaking answers, a Part 2 story that
+  duplicated another card, an incorrect area claim in a Task 1 map answer.
+### Changed
+- Pack versions: speaking-core 10, writing-core 8, forecast-2026-q4 8.
+
+## 1.1.0 RC3 · versionCode 9 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+### Added
+- Content targets reached: Speaking Part 1 **250**, Part 2 **100** (+44), Part 3 **150**; Writing Task 1 **60**
+  (+18), Task 2 **120** (+53) – **680** lessons (RC2: 565). New lessons focus on the topics that were thin in RC2:
+  social development, migration, public policy, agriculture, advertising; plus employment, health, crime, culture,
+  family and reading essays. Lexicon 2,448 entries (812 linked to the vocabulary database); collocations on 539
+  entries (RC2: 358).
+- `build_content.py --missing` also lists review warnings and unused lexicon entries.
+- Test: lessons.db built from the bundled packs must reach the per-module targets with unique lesson ids.
+### Changed
+- Nine Part 2 model answers no longer open with "I'd like to …" (4 of them forecast cards; questions and sources
+  unchanged). Part 1 `p1-clothes-comfort-01` (same idea as the comfortable-shoes question) replaced by
+  `p1-clothes-weekdays-01`.
+- Pack versions: speaking-core 8, writing-core 7, forecast-2026-q4 7 (re-imported on upgrade; progress untouched).
+- No app code changes since RC2.
+
+## 1.1.0 RC2 · versionCode 8 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+### Added
+- Content: Speaking Part 1 **250** (+46), Part 2 **56** (+29), Part 3 **150** (+121); Writing Task 1 **42** (+26),
+  Task 2 **67** (+54) – 565 lessons in total (289 in the testing build). Lexicon 1,983 entries (676 linked to the
+  vocabulary database). Targets for Part 2 (100), Task 1 (60) and Task 2 (120) are not reached yet.
+- Content quality audit (`tools/content/quality_audit.py`): near-duplicate questions, Task 2 type vs wording,
+  numbers preserved in translations, unsupported statistic claims, reused sentences, repeated openers; Task 1
+  paragraph analysis and Task 2 paraphrasing alternatives are now required. Generates
+  `docs/CONTENT_QUALITY_AUDIT.md`, `docs/LESSON_COVERAGE_MATRIX.md`, `docs/CONTENT_GENERATION_PROGRESS.md`.
+### Fixed
+- The app could stay on "Đang chuẩn bị dữ liệu…" forever when the first launch after an update was interrupted
+  (Back pressed / screen destroyed during the lesson import): an unfinished SQLite transaction stayed open in the
+  living process. The user database is now re-opened with rollback of such a transaction and closed before start-up;
+  start-up probes use private connections.
+- Speaking hub "Cụm từ đã lưu": the due count included phrases saved from Writing lessons.
+### Changed
+- Lesson import uses one batch for lessons and keyword links: first launch after an update about 2× faster
+  (emulator: ~32 s → 13–15 s).
+- Pack versions: speaking-core 7, writing-core 6, forecast-2026-q4 6 (re-imported on upgrade; progress untouched).
+
+## 1.1.0 testing build · versionCode 7 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+### Added
+- **IELTS Speaking learning system** (Part 1, Part 2 cue cards, Part 3): question + Vietnamese translation, task
+  analysis, brainstorming, answer directions, outline, original Band 7–8-style model answer with full Vietnamese
+  translation, grammar points, why it works, alternatives, common mistakes, practice tasks.
+- **Academic Writing Task 1 & Task 2**: charts rendered from data (line, bar, pie, table, process, map, mixed) with
+  table view and full-screen zoom, sentence-by-sentence and paragraph analysis, essay types and structure guides.
+- Interactive highlighted keywords: bottom sheet with VI/EN meaning, usage, example, collocations, synonyms;
+  "Lưu" creates FSRS phrase cards and adds linked words to the vocabulary study queue. Phrase review screen.
+- Display modes EN / VI / bilingual / sentence-by-sentence, adjustable font size (remembered).
+- Speaking practice: preparation and speaking timers, **local-only** recording, playback, delete, self-check on the
+  four official criteria (no automatic scoring), history.
+- Writing editor: timer, live word count, autosave and resume of drafts, plan panel, rule-based assistance (clearly
+  labelled as not a score), self-review checklist, compare with the model answer, export to .txt.
+- Forecast / recent topics (Sep–Dec 2026, Jan–Apr 2027 preview, writing trends 2026–2027) with source, URL,
+  verification date and classification (reported / prediction / original prompt) and a non-official disclaimer.
+- Versioned, checksummed offline content packs (speaking-core, writing-core, forecast-2026-q4), import of user packs,
+  content-packs screen. Content: 204 Part 1, 27 Part 2, 29 Part 3, 16 Task 1, 13 Task 2 lessons; 904-entry lexicon.
+### Changed
+- User database schema v2 (new tables for lesson progress, bookmarks, phrases, phrase reviews, speaking sessions,
+  recordings, writing drafts); a copy `user_backup_v1.db` is made before migrating. Backups include the new data;
+  1.0.x backups still restore without wiping it. Recordings are never included in backups.
+- Lesson content lives in a separate rebuildable `lessons.db`; the vocabulary database is unchanged.
+- New permission `RECORD_AUDIO` (requested only when recording starts). Still no `INTERNET` permission.
+### Fixed
+- Keyword-sheet section labels no longer overflow on narrow screens.
+
+APK `release/1.1.0/IELTS_Vocabulary_Master_1.1.0_testing.apk` – SHA-256 `c0d51c4b30458613701b53ae12abf88a5ba55e145b7dd913f55577478be885ed` (testing build, not a Release)
+
 ## [1.0.5] – 2026-11-19 · versionCode 6 · tag `v1.0.5`
 ### Added
 - **iOS support** (iOS 14.0+): Xcode project (bundle id `com.ieltsvocabulary.master`), app icon and

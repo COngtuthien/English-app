@@ -1,0 +1,503 @@
+### P1 p1-transport-01
+topic: transport
+q: How do you usually get around your city?
+vi: Bạn thường di chuyển trong thành phố bằng phương tiện gì?
+ask: Phương tiện chính + lý do; có thể so sánh với phương tiện khác.
+idea: Xe máy, xe buýt, metro, xe công nghệ, đi bộ.
+idea: Lý do: nhanh, rẻ, linh hoạt.
+dir: Xe máy | By motorbike, like most people.
+dir: Metro | I've started taking the new metro line.
+plan: Phương tiện | Nêu.
+plan: Lý do/so sánh | Cụ thể.
+ans:
+Like most people in Vietnam, I mainly get around by motorbike. || Giống như phần lớn người Việt, tôi chủ yếu di chuyển bằng xe máy.
+It's the most [[flexible]] option, because I can [[weave through traffic]] and park almost anywhere. || Đó là lựa chọn linh hoạt nhất, vì tôi có thể len lỏi qua dòng xe và đỗ gần như ở bất cứ đâu.
+Since the new metro line opened, though, I sometimes take the train when I'm going into the city centre, to avoid the [[rush hour]]. || Tuy nhiên, từ khi tuyến metro mới khai trương, đôi khi tôi đi tàu khi vào trung tâm thành phố, để tránh giờ cao điểm.
+why: Câu trả lời có phương tiện chính + lý do cụ thể, rồi phương tiện phụ gắn với một thay đổi gần đây (metro) – thể hiện hiện tại hoàn thành và từ vựng giao thông.
+gram: get around by + phương tiện | Di chuyển bằng gì. | Tourists usually get around by taxi.
+alt: weave through traffic => squeeze between cars
+mis: Nói "I go by my motorbike" – nên nói "by motorbike" hoặc "on my motorbike".
+prac: Mô tả cách bạn đi học/đi làm, dùng "get around" và một thay đổi gần đây.
+
+### P1 p1-transport-02
+topic: transport
+q: Is public transport good where you live?
+vi: Giao thông công cộng nơi bạn sống có tốt không?
+ask: Đánh giá chất lượng (độ phủ, đúng giờ, giá, sạch sẽ) và nêu xu hướng cải thiện.
+idea: Xe buýt: rẻ nhưng chậm, ít tuyến.
+idea: Metro mới: hiện đại nhưng còn ít tuyến.
+dir: Đang cải thiện | It's improving, but it still has a long way to go.
+dir: Chưa tốt | Not really, most people rely on motorbikes.
+plan: Đánh giá chung | Nêu.
+plan: Ưu – nhược | Ví dụ.
+ans:
+It's getting better, but it still [[has a long way to go]]. || Nó đang tốt dần lên, nhưng vẫn còn một chặng đường dài phía trước.
+The buses are cheap and air-conditioned, but they get stuck in the same traffic as everyone else, so they're not very [[reliable]]. || Xe buýt rẻ và có điều hòa, nhưng chúng bị kẹt xe như mọi phương tiện khác, nên không đáng tin cậy lắm về thời gian.
+The metro is fantastic, but at the moment it only [[covers]] a small part of the city. || Metro thì tuyệt vời, nhưng hiện tại nó chỉ phủ một phần nhỏ của thành phố.
+why: Đánh giá cân bằng, phân tích từng phương tiện với "but" chỉ ra hạn chế cụ thể – thể hiện tư duy đánh giá.
+gram: get stuck in + N | Bị kẹt trong. | We got stuck in traffic for an hour.
+alt: has a long way to go => still needs a lot of improvement
+mis: Nói "The public transport here is not convenience" – phải dùng tính từ "convenient".
+prac: Đánh giá dịch vụ y tế/giáo dục nơi bạn sống theo khung: nhận định chung → ưu – nhược.
+
+### P1 p1-transport-03
+topic: transport
+q: Do you prefer travelling by car or by public transport?
+vi: Bạn thích đi ô tô hay phương tiện công cộng hơn?
+ask: Lựa chọn + lý do; có thể nêu yếu tố môi trường, chi phí.
+idea: Ô tô: thoải mái, riêng tư, chủ động.
+idea: Công cộng: rẻ, thân thiện môi trường, không phải lái.
+dir: Công cộng | Public transport, when it's available.
+dir: Ô tô | A car, for long distances.
+plan: Lựa chọn | Nêu.
+plan: Lý do | So sánh.
+ans:
+For long journeys I prefer public transport, especially trains. || Với những chuyến đi dài tôi thích phương tiện công cộng hơn, đặc biệt là tàu hỏa.
+I can read, sleep or look out of the window instead of concentrating on the road, and it's [[better for the environment]]. || Tôi có thể đọc sách, ngủ hoặc nhìn ra cửa sổ thay vì tập trung vào đường, và nó tốt hơn cho môi trường.
+But for short trips with my family, a car is obviously more [[practical]]. || Nhưng với những chuyến ngắn cùng gia đình, ô tô rõ ràng thực tế hơn.
+why: Phân biệt theo loại hành trình, lý do vừa cá nhân vừa xã hội (môi trường), dùng "instead of + V-ing".
+gram: instead of + V-ing | Thay vì làm gì. | I walk to work instead of driving.
+alt: better for the environment => greener / more eco-friendly
+mis: Nói "travel by the car" – không dùng "the" sau "by".
+prac: So sánh đi máy bay và tàu hỏa cho một chuyến đi trong nước.
+
+### P1 p1-transport-04
+topic: transport
+q: What problems are there with transport in your city?
+vi: Giao thông ở thành phố bạn có những vấn đề gì?
+ask: Nêu 1–2 vấn đề chính và hậu quả; có thể gợi ý nguyên nhân.
+idea: Kẹt xe, ô nhiễm, ngập khi mưa, thiếu chỗ đỗ.
+idea: Nguyên nhân: quá nhiều xe máy, ô tô cá nhân tăng.
+dir: Kẹt xe | Traffic jams, without a doubt.
+dir: Ô nhiễm | The air pollution from vehicles.
+plan: Vấn đề | Nêu.
+plan: Hậu quả/nguyên nhân | Chi tiết.
+ans:
+The biggest problem is definitely [[traffic congestion]]. || Vấn đề lớn nhất chắc chắn là ùn tắc giao thông.
+During rush hour, a journey that should take fifteen minutes can easily take an hour, because there are simply too many vehicles for the roads. || Vào giờ cao điểm, một quãng đường lẽ ra mất mười lăm phút có thể dễ dàng mất một giờ, vì đơn giản là có quá nhiều phương tiện so với đường sá.
+All those engines also cause serious [[air pollution]], which you can actually see on some days. || Tất cả những động cơ đó cũng gây ô nhiễm không khí nghiêm trọng, thứ mà bạn thực sự có thể nhìn thấy vào một số ngày.
+why: Vấn đề chính được minh họa bằng con số cụ thể, có nguyên nhân và hệ quả thứ hai – lập luận nhân quả rõ ràng.
+gram: should take + time | "Lẽ ra mất..." – so sánh kỳ vọng và thực tế. | It should take ten minutes, but it took forty.
+alt: traffic congestion => traffic jams / gridlock
+mis: Nói "traffic is very jam" – "jam" là danh từ: "there are traffic jams".
+prac: Nêu một vấn đề ở trường/khu bạn sống, có ví dụ con số và hệ quả.
+
+### P1 p1-transport-05
+topic: transport
+q: Do you think people will use cars less in the future?
+vi: Bạn có nghĩ trong tương lai mọi người sẽ dùng ô tô ít hơn không?
+ask: Dự đoán – will/might/likely; nêu lý do và điều kiện.
+idea: Có: metro phát triển, chi phí đỗ xe, môi trường.
+idea: Không: thu nhập tăng, ô tô là biểu tượng địa vị.
+dir: Có thể | Possibly, if public transport improves.
+dir: Không | Probably not – car ownership is still rising.
+plan: Dự đoán | Có/không.
+plan: Lý do + điều kiện | Cụ thể.
+ans:
+In big cities, I think they probably will, but only if public transport keeps improving. || Ở các thành phố lớn, tôi nghĩ có lẽ sẽ như vậy, nhưng chỉ khi giao thông công cộng tiếp tục được cải thiện.
+Parking is already a nightmare, and young people are becoming more [[environmentally conscious]]. || Việc đỗ xe đã là một cơn ác mộng, và người trẻ ngày càng có ý thức bảo vệ môi trường hơn.
+In rural areas, though, cars will still be [[essential]], because the distances are too long. || Tuy nhiên, ở nông thôn ô tô vẫn sẽ là thiết yếu, vì khoảng cách quá xa.
+why: Dự đoán có điều kiện ("only if..."), phân biệt thành thị – nông thôn – tư duy phân tích phù hợp kiểu câu hỏi dự đoán.
+gram: only if + mệnh đề | Chỉ khi. | I'll go only if you come with me.
+alt: a nightmare => extremely difficult
+mis: Nói "people will use less cars" – phải là "fewer cars" hoặc "use cars less".
+prac: Dự đoán "Will people read fewer paper books in the future?" với "only if" và phân biệt hai nhóm.
+
+### P1 p1-transport-06
+topic: transport
+q: Have you ever been on a long journey by bus or train?
+vi: Bạn đã bao giờ đi một chuyến dài bằng xe khách hoặc tàu hỏa chưa?
+ask: Kể trải nghiệm – hiện tại hoàn thành rồi quá khứ đơn; cảm nhận.
+idea: Tàu Bắc – Nam, xe giường nằm lên Đà Lạt/Sapa.
+idea: Cảm nhận: phong cảnh, mệt, thú vị.
+dir: Tàu | Yes, the train from Hanoi to Hue.
+dir: Xe giường nằm | I took a sleeper bus to Sapa.
+plan: Chuyến đi | Khi nào, đâu.
+plan: Trải nghiệm | Cảm nhận.
+ans:
+Yes, I once took the train from Hanoi to Da Nang, which took about sixteen hours. || Có, tôi từng đi tàu từ Hà Nội vào Đà Nẵng, mất khoảng mười sáu tiếng.
+It was quite tiring, but the [[scenery]] along the coast near the Hai Van Pass was absolutely [[breathtaking]]. || Khá mệt, nhưng phong cảnh dọc bờ biển gần đèo Hải Vân thực sự đẹp đến nghẹt thở.
+I'd definitely do it again, as long as I could get a [[sleeper berth]]. || Tôi chắc chắn sẽ đi lại, miễn là tôi có được giường nằm.
+why: Trải nghiệm cụ thể có thời gian, mặt trừ (mệt) và mặt cộng (phong cảnh), kết thúc với điều kiện "as long as".
+gram: I once + V2 | Kể một lần trải nghiệm trong quá khứ. | I once met a famous singer at the airport.
+alt: breathtaking => stunning / spectacular
+mis: Nói "It took sixteen hours long" – thừa "long".
+prac: Kể một chuyến đi dài của bạn với "I once...", một mặt trừ và một mặt cộng.
+
+### P1 p1-public-01
+topic: public_places
+q: Do you often go to public places like parks or libraries?
+vi: Bạn có thường đến những nơi công cộng như công viên hay thư viện không?
+ask: Nơi bạn hay đến, tần suất, mục đích.
+idea: Công viên: chạy bộ, dạo chơi.
+idea: Thư viện: học, yên tĩnh, miễn phí.
+dir: Thư viện | I go to the library a lot during exams.
+dir: Công viên | Mostly parks, for exercise.
+plan: Nơi & tần suất | Nêu.
+plan: Mục đích | Vì sao.
+ans:
+I go to the city library quite often, especially before exams. || Tôi đến thư viện thành phố khá thường xuyên, đặc biệt là trước các kỳ thi.
+It's quiet, it's free, and being surrounded by other people studying [[motivates]] me to [[focus]]. || Ở đó yên tĩnh, miễn phí, và việc được bao quanh bởi những người khác đang học tạo động lực cho tôi tập trung.
+At weekends I also like walking around the park near my home to get some [[fresh air]]. || Cuối tuần tôi cũng thích đi dạo quanh công viên gần nhà để hít thở không khí trong lành.
+why: Liệt kê ba lý do ngắn gọn, ý tâm lý ("being surrounded by... motivates me") cho thấy cấu trúc danh động từ làm chủ ngữ.
+gram: V-ing làm chủ ngữ | Danh động từ làm chủ ngữ câu. | Being around positive people makes me happier.
+alt: motivates me to focus => helps me concentrate
+mis: Nói "Being surround by" – phải là "surrounded" (phân từ).
+prac: Nói về một nơi công cộng bạn hay đến, dùng một câu có chủ ngữ là V-ing.
+
+### P1 p1-public-02
+topic: public_places
+q: What public places would you like to see more of in your city?
+vi: Bạn muốn thành phố của mình có thêm những nơi công cộng nào?
+ask: Đề xuất + lý do lợi ích cho cộng đồng.
+idea: Công viên, không gian xanh, đường đi bộ, thư viện, khu thể thao.
+idea: Lợi ích: sức khỏe, giảm căng thẳng, gắn kết.
+dir: Công viên | More green spaces, definitely.
+dir: Đường đi bộ | More pedestrian streets.
+plan: Đề xuất | Nêu.
+plan: Lý do | Lợi ích.
+ans:
+I'd love to see more [[green spaces]]. || Tôi rất muốn thấy nhiều không gian xanh hơn.
+My city is very built-up, and children often have nowhere to play except in [[narrow alleys]]. || Thành phố của tôi xây dựng rất dày đặc, và trẻ em thường không có chỗ nào để chơi ngoài những con hẻm hẹp.
+A few more parks would make a huge difference to people's health and quality of life. || Thêm vài công viên nữa sẽ tạo ra khác biệt lớn cho sức khỏe và chất lượng cuộc sống của mọi người.
+why: Đề xuất rõ ràng, có bối cảnh thực tế (hẻm hẹp) và tác động cụ thể – logic vấn đề → giải pháp → lợi ích.
+gram: make a difference to + N | Tạo khác biệt cho. | Small changes can make a big difference to your health.
+alt: built-up => densely populated / crowded with buildings
+mis: Nói "more green space" khi nói nhiều khu – có thể dùng số nhiều "green spaces".
+prac: Đề xuất một tiện ích cho trường học của bạn, có bối cảnh và "make a difference".
+
+### P1 p1-public-03
+topic: public_places
+q: Do you think people behave well in public places?
+vi: Bạn có nghĩ mọi người cư xử đúng mực ở nơi công cộng không?
+ask: Nhận xét – ví dụ hành vi tốt và chưa tốt.
+idea: Chưa tốt: xả rác, nói to, chen hàng.
+idea: Tốt: nhường chỗ người già, giúp đỡ.
+dir: Phần lớn có | Most people do, but there are exceptions.
+dir: Chưa tốt | Not always, unfortunately.
+plan: Nhận định | Chung.
+plan: Ví dụ | Tốt và chưa tốt.
+ans:
+Most people do, but there are always a few exceptions. || Phần lớn mọi người có, nhưng luôn có vài ngoại lệ.
+For example, some people still [[drop litter]] in parks or talk loudly on their phones on the bus. || Ví dụ, một số người vẫn xả rác ở công viên hoặc nói chuyện điện thoại to trên xe buýt.
+On the positive side, I often see young people [[give up their seats]] for elderly passengers, which is nice to see. || Về mặt tích cực, tôi thường thấy người trẻ nhường ghế cho hành khách lớn tuổi, điều đó thật đẹp.
+why: Nhận định cân bằng, ví dụ cụ thể cho cả hai mặt; cấu trúc "see someone do something".
+gram: see + O + V (nguyên mẫu) | Chứng kiến toàn bộ hành động. | I saw him leave the building.
+alt: drop litter => throw rubbish on the ground
+mis: Nói "give the seat for old people" – nên nói "give up their seats for elderly people".
+prac: Nhận xét về hành vi của mọi người khi tham gia giao thông, có ví dụ tốt và chưa tốt.
+
+### P1 p1-public-04
+topic: public_places
+q: Do you prefer quiet or busy places?
+vi: Bạn thích nơi yên tĩnh hay nhộn nhịp hơn?
+ask: Lựa chọn + lý do, có thể tùy hoàn cảnh/tâm trạng.
+idea: Yên tĩnh: học, suy nghĩ, thư giãn.
+idea: Nhộn nhịp: năng lượng, vui vẻ, gặp gỡ.
+dir: Yên tĩnh | Quiet places, most of the time.
+dir: Tùy | It depends on my mood.
+plan: Lựa chọn | Nêu.
+plan: Lý do/tùy hoàn cảnh | Chi tiết.
+ans:
+Generally I prefer quiet places, like a small café or a corner of the library. || Nhìn chung tôi thích những nơi yên tĩnh, như một quán cà phê nhỏ hay một góc thư viện.
+I find crowds quite [[draining]], especially after a long day at work. || Tôi thấy đám đông khá mệt mỏi, đặc biệt là sau một ngày làm việc dài.
+But I have to admit that a [[lively]] night market can be fun once in a while, especially with friends. || Nhưng phải thừa nhận rằng một chợ đêm nhộn nhịp thỉnh thoảng cũng vui, đặc biệt là đi cùng bạn bè.
+why: Từ vựng cảm xúc chính xác (draining), nhượng bộ "I have to admit that..." tự nhiên.
+gram: I have to admit (that) + mệnh đề | Thừa nhận điều trái với ý trước. | I have to admit that the film was better than I expected.
+alt: draining => exhausting / tiring
+mis: Nói "I prefer quiet place" – thiếu mạo từ/số nhiều.
+prac: Trả lời "Do you prefer big parties or small gatherings?" có "I have to admit...".
+
+### P1 p1-public-05
+topic: public_places
+q: Is there a public place in your city that you really like?
+vi: Có nơi công cộng nào trong thành phố mà bạn rất thích không?
+ask: Mô tả một địa điểm cụ thể và lý do.
+idea: Hồ Gươm, phố đi bộ, công viên ven sông, bảo tàng.
+idea: Lý do: không khí, kỷ niệm, hoạt động.
+dir: Phố đi bộ | The walking street around the lake.
+dir: Bảo tàng | The city museum.
+plan: Địa điểm | Tên, vị trí.
+plan: Vì sao | Hoạt động, cảm nhận.
+ans:
+I really like the walking street around Hoan Kiem Lake. || Tôi rất thích phố đi bộ quanh hồ Hoàn Kiếm.
+On weekend evenings the roads are closed to traffic, so families come out to stroll, children play traditional games and there's always some [[street performer]] [[drawing a crowd]]. || Vào các tối cuối tuần, đường cấm xe, nên các gia đình ra dạo bộ, trẻ em chơi trò chơi dân gian và luôn có nghệ sĩ đường phố nào đó thu hút đám đông.
+It has a really friendly, [[festive]] atmosphere. || Nơi đó có bầu không khí rất thân thiện, như ngày hội.
+why: Mô tả bằng liệt kê ba hình ảnh sống động, từ vựng chính xác (stroll, street performer, festive).
+gram: be closed to + N | Đóng cửa với (cấm). | The bridge is closed to cars.
+alt: drawing a crowd => attracting people
+mis: Nói "the roads are banned motorbikes" – sai cấu trúc; nên "closed to traffic".
+prac: Mô tả một địa điểm bạn thích bằng ba hình ảnh cụ thể.
+
+### P1 p1-public-06
+topic: public_places
+q: Should public places like museums be free?
+vi: Những nơi công cộng như bảo tàng có nên miễn phí không?
+ask: Quan điểm + lý do; cân nhắc chi phí duy trì.
+idea: Có: tiếp cận văn hóa, giáo dục cho mọi người.
+idea: Phí thấp để duy trì, miễn phí cho học sinh.
+dir: Miễn phí | Yes, at least for students.
+dir: Phí thấp | A small fee is fair.
+plan: Quan điểm | Nêu.
+plan: Lý do + cân nhắc | Cụ thể.
+ans:
+I think they should be free, or at least very cheap. || Tôi nghĩ chúng nên miễn phí, hoặc ít nhất là rất rẻ.
+Museums help people understand their history, and everyone should have [[access to]] that, regardless of how much they earn. || Bảo tàng giúp mọi người hiểu lịch sử của họ, và mọi người nên được tiếp cận điều đó, bất kể họ kiếm được bao nhiêu.
+Of course, they need money to [[operate]], so maybe tourists could pay while local students get in free. || Tất nhiên, chúng cần tiền để hoạt động, nên có lẽ khách du lịch có thể trả phí trong khi học sinh địa phương được vào miễn phí.
+why: Quan điểm + lý do mang tính nguyên tắc + nhượng bộ thực tế và giải pháp dung hòa – cách lập luận ngắn gọn kiểu Part 3.
+gram: while + mệnh đề (đối lập) | Trong khi (so sánh hai nhóm). | Adults pay full price, while children get in free.
+alt: have access to => be able to visit / be able to use
+mis: Nói "access to museum is free" – thiếu mạo từ/số nhiều.
+prac: Trả lời "Should public transport be free?" theo khung quan điểm → nguyên tắc → nhượng bộ.
+
+### P1 p1-holidays-01
+topic: holidays
+q: What do you usually do on holiday?
+vi: Bạn thường làm gì vào kỳ nghỉ?
+ask: Hoạt động thường làm trong kỳ nghỉ; có thể phân biệt nghỉ ngắn và dài.
+idea: Đi biển, về quê, ở nhà nghỉ ngơi, du lịch nước ngoài.
+idea: Phong cách: nghỉ dưỡng hay khám phá.
+dir: Nghỉ dưỡng | I like to do absolutely nothing on a beach.
+dir: Khám phá | I try to explore somewhere new.
+plan: Hoạt động | Nêu.
+plan: Phong cách/lý do | Chi tiết.
+ans:
+It depends on how long the holiday is. || Còn tùy kỳ nghỉ dài bao lâu.
+For short breaks, I usually go back to my hometown and just [[catch up with]] family. || Với kỳ nghỉ ngắn, tôi thường về quê và chỉ đơn giản là gặp gỡ, hàn huyên với gia đình.
+When I have a longer holiday, I like to explore somewhere new, and I'm more of a [[sightseeing]] person than a [[beach bum]]. || Khi có kỳ nghỉ dài hơn, tôi thích khám phá nơi mới, và tôi là kiểu người thích tham quan hơn là nằm dài trên bãi biển.
+why: Phân loại theo độ dài kỳ nghỉ, tự mô tả phong cách du lịch bằng cụm từ hài hước "beach bum".
+gram: I'm more of a + N + than a + N | So sánh tính cách/phong cách. | I'm more of a listener than a talker.
+alt: catch up with family => spend time with family
+mis: Nói "In holiday" – phải là "on holiday".
+prac: Mô tả cách bạn dùng ngày nghỉ cuối tuần, dùng "I'm more of a... than a...".
+
+### P1 p1-holidays-02
+topic: holidays
+q: Where did you go on your last holiday?
+vi: Kỳ nghỉ gần nhất bạn đã đi đâu?
+ask: Kể lại – quá khứ đơn; nơi, với ai, làm gì, ấn tượng.
+idea: Địa điểm, người đi cùng, hoạt động nổi bật.
+idea: Cảm nhận chung.
+dir: Biển | I went to Phu Quoc with my friends.
+dir: Núi | I went trekking in Sapa.
+plan: Nơi, với ai | Nêu.
+plan: Hoạt động + cảm nhận | Chi tiết.
+ans:
+My last holiday was a four-day trip to Ha Giang with some university friends. || Kỳ nghỉ gần nhất của tôi là chuyến đi bốn ngày đến Hà Giang cùng vài người bạn đại học.
+We rented motorbikes and rode along the mountain roads, stopping at small villages along the way. || Chúng tôi thuê xe máy và chạy dọc những con đường núi, dừng lại ở những bản làng nhỏ dọc đường.
+It was [[exhausting]], but the views were so stunning that it was [[worth every minute]]. || Chuyến đi mệt nhoài, nhưng cảnh đẹp đến mức đáng giá từng phút.
+why: Câu chuyện có thời gian, người đi cùng, hoạt động cụ thể (phân từ "stopping at...") và đánh giá cảm xúc – đầy đủ trong ba câu.
+gram: V-ing (mệnh đề phân từ) | Diễn tả hành động xảy ra cùng lúc. | We walked along the beach, collecting shells.
+alt: worth every minute => absolutely worth it
+mis: Nói "We rode motorbikes go around the mountains" – hai động từ chính liên tiếp sai.
+prac: Kể kỳ nghỉ gần nhất của bạn, có một mệnh đề phân từ (V-ing).
+
+### P1 p1-holidays-03
+topic: holidays
+q: Do you prefer to plan your holidays or be spontaneous?
+vi: Bạn thích lên kế hoạch cho kỳ nghỉ hay đi tùy hứng?
+ask: Lựa chọn + lý do; có thể kết hợp cả hai.
+idea: Lên kế hoạch: yên tâm, tiết kiệm.
+idea: Tùy hứng: bất ngờ, tự do.
+dir: Kế hoạch | I'm a planner.
+dir: Kết hợp | A rough plan, but flexible.
+plan: Lựa chọn | Nêu.
+plan: Lý do/ví dụ | Chi tiết.
+ans:
+I like to have a [[rough plan]], but not every minute scheduled. || Tôi thích có một kế hoạch sơ bộ, nhưng không lên lịch từng phút.
+I always book my accommodation [[in advance]], because I hate the stress of looking for a hotel at night. || Tôi luôn đặt chỗ ở trước, vì tôi ghét cảm giác căng thẳng khi phải tìm khách sạn vào ban đêm.
+But I leave plenty of free time, since some of the best moments happen when you just [[wander around]]. || Nhưng tôi để nhiều thời gian trống, vì một số khoảnh khắc đẹp nhất xảy ra khi bạn chỉ lang thang khám phá.
+why: Lựa chọn trung dung có lý do cho từng phần (đặt chỗ – để thời gian trống), từ vựng du lịch tự nhiên.
+gram: the stress of + V-ing | Căng thẳng của việc làm gì. | I hate the stress of driving in the city.
+alt: rough plan => basic plan / loose plan
+mis: Nói "book hotel before" – nên nói "book a hotel in advance".
+prac: Trả lời "Do you plan your weekends in advance?" theo khung kết hợp.
+
+### P1 p1-holidays-04
+topic: holidays
+q: What was your favourite holiday as a child?
+vi: Kỳ nghỉ yêu thích của bạn hồi nhỏ là gì?
+ask: Kể kỷ niệm tuổi thơ – used to/would, quá khứ đơn; cảm xúc.
+idea: Nghỉ hè ở quê ông bà, đi biển cùng gia đình.
+idea: Hoạt động: tắm sông, thả diều.
+dir: Quê ông bà | Summers at my grandparents' farm.
+dir: Biển | Our first family trip to the beach.
+plan: Kỳ nghỉ | Nêu.
+plan: Kỷ niệm | Hoạt động & cảm xúc.
+ans:
+My favourite holidays were the summers I spent at my grandparents' house in the countryside. || Những kỳ nghỉ yêu thích của tôi là những mùa hè ở nhà ông bà dưới quê.
+I would spend all day outside – flying kites, catching fish in the river and [[climbing trees]] – and nobody worried about homework. || Tôi ở ngoài trời cả ngày – thả diều, bắt cá dưới sông và trèo cây – và chẳng ai lo chuyện bài tập.
+Looking back, I think it was the most [[carefree]] time of my life. || Nhìn lại, tôi nghĩ đó là khoảng thời gian vô lo vô nghĩ nhất cuộc đời tôi.
+why: Dùng "would" cho thói quen quá khứ, liệt kê hoạt động sinh động, kết thúc bằng suy ngẫm với "Looking back".
+gram: Looking back, ... | Mở đầu câu suy ngẫm về quá khứ. | Looking back, I should have studied harder.
+alt: carefree => happy and relaxed / free from worry
+mis: Nói "I would climbed trees" – sau "would" là V nguyên mẫu.
+prac: Kể một kỷ niệm mùa hè tuổi thơ, dùng "would" và "Looking back".
+
+### P1 p1-holidays-05
+topic: holidays
+q: Do you think holidays are important?
+vi: Bạn có nghĩ kỳ nghỉ là quan trọng không?
+ask: Quan điểm + lý do (sức khỏe tinh thần, gắn kết, năng suất).
+idea: Nghỉ ngơi, tránh kiệt sức.
+idea: Gắn kết gia đình, trải nghiệm mới.
+dir: Rất quan trọng | Absolutely, to avoid burnout.
+dir: Quan trọng nhưng… | Yes, but they don't have to be expensive.
+plan: Quan điểm | Nêu.
+plan: Lý do | 1–2 lý do.
+ans:
+Absolutely. || Chắc chắn rồi.
+Without regular breaks, people [[burn out]], and their work actually [[suffers]]. || Nếu không có những đợt nghỉ thường xuyên, con người sẽ kiệt sức, và công việc của họ thực ra còn bị ảnh hưởng xấu.
+And a holiday doesn't have to be expensive – even a weekend in the countryside can help you come back with fresh ideas. || Và một kỳ nghỉ không nhất thiết phải tốn kém – ngay cả một cuối tuần ở nông thôn cũng có thể giúp bạn trở lại với những ý tưởng mới.
+why: Lý do mang tính phản biện ("their work actually suffers" – nghỉ ngơi làm tăng hiệu quả), cộng thêm ý "không cần tốn kém" – câu trả lời sâu sắc.
+gram: doesn't have to + V | Không nhất thiết phải. | A gift doesn't have to be expensive.
+alt: burn out => become exhausted / get completely worn out
+mis: Nhầm "mustn't" (cấm) với "don't have to" (không cần).
+prac: Trả lời "Is it important to have hobbies?" dùng "doesn't have to".
+
+### P1 p1-holidays-06
+topic: holidays
+q: Where would you like to go for your next holiday?
+vi: Bạn muốn đi đâu vào kỳ nghỉ tới?
+ask: Mong muốn – would like to/hoping to; nơi chốn + lý do + kế hoạch.
+idea: Trong nước: Côn Đảo, Hà Giang; nước ngoài: Nhật Bản, Hàn Quốc.
+idea: Lý do: văn hóa, ẩm thực, cảnh đẹp.
+dir: Nhật Bản | I'm hoping to visit Japan.
+dir: Trong nước | Somewhere quiet, like Con Dao.
+plan: Nơi | Nêu.
+plan: Lý do + kế hoạch | Chi tiết.
+ans:
+I'm hoping to go to Japan next spring, during the [[cherry blossom]] season. || Tôi đang hy vọng được đến Nhật vào mùa xuân tới, trong mùa hoa anh đào.
+I've been [[fascinated by]] Japanese culture for years, and I'd love to see how traditional temples sit side by side with ultra-modern cities. || Tôi bị cuốn hút bởi văn hóa Nhật Bản nhiều năm nay, và tôi rất muốn thấy những ngôi đền truyền thống nằm cạnh những thành phố siêu hiện đại như thế nào.
+I've already started [[putting money aside]] for it. || Tôi đã bắt đầu dành dụm tiền cho chuyến đi.
+why: Kế hoạch có thời điểm cụ thể, lý do văn hóa sâu sắc (đối lập truyền thống – hiện đại), và hành động chuẩn bị thực tế.
+gram: I'm hoping to + V | Diễn tả kế hoạch/mong muốn nhẹ nhàng. | I'm hoping to finish my degree next year.
+alt: putting money aside => saving up
+mis: Nói "I hope I will can go" – không dùng "will can"; "I hope I can go".
+prac: Nói về nơi bạn muốn đến, dùng "I'm hoping to..." và một hành động chuẩn bị.
+
+### P1 p1-travel-01
+topic: travel
+q: Do you like travelling?
+vi: Bạn có thích đi du lịch không?
+ask: Thích hay không, kiểu du lịch, lý do.
+idea: Khám phá văn hóa, ẩm thực, gặp người mới.
+idea: Kiểu: tự túc, theo tour, phượt.
+dir: Rất thích | I love it – I travel whenever I can.
+dir: Thích nhưng… | I like it, but it's expensive.
+plan: Thái độ | Nêu.
+plan: Lý do + kiểu du lịch | Chi tiết.
+ans:
+I love it, and I try to travel whenever I can [[afford]] it. || Tôi rất thích, và tôi cố gắng đi du lịch bất cứ khi nào có đủ tiền.
+For me, the best part is trying [[local food]] and seeing how people live in different places. || Với tôi, phần tuyệt nhất là thử đồ ăn địa phương và xem cách mọi người sống ở những nơi khác nhau.
+I usually travel independently rather than on a tour, because I like to [[go at my own pace]]. || Tôi thường đi du lịch tự túc thay vì theo tour, vì tôi thích đi theo nhịp độ của riêng mình.
+why: Lý do cụ thể ("the best part is...") và phong cách du lịch có giải thích – từ vựng du lịch tự nhiên.
+gram: the best part is + V-ing | Phần tuyệt nhất là. | The best part of my job is meeting new people.
+alt: travel independently => travel on my own / backpack
+mis: Nói "I like to travel to many where" – sai cấu trúc.
+prac: Trả lời "Do you like trying new food?" với "the best part is...".
+
+### P1 p1-travel-02
+topic: travel
+q: Do you prefer travelling alone or with others?
+vi: Bạn thích đi du lịch một mình hay với người khác?
+ask: Lựa chọn + so sánh ưu nhược.
+idea: Một mình: tự do, gặp người mới.
+idea: Với người khác: an toàn, chia sẻ chi phí, kỷ niệm.
+dir: Với bạn | With friends – it's more fun.
+dir: Một mình | Alone, for the freedom.
+plan: Lựa chọn | Nêu.
+plan: So sánh | Lý do.
+ans:
+I prefer travelling with one or two close friends. || Tôi thích đi du lịch cùng một hoặc hai người bạn thân.
+It's safer, we can [[split the costs]], and it's nice to have someone to share the experience with. || An toàn hơn, chúng tôi có thể chia sẻ chi phí, và thật tuyệt khi có người để cùng chia sẻ trải nghiệm.
+That said, I'd like to try [[solo travel]] one day, because people say it makes you more independent and [[open-minded]]. || Dù vậy, tôi muốn thử du lịch một mình một ngày nào đó, vì mọi người nói nó khiến bạn tự lập và cởi mở hơn.
+why: Ba lý do ngắn gọn trong một câu; giới từ cuối câu tự nhiên ("someone to share... with"); mong muốn tương lai cân bằng ý.
+gram: someone to + V + giới từ | Giới từ đứng cuối mệnh đề nguyên mẫu. | I need someone to talk to.
+alt: split the costs => share the expenses
+mis: Nói "someone to share the experience" (thiếu "with").
+prac: So sánh làm bài tập một mình và cùng bạn, dùng "someone to... with".
+
+### P1 p1-travel-03
+topic: travel
+q: What do you usually take with you when you travel?
+vi: Bạn thường mang theo gì khi đi du lịch?
+ask: Liệt kê vật dụng thiết yếu + lý do; có thể kể kinh nghiệm quên đồ.
+idea: Sạc dự phòng, thuốc, giấy tờ, áo mưa.
+idea: Phong cách: mang ít đồ.
+dir: Gọn nhẹ | I try to travel light.
+dir: Đầy đủ | I always overpack.
+plan: Phong cách | Nhẹ/nhiều.
+plan: Vật dụng + lý do | Ví dụ.
+ans:
+I try to [[travel light]], so I usually just take a backpack. || Tôi cố gắng mang đồ gọn nhẹ, nên thường chỉ mang một chiếc ba lô.
+The things I never leave without are a [[power bank]], some basic medicine and a light jacket, because the weather can change quickly in the mountains. || Những thứ tôi không bao giờ quên mang là sạc dự phòng, một ít thuốc cơ bản và một chiếc áo khoác mỏng, vì thời tiết trên núi có thể thay đổi nhanh.
+I learned that [[the hard way]] on a trip to Da Lat! || Tôi đã học được điều đó qua một bài học xương máu trong chuyến đi Đà Lạt!
+why: Phong cách cá nhân, danh sách có lý do, kết thúc bằng thành ngữ "the hard way" gợi một câu chuyện – rất tự nhiên.
+gram: The things I never leave without are... | Câu chẻ nhấn mạnh danh sách. | The things I never forget are my keys and my phone.
+alt: travel light => pack light / take very little
+mis: Nói "I bring a backpack only" – tự nhiên hơn "I just take a backpack".
+prac: Nói về đồ bạn luôn mang khi đi học/làm, dùng "the things I never leave without are...".
+
+### P1 p1-travel-04
+topic: travel
+q: Is your country a good place for tourists?
+vi: Đất nước bạn có phải là nơi tốt cho du khách không?
+ask: Đánh giá – điểm mạnh (cảnh đẹp, đồ ăn, giá rẻ) và điểm cần cải thiện.
+idea: Mạnh: đa dạng cảnh quan, ẩm thực, chi phí hợp lý, thân thiện.
+idea: Yếu: giao thông, rác thải, chặt chém.
+dir: Rất tốt | Definitely, there's something for everyone.
+dir: Tốt nhưng… | Yes, although some things could improve.
+plan: Đánh giá | Có.
+plan: Điểm mạnh + hạn chế | Ví dụ.
+ans:
+Definitely – there's [[something for everyone]]. || Chắc chắn rồi – ở đây có thứ dành cho mọi người.
+You've got beaches in the south, mountains in the north and amazing food everywhere, all at quite [[reasonable prices]]. || Có biển ở miền Nam, núi ở miền Bắc và đồ ăn tuyệt vời ở khắp nơi, tất cả với giá khá hợp lý.
+The only things that might put visitors off are the traffic and the occasional [[tourist trap]] that overcharges foreigners. || Những điều duy nhất có thể khiến du khách e ngại là giao thông và đôi khi những điểm "bẫy du lịch" bán giá cắt cổ cho người nước ngoài.
+why: Đánh giá đa chiều với cấu trúc liệt kê theo vùng miền; nhượng bộ bằng "The only things that might put visitors off..." khéo léo.
+gram: put someone off | Làm ai mất hứng/e ngại. | The long queue put me off.
+alt: something for everyone => it suits all kinds of travellers
+mis: Nói "Vietnam has many beautiful landscape" – "landscapes" số nhiều.
+prac: Đánh giá thành phố của bạn cho du học sinh nước ngoài, dùng "put someone off".
+
+### P1 p1-travel-05
+topic: travel
+q: Have you ever been abroad?
+vi: Bạn đã từng ra nước ngoài chưa?
+ask: Hiện tại hoàn thành cho kinh nghiệm, quá khứ đơn cho chi tiết.
+idea: Nước nào, khi nào, mục đích, ấn tượng.
+idea: Nếu chưa: muốn đi đâu.
+dir: Có | Yes, I went to Thailand last year.
+dir: Chưa | Not yet, but I'm hoping to.
+plan: Có/chưa | Hiện tại hoàn thành.
+plan: Chi tiết/mong muốn | Quá khứ hoặc tương lai.
+ans:
+Yes, I've been to Singapore once, on a school exchange programme. || Có, tôi đã từng đến Singapore một lần, trong một chương trình trao đổi học sinh.
+What struck me most was how clean and well organised everything was – even the [[public transport]] ran exactly on time. || Điều khiến tôi ấn tượng nhất là mọi thứ sạch sẽ và ngăn nắp đến mức nào – ngay cả giao thông công cộng cũng chạy đúng giờ tuyệt đối.
+It definitely [[broadened my horizons]]. || Nó chắc chắn đã mở rộng tầm nhìn của tôi.
+why: Phân biệt hiện tại hoàn thành (kinh nghiệm) và quá khứ đơn (chi tiết); "What struck me most was..." là câu chẻ nâng cao.
+gram: What struck me most was + N/how... | Điều gây ấn tượng nhất. | What struck me most was the friendliness of the people.
+alt: broadened my horizons => opened my eyes
+mis: Nói "I have been to Singapore last year" – có mốc thời gian cụ thể phải dùng quá khứ đơn: "I went to Singapore last year".
+prac: Kể về một nơi mới bạn từng đến, dùng "What struck me most was...".
+
+### P1 p1-travel-06
+topic: travel
+q: How has travelling changed in recent years?
+vi: Việc đi du lịch đã thay đổi thế nào trong những năm gần đây?
+ask: Nhận xét xu hướng – hiện tại hoàn thành; công nghệ, chi phí, thói quen.
+idea: Đặt vé online, bản đồ điện thoại, hãng bay giá rẻ.
+idea: Mạng xã hội ảnh hưởng điểm đến.
+dir: Dễ hơn | It's become much easier and cheaper.
+dir: Mạng xã hội | Social media decides where people go.
+plan: Thay đổi | 1–2 thay đổi.
+plan: Ví dụ/nhận xét | Cụ thể.
+ans:
+It's become much easier and more affordable. || Nó đã trở nên dễ dàng và vừa túi tiền hơn nhiều.
+[[Budget airlines]] mean that young people can fly abroad for the price of a few nice dinners, and you can book everything on your phone in minutes. || Các hãng bay giá rẻ khiến người trẻ có thể bay ra nước ngoài với giá bằng vài bữa tối sang, và bạn có thể đặt mọi thứ trên điện thoại chỉ trong vài phút.
+Social media has also changed things – some places become [[tourist hotspots]] overnight just because of one viral video. || Mạng xã hội cũng đã thay đổi mọi thứ – một số nơi trở thành điểm nóng du lịch chỉ sau một đêm chỉ vì một video lan truyền.
+why: Hai thay đổi (chi phí/công nghệ và mạng xã hội) với ví dụ cụ thể, hình ảnh so sánh ("for the price of a few nice dinners").
+gram: N + mean (that) + mệnh đề | Điều gì dẫn đến kết quả. | Smartphones mean that we're always available.
+alt: overnight => very suddenly / almost immediately
+mis: Nói "Travelling has became easier" – phân từ đúng là "become".
+prac: Nói việc mua sắm đã thay đổi thế nào gần đây, với hai thay đổi và ví dụ.

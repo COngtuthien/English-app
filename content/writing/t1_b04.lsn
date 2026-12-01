@@ -1,0 +1,283 @@
+### T1 t1-line-cinema
+topic: movies
+qtype: line
+title: Cinema attendance by age group (2000–2025)
+title_vi: Lượng người đi xem phim rạp theo nhóm tuổi (2000–2025)
+q: The graph below shows the average number of times per year that people in three age groups went to the cinema in one country between 2000 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ dưới đây cho thấy số lần trung bình mỗi năm mà người thuộc ba nhóm tuổi đi xem phim rạp ở một quốc gia từ năm 2000 đến năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"line","title":"Cinema visits per person per year","unit":" visits","yLabel":"visits per year",
+ "x":[2000,2005,2010,2015,2020,2025],
+ "series":[
+  {"name":"Aged 15–24","values":[9,11,12,10,3,6]},
+  {"name":"Aged 25–44","values":[5,6,7,7,2,5]},
+  {"name":"Aged 45+","values":[2,2,3,4,1,4]}]}
+ask: Biểu đồ đường, ba nhóm tuổi, sáu mốc năm. Điểm chính: (1) người trẻ luôn đi nhiều nhất; (2) cả ba nhóm sụt mạnh năm 2020 rồi phục hồi một phần; (3) nhóm 45+ là nhóm duy nhất đến 2025 trở lại mức ngang/ cao hơn trước 2020. Dùng thì quá khứ và từ vựng xu hướng.
+feat: Nhóm 15–24 cao nhất suốt giai đoạn, đỉnh 12 lần năm 2010.
+feat: Cả ba nhóm giảm mạnh xuống mức thấp nhất năm 2020.
+feat: Nhóm 45+ tăng đều trước 2020 và phục hồi hoàn toàn về 4 lần vào năm 2025.
+compare: Nhóm trẻ giảm từ 2010 – trước cả năm 2020.
+compare: Năm 2025 khoảng cách giữa các nhóm hẹp hơn nhiều so với năm 2000.
+overview: Overview: người trẻ đi xem phim nhiều nhất nhưng giảm từ sau 2010; tất cả các nhóm sụt mạnh năm 2020 và chỉ nhóm lớn tuổi phục hồi hoàn toàn.
+omit: Không cần nêu đủ 18 số liệu; chọn đỉnh, đáy và năm 2025.
+plan: Mở bài | Paraphrase đề.
+plan: Overview | Người trẻ cao nhất; sụt năm 2020; nhóm lớn tuổi phục hồi.
+plan: Thân bài 1 | Giai đoạn 2000–2015: xu hướng từng nhóm.
+plan: Thân bài 2 | Năm 2020 và sự phục hồi đến 2025.
+derived: 15 = giới hạn dưới nhóm 15–24
+derived: 24 = giới hạn trên nhóm 15–24
+derived: 25 = giới hạn dưới nhóm 25–44
+derived: 44 = giới hạn trên nhóm 25–44
+derived: 45 = nhóm 45+
+ans:
+The line graph illustrates how often people in three age groups went to the cinema each year in one country over a 25-year period from 2000. || Biểu đồ đường minh họa tần suất đi xem phim rạp mỗi năm của người thuộc ba nhóm tuổi ở một quốc gia trong khoảng thời gian 25 năm kể từ năm 2000. || Mở bài paraphrase: "average number of times" → "how often"; 25 là mốc 2025 (trong dữ liệu x).
+{overview}Overall, young people aged 15 to 24 were by far the most frequent cinema-goers, although their attendance [[peaked]] in 2010, and all three groups saw a dramatic fall in 2020, after which only the oldest group made a full recovery. || Nhìn chung, người trẻ từ 15 đến 24 tuổi là nhóm đi xem phim thường xuyên nhất, dù mức đi xem của họ đạt đỉnh vào năm 2010, và cả ba nhóm đều chứng kiến sự sụt giảm mạnh vào năm 2020, sau đó chỉ nhóm lớn tuổi nhất phục hồi hoàn toàn. || Overview nêu ba đặc điểm lớn, không có số liệu chi tiết.
+
+{topic}In 2000, people aged 15 to 24 went to the cinema 9 times a year on average, compared with 5 times for the 25–44 group and only twice for those aged 45 and over. || Năm 2000, người từ 15 đến 24 tuổi đi xem phim trung bình 9 lần một năm, so với 5 lần của nhóm 25–44 và chỉ hai lần đối với những người từ 45 tuổi trở lên. || So sánh điểm xuất phát; "twice" thay cho số 2.
+The figure for the youngest group rose to a [[peak]] of 12 visits in 2010 but then [[dipped]] to 10 in 2015. || Số liệu của nhóm trẻ nhất tăng lên mức đỉnh 12 lần vào năm 2010 nhưng sau đó giảm xuống 10 lần vào năm 2015. || Xu hướng nhóm trẻ – tăng rồi giảm.
+By contrast, attendance among the two older groups grew [[gradually]], reaching 7 and 4 visits respectively by 2015. || Ngược lại, lượng đi xem phim của hai nhóm lớn tuổi hơn tăng dần, đạt lần lượt 7 và 4 lần vào năm 2015. || "respectively" gộp hai số liệu gọn gàng.
+
+{topic}In 2020, cinema-going [[collapsed]] across all age groups, with the figures falling to just 3, 2 and 1 visits respectively. || Năm 2020, việc đi xem phim sụt giảm nghiêm trọng ở mọi nhóm tuổi, với số liệu giảm xuống chỉ còn lần lượt 3, 2 và 1 lần. || Đặc điểm nổi bật nhất – động từ mạnh "collapsed".
+Over the following five years, every group [[recovered]] to some extent. || Trong năm năm tiếp theo, mọi nhóm đều phục hồi ở một mức độ nào đó. || Câu chuyển tiếp.
+The youngest people were going 6 times a year by 2025, only half their 2010 level, and the 25–44 group returned to 5 visits, the same as in 2000. || Đến năm 2025, nhóm trẻ nhất đi xem phim 6 lần một năm, chỉ bằng một nửa mức năm 2010, và nhóm 25–44 trở lại 5 lần, bằng với năm 2000. || So sánh với mốc trước – "only half" là phép so sánh có trong dữ liệu (6 so với 12).
+Remarkably, those aged 45 and over went to the cinema 4 times a year in 2025, [[matching]] their highest figure of the whole period. || Điều đáng chú ý là những người từ 45 tuổi trở lên đi xem phim 4 lần một năm vào năm 2025, bằng mức cao nhất của họ trong toàn giai đoạn. || Kết thúc bằng đặc điểm bất ngờ đã nêu ở overview.
+parans: Mở bài + overview: paraphrase đề, rồi overview nêu ba đặc điểm – nhóm trẻ cao nhất nhưng đạt đỉnh năm 2010, cú sụt năm 2020, chỉ nhóm lớn tuổi phục hồi hoàn toàn.
+parans: Thân bài 1: giai đoạn 2000–2015 – so sánh điểm xuất phát, xu hướng tăng rồi giảm của nhóm trẻ và tăng dần của hai nhóm lớn tuổi.
+parans: Thân bài 2: cú sụt năm 2020 và mức độ phục hồi khác nhau đến năm 2025, kết thúc bằng điểm nổi bật của nhóm 45+.
+why: Bài viết chia giai đoạn hợp lý (trước và sau 2020) thay vì mô tả từng đường riêng lẻ, giúp so sánh các nhóm trong cùng thời điểm. Overview nêu cả xu hướng chung lẫn điểm bất thường. Số liệu được chọn lọc (đỉnh, đáy, điểm cuối) và mọi con số đều khớp với dữ liệu biểu đồ.
+gram: compared with + N | So sánh trong cùng câu. | Sales were 50 units, compared with 30 the year before.
+gram: reaching X and Y respectively | Mệnh đề phân từ + "respectively" gộp số liệu. | The two towns grew, reaching 5,000 and 8,000 people respectively.
+gram: after which + mệnh đề | Mệnh đề quan hệ nối tiếp sự kiện. | Prices rose until 2010, after which they fell.
+gram: matching + N | Mệnh đề phân từ diễn tả sự ngang bằng. | Sales hit 200, matching the previous record.
+alt: went to the cinema => attended the cinema / were cinema-goers
+alt: fell dramatically => collapsed / plummeted
+alt: recovered => bounced back / rebounded
+mis: Mô tả từng đường từ đầu đến cuối mà không so sánh giữa các nhóm.
+mis: Bỏ qua cú sụt năm 2020 trong overview.
+mis: Đưa lý do (đại dịch) như sự thật – Task 1 chỉ mô tả dữ liệu, không giải thích nguyên nhân.
+prac: Tự viết (20 phút): một biểu đồ đường về số lần đi bảo tàng mỗi năm của ba nhóm tuổi (2000–2025) với một năm sụt giảm đột ngột – chia thân bài theo giai đoạn.
+
+### T1 t1-pie-student-budget
+topic: studies
+qtype: pie
+title: How university students spend their monthly budget (2015 and 2025)
+title_vi: Sinh viên đại học chi tiêu ngân sách hằng tháng như thế nào (2015 và 2025)
+q: The pie charts below show how university students in one city spent their monthly budget in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các biểu đồ tròn dưới đây cho thấy sinh viên đại học ở một thành phố chi tiêu ngân sách hằng tháng như thế nào vào năm 2015 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"pie","unit":"%","charts":[
+ {"title":"2015","slices":[{"label":"Accommodation","value":35},{"label":"Food","value":30},{"label":"Transport","value":10},{"label":"Study materials","value":12},{"label":"Phone & internet","value":5},{"label":"Entertainment","value":8}]},
+ {"title":"2025","slices":[{"label":"Accommodation","value":42},{"label":"Food","value":25},{"label":"Transport","value":8},{"label":"Study materials","value":5},{"label":"Phone & internet","value":9},{"label":"Entertainment","value":11}]}]}
+ask: Hai biểu đồ tròn, sáu hạng mục. Điểm chính: (1) nhà ở luôn lớn nhất và tăng; (2) thực phẩm giảm nhưng vẫn đứng thứ hai; (3) tài liệu học tập giảm mạnh (có thể do học liệu số – nhưng KHÔNG giải thích nguyên nhân trong bài); (4) điện thoại/internet và giải trí tăng.
+feat: Nhà ở chiếm tỷ trọng lớn nhất cả hai năm, tăng từ 35% lên 42%.
+feat: Tài liệu học tập giảm hơn một nửa (12% → 5%).
+feat: Điện thoại & internet gần gấp đôi (5% → 9%).
+compare: Nhà ở và thực phẩm cộng lại chiếm khoảng hai phần ba ngân sách cả hai năm.
+compare: Năm 2025, sinh viên chi cho điện thoại & internet nhiều hơn tài liệu học tập.
+overview: Overview: nhà ở và thực phẩm chiếm phần lớn ngân sách; nhà ở tăng tỷ trọng, tài liệu học tập giảm mạnh, các khoản liên quan đến công nghệ và giải trí tăng.
+omit: Không cần giải thích vì sao tài liệu giảm.
+plan: Mở bài | Paraphrase.
+plan: Overview | Hai khoản lớn nhất; thay đổi đáng chú ý.
+plan: Thân bài 1 | Nhà ở và thực phẩm.
+plan: Thân bài 2 | Các khoản nhỏ: tăng (internet, giải trí) và giảm (tài liệu, đi lại).
+derived: 7 = mức tăng 7 điểm phần trăm của nhà ở (35 → 42)
+ans:
+The two pie charts compare the ways in which university students in one city [[allocated]] their monthly budget in 2015 and 2025. || Hai biểu đồ tròn so sánh cách sinh viên đại học ở một thành phố phân bổ ngân sách hằng tháng vào năm 2015 và 2025. || Mở bài paraphrase: "spent" → "allocated".
+{overview}Overall, accommodation and food [[accounted for]] the majority of students' spending in both years, but the share spent on accommodation grew, while spending on study materials fell sharply and technology and entertainment took up a larger proportion. || Nhìn chung, nhà ở và thực phẩm chiếm phần lớn chi tiêu của sinh viên trong cả hai năm, nhưng tỷ trọng chi cho nhà ở tăng lên, trong khi chi tiêu cho tài liệu học tập giảm mạnh, còn công nghệ và giải trí chiếm tỷ lệ lớn hơn. || Overview gom các thay đổi thành nhóm, không số liệu.
+
+{topic}Accommodation was the largest [[expense]] in both years, and its share rose by 7 percentage points, from 35% to 42%. || Nhà ở là khoản chi lớn nhất trong cả hai năm, và tỷ trọng của nó tăng 7 điểm phần trăm, từ 35% lên 42%. || "percentage points" cho chênh lệch tỷ lệ – chính xác về mặt học thuật.
+Food remained the second-largest category, although the proportion of the budget it [[took up]] declined from 30% to 25%. || Thực phẩm vẫn là hạng mục lớn thứ hai, dù tỷ lệ ngân sách mà nó chiếm giảm từ 30% xuống 25%. || So sánh thứ hạng + xu hướng.
+Together, these two items made up roughly two thirds of the total in each year. || Cộng lại, hai khoản này chiếm khoảng hai phần ba tổng chi tiêu mỗi năm. || Phép cộng gần đúng (65% và 67%) diễn đạt bằng chữ – "roughly".
+
+{topic}Among the smaller categories, the most noticeable change was in study materials, which [[shrank]] from 12% of spending to just 5%. || Trong các hạng mục nhỏ hơn, thay đổi dễ thấy nhất là ở tài liệu học tập, giảm từ 12% chi tiêu xuống chỉ còn 5%. || Thay đổi lớn nhất trong nhóm nhỏ.
+In contrast, the share spent on phones and the internet almost doubled, rising from 5% to 9%, so by 2025 students were spending more on [[connectivity]] than on books and other materials. || Ngược lại, tỷ trọng chi cho điện thoại và internet gần như tăng gấp đôi, từ 5% lên 9%, nên đến năm 2025 sinh viên chi cho kết nối mạng nhiều hơn cho sách và các tài liệu khác. || Đối lập + so sánh chéo giữa hai hạng mục.
+Entertainment also increased, from 8% to 11%. || Giải trí cũng tăng, từ 8% lên 11%. || Câu ngắn bổ sung.
+Finally, transport fell slightly, from 10% to 8%. || Cuối cùng, đi lại giảm nhẹ, từ 10% xuống 8%. || Hoàn thiện bức tranh – mọi hạng mục đều được nhắc.
+parans: Mở bài + overview: paraphrase; overview gom thành hai ý – hai khoản lớn nhất và các thay đổi nổi bật.
+parans: Thân bài 1: hai khoản lớn nhất – nhà ở (tăng) và thực phẩm (giảm nhưng vẫn thứ hai), cùng tổng tỷ trọng của chúng.
+parans: Thân bài 2: các hạng mục nhỏ – giảm mạnh (tài liệu), tăng (internet, giải trí), giảm nhẹ (đi lại), có so sánh chéo.
+why: Bài viết nhóm sáu hạng mục thành "lớn" và "nhỏ", giúp so sánh dễ theo dõi. Sử dụng chính xác "percentage points" và các động từ đa dạng (accounted for, took up, made up, shrank) tránh lặp. Không đưa ra nguyên nhân – đúng yêu cầu Task 1.
+gram: the ways in which + mệnh đề | Cụm danh từ trang trọng thay cho "how". | The table shows the ways in which people travel to work.
+gram: rose by X percentage points, from A% to B% | Mô tả thay đổi tỷ lệ chính xác. | Unemployment fell by 2 percentage points, from 7% to 5%.
+gram: the proportion of + N + (that) + S + took up | Mệnh đề quan hệ rút gọn. | the share of income they spent on rent
+gram: almost doubled, rising from X to Y | Mệnh đề phân từ sau động từ chính. | Visitor numbers almost doubled, rising from 4 to 7 million.
+alt: spent their monthly budget => allocated their monthly spending / divided their money
+alt: share => proportion / percentage
+alt: fell sharply => dropped significantly / shrank
+mis: Viết "increased 7%" khi đúng là "7 percentage points".
+mis: Giải thích "because students use free e-books" – suy diễn không có trong dữ liệu.
+mis: Liệt kê sáu hạng mục theo thứ tự trong biểu đồ mà không nhóm lại.
+prac: Tự viết (20 phút): hai biểu đồ tròn về cách một gia đình chi tiêu năm 2010 và 2020 – nhóm hạng mục lớn/nhỏ và dùng "percentage points".
+
+### T1 t1-process-rice-paper
+topic: food
+qtype: process
+title: How rice paper is made
+title_vi: Quy trình làm bánh tráng
+q: The diagram below shows the stages in the traditional production of rice paper. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy các giai đoạn trong quy trình sản xuất bánh tráng truyền thống. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Traditional rice paper production",
+ "stages":[
+  {"label":"Soak rice","detail":"rice is soaked in water for 4 hours"},
+  {"label":"Grind into batter","detail":"soaked rice is ground with water into a smooth liquid batter"},
+  {"label":"Steam","detail":"a thin layer of batter is spread on a cloth over boiling water and steamed for about 30 seconds"},
+  {"label":"Transfer to racks","detail":"each sheet is lifted onto a bamboo rack"},
+  {"label":"Sun-dry","detail":"racks are left in the sun for 3 to 5 hours"},
+  {"label":"Stack and package","detail":"dry sheets are stacked, counted and wrapped for sale"}]}
+ask: Sơ đồ quy trình sản xuất tuyến tính, sáu giai đoạn. Dùng câu bị động (is soaked, is ground) và từ nối trình tự; nêu thời gian ở các giai đoạn có số liệu. Overview: số giai đoạn, quy trình tuyến tính, bắt đầu từ gạo và kết thúc bằng sản phẩm đóng gói; có thể chia hai pha (chế biến bột – làm khô/đóng gói).
+feat: Sáu giai đoạn, tuyến tính.
+feat: Pha 1: ngâm, xay, hấp – biến gạo thành bánh ướt.
+feat: Pha 2: chuyển lên giàn tre, phơi nắng, xếp và đóng gói.
+compare: Hấp chỉ mất khoảng 30 giây, nhưng phơi nắng mất 3 đến 5 giờ.
+overview: Overview: quy trình tuyến tính gồm sáu bước, từ gạo sống đến sản phẩm đóng gói; có thể chia thành giai đoạn làm bánh ướt và giai đoạn làm khô – đóng gói.
+omit: Không cần thêm chi tiết không có trong sơ đồ.
+plan: Mở bài | Paraphrase.
+plan: Overview | Sáu giai đoạn, hai pha.
+plan: Thân bài 1 | Ngâm, xay, hấp.
+plan: Thân bài 2 | Chuyển, phơi, đóng gói.
+ans:
+The diagram illustrates the process by which rice paper, a thin sheet used in Vietnamese cooking, is produced using traditional methods. || Sơ đồ minh họa quy trình sản xuất bánh tráng, một loại bánh mỏng dùng trong ẩm thực Việt Nam, theo phương pháp truyền thống. || Mở bài paraphrase; thêm giải thích ngắn về sản phẩm.
+{overview}Overall, there are six stages in this [[linear]] process, which begins with raw rice and ends with packaged sheets ready for sale, and it can be divided into two main phases: making the wet sheets and drying them. || Nhìn chung, quy trình tuyến tính này có sáu giai đoạn, bắt đầu từ gạo sống và kết thúc bằng những chiếc bánh được đóng gói sẵn sàng để bán, và có thể chia thành hai pha chính: làm bánh ướt và làm khô bánh. || Overview chuẩn cho dạng process: số bước, điểm đầu – cuối, chia pha.
+
+{topic}At the first stage, the rice is soaked in water for 4 hours. || Ở giai đoạn đầu tiên, gạo được ngâm trong nước 4 giờ. || Bị động + từ nối trình tự.
+[[Following this]], it is ground together with water to produce a smooth liquid [[batter]]. || Sau đó, gạo được xay cùng với nước để tạo thành một hỗn hợp bột lỏng mịn. || "Following this" – từ nối thay cho "then".
+A thin layer of this batter is then spread onto a cloth that is stretched over a pot of boiling water, where it is steamed for about 30 seconds until it becomes a soft sheet. || Một lớp mỏng hỗn hợp bột này sau đó được tráng lên một tấm vải căng trên nồi nước sôi, nơi nó được hấp trong khoảng 30 giây cho đến khi thành một chiếc bánh mềm. || Câu phức nhiều mệnh đề – mô tả chi tiết bước hấp.
+
+{topic}In the second phase, each sheet is carefully lifted from the cloth and [[transferred]] onto a bamboo rack. || Ở pha thứ hai, từng chiếc bánh được nhấc cẩn thận khỏi tấm vải và chuyển lên một giàn tre. || Chuyển pha rõ ràng.
+The racks are then left [[outdoors]] to dry in the sun, a stage which takes considerably longer than steaming, at between 3 and 5 hours. || Các giàn sau đó được để ngoài trời phơi nắng, một giai đoạn mất nhiều thời gian hơn đáng kể so với bước hấp, từ 3 đến 5 giờ. || So sánh thời gian giữa các bước – điểm "comparison" hiếm có trong bài process.
+Once the sheets are completely dry, they are [[stacked]], counted and wrapped, after which they are ready to be sold. || Khi bánh đã khô hoàn toàn, chúng được xếp chồng, đếm và đóng gói, sau đó sẵn sàng để bán. || Bước cuối – "after which" kết thúc quy trình.
+parans: Mở bài + overview: paraphrase và giải thích sản phẩm; overview nêu sáu bước, điểm đầu – cuối và hai pha.
+parans: Thân bài 1: pha làm bánh ướt – ngâm, xay, hấp – với thời gian từng bước.
+parans: Thân bài 2: pha làm khô – chuyển lên giàn, phơi nắng, xếp và đóng gói; có so sánh thời gian giữa hấp và phơi.
+why: Bài viết dùng câu bị động nhất quán, từ nối trình tự đa dạng (At the first stage, Following this, then, In the second phase, Once, after which) và chia quy trình thành hai pha giúp bố cục rõ ràng. Mọi thời gian trong bài đều có trong sơ đồ.
+gram: the process by which + N + is + V3 | Cụm mở bài chuẩn cho dạng process. | The diagram shows the process by which glass is recycled.
+gram: Once + S + are + adj, S + are + V3 | Mệnh đề thời gian + bị động. | Once the bricks are dry, they are fired in a kiln.
+gram: a stage which takes considerably longer than + N | Mệnh đề quan hệ so sánh thời gian. | a step which takes much less time than the first
+gram: after which + S + are ready to be + V3 | Kết thúc quy trình. | The bottles are filled, after which they are ready to be shipped.
+alt: production => manufacture / the way ... is made
+alt: is soaked => is left in water
+alt: stages => steps / phases
+mis: Dùng chủ động không có chủ ngữ ("Soak the rice") như công thức nấu ăn.
+mis: Quên overview về số bước và điểm đầu – cuối.
+mis: Thêm chi tiết không có trong sơ đồ (ví dụ thêm muối, thêm dừa).
+prac: Tự viết (20 phút): sơ đồ quy trình làm nước mắm truyền thống (6–7 bước) – dùng bị động và chia hai pha.
+
+### T1 t1-map-campus
+topic: education
+qtype: map
+title: A university campus in 2010 and today
+title_vi: Khuôn viên một trường đại học năm 2010 và hiện nay
+q: The maps below show a university campus in 2010 and at present. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các bản đồ dưới đây cho thấy khuôn viên một trường đại học vào năm 2010 và hiện nay. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"map","maps":[
+ {"title":"2010","north":true,"features":[
+  {"label":"Main entrance road","kind":"road","x":0,"y":44,"w":100,"h":8},
+  {"label":"Lecture halls","kind":"facility","x":8,"y":10,"w":34,"h":28},
+  {"label":"Library","kind":"facility","x":50,"y":10,"w":20,"h":28},
+  {"label":"Car park","kind":"parking","x":76,"y":10,"w":20,"h":28},
+  {"label":"Sports field","kind":"sport","x":8,"y":58,"w":44,"h":34},
+  {"label":"Empty land","kind":"farm","x":58,"y":58,"w":38,"h":34}]},
+ {"title":"Today","north":true,"features":[
+  {"label":"Main entrance road (cycle lane added)","kind":"road","x":0,"y":44,"w":100,"h":8},
+  {"label":"Lecture halls","kind":"facility","x":8,"y":10,"w":34,"h":28},
+  {"label":"Library + study centre","kind":"facility","x":50,"y":10,"w":20,"h":28},
+  {"label":"Bus stop + bike racks","kind":"facility","x":76,"y":10,"w":20,"h":28},
+  {"label":"Sports hall","kind":"facility","x":8,"y":58,"w":20,"h":34},
+  {"label":"Sports field (smaller)","kind":"sport","x":30,"y":58,"w":22,"h":34},
+  {"label":"Student housing","kind":"residential","x":58,"y":58,"w":38,"h":34}]}]}
+ask: Hai bản đồ, so sánh khuôn viên năm 2010 và hiện nay. Overview: khuôn viên phát triển hơn, nhiều tiện ích cho sinh viên, ưu tiên giao thông bền vững (bỏ bãi đỗ xe). Mô tả theo khu vực (phía bắc / phía nam đường chính), dùng thì hiện tại hoàn thành bị động (has been replaced, has been built).
+feat: Bãi đỗ xe ở phía đông bắc được thay bằng điểm dừng xe buýt và giá để xe đạp.
+feat: Khu đất trống phía đông nam được xây ký túc xá.
+feat: Một nửa sân thể thao được thay bằng nhà thi đấu.
+compare: Giảng đường không thay đổi.
+compare: Thư viện được mở rộng chức năng thành trung tâm tự học.
+overview: Overview: khuôn viên được phát triển với nhiều tiện ích hơn cho sinh viên; ô tô nhường chỗ cho xe buýt và xe đạp; khu giảng đường giữ nguyên.
+omit: Không cần tọa độ; dùng hướng (north, south-east…).
+plan: Mở bài | Paraphrase.
+plan: Overview | Phát triển, thêm tiện ích, giao thông bền vững.
+plan: Thân bài 1 | Phía bắc đường chính.
+plan: Thân bài 2 | Phía nam đường chính.
+ans:
+The maps compare the layout of a university campus in 2010 with its [[current layout]]. || Các bản đồ so sánh bố cục của một khuôn viên đại học năm 2010 với bố cục hiện tại của nó. || Mở bài paraphrase.
+{overview}Overall, the campus has been considerably developed, with more facilities for students and a clear shift away from cars towards public transport and cycling, although the lecture halls have remained unchanged. || Nhìn chung, khuôn viên đã được phát triển đáng kể, với nhiều tiện ích hơn cho sinh viên và sự chuyển dịch rõ rệt từ ô tô sang phương tiện công cộng và xe đạp, dù khu giảng đường vẫn giữ nguyên. || Overview: hai thay đổi chính + một điểm không đổi.
+
+{topic}To the north of the main entrance road, the lecture halls in the north-west are still in the same position. || Ở phía bắc đường vào chính, khu giảng đường ở phía tây bắc vẫn ở nguyên vị trí cũ. || Mô tả theo khu vực – bắt đầu bằng điểm không đổi.
+Next to them, the library has been expanded into a library and study centre. || Bên cạnh đó, thư viện đã được mở rộng thành thư viện kết hợp trung tâm tự học. || Bị động hiện tại hoàn thành.
+The most striking change in this part of the campus is that the car park in the north-east has been [[replaced by]] a bus stop and bike racks. || Thay đổi nổi bật nhất ở khu vực này là bãi đỗ xe ở phía đông bắc đã được thay thế bằng điểm dừng xe buýt và giá để xe đạp. || Nhấn mạnh thay đổi quan trọng.
+In addition, a [[cycle lane]] has been added to the main road, which runs from west to east across the middle of the site. || Ngoài ra, một làn đường xe đạp đã được bổ sung vào con đường chính chạy từ tây sang đông ngang qua giữa khu vực. || Mô tả đường đi + vị trí.
+
+{topic}South of the road, there have been two major changes. || Ở phía nam con đường, có hai thay đổi lớn. || Câu chủ đề báo trước nội dung.
+The sports field in the south-west has been reduced to about half its original size to [[make room for]] a new sports hall. || Sân thể thao ở phía tây nam đã bị thu hẹp còn khoảng một nửa diện tích ban đầu để nhường chỗ cho một nhà thi đấu mới. || "make room for" – cụm hữu ích cho bài bản đồ.
+Meanwhile, the empty land in the south-east, which was undeveloped in 2010, is now [[occupied by]] student housing. || Trong khi đó, khu đất trống ở phía đông nam, vốn chưa được sử dụng năm 2010, nay đã có ký túc xá sinh viên. || Mệnh đề quan hệ không xác định bổ sung thông tin quá khứ.
+As a result, almost all of the available space on the campus has now been [[built on]]. || Kết quả là gần như toàn bộ diện tích trống trong khuôn viên nay đã được xây dựng. || Câu kết đoạn tổng hợp – không suy diễn ngoài bản đồ.
+parans: Mở bài + overview: paraphrase; overview nêu hai thay đổi chính (thêm tiện ích, chuyển sang giao thông bền vững) và một điểm không đổi.
+parans: Thân bài 1: khu vực phía bắc đường chính – giảng đường giữ nguyên, thư viện mở rộng, bãi xe thành điểm xe buýt/xe đạp, thêm làn xe đạp.
+parans: Thân bài 2: khu vực phía nam – sân thể thao thu hẹp cho nhà thi đấu, đất trống thành ký túc xá; câu tổng hợp.
+why: Bài viết mô tả theo khu vực địa lý (bắc/nam con đường) thay vì liệt kê lộn xộn, dùng chính xác thì hiện tại hoàn thành bị động và từ chỉ hướng. Overview nêu cả xu hướng thay đổi và điểm không đổi – yêu cầu quan trọng của dạng map.
+gram: has been replaced by + N | Bị động hiện tại hoàn thành – mô tả thay đổi đến hiện tại. | The factory has been replaced by apartments.
+gram: has been reduced to + N + to make room for + N | Thu hẹp để nhường chỗ. | The garden has been reduced to make room for a garage.
+gram: which was + adj + in + năm | Mệnh đề quan hệ không xác định nói về trạng thái cũ. | The bridge, which was narrow in 1990, now has four lanes.
+gram: there have been two major changes | Câu chủ đề báo trước số lượng thay đổi. | There have been three main developments.
+alt: at present => today / currently
+alt: has been replaced by => has made way for / has been converted into
+alt: empty land => undeveloped land / open space
+mis: Dùng thì quá khứ đơn cho thay đổi đến hiện tại ("was built" thay vì "has been built").
+mis: Mô tả "the car park changed to bus stop" – thiếu bị động và mạo từ.
+mis: Suy đoán lý do ("because students don't drive") – không có trong bản đồ.
+prac: Tự viết (20 phút): hai bản đồ một ngôi làng năm 2000 và hiện nay – mô tả theo khu vực, dùng bị động hiện tại hoàn thành.
+
+### T1 t1-mixed-recycling
+topic: environment
+qtype: mixed
+title: Household waste and recycling in one city (2015–2025)
+title_vi: Rác thải sinh hoạt và tái chế ở một thành phố (2015–2025)
+q: The bar chart shows the amount of household waste produced in one city between 2015 and 2025, and the table shows the percentage of different materials that were recycled in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ cột cho thấy lượng rác thải sinh hoạt được tạo ra ở một thành phố từ năm 2015 đến năm 2025, và bảng cho thấy tỷ lệ phần trăm các loại vật liệu khác nhau được tái chế năm 2015 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"multi","charts":[
+ {"type":"bar","title":"Household waste produced (thousand tonnes)","unit":" thousand tonnes","yLabel":"thousand tonnes",
+  "categories":["2015","2017","2019","2021","2023","2025"],
+  "series":[{"name":"Waste","values":[400,430,470,490,480,450]}]},
+ {"type":"table","title":"Percentage of each material recycled","unit":"%","columns":["Material","2015","2025"],
+  "rows":[["Paper",40,65],["Glass",30,55],["Metal",25,50],["Plastic",10,28],["Food waste",5,35]]}]}
+ask: Dạng kết hợp: biểu đồ cột (lượng rác theo năm) + bảng (tỷ lệ tái chế theo vật liệu). Overview phải nói về CẢ HAI biểu đồ. Mỗi thân bài một biểu đồ. Lượng rác tăng đến 2021 rồi giảm; mọi vật liệu đều tái chế nhiều hơn.
+feat: Lượng rác tăng từ 400 lên đỉnh 490 nghìn tấn năm 2021, rồi giảm còn 450.
+feat: Tỷ lệ tái chế tăng ở mọi vật liệu.
+feat: Giấy luôn được tái chế nhiều nhất (40% → 65%); rác thực phẩm tăng mạnh nhất (5% → 35%).
+compare: Nhựa vẫn thấp nhất năm 2025 (28%).
+compare: Rác thực phẩm tăng gấp bảy lần.
+overview: Overview: lượng rác tăng đến 2021 rồi giảm; tỷ lệ tái chế tăng ở mọi vật liệu, giấy cao nhất, nhựa thấp nhất năm 2025.
+omit: Không cần nêu cả sáu năm của biểu đồ cột.
+plan: Mở bài | Paraphrase cả hai biểu đồ.
+plan: Overview | Một ý cho mỗi biểu đồ.
+plan: Thân bài 1 | Biểu đồ cột: tăng rồi giảm.
+plan: Thân bài 2 | Bảng: tái chế theo vật liệu.
+ans:
+The bar chart shows how much household waste was [[generated]] in one city every two years from 2015 to 2025, while the table compares the proportion of five materials that were recycled at the beginning and end of the period. || Biểu đồ cột cho thấy lượng rác thải sinh hoạt được tạo ra ở một thành phố cứ hai năm một lần từ 2015 đến 2025, trong khi bảng so sánh tỷ lệ năm loại vật liệu được tái chế vào đầu và cuối giai đoạn. || Mở bài paraphrase cả hai biểu đồ trong một câu.
+{overview}Overall, the amount of waste increased until 2021 before falling, and recycling rates rose for every material, with paper remaining the most recycled and plastic the least recycled in 2025. || Nhìn chung, lượng rác tăng cho đến năm 2021 rồi giảm, và tỷ lệ tái chế tăng ở mọi loại vật liệu, trong đó giấy vẫn được tái chế nhiều nhất và nhựa ít nhất vào năm 2025. || Overview bao quát cả hai biểu đồ.
+
+{topic}In 2015, the city produced 400 thousand tonnes of household waste. || Năm 2015, thành phố thải ra 400 nghìn tấn rác thải sinh hoạt. || Điểm xuất phát.
+This figure rose steadily over the next six years to a peak of 490 thousand tonnes in 2021. || Con số này tăng đều trong sáu năm tiếp theo lên mức đỉnh 490 nghìn tấn vào năm 2021. || Xu hướng tăng + đỉnh.
+After that, however, the trend [[reversed]], and waste production fell to 480 thousand tonnes in 2023 and then to 450 thousand tonnes in 2025, which was still higher than the 2015 level. || Tuy nhiên, sau đó xu hướng đảo ngược, và lượng rác giảm xuống 480 nghìn tấn năm 2023 rồi 450 nghìn tấn năm 2025, vẫn cao hơn mức năm 2015. || Đảo chiều + so sánh với điểm đầu.
+
+{topic}[[Turning to]] the table, the [[recycling rate]] for paper was the highest in both years, climbing from 40% to 65%. || Chuyển sang bảng, tỷ lệ tái chế giấy cao nhất trong cả hai năm, tăng từ 40% lên 65%. || "Turning to the table" – cụm chuyển biểu đồ chuẩn.
+Glass and metal [[followed a similar pattern]], increasing from 30% to 55% and from 25% to 50% respectively. || Thủy tinh và kim loại có xu hướng tương tự, tăng lần lượt từ 30% lên 55% và từ 25% lên 50%. || Nhóm hai vật liệu có mức tăng giống nhau (25 điểm).
+The most [[dramatic]] improvement was in food waste, only 5% of which was recycled in 2015, compared with 35% in 2025, a [[sevenfold]] increase. || Sự cải thiện ấn tượng nhất là ở rác thực phẩm, chỉ 5% được tái chế năm 2015, so với 35% năm 2025, tăng gấp bảy lần. || "sevenfold" – từ vựng tỷ lệ chính xác (35/5).
+Plastic, by contrast, remained the least recycled material, although its rate almost tripled to 28%. || Ngược lại, nhựa vẫn là vật liệu được tái chế ít nhất, dù tỷ lệ của nó gần như tăng gấp ba lên 28%. || Kết đoạn bằng vật liệu thấp nhất (đã nêu ở overview).
+parans: Mở bài + overview: paraphrase cả hai biểu đồ; overview có một ý cho mỗi biểu đồ.
+parans: Thân bài 1: biểu đồ cột – điểm đầu, xu hướng tăng đến đỉnh 2021, đảo chiều và so sánh mức cuối với mức đầu.
+parans: Thân bài 2: bảng – vật liệu cao nhất, nhóm có xu hướng giống nhau, mức tăng mạnh nhất (gấp bảy) và vật liệu thấp nhất.
+why: Với dạng kết hợp, bài viết dành mỗi thân bài cho một biểu đồ và overview bao quát cả hai – cấu trúc an toàn và rõ ràng. Từ vựng tỷ lệ (sevenfold, almost tripled) được dùng chính xác theo dữ liệu. Câu chuyển "Turning to the table" giúp người đọc theo dõi.
+gram: every two years from X to Y | Mô tả tần suất mốc thời gian. | Data were collected every five years from 1990 to 2020.
+gram: only 5% of which was + V3 | Mệnh đề quan hệ với lượng từ. | The city produced 400 tonnes of waste, half of which was recycled.
+gram: a sevenfold increase | Danh từ chỉ mức tăng theo bội số. | a threefold rise in prices
+gram: Turning to + N, ... | Chuyển sang phần dữ liệu khác. | Turning to the second chart, ...
+alt: produced => generated / created
+alt: percentage of materials that were recycled => recycling rates for different materials
+alt: rose => climbed / increased
+mis: Overview chỉ nói về một biểu đồ.
+mis: Viết "increased 30%" khi ý là tăng từ 5% lên 35% – cần nói rõ điểm đầu – cuối.
+mis: Trộn lẫn số liệu của hai biểu đồ trong cùng một đoạn khiến khó theo dõi.
+prac: Tự viết (20 phút): biểu đồ cột về lượng nước tiêu thụ của một thành phố (2010–2025) và bảng về tỷ lệ sử dụng theo mục đích – mỗi thân bài một biểu đồ.

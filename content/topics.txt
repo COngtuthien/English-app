@@ -1,0 +1,72 @@
+# code | English name | Vietnamese name | area (speaking/writing/both) | icon
+work | Work | Công việc | both | work
+studies | Studies | Học tập | both | school
+hometown | Hometown | Quê hương | speaking | home
+accommodation | Accommodation | Nhà ở | speaking | house
+family | Family | Gia đình | both | family
+friends | Friends | Bạn bè | speaking | people
+daily_routine | Daily routine | Thói quen hằng ngày | speaking | schedule
+hobbies | Hobbies | Sở thích | speaking | palette
+reading | Reading | Đọc sách | speaking | book
+music | Music | Âm nhạc | speaking | music
+movies | Movies | Phim ảnh | speaking | movie
+food | Food | Ẩm thực | speaking | food
+cooking | Cooking | Nấu ăn | speaking | kitchen
+shopping | Shopping | Mua sắm | both | shopping
+technology | Technology | Công nghệ | both | devices
+mobile_phones | Mobile phones | Điện thoại di động | speaking | phone
+social_media | Social media | Mạng xã hội | both | share
+weather | Weather | Thời tiết | speaking | weather
+sports | Sports | Thể thao | both | sports
+exercise | Exercise | Tập thể dục | speaking | fitness
+transport | Transport | Giao thông | both | bus
+public_places | Public places | Nơi công cộng | speaking | park
+holidays | Holidays | Kỳ nghỉ | speaking | beach
+travel | Travel | Du lịch | both | flight
+clothes | Clothes | Quần áo | speaking | checkroom
+photography | Photography | Nhiếp ảnh | speaking | camera
+animals | Animals | Động vật | speaking | pets
+plants | Plants | Cây cối | speaking | eco
+art | Art | Nghệ thuật | both | brush
+languages | Languages | Ngôn ngữ | speaking | translate
+childhood | Childhood | Tuổi thơ | speaking | child
+memories | Memories | Kỷ niệm | speaking | history
+happiness | Happiness | Hạnh phúc | speaking | mood
+time_management | Time management | Quản lý thời gian | speaking | timer
+neighbours | Neighbours | Hàng xóm | speaking | group
+festivals | Festivals | Lễ hội | speaking | celebration
+gifts | Gifts | Quà tặng | speaking | gift
+preferences | Personal preferences | Sở thích cá nhân | speaking | favorite
+environment | Environment | Môi trường | both | forest
+community | Community | Cộng đồng | both | groups
+people | People & personalities | Con người & tính cách | speaking | person
+places | Places & buildings | Địa điểm & công trình | speaking | location
+objects | Objects & possessions | Đồ vật | speaking | category
+experiences | Experiences & events | Trải nghiệm & sự kiện | speaking | event
+media | Media & news | Truyền thông & tin tức | both | news
+education | Education | Giáo dục | writing | school
+ai | Artificial intelligence | Trí tuệ nhân tạo | writing | ai
+climate | Climate change | Biến đổi khí hậu | writing | thermostat
+health | Health | Sức khỏe | both | health
+employment | Employment | Việc làm | writing | work
+economy | Economy | Kinh tế | writing | trending
+government | Government | Chính phủ | writing | gavel
+public_spending | Public spending | Chi tiêu công | writing | payments
+crime | Crime | Tội phạm | writing | policy
+advertising | Advertising | Quảng cáo | both | campaign
+tourism | Tourism | Du lịch (ngành) | writing | flight
+culture | Culture | Văn hóa | writing | museum
+globalization | Globalization | Toàn cầu hóa | writing | public
+urbanization | Urbanization | Đô thị hóa | writing | city
+housing | Housing | Nhà ở (chính sách) | writing | house
+children | Children | Trẻ em | writing | child
+science | Science | Khoa học | both | science
+energy | Energy | Năng lượng | writing | bolt
+equality | Equality | Bình đẳng | writing | balance
+social_development | Social development | Phát triển xã hội | writing | groups
+consumerism | Consumerism | Chủ nghĩa tiêu dùng | writing | cart
+migration | Migration | Di cư | writing | public
+public_policy | Public policy | Chính sách công | writing | policy
+agriculture | Agriculture & food production | Nông nghiệp & sản xuất lương thực | writing | eco
+water | Water & resources | Nước & tài nguyên | writing | water
+generations | Generations & social change | Thế hệ & thay đổi xã hội | both | groups

@@ -1,0 +1,282 @@
+### T1 t1-line-tourists-three-cities
+topic: tourism
+qtype: line
+title: International tourist arrivals in three cities (2010–2025)
+title_vi: Lượng khách du lịch quốc tế đến ba thành phố (2010–2025)
+q: The graph below shows the number of international tourists who visited three cities between 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ dưới đây cho thấy số lượng khách du lịch quốc tế đến ba thành phố từ năm 2010 đến năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"line","title":"International tourists (millions)","unit":" million","yLabel":"tourists (millions)",
+ "x":[2010,2013,2016,2019,2022,2025],
+ "series":[
+  {"name":"City A","values":[4.0,4.5,5.2,6.0,3.1,5.5]},
+  {"name":"City B","values":[1.5,2.4,3.6,5.0,2.0,6.2]},
+  {"name":"City C","values":[2.5,2.6,2.8,2.9,2.7,3.0]}]}
+ask: Biểu đồ đường ba thành phố. Đặc điểm: (1) City A dẫn đầu đến 2019; (2) City B tăng nhanh nhất, vượt A năm 2025; (3) A và B sụt mạnh năm 2022; City C ổn định suốt giai đoạn.
+feat: City B tăng từ 1.5 lên 6.2 triệu, cao nhất năm 2025.
+feat: City A và B sụt mạnh năm 2022 rồi phục hồi.
+feat: City C gần như ổn định quanh 2.5–3 triệu.
+compare: City B vượt City A vào cuối giai đoạn.
+compare: City C ít biến động nhất.
+overview: Overview: City B tăng mạnh nhất và vượt City A; hai thành phố này sụt giảm năm 2022, còn City C ổn định.
+omit: Không giải thích nguyên nhân sụt giảm.
+plan: Mở bài | Paraphrase.
+plan: Overview | B tăng mạnh vượt A; A, B sụt 2022; C ổn định.
+plan: Thân bài 1 | A và B đến 2019.
+plan: Thân bài 2 | 2022 và 2025; C.
+ans:
+The line graph shows how many international tourists visited three cities, labelled A, B and C, over a fifteen-year period from 2010 to 2025. || Biểu đồ đường cho thấy số lượng khách du lịch quốc tế đến ba thành phố, ký hiệu A, B và C, trong khoảng thời gian mười lăm năm từ 2010 đến 2025. || Mở bài paraphrase.
+{overview}Overall, City B experienced by far the fastest growth and had overtaken City A by the end of the period, while both of these cities saw a sharp drop in 2022 and City C remained remarkably [[stable]] throughout. || Nhìn chung, City B có mức tăng trưởng nhanh nhất và đã vượt City A vào cuối giai đoạn, trong khi cả hai thành phố này đều sụt giảm mạnh năm 2022 còn City C vẫn ổn định đáng kể trong suốt thời gian. || Overview ba ý.
+
+{topic}In 2010, City A was the most popular destination, with 4.0 million international visitors, compared with 2.5 million for City C and just 1.5 million for City B. || Năm 2010, City A là điểm đến được ưa chuộng nhất, với 4.0 triệu khách quốc tế, so với 2.5 triệu của City C và chỉ 1.5 triệu của City B. || Điểm xuất phát.
+Over the next nine years, numbers in City A rose [[steadily]] to 6.0 million. || Trong chín năm tiếp theo, lượng khách ở City A tăng đều lên 6.0 triệu. || Xu hướng A.
+City B, however, grew much more quickly, more than tripling to 5.0 million by 2019 and almost [[catching up with]] City A. || Tuy nhiên, City B tăng nhanh hơn nhiều, gấp hơn ba lần lên 5.0 triệu vào năm 2019 và gần như bắt kịp City A. || So sánh tốc độ – "more than tripling" (1.5 → 5.0).
+
+{topic}In 2022, visitor numbers [[fell sharply]] in both of the larger cities, to 3.1 million in City A and 2.0 million in City B. || Năm 2022, lượng khách giảm mạnh ở cả hai thành phố lớn hơn, xuống 3.1 triệu ở City A và 2.0 triệu ở City B. || Sự kiện nổi bật.
+Both then recovered, but City B [[rebounded]] far more strongly, reaching a peak of 6.2 million in 2025 and overtaking City A, which reached 5.5 million. || Cả hai sau đó phục hồi, nhưng City B bật lại mạnh mẽ hơn nhiều, đạt đỉnh 6.2 triệu năm 2025 và vượt City A, thành phố đạt 5.5 triệu. || Phục hồi + vượt.
+City C followed a completely different pattern, with numbers [[fluctuating]] only slightly between 2.5 and 3.0 million over the whole period, so it was barely affected by the [[downturn]] in 2022. || City C theo một xu hướng hoàn toàn khác, với lượng khách chỉ dao động nhẹ trong khoảng từ 2.5 đến 3.0 triệu suốt cả giai đoạn, nên hầu như không bị ảnh hưởng bởi đợt sụt giảm năm 2022. || Đường ổn định – đối lập.
+parans: Mở bài + overview: paraphrase; overview nêu B tăng nhanh nhất vượt A, sụt giảm 2022, C ổn định.
+parans: Thân bài 1: giai đoạn 2010–2019 – điểm xuất phát, A tăng đều, B tăng nhanh gần bắt kịp A.
+parans: Thân bài 2: năm 2022 và phục hồi đến 2025 – B vượt A; C ổn định suốt giai đoạn.
+why: Bài viết chia giai đoạn (trước và sau 2019) và nhóm hai thành phố có xu hướng tương tự (A, B) để so sánh, tách riêng City C có xu hướng khác. Từ vựng xu hướng phong phú (rose steadily, more than tripling, fell sharply, rebounded, fluctuating) và mọi số liệu khớp biểu đồ.
+gram: had overtaken + N + by + thời điểm | Quá khứ hoàn thành với "by". | By 2020, online sales had overtaken shop sales.
+gram: more than tripling to + số | Mệnh đề phân từ diễn tả bội số. | Sales grew, more than doubling to 500 units.
+gram: barely affected by + N | Hầu như không bị ảnh hưởng. | The village was barely affected by the storm.
+alt: visited => travelled to / received
+alt: fell sharply => dropped dramatically / plunged
+alt: rebounded => recovered / bounced back
+mis: Mô tả lần lượt từng thành phố từ đầu đến cuối, không so sánh.
+mis: Giải thích nguyên nhân năm 2022 (đại dịch) – không có trong biểu đồ.
+mis: Viết "City B increased 4.7" – thiếu đơn vị "million" và giới từ "by".
+prac: Tự viết (20 phút): biểu đồ đường về lượng khách đến ba bảo tàng trong mười năm – nhóm các đường có xu hướng tương tự.
+
+### T1 t1-bar-water-usage
+topic: water
+qtype: bar
+title: Daily water use per person in five countries
+title_vi: Lượng nước sử dụng mỗi người mỗi ngày ở năm quốc gia
+q: The bar chart below shows the average amount of water used per person per day for different purposes in five countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ cột dưới đây cho thấy lượng nước trung bình mỗi người sử dụng mỗi ngày cho các mục đích khác nhau ở năm quốc gia. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"bar","title":"Daily household water use per person (litres)","unit":" litres","yLabel":"litres",
+ "categories":["Country A","Country B","Country C","Country D","Country E"],
+ "series":[
+  {"name":"Bathing and showers","values":[95,60,45,30,20]},
+  {"name":"Toilets","values":[70,40,30,15,10]},
+  {"name":"Cooking and drinking","values":[15,12,10,10,8]}]}
+ask: Biểu đồ cột nhóm: năm nước × ba mục đích. Đặc điểm: (1) tắm rửa luôn chiếm nhiều nhất; (2) Country A dùng nhiều nhất ở mọi mục đích, E ít nhất; (3) nấu ăn và uống ít và khá đồng đều giữa các nước.
+feat: Country A dùng nhiều nhất: 95 lít tắm, 70 lít toilet.
+feat: Country E ít nhất: 20 lít tắm, 10 lít toilet.
+feat: Nấu ăn và uống: 8–15 lít, ít chênh lệch.
+compare: Chênh lệch lớn nhất ở tắm rửa (95 so với 20).
+compare: Tổng của A gần gấp năm lần E.
+overview: Overview: tắm rửa là mục đích dùng nhiều nước nhất ở mọi nước; mức sử dụng giảm dần từ Country A đến E; nước cho nấu ăn và uống ít và tương tự nhau.
+omit: Không giải thích vì sao các nước khác nhau.
+plan: Mở bài | Paraphrase.
+plan: Overview | Tắm rửa nhiều nhất; A > ... > E; nấu ăn đồng đều.
+plan: Thân bài 1 | Tắm rửa và toilet.
+plan: Thân bài 2 | Nấu ăn, uống và tổng.
+derived: 180 = tổng lượng nước của Country A (95 + 70 + 15)
+derived: 38 = tổng lượng nước của Country E (20 + 10 + 8)
+ans:
+The bar chart compares how many litres of water an average person used each day for three different purposes in five countries. || Biểu đồ cột so sánh số lít nước trung bình một người sử dụng mỗi ngày cho ba mục đích khác nhau ở năm quốc gia. || Mở bài paraphrase.
+{overview}Overall, bathing and showering [[accounted for]] the largest share of water use in every country, consumption fell steadily from Country A to Country E, and the amount used for cooking and drinking was small and fairly similar everywhere. || Nhìn chung, tắm rửa chiếm phần lớn nhất trong lượng nước sử dụng ở mọi quốc gia, mức tiêu thụ giảm dần từ Country A đến Country E, và lượng nước dùng cho nấu ăn và uống ít và khá tương đồng ở mọi nơi. || Overview ba ý.
+
+{topic}People in Country A used [[by far]] the most water for bathing, at 95 litres a day, which was almost five times the figure for Country E, at just 20 litres. || Người dân ở Country A dùng nhiều nước nhất cho việc tắm rửa, 95 lít mỗi ngày, gần gấp năm lần con số của Country E, chỉ 20 lít. || So sánh cực trị.
+The other countries fell between these two [[extremes]], with figures of 60, 45 and 30 litres for Countries B, C and D respectively. || Các nước còn lại nằm giữa hai thái cực này, với số liệu lần lượt là 60, 45 và 30 lít cho Country B, C và D. || Nhóm các nước giữa.
+Water used for toilets [[followed a similar pattern]], ranging from 70 litres per person in Country A down to only 10 litres in Country E. || Lượng nước dùng cho toilet có xu hướng tương tự, dao động từ 70 lít mỗi người ở Country A xuống chỉ 10 lít ở Country E. || Mục đích thứ hai – "followed a similar pattern".
+
+{topic}By contrast, the amount of water used for cooking and drinking varied relatively little between countries. || Ngược lại, lượng nước dùng cho nấu ăn và uống chênh lệch tương đối ít giữa các quốc gia. || Câu chủ đề – đối lập.
+It ranged from 15 litres in Country A to 8 litres in Country E, with Countries C and D both using 10 litres. || Nó dao động từ 15 lít ở Country A đến 8 lít ở Country E, với Country C và D đều dùng 10 lít. || Số liệu cụ thể.
+Taking all three purposes together, a person in Country A used around 180 litres a day, compared with just 38 litres in Country E. || Tính chung cả ba mục đích, một người ở Country A dùng khoảng 180 lít mỗi ngày, so với chỉ 38 lít ở Country E. || Tổng hợp – số đã khai báo.
+This suggests that the [[differences]] in [[total consumption]] were driven mainly by bathing and toilets rather than by basic needs such as drinking. || Điều này cho thấy chênh lệch về tổng mức tiêu thụ chủ yếu do việc tắm rửa và toilet chứ không phải do các nhu cầu cơ bản như uống nước. || Nhận xét rút ra từ dữ liệu.
+parans: Mở bài + overview: paraphrase; overview nêu mục đích lớn nhất, xu hướng theo quốc gia và mục đích ít chênh lệch.
+parans: Thân bài 1: hai mục đích lớn – tắm rửa (so sánh cực trị, các nước giữa) và toilet (xu hướng tương tự).
+parans: Thân bài 2: nấu ăn và uống (ít chênh lệch), tổng lượng nước và nhận xét rút ra từ dữ liệu.
+why: Bài viết nhóm dữ liệu theo mục đích sử dụng thay vì theo quốc gia, giúp so sánh hiệu quả. Câu tổng hợp (180 vs 38 lít) được khai báo là số suy ra, và nhận xét cuối rút ra trực tiếp từ dữ liệu – không suy đoán nguyên nhân bên ngoài.
+gram: which was almost five times the figure for + N | Mệnh đề quan hệ so sánh bội số. | Sales were 500, which was twice the figure for May.
+gram: fell between these two extremes | Nằm giữa hai thái cực. | The other prices fell between these two extremes.
+gram: ranging from X down to Y | Mệnh đề phân từ diễn tả khoảng. | prices ranging from $5 down to $1
+alt: used => consumed
+alt: varied relatively little => were fairly similar
+alt: driven mainly by => largely caused by
+mis: Mô tả từng quốc gia lần lượt, khó so sánh.
+mis: Giải thích "because Country A is rich" – không có trong biểu đồ.
+mis: Viết "litre" số ít với số lớn hơn 1 – dùng "litres".
+prac: Tự viết (20 phút): biểu đồ cột về lượng điện mỗi hộ dùng cho ba mục đích ở năm quốc gia – nhóm theo mục đích.
+
+### T1 t1-table-smartphone-features
+topic: mobile_phones
+qtype: table
+title: Smartphone activities by age group
+title_vi: Các hoạt động trên điện thoại thông minh theo nhóm tuổi
+q: The table below shows the percentage of smartphone users in three age groups who used their phones for different activities every day in one country in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Bảng dưới đây cho thấy tỷ lệ phần trăm người dùng điện thoại thông minh ở ba nhóm tuổi sử dụng điện thoại cho các hoạt động khác nhau mỗi ngày tại một quốc gia năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"table","title":"Daily smartphone activities by age group (%)","unit":"%","years":[2025],"columns":["Activity","16–29","30–49","50+"],
+ "rows":[["Messaging",96,92,85],["Social media",88,70,45],["Watching videos",80,55,35],["Online banking",45,60,40],["Reading news",40,55,62]]}
+ask: Bảng 5 hoạt động × 3 nhóm tuổi. Đặc điểm: (1) nhắn tin phổ biến nhất ở mọi nhóm; (2) mạng xã hội và video giảm mạnh theo tuổi; (3) ngân hàng trực tuyến cao nhất ở nhóm 30–49; (4) đọc tin là hoạt động duy nhất tăng theo tuổi.
+feat: Nhắn tin: trên 85% ở mọi nhóm.
+feat: Mạng xã hội: 88% → 45%; video: 80% → 35%.
+feat: Đọc tin: tăng từ 40% lên 62% theo tuổi.
+compare: Ngân hàng trực tuyến cao nhất ở nhóm trung niên (60%).
+compare: Nhóm 50+ đọc tin nhiều hơn dùng mạng xã hội.
+overview: Overview: nhắn tin là hoạt động phổ biến nhất ở mọi lứa tuổi; người trẻ dùng mạng xã hội và xem video nhiều hơn hẳn, trong khi đọc tin là hoạt động duy nhất tăng theo tuổi.
+omit: Không suy diễn lý do.
+plan: Mở bài | Paraphrase.
+plan: Overview | Nhắn tin nhiều nhất; giải trí giảm theo tuổi; đọc tin tăng.
+plan: Thân bài 1 | Nhắn tin, mạng xã hội, video.
+plan: Thân bài 2 | Ngân hàng, đọc tin.
+derived: 16 = giới hạn dưới nhóm 16–29
+derived: 29 = giới hạn trên nhóm 16–29
+derived: 30 = giới hạn dưới nhóm 30–49
+derived: 49 = giới hạn trên nhóm 30–49
+derived: 50 = nhóm 50+
+ans:
+The table shows what proportion of smartphone users in three age groups used their phones for five different activities [[on a daily basis]] in one country in 2025. || Bảng cho thấy tỷ lệ người dùng điện thoại thông minh ở ba nhóm tuổi sử dụng điện thoại cho năm hoạt động khác nhau hằng ngày tại một quốc gia năm 2025. || Mở bài paraphrase.
+{overview}Overall, messaging was the most common activity for all ages, while entertainment such as social media and videos was far more popular among younger users, and reading the news was the only activity that became more common with age. || Nhìn chung, nhắn tin là hoạt động phổ biến nhất ở mọi lứa tuổi, trong khi giải trí như mạng xã hội và video phổ biến hơn hẳn ở người dùng trẻ, và đọc tin tức là hoạt động duy nhất trở nên phổ biến hơn theo độ tuổi. || Overview ba ý.
+
+{topic}Almost all users sent messages every day, with figures of 96% for those aged 16 to 29, 92% for the 30–49 group and 85% for people aged 50 and over. || Gần như mọi người dùng đều nhắn tin hằng ngày, với số liệu 96% ở nhóm 16 đến 29 tuổi, 92% ở nhóm 30–49 và 85% ở nhóm từ 50 tuổi trở lên. || Hoạt động phổ biến nhất.
+[[By contrast|by contrast]], the use of social media dropped considerably with age, from 88% of the youngest group to 70% of the middle group and only 45% of the oldest. || Ngược lại, việc dùng mạng xã hội giảm đáng kể theo tuổi, từ 88% ở nhóm trẻ nhất xuống 70% ở nhóm giữa và chỉ 45% ở nhóm lớn tuổi nhất. || Xu hướng giảm 1.
+Watching videos showed an even [[steeper]] decline, falling from 80% to 55% and then to 35%. || Xem video có mức giảm còn dốc hơn, từ 80% xuống 55% rồi xuống 35%. || Xu hướng giảm 2 – so sánh mức độ.
+
+{topic}The pattern for practical activities was different. || Xu hướng của các hoạt động thiết thực thì khác. || Câu chủ đề – chuyển nhóm.
+Online banking was most popular among people aged 30 to 49, at 60%, compared with 45% of younger users and 40% of those aged 50 and over. || Ngân hàng trực tuyến phổ biến nhất ở nhóm 30 đến 49 tuổi, ở mức 60%, so với 45% người dùng trẻ và 40% người từ 50 tuổi trở lên. || Đỉnh ở nhóm giữa.
+Reading the news, [[meanwhile]], was the only activity that [[increased with age]], rising from 40% of the youngest users to 62% of the oldest. || Trong khi đó, đọc tin tức là hoạt động duy nhất tăng theo độ tuổi, từ 40% ở người dùng trẻ nhất lên 62% ở người lớn tuổi nhất. || Ngoại lệ.
+As a result, people aged 50 and over were more likely to read the news on their phones than to use [[social media]]. || Kết quả là người từ 50 tuổi trở lên có nhiều khả năng đọc tin trên điện thoại hơn là dùng mạng xã hội. || So sánh chéo rút ra từ dữ liệu (62 > 45).
+parans: Mở bài + overview: paraphrase; overview nêu hoạt động phổ biến nhất, xu hướng giải trí theo tuổi và ngoại lệ đọc tin.
+parans: Thân bài 1: nhắn tin (cao ở mọi nhóm), mạng xã hội và video (giảm theo tuổi, so sánh mức độ giảm).
+parans: Thân bài 2: hoạt động thiết thực – ngân hàng (đỉnh ở nhóm giữa), đọc tin (tăng theo tuổi), so sánh chéo ở nhóm 50+.
+why: Bài viết nhóm năm hoạt động thành "giải trí – giao tiếp" và "thiết thực", tìm ra ba kiểu xu hướng khác nhau (giảm theo tuổi, đỉnh ở giữa, tăng theo tuổi) – phân tích bảng ở mức cao. Câu so sánh chéo cuối đoạn được rút ra trực tiếp từ dữ liệu.
+gram: on a daily basis | Hằng ngày (trang trọng). | Staff check emails on a daily basis.
+gram: showed an even steeper decline, falling from X to Y | So sánh mức độ + phân từ. | Exports showed an even sharper rise, climbing from 10 to 40.
+gram: the only + N + that + V | Nhấn mạnh ngoại lệ. | Tea was the only drink that became more popular.
+alt: used their phones for => used smartphones to
+alt: dropped considerably => fell significantly
+alt: became more common with age => rose as people got older
+mis: Liệt kê toàn bộ 15 số liệu theo hàng.
+mis: Suy diễn "older people don't understand social media".
+mis: Viết "increased 22%" – đúng là "22 percentage points" hoặc nêu "from 40% to 62%".
+prac: Tự viết (20 phút): bảng về tỷ lệ người dùng các phương tiện đi lại theo ba nhóm tuổi – tìm ba kiểu xu hướng khác nhau.
+
+### T1 t1-map-coastal-town-road
+topic: transport
+qtype: map
+title: A coastal town before and after a new road and port
+title_vi: Một thị trấn ven biển trước và sau khi có đường và cảng mới
+q: The maps below show a coastal town in 2005 and in 2025, after a new road and port were built. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các bản đồ dưới đây cho thấy một thị trấn ven biển vào năm 2005 và năm 2025, sau khi một con đường và cảng mới được xây dựng. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"map","maps":[
+ {"title":"2005","north":true,"features":[
+  {"label":"Sea","kind":"water","x":0,"y":0,"w":100,"h":18},
+  {"label":"Small fishing harbour","kind":"industry","x":40,"y":18,"w":20,"h":10},
+  {"label":"Town centre","kind":"shop","x":35,"y":35,"w":30,"h":20},
+  {"label":"Houses","kind":"residential","x":5,"y":35,"w":25,"h":25},
+  {"label":"Rice fields","kind":"farm","x":5,"y":65,"w":90,"h":30},
+  {"label":"Narrow road to inland city","kind":"road","x":48,"y":55,"w":4,"h":45}]},
+ {"title":"2025","north":true,"features":[
+  {"label":"Sea","kind":"water","x":0,"y":0,"w":100,"h":18},
+  {"label":"Container port","kind":"industry","x":60,"y":18,"w":38,"h":15},
+  {"label":"Fishing harbour","kind":"industry","x":40,"y":18,"w":15,"h":8},
+  {"label":"Town centre (larger)","kind":"shop","x":35,"y":35,"w":30,"h":20},
+  {"label":"Houses","kind":"residential","x":5,"y":35,"w":25,"h":25},
+  {"label":"New apartments","kind":"residential","x":5,"y":65,"w":30,"h":30},
+  {"label":"Warehouses","kind":"industry","x":70,"y":40,"w":25,"h":20},
+  {"label":"Rice fields (smaller)","kind":"farm","x":40,"y":65,"w":25,"h":30},
+  {"label":"Four-lane highway","kind":"road","x":66,"y":33,"w":4,"h":67}]}]}
+ask: So sánh bản đồ: thị trấn từ nông nghiệp – đánh cá thành trung tâm công nghiệp – cảng. Overview: công nghiệp hóa, mở rộng dân cư, đất nông nghiệp giảm; khu trung tâm và nhà cũ phía tây giữ nguyên.
+feat: Cảng container mới phía đông bắc, đường cao tốc bốn làn chạy từ cảng về phía nam.
+feat: Kho bãi phía đông; căn hộ mới phía tây nam.
+feat: Ruộng lúa thu hẹp; cảng cá nhỏ hơn.
+compare: Trung tâm thị trấn và nhà cũ phía tây giữ nguyên vị trí.
+compare: Con đường hẹp cũ được thay bằng đường cao tốc ở vị trí khác.
+overview: Overview: thị trấn chuyển từ nông nghiệp – đánh cá sang công nghiệp – vận tải với cảng, đường cao tốc và kho bãi; khu dân cư mở rộng; ruộng lúa thu hẹp đáng kể.
+omit: Không cần tọa độ.
+plan: Mở bài | Paraphrase.
+plan: Overview | Công nghiệp hóa; dân cư mở rộng; nông nghiệp giảm.
+plan: Thân bài 1 | Ven biển và giao thông.
+plan: Thân bài 2 | Đất liền: dân cư, nông nghiệp.
+ans:
+The two maps compare a small coastal town in 2005 with its appearance in 2025, following the construction of a new port and road. || Hai bản đồ so sánh một thị trấn ven biển nhỏ năm 2005 với diện mạo của nó năm 2025, sau khi xây dựng một cảng và con đường mới. || Mở bài paraphrase.
+{overview}Overall, the town has changed from a farming and fishing community into an [[industrial]] and transport centre, with residential areas expanding and farmland [[shrinking]] considerably, although the town centre and the original houses remain in the same place. || Nhìn chung, thị trấn đã chuyển từ một cộng đồng nông nghiệp và đánh cá thành trung tâm công nghiệp và vận tải, với khu dân cư mở rộng và đất nông nghiệp thu hẹp đáng kể, dù trung tâm thị trấn và những ngôi nhà ban đầu vẫn ở nguyên vị trí. || Overview: chuyển đổi + điểm không đổi.
+
+{topic}The most dramatic changes have taken place along the coast and in the east of the town. || Những thay đổi lớn nhất đã diễn ra dọc bờ biển và ở phía đông thị trấn. || Câu chủ đề thân bài 1.
+A large [[container port]] has been built to the north-east, while the original fishing harbour, which is still there, has been reduced in size. || Một cảng container lớn đã được xây ở phía đông bắc, trong khi cảng cá ban đầu, vẫn còn đó, đã bị thu nhỏ. || Thay đổi ven biển.
+A four-lane [[highway]] now runs south from the port, and a group of [[warehouses]] has been constructed beside it, to the east of the town centre. || Một đường cao tốc bốn làn giờ chạy về phía nam từ cảng, và một cụm nhà kho đã được xây bên cạnh, ở phía đông trung tâm thị trấn. || Giao thông và công nghiệp.
+The narrow road that used to connect the town to the inland city has disappeared. || Con đường hẹp từng nối thị trấn với thành phố trong đất liền đã biến mất. || Thay đổi đường cũ.
+
+{topic}Further inland, residential areas have expanded [[at the expense of]] agriculture. || Sâu hơn vào đất liền, khu dân cư đã mở rộng làm thu hẹp đất nông nghiệp. || Câu chủ đề thân bài 2.
+While the original houses in the west are unchanged, new apartment blocks have been built in the south-west on land that was previously used for rice fields. || Trong khi những ngôi nhà cũ ở phía tây không thay đổi, các tòa chung cư mới đã được xây ở phía tây nam trên khu đất trước đây là ruộng lúa. || Mở rộng dân cư.
+As a result, the rice fields, which once stretched across the whole southern part of the map, now occupy only a small area in the south. || Kết quả là ruộng lúa, vốn từng trải dài khắp phần phía nam bản đồ, giờ chỉ chiếm một khu vực nhỏ ở phía nam. || Hệ quả – mệnh đề quan hệ so sánh quá khứ.
+The town centre itself has stayed in the same position, although it has grown slightly. || Bản thân trung tâm thị trấn vẫn ở vị trí cũ, dù đã mở rộng đôi chút. || Điểm không đổi (có điều chỉnh nhỏ).
+parans: Mở bài + overview: paraphrase; overview nêu sự chuyển đổi sang công nghiệp – vận tải, dân cư mở rộng, nông nghiệp thu hẹp, và điểm không đổi.
+parans: Thân bài 1: ven biển và phía đông – cảng container, cảng cá thu nhỏ, đường cao tốc, nhà kho, đường cũ biến mất.
+parans: Thân bài 2: sâu trong đất liền – nhà cũ giữ nguyên, chung cư mới trên đất ruộng, ruộng lúa thu hẹp, trung tâm mở rộng nhẹ.
+why: Bài viết tổ chức theo khu vực (ven biển/phía đông – đất liền), dùng nhất quán bị động hiện tại hoàn thành và cụm từ học thuật ("at the expense of"). Overview mô tả sự chuyển đổi chức năng của cả thị trấn – mức khái quát cao.
+gram: change from X into Y | Chuyển đổi từ... thành... | The village has changed from a farming area into a tourist resort.
+gram: at the expense of + N | Đánh đổi bằng, làm thiệt hại. | The city grew at the expense of farmland.
+gram: which once stretched across + N | Mệnh đề quan hệ mô tả trạng thái cũ. | the forest, which once covered the hills
+alt: built => constructed / developed
+alt: shrinking => decreasing in size
+alt: remain in the same place => are unchanged
+mis: Dùng quá khứ đơn cho thay đổi đến hiện tại.
+mis: Bình luận "the town is better now" – không đưa ý kiến.
+mis: Nhầm vị trí "north-east" với "south-east".
+prac: Tự viết (20 phút): hai bản đồ một ngôi làng trước và sau khi xây sân bay – mô tả theo khu vực và nêu điểm không đổi.
+
+### T1 t1-process-paper-recycling
+topic: environment
+qtype: process
+title: How paper is recycled
+title_vi: Quy trình tái chế giấy
+q: The diagram below shows the process of recycling paper. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy quy trình tái chế giấy. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Paper recycling (cyclical)",
+ "stages":[
+  {"label":"Collection","detail":"used paper is collected from homes and offices"},
+  {"label":"Sorting","detail":"paper is sorted by type; plastic and metal are removed"},
+  {"label":"Pulping","detail":"paper is mixed with water and chemicals to make pulp"},
+  {"label":"Cleaning and de-inking","detail":"ink, glue and small particles are removed"},
+  {"label":"Pressing and drying","detail":"pulp is spread on rollers, pressed and dried with heat"},
+  {"label":"New paper rolls","detail":"large rolls are cut and sent to factories"},
+  {"label":"New products","detail":"made into newspapers, boxes and tissues, which are later collected again"}]}
+ask: Sơ đồ quy trình tuần hoàn bảy bước. Bị động xuyên suốt. Overview: số bước, tuần hoàn (sản phẩm mới lại được thu gom), có thể chia hai pha: chuẩn bị nguyên liệu – sản xuất giấy mới.
+feat: Bảy bước, tuần hoàn.
+feat: Pha 1: thu gom, phân loại, nghiền thành bột, làm sạch, tẩy mực.
+feat: Pha 2: ép, sấy, cuộn, làm sản phẩm mới – lại được thu gom.
+compare: Không có số liệu – chú ý từ nối và bị động.
+overview: Overview: quy trình tuần hoàn bảy bước, từ thu gom giấy cũ đến sản phẩm mới, sau đó lại được thu gom; chia thành pha xử lý giấy cũ và pha sản xuất giấy mới.
+omit: Không thêm chi tiết ngoài sơ đồ.
+plan: Mở bài | Paraphrase.
+plan: Overview | Bảy bước, tuần hoàn, hai pha.
+plan: Thân bài 1 | Thu gom đến tẩy mực.
+plan: Thân bài 2 | Ép, sấy, cuộn, sản phẩm mới.
+ans:
+The diagram illustrates the stages involved in recycling used paper so that it can be made into new paper products. || Sơ đồ minh họa các giai đoạn trong việc tái chế giấy đã qua sử dụng để có thể làm thành sản phẩm giấy mới. || Mở bài paraphrase.
+{overview}Overall, there are seven stages in this [[cyclical]] process, which can be divided into two main phases: preparing the waste paper and manufacturing new paper, after which the finished products are eventually collected and recycled again. || Nhìn chung, quy trình tuần hoàn này có bảy giai đoạn, có thể chia thành hai pha chính: xử lý giấy thải và sản xuất giấy mới, sau đó thành phẩm cuối cùng lại được thu gom và tái chế. || Overview: số bước, tuần hoàn, hai pha.
+
+{topic}At the beginning of the process, used paper is collected from households and offices and taken to a recycling plant. || Ở đầu quy trình, giấy đã qua sử dụng được thu gom từ các hộ gia đình và văn phòng rồi chuyển đến nhà máy tái chế. || Bước 1.
+There, it is sorted by type, and any [[contaminants]] such as plastic and metal are removed. || Tại đó, giấy được phân loại theo từng loại, và mọi tạp chất như nhựa và kim loại đều bị loại bỏ. || Bước 2.
+The sorted paper is then mixed with water and chemicals to break it down into a soft, wet [[pulp]]. || Giấy đã phân loại sau đó được trộn với nước và hóa chất để phân hủy thành bột giấy mềm, ướt. || Bước 3.
+Next, the pulp is cleaned, and ink, glue and other small particles are removed in a process known as [[de-inking]]. || Tiếp theo, bột giấy được làm sạch, và mực, keo cùng các hạt nhỏ khác bị loại bỏ trong một quá trình gọi là khử mực. || Bước 4 – giới thiệu thuật ngữ.
+
+{topic}In the second phase, the clean pulp is spread onto large [[rollers]], where it is pressed to remove water and then dried using heat. || Ở pha thứ hai, bột giấy sạch được trải lên những trục lăn lớn, nơi nó được ép để loại bỏ nước rồi được sấy khô bằng nhiệt. || Bước 5.
+This produces long sheets of paper, which are wound into large rolls, cut and [[dispatched]] to factories. || Quá trình này tạo ra những tấm giấy dài, được cuộn thành cuộn lớn, cắt và chuyển đến các nhà máy. || Bước 6.
+Finally, the paper is turned into new products such as newspapers, cardboard boxes and tissues. || Cuối cùng, giấy được biến thành các sản phẩm mới như báo, hộp các-tông và khăn giấy. || Bước 7.
+Once these have been used, they can be collected again, so the cycle begins once more. || Khi những sản phẩm này đã được sử dụng, chúng có thể lại được thu gom, nên chu trình bắt đầu một lần nữa. || Khép vòng tuần hoàn.
+parans: Mở bài + overview: paraphrase; overview nêu bảy bước, tính tuần hoàn và hai pha.
+parans: Thân bài 1: pha xử lý giấy thải – thu gom, phân loại, nghiền bột, khử mực.
+parans: Thân bài 2: pha sản xuất – ép, sấy, cuộn và phân phối, làm sản phẩm mới, khép vòng tuần hoàn.
+why: Bài viết dùng bị động nhất quán, từ nối trình tự đa dạng (At the beginning, There, then, Next, In the second phase, Finally, Once), giới thiệu thuật ngữ chuyên môn một cách tự nhiên ("a process known as de-inking") và khép vòng tuần hoàn như đã nêu ở overview.
+gram: a process known as + N | Giới thiệu thuật ngữ. | Plants make food through a process known as photosynthesis.
+gram: where it is + V3 and then + V3 | Mệnh đề quan hệ nơi chốn với bị động nối tiếp. | the oven, where the bread is baked and then cooled
+gram: Once these have been + V3, ... | Mệnh đề thời gian bị động hoàn thành. | Once the forms have been checked, they are sent.
+alt: recycling => reprocessing
+alt: removed => taken out
+alt: dispatched => sent / delivered
+mis: Dùng chủ động thiếu chủ ngữ ("Collect the paper").
+mis: Bỏ qua tính tuần hoàn trong overview.
+mis: Viết "the paper are collected" – "paper" không đếm được: "is collected".
+prac: Tự viết (20 phút): sơ đồ quy trình tái chế lon nhôm (6–7 bước, tuần hoàn) – dùng bị động và chia hai pha.

@@ -1,0 +1,53 @@
+### P1 p1-work-01
+topic: work
+q: Do you work or are you a student?
+vi: Bạn đang đi làm hay là sinh viên?
+ask: Câu mở đầu quen thuộc nhất của Part 1. Giám khảo chỉ cần biết hiện tại bạn làm gì, nhưng muốn nghe bạn mở rộng thêm 1–2 câu (ngành học/công việc, nơi học/làm) chứ không chỉ "I'm a student".
+idea: Nói rõ trạng thái hiện tại: đang học (năm mấy, ngành gì) hay đang đi làm (vị trí, lĩnh vực).
+idea: Thêm một chi tiết cá nhân: lý do chọn ngành, điều bạn thích, hoặc bạn vừa học vừa làm thêm.
+idea: Nếu vừa học vừa làm, hãy nói cả hai – đây là chi tiết tự nhiên và dễ phát triển.
+dir: Sinh viên | I'm a final-year student majoring in finance, and I really enjoy the analytical side of it.
+dir: Người đi làm | I work full-time as a marketing executive for a tech start-up.
+dir: Vừa học vừa làm | I'm a student, but I also have a part-time job as an English tutor.
+plan: Trả lời thẳng | Đi làm hay đi học – nói ngay ở câu đầu.
+plan: Chi tiết | Ngành học/vị trí, nơi học/làm.
+plan: Mở rộng | Một cảm nhận hoặc lý do ngắn.
+ans:
+I'm a [[final-year student]] at a university in Ho Chi Minh City, and I'm [[majoring in|major in]] finance. || Tôi là sinh viên năm cuối tại một trường đại học ở Thành phố Hồ Chí Minh, và tôi học chuyên ngành tài chính.
+I chose it because I've always been good with numbers, and I like the analytical side of the subject. || Tôi chọn ngành này vì tôi luôn giỏi về các con số, và tôi thích khía cạnh phân tích của môn học.
+I also [[do a part-time job]] as an English tutor at weekends, which helps me [[cover my living costs|cover living costs]]. || Tôi cũng làm thêm bán thời gian là gia sư tiếng Anh vào cuối tuần, việc này giúp tôi trang trải chi phí sinh hoạt.
+why: Câu đầu trả lời thẳng vào câu hỏi, sau đó mở rộng bằng lý do (because...) và một chi tiết thật (làm gia sư). Các cụm "final-year student", "major in" chính xác và tự nhiên hơn "I am student of finance".
+gram: be majoring in + ngành | Diễn tả ngành học chính đang theo học (thì tiếp diễn nhấn mạnh hiện tại). | I'm majoring in international business.
+gram: which helps me + V | Mệnh đề quan hệ không xác định bổ sung ý cho cả mệnh đề trước. | I cycle to school, which helps me stay fit.
+alt: I'm majoring in finance => I'm doing a degree in finance / I'm studying finance
+alt: I'm a final-year student => I'm in my last year at university
+mis: Nói "I am student" (thiếu mạo từ "a") hoặc "I'm studying at finance" (sai giới từ – phải là "studying finance").
+mis: Chỉ trả lời một câu cụt "I'm a student." – nên thêm ngành và một chi tiết.
+prac: Trả lời lại câu hỏi bằng tình huống của bạn trong 20–30 giây: (1) trạng thái hiện tại, (2) ngành/công việc, (3) một lý do hoặc chi tiết thật.
+
+### P1 p1-work-02
+topic: work
+q: Why did you choose that job?
+vi: Tại sao bạn chọn công việc đó?
+ask: Giám khảo muốn nghe lý do – đây là cơ hội dùng cấu trúc giải thích nguyên nhân và nói về sở thích, giá trị cá nhân.
+idea: Lý do bên trong: đam mê, thế mạnh, tính cách phù hợp.
+idea: Lý do bên ngoài: thu nhập, cơ hội thăng tiến, môi trường làm việc, ảnh hưởng của gia đình.
+idea: Có thể thừa nhận lý do thực tế (lương) rồi thêm lý do cá nhân để câu trả lời chân thật.
+dir: Đam mê | I've always loved working with people, so a job in customer service felt natural.
+dir: Thực tế | To be honest, the salary was attractive, but I also saw real opportunities to grow.
+dir: Gia đình | My parents run a small business, so I grew up around sales and marketing.
+plan: Lý do chính | Nêu ngay lý do quan trọng nhất.
+plan: Ví dụ/giải thích | Một chi tiết minh họa lý do đó.
+plan: Lý do phụ (tùy chọn) | Thêm một lý do thực tế ngắn.
+ans:
+Mainly because it [[plays to my strengths|play to your strengths]]. || Chủ yếu là vì nó phát huy được thế mạnh của tôi.
+I work as a data analyst, and I've always enjoyed spotting patterns and solving problems, so the job [[suits my personality|suit your personality]]. || Tôi làm chuyên viên phân tích dữ liệu, và tôi luôn thích phát hiện quy luật và giải quyết vấn đề, nên công việc này hợp với tính cách của tôi.
+To be honest, the [[career prospects]] were another big factor, because skilled analysts are [[in high demand]] at the moment. || Thành thật mà nói, triển vọng nghề nghiệp cũng là một yếu tố lớn, vì các chuyên viên phân tích giỏi đang rất được săn đón hiện nay.
+why: Câu đầu ngắn gọn, trả lời ngay "vì sao". Sau đó giải thích bằng ví dụ cụ thể (spotting patterns), rồi thêm lý do thực tế với "To be honest" – nghe tự nhiên như hội thoại thật.
+gram: Mainly because + mệnh đề | Câu trả lời rút gọn rất tự nhiên trong văn nói khi trả lời câu hỏi "Why". | Mainly because it's close to my home.
+gram: be in high demand | Cấu trúc bị động về mặt nghĩa: "được nhiều người cần". | Nurses are in high demand in many countries.
+alt: plays to my strengths => makes good use of my skills / is something I'm naturally good at
+alt: career prospects => opportunities for promotion / chances to move up
+mis: Nói "because I like it" rồi dừng – thiếu chi tiết; hãy nói thích điều gì cụ thể.
+mis: Dùng "high demand" mà quên "in": phải là "in high demand".
+prac: Nói 3 câu về lý do bạn chọn ngành học hoặc công việc hiện tại: một lý do cá nhân, một ví dụ, một lý do thực tế (bắt đầu bằng "To be honest,...").

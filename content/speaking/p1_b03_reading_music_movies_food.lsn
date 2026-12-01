@@ -1,0 +1,500 @@
+### P1 p1-reading-01
+topic: reading
+q: Do you like reading?
+vi: Bạn có thích đọc sách không?
+ask: Trả lời có/không, loại sách bạn đọc và lý do; có thể nói về thói quen đọc hiện nay.
+idea: Thể loại: tiểu thuyết, sách phát triển bản thân, truyện tranh, tin tức.
+idea: Thói quen: đọc trước khi ngủ, trên điện thoại.
+dir: Có | Yes, I'm a bit of a bookworm.
+dir: Không nhiều | I used to, but these days I mostly read articles online.
+plan: Có/không | Trả lời.
+plan: Loại & lý do | Đọc gì, vì sao.
+ans:
+Yes, I'm a bit of a [[bookworm]], actually. || Thật ra, tôi là người khá mê sách.
+I mostly read crime novels because I love trying to work out who did it before the end. || Tôi chủ yếu đọc tiểu thuyết trinh thám vì tôi thích cố đoán xem ai là thủ phạm trước khi đến hồi kết.
+I usually read for half an hour before bed – it helps me [[unwind]] after looking at screens all day. || Tôi thường đọc nửa tiếng trước khi ngủ – việc đó giúp tôi thư giãn sau khi nhìn màn hình cả ngày.
+why: Mở đầu bằng thành ngữ, nêu thể loại + lý do cụ thể ("work out who did it") và thói quen thời gian – đủ ba lớp thông tin trong ba câu.
+gram: work out + wh-clause | Tìm ra, đoán ra điều gì. | I couldn't work out how to open the box.
+alt: a bit of a bookworm => an avid reader / I read a lot
+mis: Nói "I like reading book" – thiếu số nhiều: "reading books" hoặc chỉ "reading".
+prac: Nói về thói quen đọc của bạn: thể loại, lý do, thời điểm đọc.
+
+### P1 p1-reading-02
+topic: reading
+q: What kind of books did you read as a child?
+vi: Khi còn nhỏ bạn đọc loại sách gì?
+ask: Thì quá khứ; nêu thể loại/tác phẩm cụ thể và cảm nhận/ảnh hưởng.
+idea: Truyện cổ tích, truyện tranh (Doraemon, Conan), sách khoa học thiếu nhi.
+idea: Ai đọc cho bạn, ấn tượng đáng nhớ.
+dir: Truyện tranh | I was a huge fan of Doraemon comics.
+dir: Cổ tích | My grandmother used to read me fairy tales.
+plan: Thể loại | Quá khứ đơn/used to.
+plan: Cảm nhận | Vì sao thích/ảnh hưởng.
+ans:
+Mostly comics, especially Doraemon. || Chủ yếu là truyện tranh, đặc biệt là Doraemon.
+I must have read every single volume, and I used to [[borrow]] new ones from my cousin every weekend. || Chắc hẳn tôi đã đọc hết mọi tập, và tôi thường mượn tập mới của anh họ vào mỗi cuối tuần.
+I think they actually [[sparked my interest in]] science, because Doraemon always had some amazing gadget. || Tôi nghĩ chúng thực sự đã khơi dậy niềm yêu thích khoa học của tôi, vì Doraemon luôn có một món bảo bối tuyệt vời nào đó.
+why: "must have read" (suy đoán về quá khứ) là cấu trúc nâng cao dùng tự nhiên; câu cuối liên hệ quá khứ với sở thích hiện tại.
+gram: must have + V3 | Suy đoán chắc chắn về quá khứ. | I must have watched that film ten times.
+alt: sparked my interest in => got me interested in / made me curious about
+mis: Nhầm "borrow" và "lend": "My cousin borrowed me his books" → "lent me".
+prac: Kể về sách/truyện bạn đọc thời nhỏ, dùng "must have + V3" và "used to".
+
+### P1 p1-reading-03
+topic: reading
+q: Do you prefer reading printed books or e-books?
+vi: Bạn thích đọc sách in hay sách điện tử hơn?
+ask: So sánh hai lựa chọn – lý do thực tế (tiện lợi, giá, cảm giác, mắt).
+idea: Sách in: cảm giác cầm, không mỏi mắt, dễ ghi chú.
+idea: Sách điện tử: nhẹ, rẻ, mang nhiều sách.
+dir: Sách in | Printed books, without a doubt.
+dir: Kết hợp | E-books for travelling, paper books at home.
+plan: Lựa chọn | Nêu.
+plan: So sánh | Ưu điểm so với lựa chọn kia.
+ans:
+I still prefer [[physical books]]. || Tôi vẫn thích sách giấy hơn.
+There's something about turning the pages that I find more relaxing, and I don't get [[eye strain]] the way I do with a screen. || Có điều gì đó ở việc lật từng trang mà tôi thấy thư giãn hơn, và tôi không bị mỏi mắt như khi đọc trên màn hình.
+Having said that, e-books are much more [[practical]] when I'm travelling, because I can carry hundreds of them on my phone. || Dù vậy, sách điện tử thực tế hơn nhiều khi tôi đi du lịch, vì tôi có thể mang hàng trăm cuốn trên điện thoại.
+why: "There's something about... that..." diễn tả cảm giác khó gọi tên rất tự nhiên; "Having said that" chuyển sang nhượng bộ cân bằng.
+gram: There's something about + N/V-ing + that... | Diễn tả cảm giác đặc biệt khó giải thích. | There's something about the sea that calms me down.
+alt: physical books => paper books / printed books
+mis: Nói "e-book is more convenience" – phải dùng tính từ "convenient".
+prac: So sánh xem phim ở rạp và ở nhà, dùng "There's something about..." và "Having said that".
+
+### P1 p1-reading-04
+topic: reading
+q: Has the way people read changed in recent years?
+vi: Cách mọi người đọc có thay đổi trong những năm gần đây không?
+ask: Nhận xét xu hướng xã hội ngắn gọn – hiện tại hoàn thành, ví dụ cụ thể.
+idea: Đọc trên điện thoại, mạng xã hội, sách nói.
+idea: Đọc ngắn, lướt nhiều hơn đọc sâu.
+dir: Có | Definitely – most people read on their phones now.
+dir: Sách nói | Audiobooks have become really popular.
+plan: Có thay đổi | Khẳng định.
+plan: Ví dụ + nhận xét | Cụ thể.
+ans:
+Definitely. || Chắc chắn rồi.
+These days most people read on their phones, and they tend to [[skim]] short posts rather than read a whole book. || Ngày nay hầu hết mọi người đọc trên điện thoại, và họ có xu hướng lướt các bài đăng ngắn thay vì đọc cả một cuốn sách.
+On the positive side, audiobooks have become really popular, so people can still enjoy books while they're [[commuting]]. || Về mặt tích cực, sách nói đã trở nên rất phổ biến, nên mọi người vẫn có thể thưởng thức sách khi đang di chuyển.
+why: Câu trả lời có hai mặt (tiêu cực: lướt; tích cực: sách nói), dùng "tend to" và "rather than" để so sánh – phù hợp với câu hỏi về xu hướng.
+gram: rather than + V | "Thay vì" – nối hai động từ cùng dạng. | Many people text rather than call.
+alt: On the positive side => The good news is / On the bright side
+mis: Nói "people are reading less books" – nên dùng "fewer books".
+prac: Nêu một thay đổi về cách mọi người nghe nhạc, có mặt tích cực và tiêu cực.
+
+### P1 p1-reading-05
+topic: reading
+q: Do you read newspapers or news online?
+vi: Bạn đọc báo giấy hay tin tức trực tuyến?
+ask: Nêu thói quen đọc tin, nguồn tin, và cách bạn đánh giá độ tin cậy.
+idea: Ứng dụng tin tức, mạng xã hội, báo giấy (người lớn tuổi).
+idea: Mối lo tin giả.
+dir: Trực tuyến | Online, mostly through news apps.
+dir: Ít đọc | Not very often, to be honest.
+plan: Nguồn tin | Ở đâu.
+plan: Thói quen/nhận xét | Khi nào, tin cậy thế nào.
+ans:
+I read the news online, usually on a couple of news apps while I'm having breakfast. || Tôi đọc tin tức trực tuyến, thường trên vài ứng dụng tin tức trong lúc ăn sáng.
+I try not to rely on social media for news, because there's so much [[misinformation]] out there. || Tôi cố gắng không dựa vào mạng xã hội để đọc tin, vì có quá nhiều thông tin sai lệch ngoài kia.
+If a story seems surprising, I'll check whether a [[reliable source]] is reporting it too. || Nếu một tin có vẻ gây bất ngờ, tôi sẽ kiểm tra xem có nguồn đáng tin cậy nào cũng đưa tin đó không.
+why: Câu trả lời thể hiện thói quen + thái độ phản biện, với từ vựng chủ đề chính xác (misinformation, reliable source).
+gram: try not to + V | Cố gắng không làm gì (vị trí "not"). | I try not to eat after 9 p.m.
+alt: rely on => depend on / trust
+mis: Nói "I try to not rely" – tự nhiên hơn: "try not to".
+prac: Trả lời câu hỏi, dùng "try not to" và "reliable source".
+
+### P1 p1-reading-06
+topic: reading
+q: Would you like to write a book one day?
+vi: Bạn có muốn viết một cuốn sách vào một ngày nào đó không?
+ask: Câu hỏi giả định – "would", "if". Nêu loại sách bạn muốn viết hoặc vì sao không.
+idea: Có: sách du lịch, sách nấu ăn, tiểu thuyết.
+idea: Không: thiếu kiên nhẫn, không giỏi viết.
+dir: Có | I'd love to write a travel guide.
+dir: Không | I don't think I have the patience.
+plan: Có/không | Trả lời.
+plan: Loại sách/lý do | Chi tiết.
+ans:
+I'd love to, although I'm not sure I'd have the [[patience]]. || Tôi rất muốn, mặc dù tôi không chắc mình đủ kiên nhẫn.
+If I ever did, it would probably be a cookbook full of my grandmother's recipes, because I'd hate for them to [[be forgotten]]. || Nếu tôi có viết, có lẽ đó sẽ là một cuốn sách nấu ăn đầy công thức của bà tôi, vì tôi không muốn chúng bị lãng quên.
+why: "If I ever did, it would..." là câu điều kiện loại 2 rút gọn tự nhiên; lý do mang tính cá nhân (công thức của bà) làm câu trả lời đáng nhớ.
+gram: I'd hate for + O + to V | Diễn tả điều mình không muốn xảy ra. | I'd hate for you to miss the concert.
+alt: I'd love to => I'd really like to / That would be a dream
+mis: Nói "If I will write a book..." – sau if không dùng "will" ở câu điều kiện.
+prac: Trả lời "Would you like to make a film one day?" với câu điều kiện "If I ever did, it would...".
+
+### P1 p1-music-01
+topic: music
+q: What kind of music do you like?
+vi: Bạn thích thể loại nhạc nào?
+ask: Nêu thể loại/ nghệ sĩ cụ thể và lý do, có thể kèm thời điểm nghe.
+idea: Pop, ballad, rock, lo-fi, nhạc trịnh, K-pop.
+idea: Nghe khi học, khi tập thể dục, khi buồn.
+dir: Đa dạng | I have quite eclectic taste.
+dir: Một thể loại | I mainly listen to indie music.
+plan: Thể loại | Nêu.
+plan: Lý do & thời điểm | Vì sao, khi nào.
+ans:
+I have quite [[eclectic taste]], but I mostly listen to Vietnamese indie bands. || Gu âm nhạc của tôi khá đa dạng, nhưng tôi chủ yếu nghe các ban nhạc indie Việt Nam.
+Their lyrics are often quite poetic, and the songs have a [[laid-back]] feel that's perfect for studying. || Lời bài hát của họ thường khá thơ mộng, và các bài hát có cảm giác thư thái rất hợp để học.
+When I'm at the gym, though, I switch to something more upbeat. || Tuy nhiên, khi ở phòng gym, tôi chuyển sang thứ gì đó sôi động hơn.
+why: "eclectic taste" là cụm từ nâng cao mô tả gu đa dạng; câu trả lời có lý do (lời thơ, giai điệu) và đối chiếu tình huống (học vs gym).
+gram: switch to + N | Chuyển sang. | In winter I switch to hot drinks.
+alt: eclectic taste => varied taste / I listen to a bit of everything
+mis: Nói "I like listen music" – phải là "I like listening to music".
+prac: Nói về gu âm nhạc của bạn, có một tình huống nghe khác nhau với "though".
+
+### P1 p1-music-02
+topic: music
+q: Can you play a musical instrument?
+vi: Bạn có chơi nhạc cụ nào không?
+ask: Có/không; nếu có thì học từ khi nào, trình độ; nếu không thì có muốn học không.
+idea: Guitar, piano, sáo, đàn tranh.
+idea: Học bao lâu, tự học hay có thầy.
+dir: Có | I can play the guitar, but not very well.
+dir: Không | Unfortunately not, but I'd love to learn the piano.
+plan: Có/không | Trả lời.
+plan: Chi tiết | Kinh nghiệm hoặc mong muốn.
+ans:
+I can play the guitar a little. || Tôi có thể chơi guitar một chút.
+I [[taught myself]] from online videos during my first year at university, so I can only play a few basic songs. || Tôi tự học qua các video trên mạng hồi năm nhất đại học, nên tôi chỉ chơi được vài bài cơ bản.
+I'd really like to take proper lessons one day, because I've probably [[picked up]] some bad habits. || Tôi thực sự muốn học bài bản một ngày nào đó, vì có lẽ tôi đã nhiễm vài thói quen xấu.
+why: Câu trả lời khiêm tốn và chân thật, có nguồn gốc kỹ năng (tự học) và mong muốn tương lai – sử dụng đại từ phản thân "myself" chính xác.
+gram: teach yourself + N/to V | Tự học. | She taught herself to code.
+alt: picked up some bad habits => developed some bad habits
+mis: Nói "I can play guitar good" – phải dùng trạng từ "well".
+prac: Nói về một kỹ năng bạn tự học: "I taught myself..." + mức độ + kế hoạch.
+
+### P1 p1-music-03
+topic: music
+q: When do you usually listen to music?
+vi: Bạn thường nghe nhạc khi nào?
+ask: Nêu các tình huống nghe nhạc, tần suất, tác dụng.
+idea: Khi di chuyển, làm việc, tập thể dục, trước khi ngủ.
+idea: Tác dụng: tập trung, giải trí, tạo động lực.
+dir: Di chuyển | Mostly on my way to work.
+dir: Làm việc | I always have music on in the background.
+plan: Tình huống | 1–2 tình huống.
+plan: Tác dụng | Vì sao.
+ans:
+Pretty much all the time, to be honest. || Thành thật mà nói, gần như mọi lúc.
+I always have my earphones in on the bus, and I often put on some instrumental music [[in the background]] when I'm working, because lyrics [[distract]] me. || Tôi luôn đeo tai nghe trên xe buýt, và thường bật nhạc không lời làm nền khi làm việc, vì lời bài hát làm tôi xao nhãng.
+The only time I don't listen to music is when I'm trying to sleep. || Lúc duy nhất tôi không nghe nhạc là khi đang cố ngủ.
+why: Câu trả lời có nhiều tình huống, kèm lý do chi tiết (lời bài hát gây xao nhãng) và một câu kết đối lập vui vẻ.
+gram: The only time + S + V + is when... | Nhấn mạnh trường hợp duy nhất. | The only time I drink coffee is when I have exams.
+alt: in the background => quietly while I work
+mis: Nói "I listen music on the bus" – thiếu "to".
+prac: Trả lời câu hỏi, dùng "in the background" và "The only time... is when...".
+
+### P1 p1-music-04
+topic: music
+q: Has your taste in music changed since you were younger?
+vi: Gu âm nhạc của bạn có thay đổi so với hồi nhỏ không?
+ask: So sánh quá khứ – hiện tại; dùng "used to" và hiện tại hoàn thành; nêu lý do thay đổi.
+idea: Hồi nhỏ: nhạc thiếu nhi, nhạc thần tượng.
+idea: Bây giờ: thể loại sâu sắc hơn, nhạc xưa của bố mẹ.
+dir: Có | Quite a lot – I used to love K-pop.
+dir: Không nhiều | Not really, I still love the same bands.
+plan: So sánh | Trước và nay.
+plan: Lý do | Vì sao thay đổi.
+ans:
+Yes, quite a lot. || Có, khá nhiều.
+When I was a teenager I was a huge K-pop fan, but these days I've [[developed a taste for]] older music, like the jazz my dad listens to. || Hồi thiếu niên tôi là fan cuồng K-pop, nhưng giờ tôi đã bắt đầu thích nhạc cũ hơn, như nhạc jazz bố tôi hay nghe.
+I think as you get older you [[appreciate]] different things in music. || Tôi nghĩ khi lớn lên, người ta trân trọng những điều khác nhau trong âm nhạc.
+why: Đối chiếu rõ ràng (When I was a teenager... but these days...), dùng hiện tại hoàn thành cho thay đổi và khái quát hóa ở câu cuối.
+gram: as you get older, ... | "Khi càng lớn tuổi" – khái quát hóa. | As you get older, you care less about what others think.
+alt: developed a taste for => started to enjoy / got into
+mis: Nói "When I was teenager" – thiếu "a".
+prac: Nói về sự thay đổi trong sở thích ăn uống của bạn, dùng "developed a taste for".
+
+### P1 p1-music-05
+topic: music
+q: Do you like going to concerts?
+vi: Bạn có thích đi xem hòa nhạc/ca nhạc trực tiếp không?
+ask: Nêu trải nghiệm thực tế hoặc lý do thích/không thích (không khí, giá vé, đông đúc).
+idea: Thích: không khí sôi động, cảm xúc thật.
+idea: Không: đắt, đông, ồn.
+dir: Có | I love the atmosphere at live shows.
+dir: Không thường xuyên | I'd like to, but tickets are expensive.
+plan: Có/không | Trả lời.
+plan: Trải nghiệm/lý do | Ví dụ.
+ans:
+I love it, although I can't afford to go very often. || Tôi rất thích, mặc dù tôi không đủ tiền đi thường xuyên.
+The last one I went to was an outdoor show in Ho Chi Minh City, and the [[atmosphere]] was [[electric]] – thousands of people singing every word together. || Buổi gần nhất tôi đi là một show ngoài trời ở TP.HCM, và bầu không khí cực kỳ sôi động – hàng nghìn người cùng hát từng lời.
+Listening at home just isn't the same. || Nghe ở nhà thì không giống như vậy.
+why: Kèm trải nghiệm cụ thể làm bằng chứng; collocation "the atmosphere was electric" nâng tầm từ vựng; câu kết ngắn gọn tạo nhấn mạnh.
+gram: can't afford to + V | Không đủ khả năng (tài chính) làm gì. | I can't afford to buy a new phone.
+alt: the atmosphere was electric => the atmosphere was amazing / incredible
+mis: Nói "The atmosphere was very excited" – phải là "exciting" (người: excited; sự việc: exciting).
+prac: Kể về một sự kiện đông người bạn từng tham gia, dùng "atmosphere".
+
+### P1 p1-music-06
+topic: music
+q: Do you think music should be taught at school?
+vi: Bạn có nghĩ âm nhạc nên được dạy ở trường không?
+ask: Nêu quan điểm và lý do (phát triển cảm xúc, sáng tạo, áp lực chương trình học).
+idea: Có: sáng tạo, giảm căng thẳng, phát hiện năng khiếu.
+idea: Nhưng: không nên chấm điểm nặng, nên là môn tự chọn.
+dir: Có | Yes, it's an important part of a rounded education.
+dir: Tự chọn | Yes, but as an optional subject.
+plan: Quan điểm | Có/không.
+plan: Lý do + điều kiện | Lợi ích và cách thực hiện.
+ans:
+Yes, I think it should, as part of a [[well-rounded education]]. || Có, tôi nghĩ nên dạy, như một phần của nền giáo dục toàn diện.
+Music helps children express themselves and gives them a break from academic subjects. || Âm nhạc giúp trẻ em thể hiện bản thân và giúp các em được nghỉ ngơi khỏi các môn học thuật.
+But it shouldn't be about exams and grades – the main aim should be to help kids [[enjoy]] it. || Nhưng nó không nên xoay quanh thi cử và điểm số – mục tiêu chính nên là giúp trẻ yêu thích nó.
+why: Quan điểm rõ + lý do + điều kiện ("But it shouldn't be about...") thể hiện suy nghĩ có chiều sâu, chuẩn bị tốt cho kiểu câu hỏi Part 3.
+gram: the main aim should be to + V | Nêu mục tiêu chính. | The main aim should be to reduce traffic.
+alt: well-rounded education => a balanced education / an all-round education
+mis: Nói "Music should teach at school" – phải dùng bị động: "should be taught".
+prac: Trả lời "Should art be taught at school?" theo khung quan điểm → lý do → điều kiện.
+
+### P1 p1-movies-01
+topic: movies
+q: How often do you watch films?
+vi: Bạn xem phim thường xuyên như thế nào?
+ask: Tần suất + nơi xem + thể loại; ngắn gọn.
+idea: Mỗi tuần, ở nhà qua nền tảng trực tuyến, đôi khi ra rạp.
+idea: Thể loại yêu thích.
+dir: Thường xuyên | At least once a week.
+dir: Hiếm | Not very often – I prefer TV series.
+plan: Tần suất | Con số/cụm tần suất.
+plan: Ở đâu, thể loại | Chi tiết.
+ans:
+Probably once or twice a week, usually at home on a [[streaming service]]. || Có lẽ một hoặc hai lần một tuần, thường là ở nhà trên một dịch vụ xem phim trực tuyến.
+I go to the cinema maybe once a month, mainly for big [[blockbusters]] that are worth seeing on a big screen. || Tôi ra rạp có lẽ mỗi tháng một lần, chủ yếu xem các bom tấn đáng xem trên màn ảnh lớn.
+why: Hai tần suất cho hai bối cảnh (ở nhà vs rạp) với lý do ngắn – thông tin cụ thể, từ vựng chủ đề chính xác.
+gram: worth + V-ing | Đáng để làm gì. | This film is worth watching twice.
+alt: once or twice a week => a couple of times a week
+mis: Nói "worth to see" – phải là "worth seeing".
+prac: Trả lời "How often do you eat out?" với hai bối cảnh và "worth + V-ing".
+
+### P1 p1-movies-02
+topic: movies
+q: What kinds of films do you enjoy?
+vi: Bạn thích thể loại phim nào?
+ask: Nêu thể loại cụ thể và lý do; có thể nêu thể loại không thích.
+idea: Hành động, hài, tài liệu, kinh dị, hoạt hình.
+idea: Lý do: giải trí, học hỏi, cảm xúc.
+dir: Phim tài liệu | Documentaries, because I learn something.
+dir: Hài | Comedies – I watch films to relax.
+plan: Thể loại | Nêu.
+plan: Lý do/đối lập | Vì sao + thể loại không thích.
+ans:
+I'm a big fan of [[documentaries]], especially ones about nature or history. || Tôi rất thích phim tài liệu, đặc biệt là về thiên nhiên hoặc lịch sử.
+I like feeling that I've learned something by the end. || Tôi thích cảm giác mình học được điều gì đó khi phim kết thúc.
+On the other hand, I [[can't stand]] horror films – I get scared far too easily! || Mặt khác, tôi không chịu nổi phim kinh dị – tôi quá dễ sợ!
+why: Có cả điều thích và không thích với lý do riêng; "can't stand" là cách nói tự nhiên, nhấn mạnh.
+gram: can't stand + N/V-ing | Không chịu nổi. | I can't stand waiting in queues.
+alt: I'm a big fan of => I really love / I'm really into
+mis: Nói "I can't stand to watch horror films" – thường dùng V-ing: "watching".
+prac: Nói thể loại phim bạn thích và một thể loại bạn "can't stand".
+
+### P1 p1-movies-03
+topic: movies
+q: Do you prefer watching films at home or at the cinema?
+vi: Bạn thích xem phim ở nhà hay ở rạp hơn?
+ask: Câu hỏi so sánh – lý do (trải nghiệm, chi phí, tiện lợi).
+idea: Rạp: màn hình lớn, âm thanh, không khí.
+idea: Nhà: thoải mái, rẻ, dừng lúc nào cũng được.
+dir: Rạp | The cinema, for the experience.
+dir: Nhà | Home – it's cheaper and more comfortable.
+plan: Lựa chọn | Nêu.
+plan: So sánh | Lý do.
+ans:
+Generally, at home. || Nói chung là ở nhà.
+It's much cheaper, I can pause whenever I want, and I don't have to put up with people [[checking their phones]] in the dark. || Rẻ hơn nhiều, tôi có thể dừng bất cứ lúc nào, và không phải chịu đựng những người dùng điện thoại trong bóng tối.
+But for action films, nothing [[beats]] the cinema experience. || Nhưng với phim hành động, không gì sánh bằng trải nghiệm ở rạp.
+why: Liệt kê ba lý do ngắn gọn trong một câu, sau đó ngoại lệ với "nothing beats..." – cách nói so sánh nhất tự nhiên.
+gram: put up with + N/V-ing | Chịu đựng. | I can't put up with the noise any longer.
+alt: nothing beats => there's nothing like / nothing compares to
+mis: Nói "I can stop the film any time I want it" – thừa "it".
+prac: So sánh học online và học trực tiếp, kết thúc bằng "nothing beats...".
+
+### P1 p1-movies-04
+topic: movies
+q: Is there a film you would like to watch again?
+vi: Có bộ phim nào bạn muốn xem lại không?
+ask: Nêu tên phim, nội dung ngắn và lý do muốn xem lại.
+idea: Phim gia đình, phim kinh điển, phim có nhiều chi tiết.
+idea: Lý do: cảm xúc, chi tiết bị bỏ lỡ, kỷ niệm.
+dir: Phim nhiều tầng ý nghĩa | Inception – I'm sure I missed some details.
+dir: Phim kỷ niệm | A film I watched with my family years ago.
+plan: Phim nào | Tên + 1 câu nội dung.
+plan: Lý do | Vì sao muốn xem lại.
+ans:
+Yes, Inception. || Có, phim Inception.
+It's about people who can enter other people's dreams, and the [[plot]] is so complicated that I'm sure I missed a lot the first time. || Phim nói về những người có thể đi vào giấc mơ của người khác, và cốt truyện phức tạp đến mức tôi chắc chắn mình đã bỏ lỡ nhiều chi tiết ở lần xem đầu.
+I'd love to watch it again now that I know the [[twist]]. || Tôi rất muốn xem lại bây giờ khi đã biết tình tiết bất ngờ.
+why: Tóm tắt nội dung trong một câu, dùng "so... that..." giải thích lý do, và từ vựng chủ đề phim (plot, twist) chính xác.
+gram: It's about + N/people who... | Cách giới thiệu nội dung phim/sách. | It's about a girl who travels back in time.
+alt: plot => storyline
+mis: Nói "the film talks about..." – tự nhiên hơn: "the film is about...".
+prac: Giới thiệu một cuốn sách bạn muốn đọc lại với "It's about..." và "so... that...".
+
+### P1 p1-movies-05
+topic: movies
+q: Do you like watching films from other countries?
+vi: Bạn có thích xem phim nước ngoài không?
+ask: Nêu những nền điện ảnh bạn xem và lợi ích (văn hóa, ngôn ngữ).
+idea: Hàn Quốc, Mỹ, Nhật (anime), châu Âu.
+idea: Lợi ích: hiểu văn hóa, luyện tiếng Anh với phụ đề.
+dir: Có – học tiếng | Yes, it's a fun way to practise English.
+dir: Có – văn hóa | I enjoy learning about other cultures.
+plan: Có | Khẳng định.
+plan: Lợi ích | 1–2 lợi ích.
+ans:
+Yes, very much. || Có, rất thích.
+I watch a lot of British and American films with English [[subtitles]], which is a fun way to improve my listening. || Tôi xem nhiều phim Anh và Mỹ có phụ đề tiếng Anh, đó là cách vui để cải thiện kỹ năng nghe.
+I also enjoy Korean films because they give me an [[insight into]] a culture that's similar to ours in some ways but very different in others. || Tôi cũng thích phim Hàn vì chúng cho tôi cái nhìn sâu sắc về một nền văn hóa giống chúng ta ở một số mặt nhưng rất khác ở những mặt khác.
+why: Hai lợi ích khác nhau (ngôn ngữ, văn hóa), dùng "which" nối ý, và cấu trúc so sánh "similar... in some ways but very different in others".
+gram: similar to + N in some ways but different in others | So sánh có sắc thái. | City life is similar to village life in some ways but very different in others.
+alt: give me an insight into => help me understand / show me
+mis: Nói "foreign films" và "films of foreign" lẫn lộn – dùng "foreign films" hoặc "films from other countries".
+prac: Trả lời "Do you like food from other countries?" với hai lợi ích.
+
+### P1 p1-movies-06
+topic: movies
+q: Who is your favourite actor or actress?
+vi: Diễn viên nam/nữ bạn yêu thích là ai?
+ask: Nêu tên, vai diễn ấn tượng và lý do thích (diễn xuất, nhân cách).
+idea: Khả năng diễn đa dạng, vai diễn cụ thể.
+idea: Tính cách ngoài đời, hoạt động từ thiện.
+dir: Diễn xuất | I admire actors who can play very different roles.
+dir: Nhân cách | I like her as a person as well as an actress.
+plan: Tên | Nêu.
+plan: Lý do | Vai diễn + phẩm chất.
+ans:
+I really admire Tom Hanks. || Tôi thực sự ngưỡng mộ Tom Hanks.
+He's incredibly [[versatile]] – he can play a hero in one film and a completely ordinary man in the next, and he's always [[convincing]]. || Ông ấy cực kỳ đa năng – có thể đóng vai anh hùng trong phim này và một người đàn ông hoàn toàn bình thường ở phim tiếp theo, và luôn thuyết phục.
+He also seems like a genuinely kind person in real life. || Ngoài đời ông ấy cũng có vẻ là một người thực sự tử tế.
+why: Lý do dựa vào kỹ năng (versatile, convincing) có ví dụ đối lập, cộng thêm nhân cách – từ vựng mô tả diễn viên chính xác.
+gram: seem like + N | Có vẻ là... | She seems like a hard-working student.
+alt: versatile => able to play many kinds of roles
+mis: Nói "He acts very good" – phải là "very well".
+prac: Mô tả một ca sĩ/ diễn viên bạn thích bằng hai tính từ (ví dụ versatile, talented) và một ví dụ.
+
+### P1 p1-food-01
+topic: food
+q: What is your favourite food?
+vi: Món ăn yêu thích của bạn là gì?
+ask: Nêu món cụ thể, mô tả ngắn (nguyên liệu, hương vị) và lý do/kỷ niệm.
+idea: Món Việt: phở, bún chả, bánh xèo.
+idea: Lý do: hương vị, kỷ niệm gia đình.
+dir: Món Việt | It has to be bun cha.
+dir: Món nước ngoài | I'm a big fan of Japanese food, especially sushi.
+plan: Món ăn | Tên.
+plan: Mô tả + lý do | Hương vị, kỷ niệm.
+ans:
+It has to be bun cha. || Chắc chắn phải là bún chả.
+It's grilled pork served with rice noodles, fresh herbs and a [[sweet and sour]] dipping sauce. || Đó là thịt lợn nướng ăn kèm bún, rau thơm và nước chấm chua ngọt.
+I love the [[smoky flavour]] of the meat, and it reminds me of eating at street stalls with my dad when I was little. || Tôi thích hương vị khói của thịt nướng, và nó gợi tôi nhớ những lần cùng bố ăn ở các quán vỉa hè khi còn nhỏ.
+why: Mô tả món ăn bằng bị động rút gọn ("served with"), từ vựng hương vị cụ thể (smoky, sweet and sour) và kỷ niệm cá nhân – vượt qua kiểu trả lời "because it's delicious".
+gram: N + served with + N | Mô tả cách dọn món (rút gọn bị động). | rice served with fish sauce
+alt: It has to be => My absolute favourite is
+mis: Chỉ nói "because it's delicious" – quá chung chung.
+prac: Mô tả món ăn yêu thích: thành phần (served with...), hương vị (2 tính từ), kỷ niệm.
+
+### P1 p1-food-02
+topic: food
+q: Do you prefer eating at home or eating out?
+vi: Bạn thích ăn ở nhà hay ăn ngoài hơn?
+ask: So sánh hai lựa chọn: sức khỏe, chi phí, tiện lợi, trải nghiệm.
+idea: Ở nhà: lành mạnh, tiết kiệm, ấm cúng.
+idea: Ăn ngoài: tiện, đa dạng, không phải rửa bát.
+dir: Ở nhà | Home-cooked food, definitely.
+dir: Ăn ngoài | Eating out – I'm too busy to cook.
+plan: Lựa chọn | Nêu.
+plan: Lý do | So sánh.
+ans:
+On weekdays I usually eat out, because street food is cheap and I don't have time to cook. || Ngày thường tôi thường ăn ngoài, vì đồ ăn đường phố rẻ và tôi không có thời gian nấu.
+But I much prefer [[home-cooked]] meals, because they're healthier and I know exactly what [[goes into]] them. || Nhưng tôi thích bữa ăn nấu tại nhà hơn nhiều, vì chúng lành mạnh hơn và tôi biết chính xác những gì có trong đó.
+why: Phân biệt thói quen thực tế và sở thích thật – câu trả lời trung thực, logic; cụm "know exactly what goes into them" tự nhiên.
+gram: much prefer + N | "much" nhấn mạnh mức độ thích hơn. | I much prefer tea to coffee.
+alt: eat out => go out to eat / grab something outside
+mis: Nói "I prefer eat at home" – phải là "prefer eating" hoặc "prefer to eat".
+prac: Trả lời câu hỏi, phân biệt điều bạn thường làm và điều bạn thực sự thích.
+
+### P1 p1-food-03
+topic: food
+q: Is there any food you dislike?
+vi: Có món ăn nào bạn không thích không?
+ask: Nêu món không thích và lý do (mùi, kết cấu, trải nghiệm xấu).
+idea: Sầu riêng, mắm tôm, đồ cay, rau mùi.
+idea: Lý do: mùi vị, kết cấu.
+dir: Mùi | I can't stand durian – the smell is too strong.
+dir: Kết cấu | I'm not keen on anything slimy.
+plan: Món | Nêu.
+plan: Lý do | Cụ thể.
+ans:
+I'm not very [[fussy]], but I really can't eat durian. || Tôi không kén ăn lắm, nhưng tôi thực sự không ăn được sầu riêng.
+Everyone in my family loves it, but the smell is just too [[overpowering]] for me. || Cả nhà tôi đều thích nó, nhưng mùi của nó đơn giản là quá nồng đối với tôi.
+I've tried it a few times to [[give it a chance]], but I still can't get used to it. || Tôi đã thử vài lần để cho nó một cơ hội, nhưng vẫn không thể quen được.
+why: Câu đầu cân bằng (không kén ăn – nhưng...), lý do cụ thể và trải nghiệm đã thử – câu trả lời chân thật, từ vựng mô tả mùi vị chính xác.
+gram: I've tried + V-ing / to V | "tried to V" = cố gắng; "tried V-ing" = thử. | I've tried eating it with sticky rice.
+alt: fussy => a picky eater
+mis: Nói "I don't like durian because its smell is very strong smell" – lặp từ.
+prac: Nói về một món bạn không thích, có lý do và "I've tried... but...".
+
+### P1 p1-food-04
+topic: food
+q: Do you think people eat more healthily now than in the past?
+vi: Bạn có nghĩ ngày nay mọi người ăn uống lành mạnh hơn trước không?
+ask: Câu hỏi so sánh xu hướng – có thể trả lời hai chiều (nhận thức tăng nhưng đồ ăn nhanh cũng tăng).
+idea: Lành mạnh hơn: nhận thức, thông tin, phòng gym.
+idea: Kém hơn: đồ ăn nhanh, đồ uống có đường, giao đồ ăn.
+dir: Hai chiều | In some ways yes, in others no.
+dir: Kém hơn | Not really – fast food is everywhere.
+plan: Nhận định | Hai chiều.
+plan: Ví dụ | Mỗi chiều một ví dụ.
+ans:
+In some ways, yes. || Ở một số mặt thì có.
+People are much more [[health-conscious]] than before, and you see lots of salad bars and gyms in big cities. || Mọi người quan tâm đến sức khỏe hơn trước rất nhiều, và bạn có thể thấy nhiều quầy salad và phòng gym ở các thành phố lớn.
+But at the same time, food delivery apps have made [[junk food]] so easy to get that many young people eat it almost every day. || Nhưng đồng thời, các ứng dụng giao đồ ăn đã khiến đồ ăn nhanh dễ mua đến mức nhiều người trẻ ăn chúng gần như mỗi ngày.
+why: Câu trả lời hai chiều với "In some ways... But at the same time...", mỗi chiều có bằng chứng cụ thể – đây là kỹ năng cần cho cả Part 3.
+gram: make + O + adj + to V | Khiến cái gì trở nên... | Apps have made it easy to order food.
+alt: health-conscious => careful about their diet
+mis: Nói "eat more healthy" – phải dùng trạng từ "healthily".
+prac: Trả lời "Do people exercise more now than in the past?" theo khung hai chiều.
+
+### P1 p1-food-05
+topic: food
+q: What do you usually have for breakfast?
+vi: Bạn thường ăn sáng món gì?
+ask: Mô tả thói quen – hiện tại đơn; có thể so sánh ngày thường và cuối tuần.
+idea: Bánh mì, xôi, phở, ngũ cốc; ăn ở nhà hay mua đường.
+idea: Có bỏ bữa sáng không.
+dir: Vội | Usually something quick, like banh mi.
+dir: Bỏ bữa | To be honest, I often skip breakfast.
+plan: Món thường ăn | Nêu.
+plan: Thói quen/ngoại lệ | Khi nào khác.
+ans:
+On weekdays it's usually something quick, like a banh mi or sticky rice from a stall near my office. || Ngày thường thường là món gì đó nhanh gọn, như bánh mì hoặc xôi từ một quầy gần văn phòng.
+I know I shouldn't, but sometimes I [[skip breakfast]] altogether when I'm running late. || Tôi biết là không nên, nhưng đôi khi tôi bỏ bữa sáng hoàn toàn khi bị muộn.
+At weekends I [[take my time]] and have a bowl of pho with my family. || Cuối tuần tôi thong thả hơn và ăn một bát phở cùng gia đình.
+why: Đối chiếu ngày thường – cuối tuần, thừa nhận một thói quen xấu ("I know I shouldn't, but...") tạo câu trả lời tự nhiên, trung thực.
+gram: I know I shouldn't, but... | Thừa nhận điều chưa tốt – rất tự nhiên trong văn nói. | I know I shouldn't, but I check my phone in bed.
+alt: running late => in a hurry / short of time
+mis: Nói "I eat breakfast with banh mi" – nên nói "I have banh mi for breakfast".
+prac: Mô tả bữa trưa ngày thường và cuối tuần của bạn, dùng "take my time".
+
+### P1 p1-food-06
+topic: food
+q: Is there any food from your country that you would recommend to foreigners?
+vi: Có món ăn nào của đất nước bạn mà bạn muốn giới thiệu cho người nước ngoài không?
+ask: Giới thiệu món, mô tả và lý do người nước ngoài nên thử; có thể gợi ý nơi ăn.
+idea: Phở, bánh mì, gỏi cuốn, cà phê trứng.
+idea: Lý do: đặc trưng, dễ ăn, không quá cay.
+dir: Gỏi cuốn | Fresh spring rolls – they're light and healthy.
+dir: Cà phê trứng | Egg coffee, if you're in Hanoi.
+plan: Món | Nêu.
+plan: Mô tả + lý do | Vì sao hợp với khách nước ngoài.
+ans:
+I'd definitely recommend fresh spring rolls. || Tôi chắc chắn sẽ giới thiệu gỏi cuốn.
+They're made with shrimp, pork, herbs and noodles wrapped in rice paper, so they're light and [[packed with]] flavour. || Chúng được làm từ tôm, thịt lợn, rau thơm và bún cuốn trong bánh tráng, nên chúng nhẹ nhàng mà đậm đà hương vị.
+They're also a safe choice for people who aren't used to spicy food, and they [[give you a taste of]] how fresh Vietnamese cuisine is. || Chúng cũng là lựa chọn an toàn cho người chưa quen ăn cay, và cho bạn cảm nhận được ẩm thực Việt tươi ngon thế nào.
+why: Câu bị động "They're made with..." mô tả nguyên liệu chính xác; lý do được điều chỉnh theo người nghe là khách nước ngoài (không cay) – câu trả lời thể hiện sự tinh tế.
+gram: be made with + nguyên liệu | Mô tả thành phần món ăn. | This cake is made with coconut milk.
+alt: packed with flavour => full of flavour / really tasty
+mis: Nói "I recommend foreigners to eat..." – nên nói "I'd recommend that foreigners try..." hoặc "I'd recommend trying...".
+prac: Giới thiệu một món ăn quê bạn cho người nước ngoài: "They're made with..." + lý do phù hợp.

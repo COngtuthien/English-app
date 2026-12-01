@@ -1,0 +1,415 @@
+### T2 t2-ai-written-news
+topic: ai
+qtype: posneg
+title: News articles written by AI
+title_vi: Tin tức do AI viết
+q: Some news organisations are now using artificial intelligence to write news articles. Is this a positive or negative development?
+vi: Một số cơ quan báo chí hiện đang sử dụng trí tuệ nhân tạo để viết bài báo. Đây là xu hướng tích cực hay tiêu cực?
+ask: Dạng Positive/Negative. Phân biệt loại tin: tin dữ liệu (kết quả thể thao, chứng khoán, thời tiết) – AI làm tốt; tin điều tra, phân tích – cần nhà báo. Đánh giá: tích cực nếu AI hỗ trợ và minh bạch; tiêu cực nếu thay thế nhà báo và thiếu kiểm chứng.
+idea: Tích cực: nhanh, rẻ, tin dữ liệu chính xác, giải phóng nhà báo cho điều tra.
+idea: Tiêu cực: lỗi sai lan truyền, không kiểm chứng, mất việc, thiếu trách nhiệm, tin giả.
+idea: Điều kiện: ghi rõ bài do AI viết, biên tập viên kiểm tra.
+thesis: "I believe it is a positive development when AI handles routine, data-based reports under human supervision, but a negative one if it replaces journalists in investigative and sensitive reporting."
+plan: Mở bài | Paraphrase + đánh giá có điều kiện.
+plan: Thân bài 1 | Mặt tích cực.
+plan: Thân bài 2 | Mặt tiêu cực.
+plan: Kết bài | Đánh giá + điều kiện.
+para: Thân bài 1 | For simple, data-based stories, AI offers clear advantages. | Tích cực. | Báo cáo kết quả bóng đá, giá cổ phiếu, thời tiết nhanh và chính xác; giải phóng nhà báo cho công việc sâu. | Tóm tắt kết quả hàng trăm trận bóng địa phương mỗi cuối tuần. | Lợi ích có điều kiện.
+para: Thân bài 2 | However, using AI for more complex reporting is risky. | Tiêu cực. | AI không phỏng vấn nhân chứng, không phát hiện sự giả dối; có thể "bịa" chi tiết; ai chịu trách nhiệm; mất niềm tin; mất việc. | Bài báo AI viết sai tên người trong vụ tai nạn. | Lý do tiêu cực.
+ans:
+From football results to weather updates, a growing number of news stories are now produced partly or entirely by computer programs. || Từ kết quả bóng đá đến cập nhật thời tiết, ngày càng nhiều tin tức được tạo ra một phần hoặc toàn bộ bởi các chương trình máy tính. || Mở bài với ví dụ cụ thể.
+{thesis}In my view, this is a positive development when AI is used for routine, [[data-driven]] reports under human supervision, but a negative one if it replaces journalists in investigative and sensitive reporting. || Theo tôi, đây là xu hướng tích cực khi AI được dùng cho những bản tin thường lệ dựa trên dữ liệu dưới sự giám sát của con người, nhưng là tiêu cực nếu nó thay thế nhà báo trong các bài điều tra và chủ đề nhạy cảm. || Thesis đánh giá có điều kiện rõ ràng.
+
+{topic}For simple, data-based stories, AI offers clear advantages. || Với những tin đơn giản dựa trên dữ liệu, AI mang lại lợi ích rõ ràng. || Câu chủ đề tích cực.
+Reports on stock prices, sports results or election counts follow [[predictable]] patterns, so a program can produce them within seconds and with fewer [[typing errors]] than a tired reporter. || Bản tin về giá cổ phiếu, kết quả thể thao hay kiểm phiếu bầu cử theo khuôn mẫu dễ đoán, nên một chương trình có thể tạo ra chúng trong vài giây và ít lỗi đánh máy hơn một phóng viên mệt mỏi. || Lợi ích tốc độ và chính xác.
+A local newspaper could, for example, publish short reports on hundreds of amateur football matches every weekend, which would be impossible for a small team of human writers. || Ví dụ, một tờ báo địa phương có thể đăng bản tin ngắn về hàng trăm trận bóng nghiệp dư mỗi cuối tuần, điều không thể với một nhóm nhỏ người viết. || Ví dụ giả định cụ thể.
+More importantly, automating these routine tasks frees journalists to spend more time on [[in-depth]] stories that require interviews and judgement. || Quan trọng hơn, tự động hóa những việc thường lệ này giúp nhà báo có thêm thời gian cho những bài viết chuyên sâu đòi hỏi phỏng vấn và khả năng phán đoán. || Lợi ích then chốt.
+
+{topic}However, using AI for more complex reporting is risky. || Tuy nhiên, dùng AI cho những bài báo phức tạp hơn là rủi ro. || Câu chủ đề tiêu cực.
+A program cannot visit the scene of an accident, interview witnesses or notice when an official is not telling the truth. || Một chương trình không thể đến hiện trường tai nạn, phỏng vấn nhân chứng hay nhận ra khi một quan chức không nói thật. || Giới hạn của AI.
+Current AI tools can also produce [[plausible]] but incorrect details, and if these are published without checking, false information can spread rapidly under the name of a trusted newspaper. || Các công cụ AI hiện nay cũng có thể tạo ra chi tiết nghe hợp lý nhưng sai, và nếu chúng được đăng mà không kiểm tra, thông tin sai có thể lan nhanh dưới danh nghĩa một tờ báo uy tín. || Rủi ro thông tin sai.
+In that case, it is unclear who should be held responsible, and readers' trust in the media could be seriously damaged. || Khi đó, không rõ ai phải chịu trách nhiệm, và niềm tin của độc giả vào báo chí có thể bị tổn hại nghiêm trọng. || Hệ quả về trách nhiệm và niềm tin.
+There is also a danger that news organisations will use AI mainly to cut costs, reducing the number of reporters who [[hold the powerful to account]]. || Cũng có nguy cơ các cơ quan báo chí dùng AI chủ yếu để cắt giảm chi phí, làm giảm số phóng viên có vai trò giám sát những người có quyền lực. || Rủi ro xã hội.
+
+{conclusion}[[In conclusion]], AI can make news production faster and allow journalists to focus on more valuable work, which is a positive change. || Tóm lại, AI có thể giúp sản xuất tin tức nhanh hơn và cho phép nhà báo tập trung vào công việc giá trị hơn, đó là thay đổi tích cực. || Kết luận phần tích cực.
+However, this is only true if AI-written articles are clearly labelled, checked by editors and limited to [[routine]] reporting, rather than replacing human journalism altogether. || Tuy nhiên, điều này chỉ đúng nếu các bài do AI viết được ghi nhãn rõ ràng, được biên tập viên kiểm tra và giới hạn ở tin tức thường lệ, thay vì thay thế hoàn toàn báo chí do con người thực hiện. || Điều kiện.
+parans: Mở bài: ví dụ cụ thể; thesis đánh giá tích cực/tiêu cực theo loại tin và mức giám sát.
+parans: Thân bài 1: lợi ích với tin dữ liệu – tốc độ, chính xác, quy mô (ví dụ báo địa phương), giải phóng nhà báo.
+parans: Thân bài 2: rủi ro với tin phức tạp – không thể điều tra, chi tiết sai, trách nhiệm và niềm tin, cắt giảm phóng viên.
+parans: Kết bài: kết luận tích cực có ba điều kiện.
+why: Bài viết phân biệt hai loại tin để đưa ra đánh giá có điều kiện nhưng vẫn rõ ràng. Lập luận "giải phóng nhà báo" ở thân bài 1 và "cắt giảm phóng viên" ở thân bài 2 tạo đối xứng thú vị – cùng công nghệ, hai cách dùng. Ví dụ giả định, không bịa số liệu.
+gram: From X to Y, ... | Mở bài liệt kê phạm vi. | From banks to hospitals, AI is everywhere.
+gram: frees + O + to + V | Giải phóng ai để làm gì. | Dishwashers free parents to spend time with children.
+gram: it is unclear who should be + V3 | Câu hỏi gián tiếp. | It is unclear who should be blamed.
+gram: rather than + V-ing + altogether | Thay vì hoàn toàn. | Reduce sugar rather than giving it up altogether.
+alt: news organisations => media companies / newspapers
+alt: write news articles => produce news stories
+alt: positive or negative development => beneficial or harmful trend
+mis: Đánh giá một chiều mà không phân biệt loại tin.
+mis: Khẳng định "AI always makes mistakes" – quá mức.
+mis: Viết "a news article written by AI are" – sai hòa hợp.
+prac: Tự viết (40 phút): "Some companies now use AI to answer customer questions instead of human staff. Is this a positive or negative development?"
+
+### T2 t2-climate-urban-heat
+topic: climate
+qtype: problem
+title: Heatwaves in cities
+title_vi: Nắng nóng cực đoan ở thành phố
+q: Heatwaves are becoming more frequent and more intense in many cities. What problems does this cause, and what can be done to reduce its effects?
+vi: Các đợt nắng nóng ngày càng thường xuyên và gay gắt hơn ở nhiều thành phố. Điều này gây ra những vấn đề gì, và có thể làm gì để giảm tác động của nó?
+ask: Dạng Problem – Solution. Vấn đề: sức khỏe (người già, lao động ngoài trời), tiêu thụ điện, năng suất; "hiệu ứng đảo nhiệt đô thị". Giải pháp: cây xanh, mái nhà sáng màu, giờ làm việc linh hoạt, trung tâm làm mát công cộng, cảnh báo sớm.
+idea: Sức khỏe: say nắng, người già, trẻ nhỏ, lao động ngoài trời.
+idea: Điện: điều hòa quá tải lưới điện, mất điện.
+idea: Giải pháp dài hạn: cây xanh, vật liệu phản xạ nhiệt; ngắn hạn: điểm làm mát, đổi giờ làm.
+thesis: "Heatwaves threaten health, strain power supplies and reduce productivity, but cities can adapt through greener design and practical emergency measures."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Vấn đề.
+plan: Thân bài 2 | Giải pháp dài hạn + ngắn hạn.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The most serious problem is the danger to people's health. | Vấn đề. | Say nắng, mất nước – người già, lao động ngoài trời; điều hòa quá tải lưới điện; năng suất giảm. | Công nhân xây dựng làm việc dưới nắng giữa trưa. | Vấn đề ba tầng.
+para: Thân bài 2 | Cities can reduce these effects through both long-term planning and short-term measures. | Giải pháp. | Cây xanh, mặt nước, mái sáng màu chống đảo nhiệt; quy định giờ làm ngoài trời; điểm làm mát công cộng; cảnh báo sớm. | Thư viện mở cửa làm điểm làm mát. | Hai cấp độ giải pháp.
+ans:
+In recent summers, many cities have experienced long periods of extreme heat, and scientists expect such heatwaves to become even more common as the climate warms. || Trong những mùa hè gần đây, nhiều thành phố đã trải qua những đợt nóng cực đoan kéo dài, và các nhà khoa học dự đoán những đợt nắng nóng như vậy sẽ còn phổ biến hơn khi khí hậu ấm lên. || Mở bài bối cảnh – "expect" thận trọng.
+{thesis}These heatwaves threaten public health, place great [[strain]] on electricity supplies and reduce productivity, but cities can adapt through greener design and practical emergency measures. || Những đợt nắng nóng này đe dọa sức khỏe cộng đồng, gây áp lực lớn lên nguồn cung cấp điện và làm giảm năng suất, nhưng các thành phố có thể thích ứng nhờ thiết kế xanh hơn và các biện pháp khẩn cấp thiết thực. || Thesis báo trước ba vấn đề và hai nhóm giải pháp.
+
+{topic}The most serious problem is the danger to people's health. || Vấn đề nghiêm trọng nhất là mối nguy hiểm đối với sức khỏe con người. || Câu chủ đề.
+Extreme heat can cause [[heatstroke]] and dehydration, and elderly people, young children and those with heart conditions are particularly at risk. || Nắng nóng cực đoan có thể gây say nắng và mất nước, và người cao tuổi, trẻ nhỏ cùng những người mắc bệnh tim đặc biệt có nguy cơ. || Tác động sức khỏe – nhóm dễ tổn thương.
+People who work outdoors, such as construction workers and street vendors, may have little choice but to keep working in dangerous temperatures. || Những người làm việc ngoài trời, như công nhân xây dựng và người bán hàng rong, có thể gần như không có lựa chọn nào khác ngoài tiếp tục làm việc trong nhiệt độ nguy hiểm. || Nhóm lao động.
+At the same time, millions of air conditioners running at once can overload the [[power grid]], leading to blackouts just when people need cooling most. || Đồng thời, hàng triệu máy điều hòa chạy cùng lúc có thể làm quá tải lưới điện, dẫn đến mất điện đúng lúc mọi người cần làm mát nhất. || Vấn đề 2: điện – nghịch lý.
+Heat also makes people tired and less able to concentrate, which reduces productivity in offices and schools. || Nắng nóng cũng khiến con người mệt mỏi và kém tập trung, làm giảm năng suất ở văn phòng và trường học. || Vấn đề 3.
+
+{topic}Cities can reduce these effects through both long-term planning and short-term measures. || Các thành phố có thể giảm những tác động này thông qua cả quy hoạch dài hạn lẫn biện pháp ngắn hạn. || Câu chủ đề giải pháp.
+In the long term, planting more trees, creating parks and lakes, and using light-coloured roofs and pavements can reduce the [[urban heat island]] effect, in which concrete and asphalt absorb heat and release it at night. || Về lâu dài, trồng thêm cây, tạo công viên và hồ nước, và sử dụng mái nhà, vỉa hè sáng màu có thể giảm hiệu ứng đảo nhiệt đô thị, trong đó bê tông và nhựa đường hấp thụ nhiệt rồi tỏa ra vào ban đêm. || Giải pháp dài hạn – giải thích khái niệm.
+In the short term, authorities can issue [[heat warnings]], require employers to give outdoor workers longer breaks or change their working hours, and open air-conditioned public buildings, such as libraries, as [[cooling centres]]. || Trong ngắn hạn, chính quyền có thể phát cảnh báo nắng nóng, yêu cầu người sử dụng lao động cho công nhân làm ngoài trời nghỉ lâu hơn hoặc đổi giờ làm, và mở các tòa nhà công cộng có điều hòa, như thư viện, làm điểm làm mát. || Ba giải pháp ngắn hạn – đối ứng vấn đề sức khỏe.
+Improving the energy efficiency of buildings would also reduce pressure on the power grid. || Nâng cao hiệu quả năng lượng của các tòa nhà cũng sẽ giảm áp lực lên lưới điện. || Giải pháp đối ứng vấn đề điện.
+
+{conclusion}[[In conclusion]], more frequent heatwaves endanger vulnerable people, overload electricity systems and reduce productivity. || Tóm lại, các đợt nắng nóng thường xuyên hơn đe dọa những người dễ bị tổn thương, làm quá tải hệ thống điện và giảm năng suất. || Tóm tắt vấn đề.
+By making cities greener in the long term and protecting people during [[extreme weather]] in the short term, governments can help urban residents [[adapt to]] a hotter climate. || Bằng cách làm cho thành phố xanh hơn về lâu dài và bảo vệ người dân trong thời tiết cực đoan về ngắn hạn, chính phủ có thể giúp cư dân đô thị thích ứng với khí hậu nóng hơn. || Tóm tắt giải pháp.
+parans: Mở bài: bối cảnh với động từ thận trọng; thesis báo trước ba vấn đề và hai nhóm giải pháp.
+parans: Thân bài 1: ba vấn đề – sức khỏe (nhóm dễ tổn thương, lao động ngoài trời), lưới điện quá tải (nghịch lý), năng suất giảm.
+parans: Thân bài 2: giải pháp dài hạn (cây xanh, vật liệu sáng màu – giải thích đảo nhiệt) và ngắn hạn (cảnh báo, giờ làm, điểm làm mát, hiệu quả năng lượng).
+parans: Kết bài: tóm tắt vấn đề và giải pháp.
+why: Bài viết phân tích vấn đề nhiều tầng với chi tiết nghịch lý (mất điện đúng lúc cần làm mát nhất), giải pháp chia hai cấp độ thời gian và giải thích thuật ngữ "urban heat island" – thể hiện hiểu biết chuyên sâu. Mọi giải pháp đối ứng một vấn đề.
+gram: expect + O + to + V | Dự đoán điều gì sẽ xảy ra. | Experts expect prices to rise.
+gram: have little choice but to + V | Gần như không có lựa chọn ngoài. | We had little choice but to wait.
+gram: just when + S + V + most | Đúng lúc cần nhất. | The car broke down just when we needed it most.
+gram: in which + S + V (giải thích khái niệm) | Mệnh đề quan hệ định nghĩa. | the greenhouse effect, in which gases trap heat
+alt: heatwaves => periods of extreme heat
+alt: more frequent and more intense => happening more often and more severely
+alt: reduce its effects => limit the impact
+mis: Đưa nhiệt độ kỷ lục cụ thể không có nguồn.
+mis: Chỉ đề xuất "people should use air conditioners" – làm trầm trọng vấn đề điện.
+mis: Viết "heatwave make people tired" – sai hòa hợp.
+prac: Tự viết (40 phút): "Flooding is becoming a serious problem in many cities. What are the causes, and what can be done to reduce it?"
+
+### T2 t2-crime-sentences-rehab
+topic: crime
+qtype: discuss
+title: Longer prison sentences or rehabilitation?
+title_vi: Án tù dài hơn hay cải tạo phục hồi?
+q: Some people think that longer prison sentences are the best way to reduce crime, while others believe that rehabilitation programmes are more effective. Discuss both views and give your own opinion.
+vi: Một số người cho rằng án tù dài hơn là cách tốt nhất để giảm tội phạm, trong khi những người khác tin rằng các chương trình cải tạo phục hồi hiệu quả hơn. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss. Án dài: răn đe, cách ly người nguy hiểm, công lý cho nạn nhân. Cải tạo: giảm tái phạm, giáo dục nghề, chi phí thấp hơn về lâu dài. Ý kiến: kết hợp – tội nghiêm trọng cần án phù hợp, nhưng mọi tù nhân nên được cải tạo.
+idea: Án dài: bảo vệ xã hội, răn đe, công bằng với nạn nhân.
+idea: Cải tạo: hầu hết tù nhân sẽ ra tù; học nghề, tư vấn giảm tái phạm.
+idea: Án dài tốn kém, môi trường tù có thể biến người phạm tội nhẹ thành tội phạm chuyên nghiệp.
+thesis: "While serious offenders must be kept away from the public, I believe rehabilitation does more to reduce crime in the long term."
+plan: Mở bài | Paraphrase + ý kiến.
+plan: Thân bài 1 | Quan điểm án dài.
+plan: Thân bài 2 | Quan điểm cải tạo + ý kiến.
+plan: Kết bài | Kết hợp.
+para: Thân bài 1 | Supporters of longer sentences argue that they protect the public and deter crime. | Quan điểm 1. | Người nguy hiểm bị cách ly; nguy cơ án nặng làm người ta suy nghĩ; công lý cho nạn nhân. | Kẻ phạm tội bạo lực không thể gây hại khi ở tù. | Trình bày công bằng.
+para: Thân bài 2 | On the other hand, those who favour rehabilitation point out that most prisoners will eventually be released. | Quan điểm 2 + ý kiến. | Học nghề, giáo dục, tư vấn giúp tìm việc khi ra tù; án dài không có cải tạo dễ dẫn đến tái phạm; tốn kém. | Tù nhân học nghề sửa xe, có việc sau khi ra tù. | Ý kiến riêng.
+ans:
+How to reduce crime is one of the most important questions for any society, and opinions are divided between those who favour tougher punishment and those who support [[rehabilitation]]. || Làm thế nào để giảm tội phạm là một trong những câu hỏi quan trọng nhất với mọi xã hội, và ý kiến chia rẽ giữa những người ủng hộ hình phạt nghiêm khắc hơn và những người ủng hộ cải tạo phục hồi. || Mở bài paraphrase.
+{thesis}While I agree that dangerous offenders must be kept away from the public, I believe rehabilitation does more to reduce crime in the long term. || Dù tôi đồng ý rằng những kẻ phạm tội nguy hiểm phải bị cách ly khỏi công chúng, tôi tin cải tạo phục hồi có tác dụng giảm tội phạm hơn về lâu dài. || Thesis rõ ràng.
+
+{topic}Supporters of longer sentences argue that they protect the public and [[deter]] potential criminals. || Những người ủng hộ án tù dài hơn lập luận rằng chúng bảo vệ công chúng và răn đe những kẻ có thể phạm tội. || Câu chủ đề quan điểm 1.
+A violent offender who is in prison simply cannot harm anyone in the community, and the longer they stay there, the longer society is safe from them. || Một kẻ phạm tội bạo lực đang ở trong tù đơn giản là không thể gây hại cho ai trong cộng đồng, và họ ở đó càng lâu thì xã hội càng an toàn lâu hơn. || Lý do 1: cách ly.
+They also believe that the threat of a long sentence makes people [[think twice]] before committing a crime. || Họ cũng tin rằng nguy cơ bị án dài khiến người ta suy nghĩ kỹ trước khi phạm tội. || Lý do 2: răn đe.
+In addition, victims and their families often feel that a long sentence is the only way to see [[justice]] done. || Ngoài ra, nạn nhân và gia đình họ thường cảm thấy án dài là cách duy nhất để thấy công lý được thực thi. || Lý do 3: công lý.
+
+{topic}On the other hand, those who favour rehabilitation point out that the vast majority of prisoners will eventually be released. || Mặt khác, những người ủng hộ cải tạo chỉ ra rằng đại đa số tù nhân cuối cùng sẽ được thả. || Câu chủ đề quan điểm 2.
+If they leave prison with no skills, no job and stronger links to other criminals, they are likely to [[reoffend]], whatever the length of their sentence. || Nếu họ ra tù mà không có kỹ năng, không việc làm và có quan hệ mật thiết hơn với tội phạm khác, họ có khả năng tái phạm, bất kể bản án dài bao lâu. || Lập luận then chốt.
+By contrast, prisoners who receive education, [[vocational training]] and counselling – learning to repair motorbikes, for example – have a real chance of finding work and building a different life. || Ngược lại, những tù nhân được giáo dục, đào tạo nghề và tư vấn – chẳng hạn học sửa xe máy – có cơ hội thực sự tìm được việc và xây dựng một cuộc sống khác. || Cơ chế hiệu quả của cải tạo.
+I find this argument more convincing, partly because keeping people in prison for many years is extremely expensive, and that money could be used more effectively. || Tôi thấy lập luận này thuyết phục hơn, một phần vì giam người trong tù nhiều năm cực kỳ tốn kém, và số tiền đó có thể được dùng hiệu quả hơn. || Ý kiến riêng + lý do bổ sung.
+
+{conclusion}[[In conclusion]], longer sentences may be necessary to protect the public from the most dangerous criminals, and they matter to victims. || Tóm lại, án dài hơn có thể cần thiết để bảo vệ công chúng khỏi những tội phạm nguy hiểm nhất, và chúng có ý nghĩa với nạn nhân. || Thừa nhận quan điểm 1.
+However, since most offenders return to society, I believe that giving them the skills and support to live [[law-abiding]] lives is the more effective way to reduce crime overall. || Tuy nhiên, vì hầu hết người phạm tội đều trở lại xã hội, tôi tin rằng trang bị cho họ kỹ năng và sự hỗ trợ để sống tuân thủ pháp luật là cách hiệu quả hơn để giảm tội phạm nói chung. || Ý kiến với lý do then chốt.
+parans: Mở bài: paraphrase; thesis thừa nhận cần cách ly người nguy hiểm nhưng ủng hộ cải tạo.
+parans: Thân bài 1: ba lý do án dài – cách ly, răn đe, công lý cho nạn nhân.
+parans: Thân bài 2: lập luận cải tạo – hầu hết tù nhân sẽ được thả, nguy cơ tái phạm, cơ chế giáo dục nghề – và ý kiến với lý do chi phí.
+parans: Kết bài: thừa nhận vai trò án dài và khẳng định ý kiến.
+why: Bài viết trình bày công bằng hai quan điểm và ý kiến dựa trên lập luận then chốt "hầu hết tù nhân sẽ ra tù" – lập luận logic khó bác bỏ. Thesis và kết bài nhất quán, thừa nhận phần đúng của bên kia.
+gram: the longer + S + V, the longer + S + V | So sánh kép. | The longer you wait, the harder it gets.
+gram: think twice before + V-ing | Suy nghĩ kỹ trước khi. | Think twice before spending all your savings.
+gram: whatever the length of + N | Bất kể. | Whatever the cost, we must act.
+gram: since + mệnh đề, I believe that + mệnh đề | Lý do trong kết luận. | Since most students work, classes should be online.
+alt: longer prison sentences => harsher punishments / tougher sentencing
+alt: rehabilitation programmes => schemes to help offenders change
+alt: reduce crime => cut crime rates
+mis: Không nêu ý kiến hoặc ý kiến mâu thuẫn giữa các đoạn.
+mis: Đưa tỷ lệ tái phạm cụ thể không có nguồn.
+mis: Viết "prisoner should be rehabilitate" – thiếu "-d" và số nhiều.
+prac: Tự viết (40 phút): "Some people think that young offenders should be punished in the same way as adults, while others believe they should be treated differently. Discuss both views and give your own opinion."
+
+### T2 t2-edu-gap-year
+topic: education
+qtype: mixed
+title: Taking a gap year before university
+title_vi: Nghỉ một năm trước khi vào đại học
+q: In some countries, young people take a year off between finishing school and starting university, to work or travel. What are the benefits of this? Should more students in your country do this?
+vi: Ở một số quốc gia, người trẻ nghỉ một năm giữa lúc tốt nghiệp phổ thông và bắt đầu đại học, để làm việc hoặc đi du lịch. Lợi ích của việc này là gì? Có nên khuyến khích nhiều học sinh ở nước bạn làm vậy không?
+ask: Dạng hỗn hợp (lợi ích + quan điểm liên hệ quốc gia). Câu 1: lợi ích (trưởng thành, kinh nghiệm, rõ định hướng, tiết kiệm tiền). Câu 2: liên hệ Việt Nam – văn hóa coi trọng học liên tục, lo "tụt lại"; ý kiến có điều kiện.
+idea: Lợi ích: hiểu bản thân, chọn ngành đúng; kỹ năng sống, làm việc; tiết kiệm tiền học.
+idea: Việt Nam: áp lực thi cử, cha mẹ lo con "mất năm"; chi phí du lịch.
+idea: Ý kiến: có, nếu có kế hoạch rõ ràng (làm việc, tình nguyện), không phải chỉ nghỉ ngơi.
+thesis: "A gap year can help young people mature and choose the right course, and I believe more Vietnamese students should consider one, provided it is carefully planned."
+plan: Mở bài | Paraphrase + trả lời ngắn.
+plan: Thân bài 1 | Lợi ích.
+plan: Thân bài 2 | Liên hệ Việt Nam + ý kiến có điều kiện.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The main benefit of a gap year is that it gives young people time to understand themselves. | Lợi ích. | Ít áp lực, khám phá sở thích, chọn ngành chính xác; làm việc học kỹ năng, quản lý tiền; tự lập. | Học sinh làm tình nguyện ở trường vùng cao rồi quyết định học sư phạm. | Trả lời câu 1.
+para: Thân bài 2 | In Vietnam, however, gap years are still rare. | Liên hệ + ý kiến. | Áp lực học liên tục, sợ tụt lại bạn bè; chi phí; nhưng nhiều sinh viên chọn sai ngành; nên khuyến khích có kế hoạch. | Sinh viên bỏ ngành sau năm nhất. | Trả lời câu 2.
+ans:
+In countries such as Britain and Australia, it is fairly common for school leavers to spend a year working, volunteering or travelling before they begin university. || Ở những nước như Anh và Úc, việc học sinh tốt nghiệp phổ thông dành một năm để làm việc, tình nguyện hoặc du lịch trước khi vào đại học khá phổ biến. || Mở bài paraphrase.
+{thesis}A [[gap year]] can help young people mature and choose the right course, and I believe more students in Vietnam should consider one, provided that it is carefully planned. || Một năm nghỉ có thể giúp người trẻ trưởng thành và chọn đúng ngành học, và tôi tin nhiều học sinh ở Việt Nam nên cân nhắc điều này, với điều kiện nó được lên kế hoạch cẩn thận. || Thesis trả lời cả hai câu hỏi.
+
+{topic}The main benefit of a gap year is that it gives young people time to understand themselves. || Lợi ích chính của một năm nghỉ là nó cho người trẻ thời gian để hiểu bản thân. || Câu chủ đề lợi ích.
+After years of intense study, many eighteen-year-olds have little idea what they actually enjoy, and a year of different experiences can help them discover it. || Sau nhiều năm học hành căng thẳng, nhiều người mười tám tuổi gần như không biết mình thực sự thích gì, và một năm với những trải nghiệm khác nhau có thể giúp họ khám phá điều đó. || Lợi ích 1: hiểu bản thân.
+A student who volunteers at a school in a mountain village, for instance, might realise that she wants to become a teacher. || Ví dụ, một học sinh làm tình nguyện ở một trường làng vùng núi có thể nhận ra rằng mình muốn trở thành giáo viên. || Ví dụ giả định.
+Working also teaches practical skills that school does not, such as dealing with customers, managing money and being on time, so students often start university more [[mature]] and [[motivated]]. || Làm việc cũng dạy những kỹ năng thực tế mà trường học không dạy, như tiếp xúc khách hàng, quản lý tiền bạc và đúng giờ, nên sinh viên thường bước vào đại học trưởng thành và có động lực hơn. || Lợi ích 2: kỹ năng sống.
+Some can also save money to help pay their [[tuition fees]]. || Một số còn có thể tiết kiệm tiền để giúp trả học phí. || Lợi ích 3: tài chính.
+
+{topic}In Vietnam, however, gap years are still rare. || Tuy nhiên, ở Việt Nam, năm nghỉ vẫn còn hiếm. || Câu chủ đề phần 2.
+Many parents worry that a year away from study will make their children [[fall behind]] their classmates, and there is strong social pressure to go straight from school to university. || Nhiều phụ huynh lo rằng một năm rời xa việc học sẽ khiến con mình tụt lại so với bạn cùng lớp, và có áp lực xã hội lớn phải đi thẳng từ phổ thông lên đại học. || Rào cản văn hóa.
+Yet it is common for students to realise after their first year that they have chosen the wrong subject, which wastes both time and money. || Tuy vậy, việc sinh viên nhận ra sau năm thứ nhất rằng mình đã chọn sai ngành là điều phổ biến, gây lãng phí cả thời gian lẫn tiền bạc. || Phản biện rào cản.
+For this reason, I believe more students should be encouraged to take a gap year, as long as it has a clear purpose, such as a job, an [[internship]] or volunteering, rather than simply a long holiday. || Vì lý do này, tôi tin nên khuyến khích nhiều học sinh nghỉ một năm hơn, miễn là năm đó có mục đích rõ ràng, như đi làm, thực tập hay tình nguyện, thay vì chỉ là một kỳ nghỉ dài. || Ý kiến có điều kiện.
+Universities could support this by allowing students to [[defer]] their places for a year. || Các trường đại học có thể hỗ trợ bằng cách cho phép sinh viên bảo lưu suất học trong một năm. || Giải pháp hỗ trợ.
+
+{conclusion}[[In conclusion]], a gap year can help young people discover their interests, develop practical skills and begin university with greater maturity. || Tóm lại, một năm nghỉ có thể giúp người trẻ khám phá sở thích, phát triển kỹ năng thực tế và bước vào đại học với sự trưởng thành hơn. || Tóm tắt lợi ích.
+Although it is not yet common in Vietnam, I believe it deserves more support, provided that students use the year productively rather than treating it as an extended holiday. || Dù điều này chưa phổ biến ở Việt Nam, tôi tin nó xứng đáng được ủng hộ nhiều hơn, với điều kiện học sinh sử dụng năm đó hiệu quả thay vì coi đó là một kỳ nghỉ kéo dài. || Ý kiến nhất quán.
+parans: Mở bài: bối cảnh quốc tế; thesis trả lời cả lợi ích và ý kiến có điều kiện.
+parans: Thân bài 1: ba lợi ích – hiểu bản thân (ví dụ chọn nghề), kỹ năng sống, tài chính.
+parans: Thân bài 2: liên hệ Việt Nam – rào cản văn hóa, phản biện (chọn sai ngành), ý kiến có điều kiện và gợi ý bảo lưu.
+parans: Kết bài: tóm tắt lợi ích và ý kiến.
+why: Đề hỗn hợp yêu cầu trả lời hai câu khác loại (lợi ích + ý kiến liên hệ quốc gia); bài viết dành mỗi thân bài cho một câu. Phần liên hệ Việt Nam thể hiện hiểu biết văn hóa (áp lực "tụt lại"), và ý kiến có điều kiện rõ ràng cùng giải pháp thực tế (bảo lưu).
+gram: it is fairly common for + O + to + V | Mô tả tình trạng phổ biến. | It is fairly common for students to work part-time.
+gram: have little idea what + S + V | Gần như không biết. | Many voters have little idea what the policy means.
+gram: Yet it is common for + O + to + V | "Yet" mở đầu phản biện. | Yet it is common for plans to change.
+gram: as long as it has + N, rather than simply + N | Điều kiện + đối lập. | Travel is useful as long as it has a purpose, rather than simply being a holiday.
+alt: take a year off => have a gap year / take a break from study
+alt: school leavers => students who have just finished school
+alt: Should more students do this? => Is it a good idea for more students?
+mis: Chỉ trả lời câu hỏi thứ nhất, bỏ phần liên hệ quốc gia.
+mis: Viết "gap-year make students mature" – sai hòa hợp.
+mis: Không nêu điều kiện, khiến ý kiến quá đơn giản.
+prac: Tự viết (40 phút): "Some students choose to work part-time while studying at university. What are the advantages of this? Should all students do it?"
+
+### T2 t2-tech-online-fraud
+topic: technology
+qtype: problem
+title: The rise of online fraud
+title_vi: Sự gia tăng của lừa đảo trực tuyến
+q: Online fraud is becoming more common in many countries. What problems does this cause for individuals and society, and what measures could be taken to tackle it?
+vi: Lừa đảo trực tuyến ngày càng phổ biến ở nhiều quốc gia. Điều này gây ra những vấn đề gì cho cá nhân và xã hội, và có thể áp dụng biện pháp nào để đối phó?
+ask: Dạng Problem – Solution với hai cấp độ vấn đề: cá nhân và xã hội. Giải pháp từ nhiều bên: ngân hàng, nhà mạng, chính phủ, giáo dục người dân.
+idea: Cá nhân: mất tiền tiết kiệm, căng thẳng, xấu hổ; người già dễ bị nhắm.
+idea: Xã hội: mất niềm tin vào ngân hàng số, thương mại điện tử; chi phí điều tra.
+idea: Giải pháp: ngân hàng phát hiện giao dịch bất thường; nhà mạng chặn số giả; luật xử phạt; giáo dục người dân.
+thesis: "Online fraud causes financial and emotional harm and weakens trust in digital services, but it can be reduced if banks, phone companies, governments and citizens all play their part."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Vấn đề cá nhân và xã hội.
+plan: Thân bài 2 | Giải pháp nhiều bên.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | For individuals, the consequences of online fraud can be devastating. | Vấn đề. | Mất tiền tiết kiệm, căng thẳng, xấu hổ; người già bị nhắm; xã hội mất niềm tin vào dịch vụ số, chi phí. | Người hưu trí mất tiền tiết kiệm vì cuộc gọi giả danh ngân hàng. | Hai cấp độ.
+para: Thân bài 2 | Tackling the problem requires cooperation between several groups. | Giải pháp. | Ngân hàng phát hiện bất thường, chậm chuyển khoản lớn; nhà mạng chặn số giả; luật và hợp tác quốc tế; giáo dục cộng đồng. | Ngân hàng giữ giao dịch lớn bất thường để xác minh. | Giải pháp nhiều bên.
+ans:
+As more people bank, shop and communicate online, criminals have found increasingly [[sophisticated]] ways to trick them out of their money. || Khi ngày càng nhiều người giao dịch ngân hàng, mua sắm và liên lạc trực tuyến, tội phạm đã tìm ra những cách ngày càng tinh vi để lừa lấy tiền của họ. || Mở bài bối cảnh.
+{thesis}Online fraud causes serious financial and emotional harm to individuals and weakens trust in digital services, but it can be reduced if banks, phone companies, governments and ordinary citizens all play their part. || Lừa đảo trực tuyến gây tổn hại nghiêm trọng về tài chính và tinh thần cho cá nhân và làm suy yếu niềm tin vào các dịch vụ số, nhưng có thể được giảm bớt nếu ngân hàng, nhà mạng, chính phủ và người dân đều làm phần việc của mình. || Thesis báo trước hai cấp độ vấn đề và bốn bên giải pháp.
+
+{topic}For individuals, the consequences of online fraud can be [[devastating]]. || Với cá nhân, hậu quả của lừa đảo trực tuyến có thể rất nặng nề. || Câu chủ đề vấn đề cá nhân.
+Victims may lose their life savings in a few minutes, for example after receiving a convincing call from someone pretending to be a bank employee. || Nạn nhân có thể mất toàn bộ tiền tiết kiệm cả đời chỉ trong vài phút, ví dụ sau khi nhận một cuộc gọi đầy thuyết phục từ kẻ giả danh nhân viên ngân hàng. || Ví dụ cụ thể.
+Elderly people, who are often less familiar with technology, are frequent targets, and many feel too embarrassed to report what happened. || Người cao tuổi, vốn thường ít quen thuộc với công nghệ, là mục tiêu thường xuyên, và nhiều người cảm thấy quá xấu hổ để trình báo sự việc. || Nhóm dễ tổn thương + vấn đề tâm lý.
+For society as a whole, widespread fraud makes people [[reluctant]] to use online banking and shopping, which slows the development of the [[digital economy]]. || Đối với toàn xã hội, lừa đảo tràn lan khiến mọi người ngại sử dụng ngân hàng và mua sắm trực tuyến, làm chậm sự phát triển của kinh tế số. || Vấn đề xã hội 1.
+It also costs police and banks considerable time and money to investigate. || Nó cũng khiến cảnh sát và ngân hàng tốn đáng kể thời gian và tiền bạc để điều tra. || Vấn đề xã hội 2.
+
+{topic}Tackling the problem requires cooperation between several groups. || Giải quyết vấn đề đòi hỏi sự hợp tác giữa nhiều bên. || Câu chủ đề giải pháp.
+Banks can use software to detect unusual transactions and temporarily hold large transfers until the customer has confirmed them, which gives victims time to realise they are being cheated. || Ngân hàng có thể dùng phần mềm phát hiện giao dịch bất thường và tạm giữ những khoản chuyển tiền lớn cho đến khi khách hàng xác nhận, giúp nạn nhân có thời gian nhận ra mình đang bị lừa. || Giải pháp 1: ngân hàng.
+Phone companies should block calls from numbers that have been [[spoofed]] to look like official ones. || Nhà mạng nên chặn các cuộc gọi từ những số bị giả mạo để trông giống số chính thức. || Giải pháp 2: nhà mạng.
+Governments need strong laws and must work with other countries, since many fraud networks operate across borders. || Chính phủ cần luật mạnh và phải hợp tác với các nước khác, vì nhiều đường dây lừa đảo hoạt động xuyên biên giới. || Giải pháp 3: chính phủ.
+Finally, [[public awareness]] campaigns – on television, in schools and through community groups – can teach people simple rules, such as never sharing one-time passwords. || Cuối cùng, các chiến dịch nâng cao nhận thức cộng đồng – trên truyền hình, ở trường học và qua các nhóm cộng đồng – có thể dạy mọi người những quy tắc đơn giản, như không bao giờ chia sẻ mật khẩu dùng một lần. || Giải pháp 4: giáo dục.
+
+{conclusion}[[In conclusion]], online fraud can ruin individuals financially and emotionally and damage trust in digital services. || Tóm lại, lừa đảo trực tuyến có thể hủy hoại cá nhân về tài chính lẫn tinh thần và làm tổn hại niềm tin vào dịch vụ số. || Tóm tắt vấn đề.
+Smarter banking systems, action by phone companies, international [[law enforcement]] and better public education together offer the best protection. || Hệ thống ngân hàng thông minh hơn, hành động của nhà mạng, thực thi pháp luật quốc tế và giáo dục cộng đồng tốt hơn cùng nhau mang lại sự bảo vệ tốt nhất. || Tóm tắt giải pháp.
+parans: Mở bài: bối cảnh; thesis báo trước hai cấp độ vấn đề và bốn bên giải pháp.
+parans: Thân bài 1: vấn đề cá nhân (mất tiền, nhóm dễ tổn thương, xấu hổ) và xã hội (niềm tin vào kinh tế số, chi phí điều tra).
+parans: Thân bài 2: bốn giải pháp từ bốn bên – ngân hàng, nhà mạng, chính phủ, giáo dục cộng đồng.
+parans: Kết bài: tóm tắt vấn đề và giải pháp.
+why: Bài viết đáp ứng đúng yêu cầu "individuals and society" bằng hai cấp độ vấn đề, và giải pháp từ bốn bên cụ thể với cơ chế rõ ràng (tạm giữ giao dịch lớn cho nạn nhân thời gian nhận ra). Không đưa số liệu thiệt hại bịa.
+gram: trick + O + out of + N | Lừa ai lấy mất gì. | They tricked him out of his savings.
+gram: too + adj + to + V | Quá... đến mức không thể. | Many victims are too ashamed to report it.
+gram: until + S + has + V3 | Cho đến khi đã... | Payment is held until the buyer has confirmed it.
+gram: since + mệnh đề (lý do) | Vì (lý do đã biết). | We must cooperate, since the problem is global.
+alt: online fraud => internet scams / cybercrime
+alt: tackle it => combat it / deal with it
+alt: individuals and society => people and the community as a whole
+mis: Chỉ nêu vấn đề cá nhân, quên "society".
+mis: Đưa số tiền thiệt hại do lừa đảo không có nguồn.
+mis: Viết "frauds" – thường dùng "fraud" không đếm được hoặc "scams".
+prac: Tự viết (40 phút): "Cyberbullying is becoming a serious problem among teenagers. What problems does it cause, and what can schools and parents do about it?"
+
+### T2 t2-gov-online-services
+topic: government
+qtype: advdis
+title: Government services moving online
+title_vi: Dịch vụ công chuyển sang trực tuyến
+q: Many governments are moving public services, such as paying taxes and applying for documents, online. Do the advantages of this outweigh the disadvantages?
+vi: Nhiều chính phủ đang chuyển các dịch vụ công, như nộp thuế và xin cấp giấy tờ, lên trực tuyến. Lợi ích của việc này có lớn hơn bất lợi không?
+ask: Dạng Advantages vs disadvantages. Lợi: tiết kiệm thời gian, giảm giấy tờ, minh bạch, giảm tiêu cực. Hại: người già, vùng sâu không có internet; bảo mật dữ liệu; lỗi hệ thống. Kết luận: lợi lớn hơn nếu giữ phương án trực tiếp.
+idea: Lợi: không xếp hàng, làm 24/7, ít giấy tờ, minh bạch.
+idea: Hại: loại trừ người không dùng công nghệ; dữ liệu bị tấn công; sự cố hệ thống.
+idea: Điều kiện: duy trì quầy trực tiếp, hỗ trợ người già, bảo mật.
+thesis: "The advantages outweigh the disadvantages, as long as governments keep an offline option and protect citizens' data."
+plan: Mở bài | Paraphrase + lợi lớn hơn có điều kiện.
+plan: Thân bài 1 | Lợi ích.
+plan: Thân bài 2 | Bất lợi + cách khắc phục.
+plan: Kết bài | Kết luận.
+para: Thân bài 1 | The most obvious advantage is convenience. | Lợi ích. | Không phải nghỉ làm xếp hàng; 24/7; ít giấy tờ, chi phí hành chính giảm; minh bạch, giảm cơ hội tiêu cực. | Gia hạn giấy tờ trên điện thoại trong mười phút. | Lợi ích nhiều tầng.
+para: Thân bài 2 | However, moving services online also creates risks. | Bất lợi. | Người già, vùng sâu không có internet bị loại trừ; dữ liệu cá nhân tập trung là mục tiêu tấn công; sự cố hệ thống. Khắc phục: giữ quầy trực tiếp, nhân viên hỗ trợ, tiêu chuẩn bảo mật. | Người cao tuổi không có điện thoại thông minh. | Bất lợi có thể quản lý.
+ans:
+From paying taxes to renewing identity cards, more and more interactions with the government can now be completed on a computer or smartphone. || Từ nộp thuế đến gia hạn căn cước, ngày càng nhiều thủ tục với chính quyền giờ có thể hoàn thành trên máy tính hoặc điện thoại thông minh. || Mở bài với ví dụ.
+{thesis}I believe the advantages of this development outweigh the disadvantages, as long as governments keep an offline option for those who need it and protect citizens' [[personal data]]. || Tôi tin lợi ích của xu hướng này lớn hơn bất lợi, miễn là chính phủ giữ phương án trực tiếp cho những người cần và bảo vệ dữ liệu cá nhân của công dân. || Thesis kết luận có điều kiện.
+
+{topic}The most obvious advantage is convenience. || Lợi ích rõ ràng nhất là sự tiện lợi. || Câu chủ đề lợi ích.
+Instead of taking a day off work to queue at a government office, people can complete many [[procedures]] in a few minutes at any time of day. || Thay vì nghỉ làm một ngày để xếp hàng ở cơ quan nhà nước, mọi người có thể hoàn thành nhiều thủ tục trong vài phút vào bất kỳ thời điểm nào trong ngày. || Lợi ích 1: thời gian.
+Online systems also reduce paperwork and [[administrative costs]], since fewer staff are needed to process forms by hand. || Hệ thống trực tuyến cũng giảm giấy tờ và chi phí hành chính, vì cần ít nhân viên hơn để xử lý hồ sơ thủ công. || Lợi ích 2: chi phí.
+Moreover, when every step of an application is recorded and can be tracked, the process becomes more [[transparent]], leaving less room for delays or requests for unofficial payments. || Hơn nữa, khi mọi bước của hồ sơ đều được ghi lại và có thể theo dõi, quy trình trở nên minh bạch hơn, ít chỗ cho sự chậm trễ hay đòi hỏi những khoản tiền không chính thức. || Lợi ích 3: minh bạch – lợi ích xã hội quan trọng.
+
+{topic}However, moving services online also creates risks. || Tuy nhiên, chuyển dịch vụ lên trực tuyến cũng tạo ra rủi ro. || Câu chủ đề bất lợi.
+Many elderly people, as well as those living in remote areas without reliable internet, may find it difficult or impossible to use these systems, so they could be [[excluded]] from essential services. || Nhiều người cao tuổi, cũng như những người sống ở vùng xa không có internet ổn định, có thể thấy khó hoặc không thể sử dụng các hệ thống này, nên họ có thể bị loại khỏi các dịch vụ thiết yếu. || Bất lợi 1: loại trừ.
+In addition, storing large amounts of personal information in one place makes government databases an attractive target for [[hackers]]. || Ngoài ra, lưu trữ lượng lớn thông tin cá nhân ở một nơi khiến cơ sở dữ liệu của chính phủ trở thành mục tiêu hấp dẫn với tin tặc. || Bất lợi 2: bảo mật.
+Technical failures can also leave citizens unable to complete urgent tasks. || Sự cố kỹ thuật cũng có thể khiến người dân không thể hoàn thành những việc cấp bách. || Bất lợi 3.
+These problems are serious, but they can be managed by keeping some in-person service counters, providing staff to help people who struggle with technology, and investing in strong [[cybersecurity]]. || Những vấn đề này nghiêm trọng, nhưng có thể được kiểm soát bằng cách giữ một số quầy dịch vụ trực tiếp, bố trí nhân viên hỗ trợ những người gặp khó khăn với công nghệ, và đầu tư vào an ninh mạng vững chắc. || Câu then chốt cho kết luận.
+
+{conclusion}[[In conclusion]], online public services save time and money and make government processes more transparent. || Tóm lại, dịch vụ công trực tuyến tiết kiệm thời gian, tiền bạc và giúp quy trình hành chính minh bạch hơn. || Tóm tắt lợi ích.
+Because the main disadvantages can be reduced through offline alternatives, personal support and good security, I believe the benefits clearly outweigh the drawbacks. || Vì những bất lợi chính có thể được giảm thiểu thông qua phương án trực tiếp, hỗ trợ cá nhân và bảo mật tốt, tôi tin lợi ích rõ ràng lớn hơn hạn chế. || Kết luận có lý do so sánh.
+parans: Mở bài: ví dụ cụ thể; thesis kết luận lợi lớn hơn với hai điều kiện.
+parans: Thân bài 1: ba lợi ích – thời gian, chi phí hành chính, minh bạch.
+parans: Thân bài 2: ba bất lợi – loại trừ, bảo mật, sự cố – và cách quản lý từng bất lợi.
+parans: Kết bài: tóm tắt và kết luận so sánh.
+why: Bài viết so sánh thực sự: lợi ích mang tính hệ thống (minh bạch, giảm tiêu cực) trong khi bất lợi có thể khắc phục bằng biện pháp cụ thể – cơ sở cho kết luận "outweigh". Diễn đạt "unofficial payments" tế nhị khi nói về tiêu cực.
+gram: Instead of + V-ing, S + can + V | Thay vì. | Instead of driving, you can take the metro.
+gram: leaving less room for + N | Mệnh đề phân từ chỉ kết quả. | Clear rules leave less room for mistakes.
+gram: make + N + an attractive target for + N | Khiến điều gì trở thành mục tiêu. | Cash makes small shops an easy target for thieves.
+gram: can be managed by + V-ing | Có thể được kiểm soát bằng cách. | Stress can be managed by exercising regularly.
+alt: public services => government services
+alt: online => digital / on the internet
+alt: outweigh => are more significant than
+mis: Không đưa ra kết luận so sánh.
+mis: Bỏ qua nhóm người không dùng được công nghệ.
+mis: Viết "informations" – không đếm được.
+prac: Tự viết (40 phút): "Many hospitals now require patients to book appointments online. Do the advantages of this outweigh the disadvantages?"
+
+### T2 t2-transport-older-drivers
+topic: transport
+qtype: opinion
+title: Should older drivers retake their driving test?
+title_vi: Người lái xe lớn tuổi có nên thi lại bằng lái?
+q: Some people believe that drivers over the age of seventy should be required to retake their driving test every few years. To what extent do you agree or disagree?
+vi: Một số người tin rằng người lái xe trên bảy mươi tuổi nên được yêu cầu thi lại bằng lái vài năm một lần. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion. Đồng ý: an toàn (thị lực, phản xạ giảm). Phản đối: phân biệt tuổi tác; nhiều người già lái an toàn; người trẻ gây nhiều tai nạn. Hướng: đồng ý kiểm tra sức khỏe định kỳ cho mọi tài xế, không chỉ dựa trên tuổi.
+idea: Thị lực, thính lực, phản xạ có thể giảm theo tuổi.
+idea: Nhưng tuổi không quyết định khả năng; người trẻ thiếu kinh nghiệm cũng rủi ro.
+idea: Giải pháp: khám sức khỏe định kỳ, kiểm tra thị lực cho mọi người lái xe; hỗ trợ đi lại cho người không còn lái.
+thesis: "I partly agree: regular checks are reasonable, but they should focus on health and ability rather than age alone."
+plan: Mở bài | Paraphrase + đồng ý một phần.
+plan: Thân bài 1 | Lý do đồng ý.
+plan: Thân bài 2 | Vì sao không nên dựa vào tuổi + giải pháp.
+plan: Kết bài | Nhắc lại.
+para: Thân bài 1 | There are understandable reasons for testing older drivers. | Lý do đồng ý. | Thị lực, phản xạ có thể giảm; một số người không nhận ra; tai nạn ảnh hưởng người khác. | Người lái không nhìn rõ biển báo ban đêm. | Thừa nhận.
+para: Thân bài 2 | However, focusing on age alone is both unfair and incomplete. | Phản đối một phần. | Khả năng khác nhau giữa người cùng tuổi; tài xế trẻ ít kinh nghiệm cũng nguy hiểm; mất bằng lái khiến người già cô lập; giải pháp: kiểm tra sức khỏe cho mọi tài xế, hỗ trợ giao thông công cộng. | Người bảy mươi lăm tuổi lái an toàn hơn thanh niên mới có bằng. | Lý do chính.
+ans:
+As populations age, the number of elderly people who still drive is increasing, and some argue that drivers over seventy should have to prove their ability regularly. || Khi dân số già đi, số người cao tuổi vẫn lái xe đang tăng lên, và một số người cho rằng tài xế trên bảy mươi tuổi nên phải chứng minh khả năng của mình thường xuyên. || Mở bài bối cảnh.
+{thesis}I partly agree with this idea, because regular checks are sensible, but I believe they should be based on health and ability rather than age alone. || Tôi đồng ý một phần với ý kiến này, vì kiểm tra định kỳ là hợp lý, nhưng tôi tin chúng nên dựa trên sức khỏe và năng lực thay vì chỉ dựa vào tuổi tác. || Thesis đồng ý một phần.
+
+{topic}There are understandable reasons for testing older drivers. || Có những lý do dễ hiểu cho việc kiểm tra tài xế lớn tuổi. || Câu chủ đề.
+As people age, their eyesight, hearing and [[reaction times]] may gradually [[decline]], and some conditions, such as poor night vision, develop so slowly that drivers do not notice them. || Khi con người già đi, thị lực, thính lực và thời gian phản xạ có thể giảm dần, và một số tình trạng, như kém thị lực ban đêm, phát triển chậm đến mức người lái không nhận ra. || Lý do sinh lý – "may" thận trọng.
+Since a single mistake on the road can injure other people, it seems reasonable to check that drivers are still [[fit to drive]]. || Vì một lỗi duy nhất trên đường có thể gây thương tích cho người khác, việc kiểm tra xem tài xế có còn đủ khả năng lái xe hay không có vẻ hợp lý. || Lý do an toàn công cộng.
+
+{topic}However, focusing on age alone is both unfair and incomplete. || Tuy nhiên, chỉ tập trung vào tuổi tác vừa bất công vừa chưa đầy đủ. || Câu chủ đề phản đối một phần.
+People age very differently; a healthy seventy-five-year-old with decades of experience may be a much safer driver than an eighteen-year-old who has just passed the test. || Con người già đi rất khác nhau; một người bảy mươi lăm tuổi khỏe mạnh với hàng chục năm kinh nghiệm có thể là tài xế an toàn hơn nhiều so với một thanh niên mười tám tuổi vừa thi đỗ. || Lý do 1: khác biệt cá nhân.
+Indeed, young and inexperienced drivers are often considered one of the highest-risk groups on the road. || Thực ra, tài xế trẻ và thiếu kinh nghiệm thường được coi là một trong những nhóm có nguy cơ cao nhất trên đường. || Lý do 2 – "often considered" thận trọng.
+Losing a licence can also leave older people [[isolated]], especially in [[rural areas]] with poor public transport. || Mất bằng lái cũng có thể khiến người cao tuổi bị cô lập, đặc biệt ở vùng nông thôn có giao thông công cộng kém. || Lý do 3: hệ quả xã hội.
+A fairer approach would be regular eyesight and health checks for all drivers, perhaps becoming more frequent with age, together with better transport options for those who can no longer drive. || Một cách tiếp cận công bằng hơn là kiểm tra thị lực và sức khỏe định kỳ cho mọi tài xế, có lẽ dày hơn theo độ tuổi, cùng với những lựa chọn đi lại tốt hơn cho những người không còn lái được. || Giải pháp thay thế.
+
+{conclusion}[[In conclusion]], while it is sensible to make sure older drivers are still safe on the road, I do not believe that forcing everyone over seventy to retake a full driving test is the right solution. || Tóm lại, dù việc đảm bảo tài xế lớn tuổi vẫn an toàn trên đường là hợp lý, tôi không tin buộc mọi người trên bảy mươi thi lại toàn bộ bài thi lái xe là giải pháp đúng. || Nhắc lại quan điểm.
+Health-based checks for drivers of all ages would improve [[road safety]] more fairly and effectively, without [[discriminating|discriminate]] against older people. || Kiểm tra dựa trên sức khỏe cho tài xế ở mọi lứa tuổi sẽ cải thiện an toàn giao thông công bằng và hiệu quả hơn, mà không phân biệt đối xử với người cao tuổi. || Giải pháp tổng hợp.
+parans: Mở bài: bối cảnh già hóa; thesis đồng ý một phần – kiểm tra nên dựa trên sức khỏe chứ không chỉ tuổi.
+parans: Thân bài 1: hai lý do đồng ý – suy giảm sinh lý khó nhận ra, an toàn công cộng.
+parans: Thân bài 2: ba lý do không dựa vào tuổi – khác biệt cá nhân, tài xế trẻ cũng rủi ro, cô lập xã hội – và giải pháp kiểm tra sức khỏe cho mọi người.
+parans: Kết bài: nhắc lại quan điểm và giải pháp công bằng.
+why: Bài viết đồng ý mục tiêu (an toàn) nhưng phản biện tiêu chí (tuổi), dùng so sánh mạnh (người 75 tuổi vs người 18 tuổi), ngôn ngữ thận trọng và đề xuất giải pháp công bằng hơn – trả lời "to what extent" chính xác.
+gram: develop so slowly that + mệnh đề | Mức độ dẫn đến kết quả. | The change happened so slowly that nobody noticed.
+gram: be considered one of the + so sánh nhất | Được coi là một trong những. | It is considered one of the safest cities.
+gram: leave + O + adj | Khiến ai ở trạng thái nào. | The news left her speechless.
+gram: without + V-ing + against + N | Mà không phân biệt đối xử. | Hire people based on skills without discriminating against anyone.
+alt: retake their driving test => be tested again
+alt: drivers over the age of seventy => elderly drivers / drivers in their seventies
+alt: To what extent => How far
+mis: Quy chụp "old people are bad drivers".
+mis: Đưa tỷ lệ tai nạn theo độ tuổi không có nguồn.
+mis: Viết "drivers over 70 years" – thiếu "old" hoặc dùng "over the age of seventy".
+prac: Tự viết (40 phút): "Some people think that the minimum age for driving should be raised to twenty-one. To what extent do you agree or disagree?"
+
+### T2 t2-media-paid-news
+topic: media
+qtype: discuss
+title: Should online news be free or paid?
+title_vi: Tin tức trực tuyến nên miễn phí hay trả phí?
+q: Some people think that online news should be free for everyone, while others believe that people should pay for high-quality journalism. Discuss both views and give your own opinion.
+vi: Một số người cho rằng tin tức trực tuyến nên miễn phí cho mọi người, trong khi những người khác tin rằng mọi người nên trả tiền cho báo chí chất lượng cao. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss. Miễn phí: quyền tiếp cận thông tin, công bằng, chống tin giả (tin thật bị chặn sau tường phí còn tin giả miễn phí). Trả phí: báo chí chất lượng tốn kém, quảng cáo làm giảm chất lượng (giật tít), độc lập. Ý kiến: mô hình kết hợp.
+idea: Miễn phí: thông tin là quyền; người nghèo không bị loại trừ; tin thật cần cạnh tranh với tin giả miễn phí.
+idea: Trả phí: điều tra tốn tiền; quảng cáo dẫn đến giật tít; độc lập khỏi nhà quảng cáo.
+idea: Kết hợp: tin thiết yếu miễn phí, phân tích sâu trả phí; giá rẻ cho sinh viên.
+thesis: "I believe a mixed model is best: essential news should remain free, while readers who value in-depth journalism should help to pay for it."
+plan: Mở bài | Paraphrase + ý kiến.
+plan: Thân bài 1 | Quan điểm miễn phí.
+plan: Thân bài 2 | Quan điểm trả phí + ý kiến.
+plan: Kết bài | Mô hình kết hợp.
+para: Thân bài 1 | Those who believe news should be free argue that access to information is a basic right. | Quan điểm 1. | Công dân cần thông tin để ra quyết định; tường phí loại trừ người nghèo; tin giả miễn phí lan rộng nếu tin thật bị khóa. | Thông tin về dịch bệnh hay thiên tai phải đến với mọi người. | Trình bày công bằng.
+para: Thân bài 2 | On the other hand, supporters of paid journalism point out that good reporting is expensive. | Quan điểm 2 + ý kiến. | Phóng viên, điều tra dài tháng; phụ thuộc quảng cáo dẫn đến giật tít; trả phí giúp độc lập. Ý kiến: kết hợp. | Một cuộc điều tra kéo dài nhiều tháng. | Ý kiến riêng.
+ans:
+As newspapers have moved online, the question of who should pay for journalism has become increasingly important. || Khi báo chí chuyển lên trực tuyến, câu hỏi ai nên trả tiền cho báo chí ngày càng trở nên quan trọng. || Mở bài bối cảnh.
+{thesis}In my opinion, a mixed model is best: essential news should remain free for everyone, while readers who value [[in-depth]] reporting should help to pay for it. || Theo tôi, mô hình kết hợp là tốt nhất: tin tức thiết yếu nên tiếp tục miễn phí cho mọi người, trong khi độc giả coi trọng báo chí chuyên sâu nên góp phần chi trả. || Thesis kết hợp rõ ràng.
+
+{topic}Those who believe news should be free argue that [[access to information]] is a basic right in a democratic society. || Những người tin rằng tin tức nên miễn phí lập luận rằng quyền tiếp cận thông tin là quyền cơ bản trong một xã hội dân chủ. || Câu chủ đề quan điểm 1.
+Citizens need accurate news to make decisions about their health, their money and their votes, and putting it behind a [[paywall]] would exclude people who cannot afford subscriptions. || Công dân cần tin tức chính xác để đưa ra quyết định về sức khỏe, tiền bạc và lá phiếu của mình, và đặt tin tức sau tường phí sẽ loại trừ những người không đủ tiền đăng ký. || Lý do 1: quyền và công bằng.
+During a natural disaster or an outbreak of disease, for example, reliable information must reach everyone immediately. || Ví dụ, trong một thiên tai hay một đợt bùng phát dịch bệnh, thông tin đáng tin cậy phải đến với mọi người ngay lập tức. || Ví dụ thuyết phục.
+There is also a concern that if serious journalism is locked away while misleading content remains free, many people will simply read the free [[misinformation]] instead. || Cũng có lo ngại rằng nếu báo chí nghiêm túc bị khóa lại trong khi nội dung sai lệch vẫn miễn phí, nhiều người sẽ đơn giản đọc thông tin sai miễn phí thay vào đó. || Lý do 2: cạnh tranh với tin giả.
+
+{topic}On the other hand, supporters of paid journalism point out that good reporting is expensive. || Mặt khác, những người ủng hộ báo chí trả phí chỉ ra rằng làm báo tốt rất tốn kém. || Câu chủ đề quan điểm 2.
+An investigation into corruption or pollution may take a team of reporters several months, and someone has to pay their salaries. || Một cuộc điều tra về tham nhũng hay ô nhiễm có thể mất nhiều tháng của cả một nhóm phóng viên, và phải có người trả lương cho họ. || Lý do 1: chi phí.
+When news websites depend entirely on advertising, they are under pressure to attract as many clicks as possible, which encourages [[clickbait]] headlines and shallow stories. || Khi các trang tin hoàn toàn phụ thuộc vào quảng cáo, họ chịu áp lực thu hút càng nhiều lượt nhấp càng tốt, điều khuyến khích những tiêu đề giật tít và bài viết hời hợt. || Lý do 2: chất lượng.
+Reader payments, by contrast, allow newspapers to remain [[independent]] of advertisers and focus on quality. || Ngược lại, tiền độc giả trả cho phép báo chí độc lập với nhà quảng cáo và tập trung vào chất lượng. || Lý do 3: độc lập.
+I find both arguments convincing, which is why I support a combination: basic news and public safety information free for all, with in-depth analysis funded by subscriptions, ideally offered at reduced prices for students. || Tôi thấy cả hai lập luận đều thuyết phục, đó là lý do tôi ủng hộ sự kết hợp: tin tức cơ bản và thông tin an toàn công cộng miễn phí cho tất cả, với phân tích chuyên sâu được tài trợ bằng phí đăng ký, lý tưởng là có giá ưu đãi cho sinh viên. || Ý kiến riêng cụ thể.
+
+{conclusion}[[In conclusion]], free news protects everyone's right to information, while paid journalism provides the funding needed for independent, high-quality reporting. || Tóm lại, tin tức miễn phí bảo vệ quyền tiếp cận thông tin của mọi người, trong khi báo chí trả phí cung cấp nguồn tài chính cần thiết cho báo chí độc lập, chất lượng cao. || Tóm tắt hai quan điểm.
+A model that keeps essential information free but asks readers to support deeper journalism seems the fairest and most [[sustainable]] solution. || Một mô hình giữ thông tin thiết yếu miễn phí nhưng đề nghị độc giả ủng hộ báo chí chuyên sâu có vẻ là giải pháp công bằng và bền vững nhất. || Ý kiến nhất quán.
+parans: Mở bài: bối cảnh; thesis đề xuất mô hình kết hợp.
+parans: Thân bài 1: hai lý do miễn phí – quyền tiếp cận thông tin (ví dụ thiên tai), cạnh tranh với tin giả.
+parans: Thân bài 2: ba lý do trả phí – chi phí điều tra, quảng cáo dẫn đến giật tít, độc lập – và ý kiến kết hợp cụ thể.
+parans: Kết bài: tóm tắt hai quan điểm và mô hình kết hợp.
+why: Bài viết trình bày hai quan điểm với lý do mạnh (lý do "tin giả miễn phí" là điểm tinh tế ít người nghĩ tới), và ý kiến kết hợp không mơ hồ mà cụ thể hóa thành mô hình (thiết yếu miễn phí, chuyên sâu trả phí, ưu đãi sinh viên).
+gram: the question of who should + V + has become + adj | Mệnh đề danh từ trong cụm danh từ. | The question of who should pay has become urgent.
+gram: someone has to + V | Phải có ai đó làm gì. | Someone has to clean up.
+gram: be under pressure to + V | Chịu áp lực phải. | Students are under pressure to get high scores.
+gram: which is why + S + V | Đó là lý do. | Both sides have a point, which is why I support a compromise.
+alt: online news should be free => news websites should not charge readers
+alt: pay for high-quality journalism => fund serious reporting
+alt: Discuss both views => Consider both opinions
+mis: Chỉ trình bày một quan điểm.
+mis: Ý kiến kết hợp quá mơ hồ ("both are good").
+mis: Viết "a news" – "news" không đếm được.
+prac: Tự viết (40 phút): "Some people think that museums should charge entrance fees, while others think they should be free. Discuss both views and give your own opinion."

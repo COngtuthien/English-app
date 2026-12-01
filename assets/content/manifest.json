@@ -1,0 +1,26 @@
+{
+ "format": "ielts-lesson-manifest",
+ "packs": [
+  {
+   "id": "speaking-core",
+   "version": 10,
+   "file": "assets/content/packs/speaking-core.json",
+   "lessons": 462,
+   "content_hash": "8dd82a3a84bf96d7a43cce63c028af343e7fcf0804c55fa6f341cc736219d353"
+  },
+  {
+   "id": "writing-core",
+   "version": 8,
+   "file": "assets/content/packs/writing-core.json",
+   "lessons": 174,
+   "content_hash": "d4a94437978e83cc0cc6577c5209da6c97af28183e4d8c0d3b872b2c30b941fa"
+  },
+  {
+   "id": "forecast-2026-q4",
+   "version": 8,
+   "file": "assets/content/packs/forecast-2026-q4.json",
+   "lessons": 52,
+   "content_hash": "f5ed906aa64bccccc14400ce5e14ca67dad92839418b97e46a8c0c13588ec0d8"
+  }
+ ]
+}

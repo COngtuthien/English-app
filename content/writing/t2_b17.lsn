@@ -1,0 +1,319 @@
+### T2 t2-urban-air-pollution
+topic: environment
+qtype: problem
+title: Air pollution in cities
+title_vi: Ô nhiễm không khí ở thành phố
+q: Air pollution has become a serious problem in many large cities. What problems does it cause, and what measures could be taken to improve air quality?
+vi: Ô nhiễm không khí đã trở thành một vấn đề nghiêm trọng ở nhiều thành phố lớn. Nó gây ra những vấn đề gì, và có thể áp dụng biện pháp nào để cải thiện chất lượng không khí?
+ask: Dạng Problem – Solution. Vấn đề: sức khỏe (hô hấp, tim mạch – rào đón), trẻ em và người già dễ tổn thương, chi phí y tế, giảm chất lượng sống và thu hút đầu tư/du lịch. Giải pháp: giao thông công cộng sạch, xe điện, tiêu chuẩn khí thải, kiểm soát công trình xây dựng và đốt rơm rạ, cây xanh, cảnh báo cho người dân.
+idea: Nguồn: xe máy, ô tô, nhà máy, công trường, đốt rơm rạ, đun than.
+idea: Vấn đề: bệnh hô hấp; trẻ em, người già, người có bệnh nền.
+idea: Vấn đề: chi phí y tế, nghỉ học nghỉ làm; mất hấp dẫn du lịch.
+idea: Giải pháp: metro, xe buýt điện, kiểm định khí thải.
+idea: Giải pháp: che chắn công trường, cấm đốt rơm; ứng dụng chỉ số chất lượng không khí.
+thesis: "Polluted air damages people's health and lowers the quality of city life, but it can be reduced by cleaner transport, stricter controls on industry and construction, and better public information."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Vấn đề.
+plan: Thân bài 2 | Giải pháp.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The most serious consequence is the effect on public health. | Vấn đề. | Bệnh hô hấp, tim mạch; nhóm dễ tổn thương; chi phí y tế; chất lượng sống, du lịch. | Trẻ em phải ở trong lớp vào những ngày ô nhiễm. | Phân tích hậu quả.
+para: Thân bài 2 | Several measures could improve air quality. | Giải pháp. | Giao thông sạch; tiêu chuẩn khí thải, kiểm soát công trường và đốt rơm; thông tin chỉ số không khí. | Xe buýt điện, che chắn công trình. | Giải pháp theo nguồn ô nhiễm.
+ans:
+On many days of the year, the skyline of some large cities is hidden behind a grey haze, and residents check air quality apps as routinely as weather forecasts. || Vào nhiều ngày trong năm, đường chân trời của một số thành phố lớn bị che khuất sau một lớp sương mù xám, và người dân kiểm tra ứng dụng chất lượng không khí thường xuyên như xem dự báo thời tiết. || Mở bài bằng hình ảnh.
+{thesis}Polluted air damages people's health and lowers the quality of city life, but I believe it can be reduced by cleaner transport, stricter controls on industry and construction, and better public information. || Không khí ô nhiễm gây hại cho sức khỏe con người và làm giảm chất lượng sống ở thành phố, nhưng tôi tin rằng nó có thể được giảm bớt nhờ giao thông sạch hơn, kiểm soát chặt chẽ hơn đối với công nghiệp và xây dựng, và thông tin công cộng tốt hơn. || Thesis: vấn đề + ba giải pháp.
+
+{topic}The most serious consequence is the effect on [[public health]]. || Hậu quả nghiêm trọng nhất là tác động đến sức khỏe cộng đồng. || Câu chủ đề vấn đề.
+Breathing polluted air over long periods is widely linked to [[respiratory]] illnesses such as asthma, as well as to heart disease. || Hít thở không khí ô nhiễm trong thời gian dài thường được liên hệ với các bệnh hô hấp như hen suyễn, cũng như bệnh tim. || Vấn đề 1: sức khỏe (rào đón).
+Children, elderly people and those with existing health conditions are especially [[vulnerable]], and on the worst days schools may keep pupils indoors during break time. || Trẻ em, người cao tuổi và những người có bệnh nền đặc biệt dễ bị tổn thương, và vào những ngày tệ nhất các trường học có thể giữ học sinh trong lớp cả giờ ra chơi. || Vấn đề 2: nhóm dễ tổn thương.
+These health problems also create economic costs, as families pay for treatment and workers take time off. || Những vấn đề sức khỏe này cũng tạo ra chi phí kinh tế, khi các gia đình trả tiền chữa bệnh và người lao động phải nghỉ làm. || Vấn đề 3: kinh tế.
+Furthermore, a city with poor air is a less attractive place to live, visit or invest in. || Hơn nữa, một thành phố có không khí kém là nơi kém hấp dẫn hơn để sống, du lịch hay đầu tư. || Vấn đề 4: sức hút.
+
+{topic}Several measures could improve [[air quality]]. || Một số biện pháp có thể cải thiện chất lượng không khí. || Câu chủ đề giải pháp.
+Since traffic is a major source of pollution, governments should invest in metro lines and electric buses and introduce stricter [[emission standards]], with regular checks to remove the dirtiest vehicles from the roads. || Vì giao thông là nguồn ô nhiễm chính, chính phủ nên đầu tư vào các tuyến metro và xe buýt điện, đồng thời áp dụng tiêu chuẩn khí thải nghiêm ngặt hơn, có kiểm tra định kỳ để loại bỏ những phương tiện gây ô nhiễm nhất khỏi đường phố. || Giải pháp 1: giao thông.
+Factories should be required to install filters, construction sites should be covered to limit dust, and the burning of crop waste and rubbish near cities should be strictly controlled. || Các nhà máy nên được yêu cầu lắp đặt bộ lọc, công trường xây dựng nên được che chắn để hạn chế bụi, và việc đốt rơm rạ, rác thải gần thành phố nên được kiểm soát chặt chẽ. || Giải pháp 2: nguồn khác.
+Finally, reliable real-time information about the [[air quality index]] would help residents protect themselves, for example by wearing masks or avoiding outdoor exercise on bad days. || Cuối cùng, thông tin đáng tin cậy theo thời gian thực về chỉ số chất lượng không khí sẽ giúp người dân tự bảo vệ, chẳng hạn bằng cách đeo khẩu trang hoặc tránh tập thể dục ngoài trời vào những ngày tệ. || Giải pháp 3: thông tin.
+Planting more trees and creating green spaces can also help, although they cannot replace action on the main sources of [[emissions]]. || Trồng thêm cây và tạo không gian xanh cũng có thể giúp ích, dù chúng không thể thay thế hành động đối với các nguồn khí thải chính. || Giải pháp bổ sung + giới hạn.
+
+{conclusion}[[In conclusion]], air pollution harms health, especially among vulnerable groups, and makes cities less pleasant and less competitive. || Tóm lại, ô nhiễm không khí gây hại cho sức khỏe, đặc biệt ở các nhóm dễ tổn thương, và khiến thành phố kém dễ chịu và kém sức cạnh tranh. || Tóm tắt vấn đề.
+Cleaner transport, tighter controls on industry, construction and burning, and accurate public information offer the most effective way to clean up urban air. || Giao thông sạch hơn, kiểm soát chặt chẽ hơn đối với công nghiệp, xây dựng và đốt rác, cùng thông tin công cộng chính xác là cách hiệu quả nhất để làm sạch không khí đô thị. || Tóm tắt giải pháp.
+parans: Mở bài: hình ảnh sương mù và ứng dụng chất lượng không khí; thesis nêu vấn đề và ba giải pháp.
+parans: Thân bài 1: bốn vấn đề – sức khỏe (rào đón "widely linked"), nhóm dễ tổn thương, chi phí kinh tế, sức hút của thành phố.
+parans: Thân bài 2: ba giải pháp theo nguồn ô nhiễm – giao thông, công nghiệp và xây dựng, thông tin công cộng; cây xanh là giải pháp bổ sung có giới hạn.
+parans: Kết bài: tóm tắt vấn đề và giải pháp.
+why: Bài viết sắp xếp giải pháp theo nguồn gây ô nhiễm (giao thông, nhà máy, công trường, đốt rác) – logic rõ ràng; các nhận định y khoa dùng "widely linked" thận trọng. Câu "cây xanh không thể thay thế..." thể hiện tư duy phản biện. Không có số liệu bịa.
+gram: as routinely as + N | Thường xuyên như. | People check their phones as routinely as they breathe.
+gram: should be required to + V | Nên bị yêu cầu. | Drivers should be required to retake their tests.
+gram: although they cannot replace + N | Nhượng bộ chỉ giới hạn. | Apps can help, although they cannot replace teachers.
+alt: air pollution => poor air quality / smog
+alt: measures => steps / policies
+alt: improve air quality => clean up the air
+mis: Đưa số liệu tử vong do ô nhiễm không có nguồn.
+mis: Chỉ đề xuất "plant more trees" như giải pháp chính.
+mis: Viết "the air is very pollution" – đúng là "the air is very polluted".
+prac: Tự viết (40 phút): "Noise pollution is becoming a serious problem in many cities. What problems does it cause, and what measures could be taken to reduce it?"
+
+### T2 t2-solar-farms-farmland
+topic: energy
+qtype: advdis
+title: Building solar farms on agricultural land
+title_vi: Xây trang trại điện mặt trời trên đất nông nghiệp
+q: In some countries, large areas of farmland are being used to build solar power farms. Do the advantages of this outweigh the disadvantages?
+vi: Ở một số quốc gia, nhiều diện tích đất nông nghiệp đang được dùng để xây trang trại điện mặt trời. Ưu điểm của việc này có lớn hơn nhược điểm không?
+ask: Dạng Advantages/Disadvantages. Ưu: năng lượng sạch, giảm phát thải, thu nhập ổn định cho chủ đất, dùng đất kém màu mỡ. Nhược: mất đất canh tác → an ninh lương thực, mất việc làm nông, cảnh quan, quá tải lưới điện. Lập trường: có điều kiện – lợi > hại nếu chỉ dùng đất kém hoặc kết hợp (nông nghiệp – điện mặt trời), ưu tiên mái nhà.
+idea: Ưu: giảm phụ thuộc than, khí thải.
+idea: Ưu: nông dân cho thuê đất có thu nhập ổn định.
+idea: Nhược: đất trồng lúa màu mỡ bị mất; phụ thuộc nhập khẩu thực phẩm.
+idea: Nhược: ít việc làm sau xây dựng; thay đổi cảnh quan.
+idea: Giải pháp: đặt trên đất bạc màu, mái nhà, hồ chứa; mô hình kết hợp trồng trọt dưới tấm pin.
+thesis: "I believe the advantages can outweigh the disadvantages, but only if solar farms are built on poor-quality land or designed so that farming can continue beneath the panels."
+plan: Mở bài | Paraphrase + lập trường có điều kiện.
+plan: Thân bài 1 | Ưu điểm.
+plan: Thân bài 2 | Nhược điểm + điều kiện.
+plan: Kết bài | Khẳng định.
+para: Thân bài 1 | Solar farms bring important environmental and economic benefits. | Ưu điểm. | Điện sạch, giảm phát thải; thu nhập ổn định cho chủ đất; ít bảo trì. | Nông dân cho thuê đất khô cằn. | Thừa nhận lợi ích.
+para: Thân bài 2 | However, using good farmland for solar panels has serious drawbacks. | Nhược điểm + điều kiện. | Mất đất màu mỡ, an ninh lương thực; mất việc làm nông; cảnh quan; điều kiện: đất kém, mái nhà, mô hình kết hợp. | Trồng rau ưa bóng dưới tấm pin. | Lập trường có điều kiện.
+ans:
+As countries try to cut their carbon emissions, fields that once produced rice, maize or fruit are increasingly being covered with rows of solar panels. || Khi các quốc gia cố gắng cắt giảm khí thải carbon, những cánh đồng từng cho lúa, ngô hay trái cây ngày càng được phủ bằng những hàng tấm pin mặt trời. || Mở bài bằng hình ảnh.
+{thesis}I believe the advantages can outweigh the disadvantages, but only if solar farms are built on poor-quality land or designed so that farming can continue beneath the panels. || Tôi tin rằng ưu điểm có thể lớn hơn nhược điểm, nhưng chỉ khi các trang trại điện mặt trời được xây trên đất kém chất lượng hoặc được thiết kế để việc canh tác vẫn có thể tiếp tục bên dưới tấm pin. || Thesis: lập trường có điều kiện.
+
+{topic}Solar farms bring important environmental and economic benefits. || Trang trại điện mặt trời mang lại những lợi ích quan trọng về môi trường và kinh tế. || Câu chủ đề ưu điểm.
+They generate electricity without burning coal or gas, which helps countries reduce their [[carbon emissions]] and their dependence on imported fuel. || Chúng tạo ra điện mà không đốt than hay khí đốt, giúp các quốc gia giảm khí thải carbon và sự phụ thuộc vào nhiên liệu nhập khẩu. || Ưu điểm 1: môi trường, an ninh năng lượng.
+For landowners, renting fields to energy companies can provide a stable [[income]] that does not depend on the weather or crop prices. || Với chủ đất, cho các công ty năng lượng thuê ruộng có thể mang lại thu nhập ổn định không phụ thuộc vào thời tiết hay giá nông sản. || Ưu điểm 2: thu nhập.
+Once built, solar farms also need relatively little maintenance and produce no noise or smoke. || Sau khi xây xong, trang trại điện mặt trời cũng cần ít bảo trì và không gây tiếng ồn hay khói bụi. || Ưu điểm 3: vận hành.
+
+{topic}However, using good farmland for solar panels has serious drawbacks. || Tuy nhiên, dùng đất nông nghiệp tốt để đặt tấm pin mặt trời có những nhược điểm nghiêm trọng. || Câu chủ đề nhược điểm.
+[[Fertile]] land is limited, and if too much of it is covered with panels, a country may produce less food and become more dependent on imports, which threatens its [[food security]]. || Đất màu mỡ có hạn, và nếu quá nhiều diện tích bị phủ tấm pin, một quốc gia có thể sản xuất ít lương thực hơn và phụ thuộc nhiều hơn vào nhập khẩu, điều đe dọa an ninh lương thực. || Nhược điểm 1: lương thực.
+After construction, solar farms employ very few people, so farm workers may lose their jobs, and the rural landscape can be transformed into an [[industrial]] one. || Sau khi xây dựng, trang trại điện mặt trời sử dụng rất ít lao động, nên người làm nông có thể mất việc, và cảnh quan nông thôn có thể bị biến thành cảnh quan công nghiệp. || Nhược điểm 2: việc làm, cảnh quan.
+For these reasons, solar panels should be placed on [[degraded]] or less productive land, on rooftops and over reservoirs wherever possible. || Vì những lý do này, tấm pin mặt trời nên được đặt trên đất bạc màu hoặc kém năng suất, trên mái nhà và trên các hồ chứa nước ở bất cứ nơi nào có thể. || Điều kiện 1: vị trí.
+Where farmland is used, "[[agrivoltaic]]" designs, in which panels are raised high enough for crops to grow underneath, allow land to produce both food and energy. || Ở những nơi dùng đất nông nghiệp, thiết kế "nông nghiệp – điện mặt trời", trong đó tấm pin được nâng đủ cao để cây trồng mọc bên dưới, cho phép đất vừa sản xuất lương thực vừa tạo ra năng lượng. || Điều kiện 2: thiết kế kết hợp.
+
+{conclusion}[[In conclusion]], solar farms provide clean energy and stable income, but covering fertile fields with panels can reduce food production and rural employment. || Tóm lại, trang trại điện mặt trời mang lại năng lượng sạch và thu nhập ổn định, nhưng phủ tấm pin lên những cánh đồng màu mỡ có thể làm giảm sản lượng lương thực và việc làm ở nông thôn. || Tóm tắt.
+The benefits will outweigh the drawbacks only if governments direct solar development towards poor land and rooftops and encourage designs that combine farming with [[renewable energy]]. || Lợi ích sẽ chỉ lớn hơn tác hại nếu chính phủ định hướng phát triển điện mặt trời về phía đất kém chất lượng và mái nhà, đồng thời khuyến khích các thiết kế kết hợp nông nghiệp với năng lượng tái tạo. || Khẳng định điều kiện.
+parans: Mở bài: hình ảnh cánh đồng thành hàng tấm pin; thesis nêu lập trường có điều kiện về vị trí và thiết kế.
+parans: Thân bài 1: ba ưu điểm – giảm khí thải và phụ thuộc nhiên liệu, thu nhập ổn định, vận hành sạch.
+parans: Thân bài 2: hai nhược điểm (an ninh lương thực, việc làm và cảnh quan) và hai điều kiện (vị trí phù hợp, thiết kế nông nghiệp – điện mặt trời).
+parans: Kết bài: tóm tắt và khẳng định điều kiện.
+why: Bài viết kết nối hai chủ đề (năng lượng và nông nghiệp) với lập trường có điều kiện rõ ràng, giới thiệu một giải pháp cụ thể (agrivoltaics) được giải thích dễ hiểu. Không có số liệu bịa.
+gram: fields that once produced + N | Mệnh đề quan hệ với "once" (từng). | buildings that once housed factories
+gram: in which panels are raised high enough for + O + to + V | Đủ cao để. | The shelves are low enough for children to reach.
+gram: wherever possible | Bất cứ nơi nào có thể. | Use public transport wherever possible.
+alt: farmland => agricultural land
+alt: solar power farms => solar parks
+alt: outweigh => are greater than
+mis: Đánh giá một chiều "solar energy is always good".
+mis: Viết "solar panel farm" – tự nhiên hơn: "solar farm".
+mis: Đưa số liệu diện tích hay sản lượng điện không có nguồn.
+prac: Tự viết (40 phút): "In some countries, forests are being cleared to make room for new farmland. Do the advantages of this outweigh the disadvantages?"
+
+### T2 t2-why-people-dont-recycle
+topic: environment
+qtype: cause
+title: Why many people do not recycle
+title_vi: Vì sao nhiều người không tái chế
+q: Despite recycling programmes in many cities, a large amount of household waste is still not recycled. Why is this the case, and what can be done to encourage people to recycle more?
+vi: Dù nhiều thành phố có chương trình tái chế, một lượng lớn rác thải sinh hoạt vẫn không được tái chế. Tại sao lại như vậy, và có thể làm gì để khuyến khích mọi người tái chế nhiều hơn?
+ask: Dạng Causes – Solutions. Nguyên nhân: bất tiện (thiếu thùng, phân loại phức tạp), thiếu hiểu biết, nghi ngờ rác bị đổ chung, không có động lực tài chính. Giải pháp: thu gom tận nhà, quy định đơn giản, thông tin minh bạch, phạt/thưởng (trả tiền theo lượng rác, đặt cọc chai), giáo dục.
+idea: Bất tiện: không có thùng riêng, phải mang xa.
+idea: Quy định phân loại phức tạp, khác nhau giữa các nơi.
+idea: Nghi ngờ: thấy xe rác đổ chung tất cả.
+idea: Không có động lực: rác thường và rác tái chế cùng giá.
+idea: Giải pháp: thùng phân loại tại nhà, nhãn đơn giản, công khai kết quả, đặt cọc chai lon, giáo dục ở trường.
+thesis: "People recycle less than they could mainly because it is inconvenient, confusing and unrewarding, so the solution is to make it easier, clearer and financially worthwhile."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Nguyên nhân.
+plan: Thân bài 2 | Giải pháp đối ứng.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The main reason is inconvenience. | Nguyên nhân. | Bất tiện; quy định phức tạp; nghi ngờ hệ thống; không có động lực. | Xe rác đổ chung các túi đã phân loại. | Giải thích hành vi.
+para: Thân bài 2 | Several measures could change this behaviour. | Giải pháp. | Thùng phân loại tại nhà, nhãn thống nhất; công khai kết quả; đặt cọc chai lon, phí theo lượng rác; giáo dục. | Trả lại chai nhận tiền cọc. | Giải pháp đối ứng nguyên nhân.
+ans:
+Although most people agree that recycling is good for the environment, much of what could be recycled still ends up in [[landfill]] or incinerators. || Dù hầu hết mọi người đồng ý rằng tái chế tốt cho môi trường, phần lớn những thứ có thể tái chế vẫn bị đưa vào bãi chôn lấp hoặc lò đốt. || Mở bài nêu nghịch lý.
+{thesis}In my view, people recycle less than they could mainly because it is inconvenient, confusing and unrewarding, so the solution is to make it easier, clearer and financially [[worthwhile]]. || Theo tôi, mọi người tái chế ít hơn mức có thể chủ yếu vì việc này bất tiện, khó hiểu và không có lợi ích, nên giải pháp là làm cho nó dễ hơn, rõ ràng hơn và đáng giá về mặt tài chính. || Thesis: ba nguyên nhân – ba giải pháp đối ứng.
+
+{topic}The main reason is inconvenience. || Lý do chính là sự bất tiện. || Câu chủ đề nguyên nhân.
+In many neighbourhoods there are no separate bins, so residents would have to store bottles and paper at home and carry them to a distant collection point, which few busy people are willing to do. || Ở nhiều khu dân cư không có thùng rác riêng, nên người dân phải cất chai lọ và giấy ở nhà rồi mang đến điểm thu gom xa, điều mà ít người bận rộn sẵn lòng làm. || Nguyên nhân 1: bất tiện.
+Even where facilities exist, the rules are often confusing: people are unsure whether greasy food boxes or plastic film can be recycled, so they put everything in the general bin. || Ngay cả nơi có cơ sở vật chất, quy định thường khó hiểu: mọi người không chắc hộp đựng thức ăn dính dầu mỡ hay màng nhựa có tái chế được không, nên họ bỏ tất cả vào thùng rác chung. || Nguyên nhân 2: khó hiểu.
+Some residents have also seen rubbish trucks mix sorted bags together, which makes them [[sceptical]] that their effort makes any difference. || Một số cư dân cũng từng thấy xe rác trộn lẫn các túi đã phân loại, khiến họ hoài nghi rằng nỗ lực của mình có tạo ra khác biệt nào không. || Nguyên nhân 3: thiếu niềm tin.
+Finally, there is usually no financial [[incentive]], because throwing everything away costs the same as sorting it carefully. || Cuối cùng, thường không có động lực tài chính, vì vứt mọi thứ đi tốn chi phí như nhau so với phân loại cẩn thận. || Nguyên nhân 4: thiếu động lực.
+
+{topic}Several measures could change this behaviour. || Một số biện pháp có thể thay đổi hành vi này. || Câu chủ đề giải pháp.
+Firstly, councils should provide separate bins at every home or apartment building and collect recyclables regularly, so that sorting becomes part of daily [[routine]]. || Thứ nhất, chính quyền địa phương nên cung cấp thùng riêng tại mỗi nhà hoặc tòa chung cư và thu gom rác tái chế định kỳ, để việc phân loại trở thành một phần của nếp sinh hoạt hằng ngày. || Giải pháp 1 – đối ứng bất tiện.
+Secondly, simple national labels on packaging could tell people exactly which bin to use, and publishing what happens to collected materials would rebuild trust. || Thứ hai, nhãn thống nhất toàn quốc trên bao bì có thể cho mọi người biết chính xác dùng thùng nào, và công khai những gì xảy ra với vật liệu thu gom sẽ khôi phục niềm tin. || Giải pháp 2 – đối ứng khó hiểu và thiếu tin.
+Thirdly, financial incentives can be very effective, for example a [[deposit scheme]] in which customers get money back when they return bottles and cans, or lower waste fees for households that produce less [[general waste]]. || Thứ ba, động lực tài chính có thể rất hiệu quả, chẳng hạn một chương trình đặt cọc trong đó khách hàng được hoàn tiền khi trả lại chai, lon, hoặc phí rác thấp hơn cho những hộ gia đình thải ít rác thông thường. || Giải pháp 3 – đối ứng thiếu động lực.
+Teaching children about recycling at school can also build good habits that last into adulthood. || Dạy trẻ em về tái chế ở trường cũng có thể xây dựng thói quen tốt kéo dài đến khi trưởng thành. || Giải pháp bổ sung.
+
+{conclusion}[[In conclusion]], many people fail to recycle because the system is inconvenient, confusing and offers them no reward. || Tóm lại, nhiều người không tái chế vì hệ thống bất tiện, khó hiểu và không mang lại lợi ích gì cho họ. || Tóm tắt nguyên nhân.
+Convenient collection, clear labelling, transparent results and financial incentives would make recycling the easy and sensible choice for most households. || Thu gom thuận tiện, nhãn mác rõ ràng, kết quả minh bạch và động lực tài chính sẽ khiến tái chế trở thành lựa chọn dễ dàng và hợp lý đối với hầu hết các hộ gia đình. || Tóm tắt giải pháp.
+parans: Mở bài: nghịch lý (đồng ý nhưng không làm); thesis nêu ba nguyên nhân và ba hướng giải pháp tương ứng.
+parans: Thân bài 1: bốn nguyên nhân – bất tiện, quy định khó hiểu, thiếu niềm tin vào hệ thống, thiếu động lực tài chính.
+parans: Thân bài 2: ba giải pháp đối ứng – thùng tại nhà, nhãn thống nhất và minh bạch, đặt cọc và phí rác; giáo dục bổ sung.
+parans: Kết bài: tóm tắt nguyên nhân và giải pháp.
+why: Bài viết giải thích hành vi con người (bất tiện, nghi ngờ, động lực) thay vì đổ lỗi chung chung, và mỗi giải pháp đối ứng với một nguyên nhân – mạch lạc rất cao. Ví dụ chương trình đặt cọc chai lon cụ thể, thực tế; không có số liệu bịa.
+gram: which few busy people are willing to do | Mệnh đề quan hệ chỉ sự miễn cưỡng. | They had to queue for hours, which few people were willing to do.
+gram: makes them sceptical that + mệnh đề | Khiến họ hoài nghi rằng. | Past failures make people sceptical that change is possible.
+gram: costs the same as + V-ing | Tốn chi phí như. | Taking the bus costs the same as driving.
+alt: not recycled => thrown away / sent to landfill
+alt: encourage people to recycle more => increase recycling rates
+alt: household waste => domestic rubbish
+mis: Chỉ đổ lỗi "people are lazy" mà không phân tích.
+mis: Viết "recycle the rubbishes" – "rubbish" không đếm được.
+mis: Đưa số liệu tỷ lệ tái chế không có nguồn.
+prac: Tự viết (40 phút): "Despite warnings, many people still waste a lot of food. Why is this the case, and what can be done to reduce food waste?"
+
+### T2 t2-climate-individuals-governments
+topic: climate
+qtype: discuss
+title: Can individuals make a difference to climate change?
+title_vi: Cá nhân có thể tạo khác biệt trước biến đổi khí hậu?
+q: Some people believe that individuals can do little to tackle climate change and that only governments and large companies can make a real difference. Others think that individual actions are also important. Discuss both views and give your own opinion.
+vi: Một số người tin rằng cá nhân chẳng làm được bao nhiêu để giải quyết biến đổi khí hậu và chỉ chính phủ cùng các công ty lớn mới tạo ra khác biệt thực sự. Những người khác cho rằng hành động của cá nhân cũng quan trọng. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss both views. Quan điểm 1: nguồn phát thải lớn từ năng lượng, công nghiệp, giao thông – cần chính sách; một người tắt đèn không đáng kể. Quan điểm 2: hàng triệu lựa chọn cộng dồn; người tiêu dùng định hướng thị trường; cử tri gây áp lực chính sách; tạo chuẩn mực xã hội. Ý kiến: cả hai cần thiết và bổ trợ; chính phủ đóng vai trò lớn hơn nhưng cá nhân tạo động lực.
+idea: Phát thải chủ yếu từ nhà máy điện, công nghiệp, giao thông.
+idea: Chỉ chính phủ mới đặt được thuế carbon, đầu tư năng lượng sạch.
+idea: Cá nhân: ăn ít thịt, đi phương tiện công cộng, tiết kiệm điện.
+idea: Cá nhân là người tiêu dùng và cử tri.
+idea: Hành vi lan tỏa thành chuẩn mực xã hội.
+thesis: "In my view, governments and large companies must play the leading role, but individual actions remain important because they add up, shape markets and create pressure for political change."
+plan: Mở bài | Paraphrase + ý kiến.
+plan: Thân bài 1 | Quan điểm "chỉ chính phủ, công ty".
+plan: Thân bài 2 | Quan điểm "cá nhân quan trọng" + ý kiến.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | Those who believe that individuals can do little point to the scale of the problem. | Quan điểm 1. | Nguồn phát thải lớn; chính phủ đặt luật, đầu tư hạ tầng; cá nhân bị giới hạn lựa chọn. | Người dân không thể chọn điện sạch nếu lưới điện dùng than. | Trình bày công bằng.
+para: Thân bài 2 | On the other hand, many people argue that individual actions matter more than they seem. | Quan điểm 2 + ý kiến. | Cộng dồn; người tiêu dùng định hướng thị trường; cử tri; chuẩn mực xã hội; ý kiến bổ trợ. | Nhu cầu xe điện khiến hãng xe đầu tư. | Ý kiến có lý lẽ.
+ans:
+As the effects of climate change become more visible, many people wonder whether their own efforts, such as recycling or cycling to work, can really make any difference. || Khi tác động của biến đổi khí hậu ngày càng rõ rệt, nhiều người tự hỏi liệu những nỗ lực của bản thân, như tái chế hay đạp xe đi làm, có thực sự tạo ra khác biệt nào không. || Mở bài nêu băn khoăn.
+{thesis}In my view, governments and large companies must play the leading role, but individual actions remain important because they [[add up]], shape markets and create pressure for political change. || Theo tôi, chính phủ và các công ty lớn phải đóng vai trò dẫn dắt, nhưng hành động của cá nhân vẫn quan trọng vì chúng cộng dồn lại, định hướng thị trường và tạo áp lực cho thay đổi chính trị. || Thesis: vai trò chính + ba lý do cho cá nhân.
+
+{topic}Those who believe that individuals can do little point to the scale of the problem. || Những người tin rằng cá nhân chẳng làm được bao nhiêu chỉ ra quy mô của vấn đề. || Câu chủ đề quan điểm 1.
+Most [[greenhouse gas]] emissions come from power stations, heavy industry and transport systems, which are controlled by governments and corporations rather than by ordinary citizens. || Phần lớn khí thải nhà kính đến từ nhà máy điện, công nghiệp nặng và hệ thống giao thông, vốn do chính phủ và các tập đoàn kiểm soát chứ không phải người dân bình thường. || Lý do 1: nguồn phát thải.
+Only governments can introduce a [[carbon tax]], invest in clean energy on a large scale or set strict rules for factories. || Chỉ chính phủ mới có thể áp dụng thuế carbon, đầu tư vào năng lượng sạch trên quy mô lớn hay đặt ra quy định nghiêm ngặt cho các nhà máy. || Lý do 2: công cụ chính sách.
+Moreover, individuals' choices are limited by the systems around them: a person cannot easily switch to clean electricity if the national grid depends on coal, or give up driving if there is no public transport. || Hơn nữa, lựa chọn của cá nhân bị giới hạn bởi hệ thống xung quanh: một người khó chuyển sang dùng điện sạch nếu lưới điện quốc gia phụ thuộc vào than, hay bỏ lái xe nếu không có phương tiện công cộng. || Lý do 3: giới hạn hệ thống.
+
+{topic}On the other hand, many people argue that individual actions matter more than they seem. || Mặt khác, nhiều người cho rằng hành động của cá nhân quan trọng hơn vẻ bề ngoài. || Câu chủ đề quan điểm 2.
+When millions of people eat less meat, waste less energy or choose public transport, the combined effect can be significant. || Khi hàng triệu người ăn ít thịt hơn, lãng phí ít năng lượng hơn hay chọn phương tiện công cộng, tác động tổng hợp có thể rất đáng kể. || Lý do 1: cộng dồn.
+As consumers, individuals also influence what companies produce; growing demand for electric vehicles, for instance, encourages manufacturers to invest in cleaner models. || Với tư cách người tiêu dùng, cá nhân cũng ảnh hưởng đến những gì doanh nghiệp sản xuất; chẳng hạn, nhu cầu ngày càng tăng đối với xe điện khuyến khích các nhà sản xuất đầu tư vào những mẫu xe sạch hơn. || Lý do 2: thị trường.
+As voters, they can support politicians who take climate change seriously, and their everyday choices can gradually change [[social norms]]. || Với tư cách cử tri, họ có thể ủng hộ những chính trị gia coi trọng biến đổi khí hậu, và những lựa chọn hằng ngày của họ có thể dần thay đổi chuẩn mực xã hội. || Lý do 3: chính trị, chuẩn mực.
+In my opinion, the two approaches are [[complementary]]: governments create the systems that make green choices possible, while individuals create the demand and public support that push governments to act. || Theo tôi, hai cách tiếp cận này bổ trợ cho nhau: chính phủ tạo ra hệ thống giúp lựa chọn xanh trở nên khả thi, trong khi cá nhân tạo ra nhu cầu và sự ủng hộ của công chúng thúc đẩy chính phủ hành động. || Ý kiến cá nhân.
+
+{conclusion}[[In conclusion]], although governments and large companies have the greatest power to reduce [[emissions]], individuals still play an essential part as consumers, voters and role models. || Tóm lại, dù chính phủ và các công ty lớn có quyền lực lớn nhất trong việc giảm phát thải, cá nhân vẫn đóng vai trò thiết yếu với tư cách người tiêu dùng, cử tri và hình mẫu. || Tóm tắt.
+Real progress on [[climate change]] will depend on action at every level working together. || Tiến bộ thực sự trong ứng phó biến đổi khí hậu sẽ phụ thuộc vào hành động ở mọi cấp độ cùng phối hợp. || Câu kết.
+parans: Mở bài: băn khoăn của cá nhân; thesis nêu vai trò dẫn dắt của chính phủ và ba lý do cho cá nhân.
+parans: Thân bài 1: quan điểm 1 – nguồn phát thải lớn, công cụ chính sách, lựa chọn cá nhân bị giới hạn bởi hệ thống.
+parans: Thân bài 2: quan điểm 2 – cộng dồn, ảnh hưởng thị trường, vai trò cử tri và chuẩn mực; ý kiến về quan hệ bổ trợ.
+parans: Kết bài: tóm tắt và câu kết về hành động đa cấp.
+why: Bài viết trình bày công bằng hai quan điểm với lý lẽ sắc bén (lựa chọn cá nhân bị giới hạn bởi hệ thống – một ý ít người viết), và ý kiến giải thích cơ chế bổ trợ hai chiều thay vì chỉ "cả hai quan trọng". Không có số liệu bịa.
+gram: point to + N | Viện dẫn. | Critics point to rising costs.
+gram: matter more than they seem | Quan trọng hơn vẻ bề ngoài. | Small habits matter more than they seem.
+gram: As + vai trò, S + V | Với tư cách là. | As a teacher, she understands students' problems.
+alt: tackle climate change => fight global warming
+alt: make a real difference => have a significant impact
+alt: individual actions => personal choices
+mis: Chỉ trình bày một quan điểm.
+mis: Nêu "individuals cause 70% of emissions" – số liệu không có nguồn.
+mis: Viết "the climate change" – thường không dùng "the".
+prac: Tự viết (40 phút): "Some people think that only governments can solve the problem of plastic pollution, while others believe individuals also have an important role. Discuss both views and give your own opinion."
+
+### T2 t2-adults-not-exercising
+topic: health
+qtype: cause
+title: Why many adults do not exercise enough
+title_vi: Vì sao nhiều người trưởng thành không tập thể dục đủ
+q: Many adults do not get enough physical exercise. What are the reasons for this, and what can be done to encourage them to be more active?
+vi: Nhiều người trưởng thành không vận động thể chất đủ. Lý do của tình trạng này là gì, và có thể làm gì để khuyến khích họ năng động hơn?
+ask: Dạng Causes – Solutions. Nguyên nhân: công việc ngồi nhiều, thiếu thời gian, mệt mỏi; thiếu không gian an toàn, phí phòng tập; giải trí màn hình; thiếu động lực, nghĩ tập thể dục phải cường độ cao. Giải pháp: vận động lồng ghép vào cuộc sống (đi bộ, đạp xe đi làm), nơi làm việc hỗ trợ, công viên và đường đi bộ, thông điệp "ít còn hơn không".
+idea: Công việc văn phòng ngồi cả ngày; đi lại bằng xe.
+idea: Làm việc lâu, chăm con, mệt mỏi.
+idea: Thiếu công viên, vỉa hè, phòng tập đắt.
+idea: Màn hình giải trí hấp dẫn hơn.
+idea: Giải pháp: làn xe đạp, công viên miễn phí; doanh nghiệp khuyến khích; vận động ngắn hằng ngày.
+thesis: "Adults are inactive mainly because of sedentary jobs, lack of time and a lack of safe, affordable places to exercise, and they can be encouraged by building activity into daily life rather than relying on willpower alone."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Nguyên nhân.
+plan: Thân bài 2 | Giải pháp.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The main reason is that modern life involves very little movement. | Nguyên nhân. | Công việc ngồi, đi lại bằng xe; thiếu thời gian, mệt; thiếu không gian, phí cao; tư duy "phải tập nặng". | Nhân viên văn phòng ngồi tám tiếng, về nhà xem điện thoại. | Giải thích nguyên nhân.
+para: Thân bài 2 | The most effective solutions make activity part of everyday routines. | Giải pháp. | Hạ tầng đi bộ, đạp xe, công viên; nơi làm việc; thông điệp vận động ngắn. | Họp vừa đi bộ vừa bàn. | Giải pháp đối ứng.
+ans:
+Although most adults know that regular exercise is good for them, many spend almost their entire day sitting down, from the car seat to the office chair to the sofa. || Mặc dù hầu hết người trưởng thành biết rằng tập thể dục đều đặn tốt cho họ, nhiều người dành gần như cả ngày để ngồi, từ ghế xe đến ghế văn phòng rồi đến ghế sofa. || Mở bài bằng hình ảnh.
+{thesis}In my opinion, adults are inactive mainly because of [[sedentary]] jobs, lack of time and a shortage of safe, [[affordable]] places to exercise, and they can be encouraged by building activity into daily life rather than relying on [[willpower]] alone. || Theo tôi, người trưởng thành ít vận động chủ yếu do công việc ngồi nhiều, thiếu thời gian và thiếu những nơi an toàn, giá cả phải chăng để tập luyện, và họ có thể được khuyến khích bằng cách lồng ghép vận động vào cuộc sống hằng ngày thay vì chỉ dựa vào ý chí. || Thesis: nguyên nhân + hướng giải pháp.
+
+{topic}The main reason is that modern life involves very little movement. || Lý do chính là cuộc sống hiện đại có rất ít vận động. || Câu chủ đề nguyên nhân.
+Many people work at desks for eight hours or more, travel by car or motorbike and spend their evenings in front of screens, so they rarely walk even short distances. || Nhiều người làm việc bên bàn giấy tám tiếng trở lên, đi lại bằng ô tô hoặc xe máy và dành buổi tối trước màn hình, nên hiếm khi đi bộ dù chỉ quãng ngắn. || Nguyên nhân 1: lối sống.
+Long working hours, commuting and family responsibilities also leave little free time, and when people finally have a moment to themselves, they often feel too tired to exercise. || Giờ làm việc dài, thời gian đi lại và trách nhiệm gia đình cũng để lại ít thời gian rảnh, và khi cuối cùng có chút thời gian cho bản thân, họ thường cảm thấy quá mệt để tập luyện. || Nguyên nhân 2: thời gian, mệt mỏi.
+In crowded cities, a lack of parks and safe pavements makes walking or jogging unpleasant, while gym memberships can be expensive. || Ở các thành phố đông đúc, việc thiếu công viên và vỉa hè an toàn khiến đi bộ hay chạy bộ trở nên khó chịu, trong khi phí phòng tập có thể đắt đỏ. || Nguyên nhân 3: môi trường, chi phí.
+Finally, some people believe that exercise only counts if it is intense, so they do nothing rather than something [[moderate]]. || Cuối cùng, một số người tin rằng tập thể dục chỉ có ý nghĩa khi cường độ cao, nên họ chẳng làm gì thay vì tập vừa phải. || Nguyên nhân 4: quan niệm.
+
+{topic}The most effective solutions make activity part of everyday routines. || Những giải pháp hiệu quả nhất là biến vận động thành một phần của nếp sinh hoạt hằng ngày. || Câu chủ đề giải pháp.
+City authorities can build safe [[cycle lanes]], wide pavements and free outdoor exercise areas in parks, so that walking or cycling to work becomes a realistic option. || Chính quyền thành phố có thể xây làn đường xe đạp an toàn, vỉa hè rộng và khu tập thể dục ngoài trời miễn phí trong công viên, để đi bộ hay đạp xe đi làm trở thành lựa chọn khả thi. || Giải pháp 1 – đối ứng môi trường.
+Employers can also help by offering flexible hours, encouraging walking meetings and providing changing rooms for staff who cycle to work. || Người sử dụng lao động cũng có thể giúp bằng cách cho giờ làm linh hoạt, khuyến khích các cuộc họp vừa đi bộ vừa bàn và cung cấp phòng thay đồ cho nhân viên đạp xe đi làm. || Giải pháp 2 – đối ứng thời gian.
+Finally, health campaigns should emphasise that even short periods of activity, such as a brisk ten-minute walk after lunch, are [[beneficial]], which could persuade people who feel that proper exercise is beyond them. || Cuối cùng, các chiến dịch sức khỏe nên nhấn mạnh rằng ngay cả những khoảng vận động ngắn, như đi bộ nhanh mười phút sau bữa trưa, cũng có lợi, điều có thể thuyết phục những người cảm thấy việc tập luyện "đúng nghĩa" là ngoài khả năng của mình. || Giải pháp 3 – đối ứng quan niệm.
+
+{conclusion}[[In conclusion]], many adults do not exercise enough because their jobs are sedentary, their time is limited and their surroundings make activity difficult or expensive. || Tóm lại, nhiều người trưởng thành không tập thể dục đủ vì công việc ngồi nhiều, thời gian hạn hẹp và môi trường xung quanh khiến vận động trở nên khó khăn hoặc tốn kém. || Tóm tắt nguyên nhân.
+Better infrastructure, supportive employers and realistic health messages could help people become more active without needing extraordinary [[self-discipline]]. || Hạ tầng tốt hơn, người sử dụng lao động hỗ trợ và thông điệp sức khỏe thực tế có thể giúp mọi người năng động hơn mà không cần kỷ luật bản thân phi thường. || Tóm tắt giải pháp.
+parans: Mở bài: hình ảnh ngồi cả ngày; thesis nêu nguyên nhân và hướng giải pháp "lồng ghép vào cuộc sống".
+parans: Thân bài 1: bốn nguyên nhân – lối sống ít vận động, thiếu thời gian và mệt mỏi, môi trường và chi phí, quan niệm sai về cường độ.
+parans: Thân bài 2: ba giải pháp đối ứng – hạ tầng đi bộ và đạp xe, nơi làm việc hỗ trợ, thông điệp vận động ngắn.
+parans: Kết bài: tóm tắt nguyên nhân và giải pháp.
+why: Bài viết chuyển trọng tâm từ "ý chí cá nhân" sang "môi trường và hệ thống" – một góc nhìn sâu sắc, và nêu một nguyên nhân ít được nhắc (quan niệm tập phải cường độ cao) với giải pháp đối ứng. Không có số liệu bịa; ví dụ đi bộ mười phút mang tính minh họa.
+gram: from X to Y to Z | Liệt kê chuỗi. | from the car seat to the office chair to the sofa
+gram: only counts if + mệnh đề | Chỉ có ý nghĩa nếu. | Some people think reading only counts if it is serious literature.
+gram: beyond them | Ngoài khả năng của họ. | Running a marathon felt beyond me.
+alt: physical exercise => physical activity
+alt: be more active => move more
+alt: encourage => motivate
+mis: Đổ lỗi "people are lazy" mà không phân tích.
+mis: Viết "do exercises" khi nói chung về vận động – "exercise" (không đếm được) thường tự nhiên hơn.
+mis: Đưa khuyến nghị số phút cụ thể như sự thật y khoa không có nguồn.
+prac: Tự viết (40 phút): "Many people do not get enough sleep. What are the reasons for this, and what can be done to help them sleep more?"
+
+### T2 t2-prevention-vs-treatment
+topic: health
+qtype: opinion
+title: Preventing illness rather than treating it
+title_vi: Phòng bệnh hơn chữa bệnh
+q: Some people believe that governments should spend more money on preventing illness than on treating people who are already ill. To what extent do you agree or disagree?
+vi: Một số người tin rằng chính phủ nên chi nhiều tiền hơn cho việc phòng bệnh thay vì điều trị cho người đã bị bệnh. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion. Đồng ý phần lớn nhưng không cắt giảm điều trị. Lý do: phòng bệnh thường rẻ hơn và hiệu quả lâu dài (tiêm chủng, nước sạch, giáo dục sức khỏe, khám sàng lọc); giảm áp lực bệnh viện. Giới hạn: người bệnh hiện tại không thể bỏ mặc; lợi ích phòng bệnh chậm thấy → khó thuyết phục chính trị. Kết luận: tăng tỷ lệ cho phòng bệnh dần dần.
+idea: Tiêm chủng, nước sạch, vệ sinh, giáo dục dinh dưỡng.
+idea: Khám sàng lọc phát hiện sớm.
+idea: Bệnh mãn tính tốn kém khi điều trị muộn.
+idea: Đạo đức: không thể bỏ mặc người đang bệnh.
+idea: Lợi ích phòng bệnh khó thấy ngay.
+thesis: "I largely agree that prevention deserves a much bigger share of health budgets, but this should not come at the expense of people who already need treatment."
+plan: Mở bài | Paraphrase + đồng ý phần lớn.
+plan: Thân bài 1 | Lý do đồng ý.
+plan: Thân bài 2 | Giới hạn.
+plan: Kết bài | Nhắc lại.
+para: Thân bài 1 | The strongest argument is that prevention is usually more effective and cheaper in the long run. | Lý do đồng ý. | Tiêm chủng, nước sạch, giáo dục; khám sàng lọc; bệnh mãn tính tốn kém; giảm áp lực bệnh viện. | Phát hiện sớm huyết áp cao. | Chứng minh lập trường.
+para: Thân bài 2 | However, I do not believe that treatment should be cut to pay for prevention. | Giới hạn. | Người bệnh hiện tại cần chăm sóc; không phải bệnh nào cũng phòng được; lợi ích chậm; tăng dần tỷ lệ. | Tai nạn, bệnh di truyền. | Thể hiện mức độ đồng ý.
+ans:
+Most health budgets are spent on hospitals, medicines and doctors who treat people once they are already sick, while far less goes towards keeping people healthy in the first place. || Phần lớn ngân sách y tế được chi cho bệnh viện, thuốc men và bác sĩ điều trị cho người dân khi họ đã bị bệnh, trong khi số tiền dành cho việc giữ cho mọi người khỏe mạnh ngay từ đầu ít hơn nhiều. || Mở bài nêu thực trạng.
+{thesis}I largely agree that prevention deserves a much bigger share of health budgets, but this should not come [[at the expense of]] people who already need treatment. || Tôi phần lớn đồng ý rằng phòng bệnh xứng đáng nhận phần lớn hơn nhiều trong ngân sách y tế, nhưng điều này không nên đánh đổi bằng quyền lợi của những người đang cần điều trị. || Thesis: mức độ đồng ý + giới hạn.
+
+{topic}The strongest argument is that prevention is usually more effective and cheaper in the long run. || Lập luận mạnh nhất là phòng bệnh thường hiệu quả hơn và rẻ hơn về lâu dài. || Câu chủ đề.
+Measures such as [[vaccination]], clean water and health education can protect millions of people at a relatively low cost per person. || Những biện pháp như tiêm chủng, nước sạch và giáo dục sức khỏe có thể bảo vệ hàng triệu người với chi phí tương đối thấp trên mỗi người. || Lý do 1: hiệu quả chi phí.
+Regular [[screening]] can detect conditions such as high blood pressure early, when they are easier and cheaper to manage, rather than waiting until a patient suffers a stroke and needs expensive emergency care. || Khám sàng lọc định kỳ có thể phát hiện sớm các bệnh như huyết áp cao, khi chúng dễ kiểm soát và rẻ hơn, thay vì đợi đến khi bệnh nhân bị đột quỵ và cần chăm sóc cấp cứu tốn kém. || Lý do 2: phát hiện sớm.
+Since many [[chronic]] diseases are linked to lifestyle, campaigns that encourage healthy eating and exercise could reduce pressure on overcrowded hospitals. || Vì nhiều bệnh mãn tính có liên quan đến lối sống, các chiến dịch khuyến khích ăn uống lành mạnh và tập thể dục có thể giảm áp lực cho các bệnh viện quá tải. || Lý do 3: giảm áp lực bệnh viện.
+
+{topic}However, I do not believe that treatment should be cut to pay for prevention. || Tuy nhiên, tôi không tin rằng nên cắt giảm chi phí điều trị để chi cho phòng bệnh. || Câu chủ đề giới hạn.
+People who are already ill have an urgent need for care, and it would be morally unacceptable to leave them without it. || Những người đang bị bệnh có nhu cầu chăm sóc cấp thiết, và bỏ mặc họ là điều không thể chấp nhận về mặt đạo đức. || Giới hạn 1: đạo đức.
+Furthermore, not every illness can be prevented: accidents, infections and [[genetic]] conditions will always require treatment. || Hơn nữa, không phải bệnh nào cũng có thể phòng ngừa: tai nạn, nhiễm trùng và bệnh di truyền sẽ luôn cần điều trị. || Giới hạn 2: không phòng được hết.
+Another difficulty is that the benefits of prevention often take years to appear, which can make it hard for politicians to [[justify]] the spending. || Một khó khăn khác là lợi ích của phòng bệnh thường mất nhiều năm mới thể hiện, điều có thể khiến các chính trị gia khó biện minh cho khoản chi. || Giới hạn 3: lợi ích chậm.
+The best approach, therefore, is to increase spending on prevention gradually while maintaining high-quality treatment. || Vì vậy, cách tiếp cận tốt nhất là tăng dần chi tiêu cho phòng bệnh trong khi duy trì chất lượng điều trị cao. || Đề xuất.
+
+{conclusion}[[In conclusion]], I agree that preventing illness is generally more cost-effective than treating it and deserves far more investment than it currently receives. || Tóm lại, tôi đồng ý rằng phòng bệnh nhìn chung hiệu quả về chi phí hơn so với chữa bệnh và xứng đáng được đầu tư nhiều hơn hiện nay. || Nhắc lại phần đồng ý.
+However, governments must continue to fund treatment properly, because a fair [[healthcare system]] must care for both the healthy and the sick. || Tuy nhiên, chính phủ phải tiếp tục tài trợ đầy đủ cho việc điều trị, vì một hệ thống y tế công bằng phải chăm lo cho cả người khỏe lẫn người bệnh. || Giới hạn cuối.
+parans: Mở bài: thực trạng ngân sách y tế; thesis đồng ý phần lớn với giới hạn rõ.
+parans: Thân bài 1: ba lý do – hiệu quả chi phí của tiêm chủng và giáo dục, khám sàng lọc phát hiện sớm, giảm áp lực bệnh viện.
+parans: Thân bài 2: ba giới hạn – đạo đức với người đang bệnh, không phải bệnh nào cũng phòng được, lợi ích chậm khó biện minh chính trị; đề xuất tăng dần.
+parans: Kết bài: nhắc lại phần đồng ý và giới hạn.
+why: Bài viết đồng ý có mức độ, lập luận dựa trên cơ chế (phát hiện sớm rẻ hơn điều trị muộn) với ví dụ y khoa phổ biến (huyết áp cao – đột quỵ), và nêu một giới hạn thực tế về chính trị. Các nhận định y tế dùng "usually", "can", "linked to"; không có số liệu bịa.
+gram: in the first place | Ngay từ đầu. | It's better not to start smoking in the first place.
+gram: come at the expense of + N | Đánh đổi bằng. | Economic growth should not come at the expense of the environment.
+gram: it would be morally unacceptable to + V | Sẽ là điều không thể chấp nhận về đạo đức. | It would be morally unacceptable to ignore the victims.
+alt: preventing illness => disease prevention
+alt: treating people who are already ill => medical treatment
+alt: spend more money on => invest more in
+mis: Đồng ý tuyệt đối "cut hospital funding".
+mis: Viết "prevent people from ill" – đúng là "prevent people from becoming ill".
+mis: Nêu số liệu về tỷ lệ tiết kiệm chi phí không có nguồn.
+prac: Tự viết (40 phút): "Some people believe that governments should spend more money on preventing crime than on punishing criminals. To what extent do you agree or disagree?"

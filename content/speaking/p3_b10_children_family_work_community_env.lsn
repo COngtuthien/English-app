@@ -1,0 +1,393 @@
+### P3 p3-children-chores-01
+topic: children
+qtype: opinion
+q: Should children be expected to help with housework?
+vi: Trẻ em có nên được yêu cầu giúp việc nhà không?
+ask: Câu hỏi quan điểm. Nêu lợi ích (trách nhiệm, kỹ năng sống) và điều kiện (phù hợp lứa tuổi, không ảnh hưởng học tập); liên hệ thực tế gia đình Việt.
+idea: Học kỹ năng sống: nấu ăn, dọn dẹp, giặt giũ.
+idea: Hình thành trách nhiệm, tôn trọng công sức cha mẹ.
+idea: Nhiều phụ huynh Việt để con chỉ tập trung học.
+persp: Trẻ đã quá tải bài vở.
+persp: Chia việc công bằng giữa con trai và con gái.
+frame: Position → Reason → Example → Condition
+plan: Quan điểm | Có.
+plan: Lý do | Kỹ năng sống, trách nhiệm.
+plan: Ví dụ | Sinh viên không biết nấu ăn.
+plan: Điều kiện | Phù hợp lứa tuổi, công bằng giới.
+counter: Có người cho rằng trẻ nên tập trung học; nhưng mười lăm phút việc nhà không ảnh hưởng đến học tập.
+ans:
+Yes, I think they should, as long as the tasks suit their age. || Có, tôi nghĩ nên như vậy, miễn là công việc phù hợp với lứa tuổi.
+Doing chores teaches children basic [[life skills]] and a sense of [[responsibility]] – they learn that a home doesn't clean itself. || Làm việc nhà dạy trẻ kỹ năng sống cơ bản và ý thức trách nhiệm – các em học được rằng nhà cửa không tự sạch.
+In Vietnam, many parents let their children focus only on studying, and I've met university students who've never cooked a meal or done their own laundry, which makes moving away from home much harder. || Ở Việt Nam, nhiều phụ huynh để con chỉ tập trung học, và tôi đã gặp những sinh viên đại học chưa từng nấu một bữa ăn hay tự giặt quần áo, điều khiến việc ra ở riêng khó khăn hơn nhiều.
+A small child can set the table, while a teenager can [[take turns]] cooking dinner once a week. || Một đứa trẻ nhỏ có thể dọn bàn ăn, trong khi một thiếu niên có thể thay phiên nấu bữa tối mỗi tuần một lần.
+I also think chores should be shared equally between sons and daughters, so that children don't grow up with old-fashioned [[gender roles]]. || Tôi cũng nghĩ việc nhà nên được chia đều giữa con trai và con gái, để trẻ không lớn lên với những định kiến cũ về vai trò giới.
+why: Câu trả lời có quan điểm rõ với điều kiện, hai lợi ích, ví dụ thực tế Việt Nam (sinh viên không biết nấu ăn), phân loại theo độ tuổi, và thêm khía cạnh bình đẳng giới – lập luận nhiều tầng.
+gram: as long as + mệnh đề | Miễn là. | You can borrow it as long as you return it.
+gram: a home doesn't clean itself | Đại từ phản thân tạo ý hài hước. | Problems don't solve themselves.
+alt: suit their age => are appropriate for their age
+alt: take turns => alternate
+mis: Trả lời "children must do all housework" – cực đoan.
+mis: Nói "do the housework" và "do housework" đều được, nhưng không nói "make housework".
+prac: Trả lời "Should teenagers have part-time jobs?" với quan điểm, điều kiện và ví dụ.
+
+### P3 p3-children-reading-01
+topic: children
+qtype: solution
+q: How can parents encourage children to read more?
+vi: Cha mẹ có thể khuyến khích trẻ đọc sách nhiều hơn như thế nào?
+ask: Câu hỏi giải pháp. Đề xuất biện pháp cụ thể: làm gương, đọc cùng con, để trẻ tự chọn sách, tạo góc đọc, hạn chế màn hình.
+idea: Cha mẹ làm gương – đọc trước mặt con.
+idea: Đọc to cùng con trước khi ngủ.
+idea: Cho trẻ chọn sách theo sở thích (truyện tranh cũng được).
+persp: Ép đọc sách "bổ ích" có thể phản tác dụng.
+persp: Thư viện, hội sách giúp trẻ khám phá.
+frame: Model → Routine → Choice → Environment
+plan: Làm gương | Cha mẹ đọc.
+plan: Thói quen | Đọc trước khi ngủ.
+plan: Lựa chọn | Trẻ tự chọn sách.
+plan: Môi trường | Ít màn hình, góc đọc.
+counter: Có người cho rằng chỉ sách kinh điển mới có giá trị; nhưng niềm yêu thích đọc quan trọng hơn loại sách.
+ans:
+The most powerful thing is probably to [[set an example]]. || Điều có tác dụng nhất có lẽ là làm gương.
+If children see their parents reading every evening instead of scrolling on their phones, they're more likely to see reading as a normal, enjoyable activity. || Nếu trẻ thấy cha mẹ đọc sách mỗi tối thay vì lướt điện thoại, các em có nhiều khả năng coi việc đọc là hoạt động bình thường, thú vị.
+Reading aloud together before bed also helps, especially with young children, because it turns books into a [[bonding]] experience. || Cùng đọc to trước khi đi ngủ cũng giúp ích, đặc biệt với trẻ nhỏ, vì nó biến sách thành một trải nghiệm gắn kết.
+I think it's important to let children choose what they read. || Tôi nghĩ điều quan trọng là để trẻ tự chọn những gì mình đọc.
+Even comics or books about football are fine, because the goal is to build a [[reading habit]] first – more [[challenging]] books can come later. || Ngay cả truyện tranh hay sách về bóng đá cũng được, vì mục tiêu là hình thành thói quen đọc trước – sách khó hơn có thể đến sau.
+Forcing them to read "useful" books they find boring can actually put them off reading for life. || Ép trẻ đọc những cuốn sách "bổ ích" mà các em thấy nhàm chán thực ra có thể khiến các em ghét đọc sách cả đời.
+why: Câu trả lời sắp xếp giải pháp theo mức độ quan trọng (làm gương → thói quen → lựa chọn), mỗi giải pháp có lý do, và cảnh báo về cách làm phản tác dụng – thực tế và sâu sắc.
+gram: be more likely to + V | Có nhiều khả năng hơn. | Children who sleep well are more likely to concentrate.
+gram: put someone off + V-ing/N | Khiến ai mất hứng thú. | The bad smell put me off eating there.
+alt: set an example => be a role model
+alt: put them off reading => make them dislike reading
+mis: Chỉ nói "parents should buy more books" – chưa đủ.
+mis: Nói "encourage children reading" – đúng là "encourage children to read".
+prac: Trả lời "How can parents encourage children to eat vegetables?" với ba giải pháp và một cảnh báo.
+
+### P3 p3-children-praise-01
+topic: children
+qtype: evaluate
+q: Do you think parents praise their children too much nowadays?
+vi: Bạn có nghĩ ngày nay cha mẹ khen con quá nhiều không?
+ask: Câu hỏi đánh giá. Phân biệt khen nỗ lực và khen tài năng/kết quả; khen chân thành vs khen mọi thứ.
+idea: Khen quá nhiều khiến lời khen mất giá trị.
+idea: Khen tài năng ("con thông minh") khiến trẻ sợ thất bại.
+idea: Khen nỗ lực, cụ thể thì có ích.
+persp: Thế hệ trước ít khen, nghiêm khắc – cũng có hại.
+persp: Mạng xã hội khiến cha mẹ khoe con nhiều.
+frame: Distinguish → Risk → Better approach
+plan: Phân biệt | Loại lời khen quan trọng hơn số lượng.
+plan: Rủi ro | Khen tài năng, khen mọi thứ.
+plan: Tốt hơn | Khen nỗ lực, cụ thể.
+plan: So sánh | Thế hệ trước quá ít khen.
+counter: Có người cho rằng khen nhiều tốt cho tự tin; nhưng lời khen rỗng không xây dựng tự tin thật sự.
+ans:
+I think the problem isn't really the amount of praise but the kind of praise. || Tôi nghĩ vấn đề không thực sự nằm ở lượng lời khen mà là kiểu lời khen.
+Some parents praise everything – every drawing is "amazing", every test is "brilliant" – and after a while the words lose their meaning. || Một số cha mẹ khen mọi thứ – bức vẽ nào cũng "tuyệt vời", bài kiểm tra nào cũng "xuất sắc" – và sau một thời gian lời khen mất đi ý nghĩa.
+Praising a child for being "smart" can also backfire, because they may start avoiding difficult tasks in case they fail and stop looking clever. || Khen một đứa trẻ là "thông minh" cũng có thể phản tác dụng, vì các em có thể bắt đầu tránh những việc khó phòng khi thất bại và không còn trông thông minh nữa.
+It's more helpful to praise [[effort]] and be specific, like "You kept trying until you solved it." || Khen nỗ lực và cụ thể sẽ hữu ích hơn, chẳng hạn "Con đã kiên trì đến khi giải được bài."
+That said, I wouldn't want a return to the very strict style many Vietnamese parents used in the past, when children rarely heard any [[encouragement]] at all. || Dù vậy, tôi không muốn quay lại phong cách rất nghiêm khắc mà nhiều cha mẹ Việt Nam từng áp dụng trong quá khứ, khi trẻ hầu như không bao giờ được nghe lời động viên nào.
+Genuine, [[specific]] praise builds real [[self-esteem]]. || Lời khen chân thành, cụ thể mới xây dựng được lòng tự trọng thực sự.
+why: Câu trả lời chuyển trọng tâm từ "bao nhiêu" sang "loại nào" – cách lập luận tinh tế, có ví dụ cụ thể về lời khen tốt và xấu, và cân bằng bằng việc phê phán phong cách quá nghiêm khắc ngày trước.
+gram: the problem isn't X but Y | Đối lập chuyển trọng tâm. | The problem isn't money but time.
+gram: in case + S + V | Phòng khi. | Take a coat in case it gets cold.
+alt: backfire => have the opposite effect
+alt: self-esteem => confidence / self-worth
+mis: Trả lời "yes, too much praise is bad" mà không phân tích.
+mis: Nói "praise children for they are smart" – đúng là "for being smart".
+prac: Trả lời "Do teachers give students too much homework?" chuyển trọng tâm từ lượng sang chất.
+
+### P3 p3-family-smaller-01
+topic: family
+qtype: compare
+q: How are families today different from families in the past?
+vi: Gia đình ngày nay khác với gia đình trước đây như thế nào?
+ask: Câu hỏi so sánh. Nêu 2–3 thay đổi (quy mô, vai trò giới, cách giao tiếp, nơi sống) và đánh giá.
+idea: Gia đình nhỏ hơn, ít con, ít sống chung nhiều thế hệ.
+idea: Cả bố và mẹ đi làm; bố tham gia chăm con nhiều hơn.
+idea: Quan hệ cha mẹ – con cái bình đẳng, cởi mở hơn.
+persp: Ít thời gian bên nhau vì bận rộn và màn hình.
+persp: Các thành viên sống xa nhau.
+frame: Change 1 → Change 2 → Change 3 → Evaluation
+plan: Quy mô | Nhỏ hơn.
+plan: Vai trò | Cả hai đi làm, chia sẻ việc.
+plan: Quan hệ | Cởi mở hơn.
+plan: Đánh giá | Tốt hơn nhưng ít thời gian.
+counter: Có người cho rằng gia đình xưa gắn bó hơn; điều đó đúng phần nào, nhưng gia đình nay bình đẳng hơn.
+ans:
+The most obvious change is size. || Thay đổi rõ ràng nhất là quy mô.
+My grandparents had seven children and lived with their own parents, whereas most couples I know now have one or two kids and live on their own, often far from relatives. || Ông bà tôi có bảy người con và sống cùng cha mẹ của họ, trong khi hầu hết các cặp vợ chồng tôi biết bây giờ có một hai con và sống riêng, thường xa họ hàng.
+[[Gender roles]] have shifted as well: both parents usually work, and fathers are much more [[involved in]] [[childcare]] than they used to be. || Vai trò giới cũng đã thay đổi: cả bố và mẹ thường đều đi làm, và người cha tham gia chăm sóc con cái nhiều hơn trước rất nhiều.
+The relationship between parents and children has also become more [[equal]] – children are encouraged to give their opinions rather than simply obey. || Mối quan hệ giữa cha mẹ và con cái cũng trở nên bình đẳng hơn – trẻ được khuyến khích nêu ý kiến thay vì chỉ vâng lời.
+Overall, I think these changes are mostly positive, but the downside is that busy schedules and screens mean families often spend less [[quality time]] together. || Nhìn chung, tôi nghĩ những thay đổi này phần lớn là tích cực, nhưng mặt trái là lịch trình bận rộn và màn hình khiến các gia đình thường dành ít thời gian chất lượng bên nhau hơn.
+A family can eat dinner together while everyone is looking at a different phone. || Một gia đình có thể ăn tối cùng nhau trong khi mỗi người lại nhìn vào một chiếc điện thoại khác nhau.
+why: Câu trả lời đưa ba thay đổi theo ba khía cạnh (quy mô, vai trò, quan hệ), có ví dụ từ gia đình mình, đánh giá cân bằng và kết thúc bằng hình ảnh gây ấn tượng (ăn tối mỗi người một điện thoại).
+gram: than they used to be | So sánh với quá khứ. | Cities are much busier than they used to be.
+gram: rather than simply + V | Thay vì chỉ. | Students should think rather than simply memorise.
+alt: shifted => changed
+alt: quality time => meaningful time together
+mis: Nói "families nowadays is smaller" – chủ ngữ số nhiều cần "are".
+mis: Chỉ nêu một thay đổi.
+prac: Trả lời "How are schools today different from schools in the past?" với ba thay đổi và đánh giá.
+
+### P3 p3-family-sibling-01
+topic: family
+qtype: evaluate
+q: Is it better to grow up as an only child or with brothers and sisters?
+vi: Lớn lên là con một hay có anh chị em thì tốt hơn?
+ask: Câu hỏi đánh giá so sánh. Nêu ưu – nhược của mỗi trường hợp, tránh định kiến ("con một ích kỷ").
+idea: Có anh chị em: học chia sẻ, giải quyết mâu thuẫn, có bạn đồng hành.
+idea: Con một: được quan tâm, đầu tư giáo dục nhiều hơn, tự lập.
+idea: Áp lực kỳ vọng dồn lên con một.
+persp: Định kiến "con một ích kỷ" không có cơ sở chắc chắn.
+persp: Quan hệ anh em có thể căng thẳng.
+frame: Option A → Option B → Conclusion
+plan: Anh chị em | Kỹ năng xã hội, người đồng hành.
+plan: Con một | Được quan tâm, tự lập; áp lực.
+plan: Định kiến | Không nên quy chụp.
+plan: Kết luận | Tùy cách nuôi dạy.
+counter: Có người nói con một luôn ích kỷ; nhưng nhiều con một rất hòa đồng nhờ bạn bè và anh chị em họ.
+ans:
+Both have advantages, and I don't think either is clearly better. || Cả hai đều có ưu điểm, và tôi không nghĩ cái nào rõ ràng tốt hơn.
+Growing up with siblings teaches you to share, [[compromise]] and sort out arguments, because you have no choice – you have to live together. || Lớn lên cùng anh chị em dạy bạn chia sẻ, nhượng bộ và giải quyết cãi vã, vì bạn không có lựa chọn nào khác – các bạn phải sống cùng nhau.
+You also have a lifelong [[companion]] who shares your memories. || Bạn cũng có một người đồng hành suốt đời cùng chung những kỷ niệm.
+Only children, on the other hand, usually get more attention and resources from their parents, and many become very [[independent]]. || Mặt khác, con một thường nhận được nhiều sự quan tâm và nguồn lực hơn từ cha mẹ, và nhiều người trở nên rất tự lập.
+The downside is that all the parents' hopes are [[focused on]] one person, which can create a lot of pressure. || Mặt trái là mọi kỳ vọng của cha mẹ đều dồn vào một người, điều có thể tạo ra rất nhiều áp lực.
+I think the common belief that only children are selfish is a [[stereotype]] – a lot depends on how they're raised and whether they spend time with cousins and friends. || Tôi nghĩ quan niệm phổ biến rằng con một ích kỷ là một định kiến – nhiều điều phụ thuộc vào cách các em được nuôi dạy và việc các em có dành thời gian với anh chị em họ, bạn bè hay không.
+why: Câu trả lời cân bằng, mỗi lựa chọn có hai điểm mạnh và một hạn chế, bác bỏ định kiến một cách có lý lẽ, và kết luận về yếu tố quyết định (cách nuôi dạy).
+gram: I don't think either is clearly better | "either" trong câu phủ định. | I don't think either option is perfect.
+gram: a lot depends on how + mệnh đề | Phụ thuộc nhiều vào cách. | A lot depends on how you prepare.
+alt: sort out arguments => resolve conflicts
+alt: lifelong companion => a friend for life
+mis: Quy chụp "only children are spoiled".
+mis: Nói "an only child have" – chủ ngữ số ít "has".
+prac: Trả lời "Is it better to be the oldest or the youngest child in a family?" cân bằng và bác bỏ một định kiến.
+
+### P3 p3-work-meaningful-01
+topic: work
+qtype: explain
+q: Why do some people choose jobs that pay less but feel more meaningful?
+vi: Tại sao một số người chọn công việc lương thấp hơn nhưng có ý nghĩa hơn?
+ask: Câu hỏi giải thích động cơ. Nêu lý do (giá trị cá nhân, hạnh phúc lâu dài, tác động xã hội) và điều kiện (đủ sống).
+idea: Muốn giúp người khác: y tá, giáo viên, NGO.
+idea: Tiền lương cao không đảm bảo hạnh phúc khi công việc vô nghĩa.
+idea: Điều kiện: thu nhập đủ trang trải cơ bản.
+persp: Gia đình gây áp lực chọn việc lương cao.
+persp: Người trẻ ngày nay quan tâm ý nghĩa công việc hơn.
+frame: Reason → Reason → Condition
+plan: Lý do 1 | Giá trị cá nhân.
+plan: Lý do 2 | Hạnh phúc lâu dài.
+plan: Ví dụ | Rời ngân hàng làm NGO.
+plan: Điều kiện | Đủ sống.
+counter: Có người cho rằng chỉ người khá giả mới chọn được; điều đó đúng một phần.
+ans:
+I think it's mainly because, beyond a certain point, money doesn't make people much happier, whereas feeling useful does. || Tôi nghĩ chủ yếu là vì, vượt qua một mức nhất định, tiền không làm con người hạnh phúc hơn nhiều, trong khi cảm giác mình có ích thì có.
+People spend a huge part of their lives at work, so doing something that [[aligns with]] their values gives them a sense of [[purpose]]. || Con người dành phần lớn cuộc đời cho công việc, nên làm điều gì đó phù hợp với giá trị của họ mang lại cho họ cảm giác có mục đích sống.
+A friend of mine left a well-paid job in a bank to work for an environmental organisation, and although she earns less, she says she no longer dreads Monday mornings. || Một người bạn của tôi đã rời một công việc lương cao ở ngân hàng để làm cho một tổ chức môi trường, và dù kiếm được ít hơn, cô ấy nói không còn sợ những sáng thứ Hai nữa.
+Some people are also motivated by a strong desire to help others, which is why many nurses and teachers stay in their jobs despite low salaries. || Một số người cũng được thúc đẩy bởi mong muốn mạnh mẽ giúp đỡ người khác, đó là lý do nhiều y tá và giáo viên vẫn gắn bó với nghề dù lương thấp.
+Of course, this choice is easier for people who don't have heavy [[financial commitments]], so not everyone has the [[luxury]] of choosing meaning over money. || Tất nhiên, lựa chọn này dễ dàng hơn với những người không có gánh nặng tài chính lớn, nên không phải ai cũng có điều kiện chọn ý nghĩa thay vì tiền bạc.
+why: Câu trả lời có luận điểm sâu (tiền chỉ làm hạnh phúc đến một mức), ví dụ cụ thể và sinh động ("no longer dreads Monday mornings"), lý do thứ hai và điều kiện thực tế – cân bằng, có chiều sâu.
+gram: beyond a certain point | Vượt qua một mức nhất định. | Beyond a certain point, more training doesn't help.
+gram: which is why + mệnh đề | Đó là lý do. | The rent is cheap, which is why I live here.
+alt: dreads Monday mornings => hates going to work
+alt: has the luxury of => can afford to
+mis: Nói "they don't care about money" – quá đơn giản và không đúng.
+mis: Nói "meaningful job" không có mạo từ – "a meaningful job".
+prac: Trả lời "Why do some people choose to live in the countryside even though cities offer more jobs?" với hai lý do và điều kiện.
+
+### P3 p3-work-boss-qualities-01
+topic: work
+qtype: explain
+q: What qualities make a good manager?
+vi: Những phẩm chất nào tạo nên một người quản lý giỏi?
+ask: Câu hỏi giải thích. Nêu 2–3 phẩm chất kèm ví dụ hành vi cụ thể; có thể so sánh quản lý giỏi và kém.
+idea: Giao tiếp rõ ràng, lắng nghe.
+idea: Công bằng, tin tưởng nhân viên, không quản lý vi mô.
+idea: Nhận trách nhiệm khi sai, ghi nhận công lao của nhóm.
+persp: Chuyên môn giỏi không đồng nghĩa quản lý giỏi.
+persp: Văn hóa thứ bậc ở châu Á ảnh hưởng phong cách quản lý.
+frame: Quality → Example → Quality → Contrast
+plan: Phẩm chất 1 | Giao tiếp rõ ràng.
+plan: Phẩm chất 2 | Tin tưởng, không quản lý vi mô.
+plan: Phẩm chất 3 | Nhận lỗi, ghi nhận công.
+plan: Nhận xét | Chuyên môn giỏi ≠ quản lý giỏi.
+counter: Có người cho rằng quản lý phải nghiêm khắc mới hiệu quả; nhưng sự tôn trọng hiệu quả hơn nỗi sợ.
+ans:
+I think the most important quality is clear [[communication]]. || Tôi nghĩ phẩm chất quan trọng nhất là giao tiếp rõ ràng.
+A good manager explains what needs to be done and why, so the team isn't left guessing. || Một người quản lý giỏi giải thích việc cần làm và lý do, để cả nhóm không phải đoán mò.
+Trust is equally important. || Sự tin tưởng cũng quan trọng không kém.
+The worst bosses I've had were the ones who [[micromanaged]] – checking every email and every small decision – which made everyone feel incompetent. || Những người sếp tệ nhất tôi từng gặp là những người quản lý vi mô – kiểm tra từng email và từng quyết định nhỏ – điều khiến mọi người cảm thấy mình kém cỏi.
+Good managers also take responsibility when things go wrong and give their team the [[credit]] when things go right, rather than the other way round. || Người quản lý giỏi cũng nhận trách nhiệm khi mọi việc không suôn sẻ và ghi nhận công lao cho nhóm khi mọi việc thành công, thay vì làm ngược lại.
+Interestingly, being excellent at your job doesn't automatically make you a good manager – managing people is a completely different [[skill set]]. || Điều thú vị là giỏi chuyên môn không tự động biến bạn thành một người quản lý giỏi – quản lý con người là một bộ kỹ năng hoàn toàn khác.
+why: Câu trả lời nêu ba phẩm chất kèm hành vi cụ thể, có ví dụ đối lập từ kinh nghiệm (sếp quản lý vi mô), cấu trúc song song tinh tế ("when things go wrong... when things go right"), và một nhận xét sâu sắc ở cuối.
+gram: rather than the other way round | Thay vì làm ngược lại. | The dog walks the owner rather than the other way round.
+gram: doesn't automatically make you + N | Không tự động biến bạn thành. | Having money doesn't automatically make you happy.
+alt: left guessing => confused about what to do
+alt: incompetent => not good enough
+mis: Liệt kê tính từ "kind, smart, friendly" không có ví dụ.
+mis: Nói "a good boss must to listen" – sau "must" không có "to".
+prac: Trả lời "What qualities make a good teacher?" với ba phẩm chất có hành vi cụ thể và một nhận xét.
+
+### P3 p3-community-volunteer-01
+topic: community
+qtype: explain
+q: Why do people volunteer their time to help others?
+vi: Tại sao mọi người dành thời gian tình nguyện giúp đỡ người khác?
+ask: Câu hỏi giải thích động cơ. Nêu động cơ vị tha và động cơ cá nhân (kỹ năng, bạn bè, hồ sơ), không cần chỉ nói "because they are kind".
+idea: Muốn đóng góp cho cộng đồng, cảm giác ý nghĩa.
+idea: Học kỹ năng, kinh nghiệm cho hồ sơ xin việc/học bổng.
+idea: Gặp gỡ người cùng chí hướng, giảm cô đơn.
+persp: Động cơ cá nhân không làm giảm giá trị việc tình nguyện.
+persp: Người về hưu tình nguyện để giữ năng động.
+frame: Altruistic reason → Personal reason → Social reason → Comment
+plan: Vị tha | Muốn đóng góp.
+plan: Cá nhân | Kỹ năng, hồ sơ.
+plan: Xã hội | Bạn bè, cộng đồng.
+plan: Nhận xét | Động cơ hỗn hợp vẫn tốt.
+counter: Có người cho rằng tình nguyện vì hồ sơ là giả tạo; nhưng kết quả vẫn giúp được người khác.
+ans:
+There's usually a mix of motives. || Thường có sự pha trộn của nhiều động cơ.
+Many people genuinely want to [[give something back]], especially if they've received help themselves at some point. || Nhiều người thực sự muốn đóng góp lại cho xã hội, đặc biệt nếu chính họ từng được giúp đỡ vào lúc nào đó.
+But there are personal benefits too. || Nhưng cũng có những lợi ích cá nhân.
+Students often volunteer to gain experience and strengthen their applications for scholarships or jobs, and it's a good way to develop [[soft skills]] like teamwork and leadership. || Sinh viên thường tình nguyện để tích lũy kinh nghiệm và làm hồ sơ xin học bổng hay việc làm mạnh hơn, và đó là cách tốt để phát triển kỹ năng mềm như làm việc nhóm và lãnh đạo.
+There's a social side as well – volunteering is a great way to meet [[like-minded]] people, and some retired people do it to stay active and avoid feeling lonely. || Còn có khía cạnh xã hội – tình nguyện là cách tuyệt vời để gặp gỡ những người cùng chí hướng, và một số người về hưu làm vậy để duy trì sự năng động và tránh cảm giác cô đơn.
+Personally, I don't think it matters if the motives are partly [[self-interested]], as long as the help is real. || Cá nhân tôi không nghĩ việc động cơ có phần vì lợi ích bản thân là vấn đề, miễn là sự giúp đỡ là thực sự.
+why: Câu trả lời phân loại ba nhóm động cơ (vị tha – cá nhân – xã hội), mỗi nhóm có ví dụ về đối tượng cụ thể (sinh viên, người về hưu), và kết thúc bằng một nhận định chín chắn về giá trị của động cơ hỗn hợp.
+gram: There's a social side as well | Bổ sung khía cạnh. | There's a financial side as well.
+gram: it doesn't matter if + mệnh đề, as long as + mệnh đề | Không quan trọng... miễn là... | It doesn't matter if you're late, as long as you come.
+alt: give something back => contribute to society
+alt: like-minded => who share the same interests
+mis: Chỉ nói "because they are kind people".
+mis: Nói "volunteer for help others" – đúng là "volunteer to help others".
+prac: Trả lời "Why do people donate money to charity?" với ba nhóm động cơ và một nhận định.
+
+### P3 p3-community-local-events-01
+topic: community
+qtype: evaluate
+q: How important are local events, such as street festivals or markets, for a community?
+vi: Các sự kiện địa phương như lễ hội đường phố hay chợ phiên quan trọng như thế nào đối với một cộng đồng?
+ask: Câu hỏi đánh giá. Nêu lợi ích xã hội (gắn kết), kinh tế (người bán nhỏ), văn hóa (giữ truyền thống); có thể nêu hạn chế (tiếng ồn, rác).
+idea: Hàng xóm gặp nhau, trẻ em vui chơi.
+idea: Người bán nhỏ, nghệ nhân có thu nhập.
+idea: Giữ gìn truyền thống (Trung thu ở phố cổ).
+persp: Gây ồn, rác, tắc đường cho cư dân.
+persp: Thương mại hóa khiến sự kiện mất bản sắc.
+frame: Social → Economic → Cultural → Drawback
+plan: Xã hội | Gắn kết.
+plan: Kinh tế | Người bán nhỏ.
+plan: Văn hóa | Truyền thống.
+plan: Hạn chế | Tiếng ồn, rác – cần tổ chức tốt.
+counter: Có người cho rằng sự kiện địa phương gây phiền; nhưng lợi ích lớn hơn nếu được quản lý tốt.
+ans:
+I'd say they're more important than people often realise. || Tôi cho rằng chúng quan trọng hơn mọi người thường nghĩ.
+In cities where everyone is busy and many people don't know their neighbours, a street festival is one of the few occasions when people actually stop and talk to each other. || Ở những thành phố nơi ai cũng bận rộn và nhiều người không biết hàng xóm, lễ hội đường phố là một trong số ít dịp mọi người thực sự dừng lại và trò chuyện với nhau.
+They also support the [[local economy]], because small vendors and craftspeople can sell directly to customers without paying for a shop. || Chúng cũng hỗ trợ kinh tế địa phương, vì người bán hàng nhỏ và nghệ nhân có thể bán trực tiếp cho khách mà không phải trả tiền thuê cửa hàng.
+And they keep traditions alive – the Mid-Autumn street celebrations in Hanoi's Old Quarter, for example, introduce children to traditional toys and lanterns. || Và chúng giữ cho truyền thống sống mãi – ví dụ lễ hội Trung thu trên phố ở phố cổ Hà Nội giới thiệu cho trẻ em đồ chơi truyền thống và đèn lồng.
+Of course, residents sometimes complain about noise, rubbish and [[road closures]], so events need to be well organised, with clear time limits and proper cleaning afterwards. || Tất nhiên, cư dân đôi khi phàn nàn về tiếng ồn, rác thải và việc đóng đường, nên các sự kiện cần được tổ chức tốt, với giới hạn thời gian rõ ràng và dọn dẹp đầy đủ sau đó.
+On balance, though, the [[community spirit]] they create is hard to [[replicate]] any other way. || Tuy nhiên, xét tổng thể, tinh thần cộng đồng mà chúng tạo ra khó có thể tái tạo bằng cách nào khác.
+why: Câu trả lời đánh giá theo ba khía cạnh (xã hội – kinh tế – văn hóa), mỗi khía cạnh có cơ chế hoặc ví dụ, thừa nhận hạn chế với giải pháp, và kết luận mạnh mẽ.
+gram: more important than people often realise | So sánh với nhận thức phổ biến. | Sleep is more important than people often realise.
+gram: hard to replicate any other way | Khó tái tạo bằng cách khác. | The atmosphere is hard to replicate online.
+alt: keep traditions alive => preserve traditions
+alt: On balance => Overall
+mis: Chỉ nêu "festivals are fun".
+mis: Nói "local event is important" – dùng số nhiều "local events are".
+prac: Trả lời "How important are public parks for a community?" theo ba khía cạnh và một hạn chế.
+
+### P3 p3-env-plastic-ban-01
+topic: environment
+qtype: opinion
+q: Should single-use plastic products be banned completely?
+vi: Có nên cấm hoàn toàn các sản phẩm nhựa dùng một lần không?
+ask: Câu hỏi quan điểm. Phân biệt những thứ dễ thay thế (ống hút, túi) và những thứ khó (y tế, bao bì thực phẩm); đề xuất lộ trình.
+idea: Cấm ống hút, túi nilon – có sản phẩm thay thế.
+idea: Y tế, an toàn thực phẩm cần nhựa.
+idea: Lộ trình, hỗ trợ doanh nghiệp nhỏ, người bán hàng rong.
+persp: Người bán hàng nhỏ lo chi phí vật liệu thay thế.
+persp: Một số nước đã cấm túi nilon thành công.
+frame: Position → Easy cases → Hard cases → Plan
+plan: Quan điểm | Cấm phần lớn, không phải tất cả.
+plan: Dễ thay thế | Ống hút, túi, hộp xốp.
+plan: Khó thay thế | Y tế.
+plan: Lộ trình | Từng bước, hỗ trợ.
+counter: Có người cho rằng nên cấm ngay toàn bộ; nhưng điều đó có thể gây hại cho y tế và người bán nhỏ.
+ans:
+I'd support banning most of them, but not all of them overnight. || Tôi ủng hộ việc cấm phần lớn chúng, nhưng không phải tất cả chỉ sau một đêm.
+Things like plastic straws, carrier bags and foam food boxes have cheap, practical [[alternatives]] – paper straws, cloth bags, boxes made from sugarcane – so there's no good reason to keep them. || Những thứ như ống hút nhựa, túi nilon và hộp xốp đựng thức ăn đều có lựa chọn thay thế rẻ và thiết thực – ống hút giấy, túi vải, hộp làm từ bã mía – nên không có lý do chính đáng nào để giữ chúng.
+However, in hospitals, single-use plastic is often essential for [[hygiene]], for example in syringes and medical gloves. || Tuy nhiên, trong bệnh viện, nhựa dùng một lần thường thiết yếu cho vệ sinh, ví dụ trong ống tiêm và găng tay y tế.
+I also think a ban should be introduced [[gradually]], because street vendors in Vietnam rely heavily on cheap plastic bags, and they'd need time and perhaps some support to switch. || Tôi cũng nghĩ lệnh cấm nên được áp dụng dần dần, vì người bán hàng rong ở Việt Nam phụ thuộc nhiều vào túi nilon giá rẻ, và họ cần thời gian và có lẽ cả hỗ trợ để chuyển đổi.
+Combining a ban with a small charge on remaining plastic items would probably [[change habits]] fastest. || Kết hợp lệnh cấm với một khoản phí nhỏ cho các đồ nhựa còn lại có lẽ sẽ thay đổi thói quen nhanh nhất.
+why: Câu trả lời đưa quan điểm có mức độ, phân loại sản phẩm dễ và khó thay thế với ví dụ cụ thể (bã mía, ống tiêm), quan tâm đến người bán nhỏ ở Việt Nam, và đề xuất chính sách kết hợp – lập luận cân bằng, thực tế.
+gram: not all of them overnight | Phủ định có giới hạn. | We can't fix every problem overnight.
+gram: there's no good reason to + V | Không có lý do chính đáng để. | There's no good reason to drive such a short distance.
+alt: overnight => immediately / all at once
+alt: rely heavily on => depend a lot on
+mis: Trả lời "ban all plastic" mà không xét ngoại lệ.
+mis: Nói "plastic bag is banned" khi nói chung – dùng số nhiều "plastic bags are banned".
+prac: Trả lời "Should cars be banned from city centres?" phân loại trường hợp và đề xuất lộ trình.
+
+### P3 p3-env-wildlife-01
+topic: environment
+qtype: evaluate
+q: Why is it important to protect wild animals?
+vi: Tại sao việc bảo vệ động vật hoang dã lại quan trọng?
+ask: Câu hỏi giải thích – đánh giá. Nêu lý do sinh thái (chuỗi thức ăn, cân bằng), kinh tế (du lịch, thụ phấn), đạo đức (trách nhiệm với thế hệ sau).
+idea: Mỗi loài có vai trò trong hệ sinh thái.
+idea: Ong thụ phấn cho cây trồng; du lịch sinh thái.
+idea: Trách nhiệm đạo đức, thế hệ sau.
+persp: Phát triển kinh tế đôi khi xung đột với bảo tồn.
+persp: Buôn bán động vật hoang dã – vấn đề ở Đông Nam Á.
+frame: Ecological → Economic → Moral
+plan: Sinh thái | Cân bằng hệ sinh thái.
+plan: Kinh tế | Thụ phấn, du lịch.
+plan: Đạo đức | Thế hệ sau.
+plan: Thách thức | Buôn bán động vật hoang dã.
+counter: Có người cho rằng con người quan trọng hơn động vật; nhưng bảo vệ động vật cũng là bảo vệ con người.
+ans:
+There are practical reasons as well as moral ones. || Có cả lý do thực tế lẫn lý do đạo đức.
+Every species plays a role in its [[ecosystem]], so when one disappears, it can cause a [[chain reaction]]. || Mỗi loài đều đóng một vai trò trong hệ sinh thái của nó, nên khi một loài biến mất, nó có thể gây ra phản ứng dây chuyền.
+If predators like tigers vanish, for instance, deer and wild pigs multiply and damage forests and farmland. || Ví dụ, nếu những loài săn mồi như hổ biến mất, hươu nai và lợn rừng sẽ sinh sôi và phá hoại rừng và đồng ruộng.
+Many animals also benefit us directly – bees and other insects pollinate a huge proportion of our crops, and wildlife attracts [[eco-tourists]] who bring income to rural areas. || Nhiều loài vật cũng mang lại lợi ích trực tiếp cho chúng ta – ong và các loài côn trùng khác thụ phấn cho rất nhiều cây trồng, và động vật hoang dã thu hút khách du lịch sinh thái mang lại thu nhập cho vùng nông thôn.
+Beyond that, I think we simply have a moral [[obligation]] not to destroy something that took millions of years to evolve, so that future generations can still see these animals in the wild, not just in photos. || Hơn thế nữa, tôi nghĩ đơn giản là chúng ta có nghĩa vụ đạo đức không phá hủy điều đã mất hàng triệu năm để tiến hóa, để các thế hệ tương lai vẫn có thể thấy những loài vật này ngoài tự nhiên chứ không chỉ trong ảnh.
+The biggest challenge in our region is the illegal [[wildlife trade]], which needs much stricter enforcement. || Thách thức lớn nhất ở khu vực chúng ta là nạn buôn bán động vật hoang dã trái phép, vấn đề cần được thực thi pháp luật nghiêm ngặt hơn nhiều.
+why: Câu trả lời tổ chức theo ba cấp độ lý do (sinh thái – kinh tế – đạo đức), có ví dụ chuỗi nhân quả cụ thể (hổ → hươu → rừng), liên hệ thách thức khu vực – thể hiện hiểu biết rộng. Dùng "a huge proportion" thay vì con số không kiểm chứng.
+gram: There are X as well as Y | Vừa có... vừa có... | There are costs as well as benefits.
+gram: something that took millions of years to + V | Mệnh đề quan hệ nhấn mạnh thời gian. | a forest that took centuries to grow
+alt: chain reaction => knock-on effect
+alt: multiply => increase rapidly in number
+mis: Chỉ nói "animals are cute".
+mis: Nói "protect wild animal" – thiếu số nhiều "wild animals".
+prac: Trả lời "Why is it important to protect forests?" theo ba cấp độ lý do và một thách thức.
+
+### P3 p3-env-company-responsibility-01
+topic: environment
+qtype: opinion
+q: Should companies be responsible for the waste their products create?
+vi: Các công ty có nên chịu trách nhiệm về rác thải do sản phẩm của họ tạo ra không?
+ask: Câu hỏi quan điểm. Lập luận về "trách nhiệm mở rộng của nhà sản xuất": họ thiết kế sản phẩm nên có khả năng giảm rác; người tiêu dùng cũng có phần.
+idea: Doanh nghiệp quyết định bao bì, vật liệu.
+idea: Thu hồi, tái chế sản phẩm cũ (điện thoại, chai lọ).
+idea: Chi phí có thể chuyển sang người tiêu dùng.
+persp: Người tiêu dùng cũng có trách nhiệm phân loại.
+persp: Doanh nghiệp nhỏ khó thực hiện.
+frame: Position → Reason → Example → Shared responsibility
+plan: Quan điểm | Có, phần lớn.
+plan: Lý do | Họ thiết kế sản phẩm.
+plan: Ví dụ | Chương trình thu hồi.
+plan: Chia sẻ | Người tiêu dùng, chính phủ.
+counter: Có người cho rằng rác là trách nhiệm người tiêu dùng; nhưng họ không chọn được bao bì.
+ans:
+Yes, to a large extent. || Có, ở mức độ lớn.
+Companies decide how a product is designed and packaged, so they're in the best position to reduce waste in the first place. || Các công ty quyết định sản phẩm được thiết kế và đóng gói thế nào, nên họ ở vị trí tốt nhất để giảm rác ngay từ đầu.
+As a consumer, I can't choose whether my biscuits come in three layers of plastic – the manufacturer makes that choice. || Là người tiêu dùng, tôi không thể chọn bánh quy của mình có được bọc ba lớp nhựa hay không – nhà sản xuất là người lựa chọn.
+If companies had to pay for collecting and recycling their packaging, they'd have a strong [[financial incentive]] to use less of it and to make it easier to recycle. || Nếu các công ty phải trả tiền thu gom và tái chế bao bì của họ, họ sẽ có động lực tài chính mạnh mẽ để dùng ít bao bì hơn và làm cho nó dễ tái chế hơn.
+Some electronics brands already run [[take-back schemes]] for old phones, which shows it's possible. || Một số thương hiệu điện tử đã có chương trình thu hồi điện thoại cũ, cho thấy điều đó là khả thi.
+That said, responsibility should be shared: consumers still need to [[sort their rubbish]], and governments need to provide the collection systems. || Dù vậy, trách nhiệm nên được chia sẻ: người tiêu dùng vẫn cần phân loại rác, và chính phủ cần cung cấp hệ thống thu gom.
+It's a [[joint effort]], but the producers should carry the biggest share. || Đó là nỗ lực chung, nhưng nhà sản xuất nên gánh phần lớn nhất.
+why: Câu trả lời có quan điểm rõ với mức độ, lý do then chốt (người thiết kế sản phẩm) minh họa bằng ví dụ đời thường hài hước (bánh quy ba lớp nhựa), câu điều kiện loại 2 nêu cơ chế khuyến khích, bằng chứng khả thi, và kết luận chia sẻ trách nhiệm có thứ bậc.
+gram: be in the best position to + V | Ở vị trí tốt nhất để làm gì. | Teachers are in the best position to notice problems.
+gram: If + S + had to + V, S + would + V | Điều kiện loại 2. | If drivers had to pay to park, fewer would drive.
+alt: to a large extent => mostly
+alt: carry the biggest share => take most of the responsibility
+mis: Trả lời "consumers should throw rubbish properly" mà không bàn về công ty.
+mis: Nói "companies should responsible" – thiếu "be".
+prac: Trả lời "Should restaurants be responsible for the food they waste?" với lý do, ví dụ và chia sẻ trách nhiệm.

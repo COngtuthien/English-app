@@ -1,0 +1,317 @@
+### P1 p1-phone-change-01
+topic: mobile_phones
+q: How often do you change your mobile phone?
+vi: Bạn thay điện thoại thường xuyên như thế nào?
+ask: Tần suất + lý do thay + thái độ (dùng lâu vs chạy theo mẫu mới).
+idea: Dùng đến khi hỏng, 3–4 năm.
+idea: Một số người thay mỗi năm theo mẫu mới.
+dir: Hiếm | Only when it breaks.
+dir: Thường xuyên | Every couple of years.
+plan: Tần suất | Khoảng bốn năm.
+plan: Lý do | Không cần mẫu mới; môi trường.
+ans:
+Not very often – I usually keep a phone for about four years, until the battery really can't last a day. || Không thường xuyên lắm – tôi thường dùng một chiếc điện thoại khoảng bốn năm, cho đến khi pin thực sự không trụ nổi một ngày.
+New models don't seem that different to me, so I can't see the point in [[upgrading]] every year. || Các mẫu mới với tôi không khác biệt mấy, nên tôi không thấy lý do gì để nâng cấp mỗi năm.
+Keeping a phone longer also saves money and creates less [[e-waste]]. || Dùng điện thoại lâu hơn cũng tiết kiệm tiền và tạo ra ít rác thải điện tử hơn.
+why: Tần suất cụ thể với điều kiện thay (pin), lý do cá nhân và lợi ích phụ – trả lời rõ ràng, có quan điểm.
+gram: can't see the point in + V-ing | Không thấy lý do để làm gì. | I can't see the point in buying a bigger TV.
+alt: upgrading => buying a newer model
+mis: Nói "I change my phone 4 years one time" – đúng là "once every four years".
+prac: Trả lời "How often do you buy new clothes?" với tần suất, điều kiện và lý do.
+
+### P1 p1-sport-swim-01
+topic: sports
+q: Can you swim?
+vi: Bạn có biết bơi không?
+ask: Có/không + học khi nào, ở đâu + mức độ + tầm quan trọng.
+idea: Học bơi ở sông, bể bơi, biển.
+idea: Ở Việt Nam nhiều sông, biển – biết bơi quan trọng.
+dir: Có | Yes, I learned as a child.
+dir: Chưa giỏi | Only a little.
+plan: Câu trả lời | Có, học hồi nhỏ.
+plan: Tầm quan trọng | An toàn.
+ans:
+Yes, my father taught me in a lake near our house when I was about eight. || Có, bố tôi dạy tôi bơi ở một cái hồ gần nhà khi tôi khoảng tám tuổi.
+I'm not a fast swimmer, but I can do breaststroke for quite a long distance. || Tôi không bơi nhanh, nhưng tôi có thể bơi ếch khá xa.
+I think it's an essential [[life skill]] in Vietnam, because there are so many rivers and such a long coastline, and every summer you hear sad stories about children [[drowning]]. || Tôi nghĩ đó là một kỹ năng sống thiết yếu ở Việt Nam, vì có quá nhiều sông ngòi và bờ biển dài, và mỗi mùa hè lại nghe những câu chuyện buồn về trẻ em đuối nước.
+why: Câu trả lời có người dạy, nơi học, mức độ khiêm tốn, và lý do xã hội nghiêm túc liên hệ Việt Nam.
+gram: so many + N (số nhiều) and such a + adj + N | Kết hợp "so many" và "such a". | There are so many cars and such a lot of noise.
+alt: life skill => essential skill
+mis: Nói "I can swimming" – sau "can" là động từ nguyên mẫu.
+prac: Trả lời "Can you ride a motorbike?" với người dạy, mức độ và tầm quan trọng.
+
+### P1 p1-holiday-sea-mountain-01
+topic: holidays
+q: Do you prefer holidays by the sea or in the mountains?
+vi: Bạn thích đi nghỉ ở biển hay ở núi hơn?
+ask: Lựa chọn + lý do + ví dụ chuyến đi.
+idea: Biển: bơi, hải sản, thư giãn.
+idea: Núi: không khí mát, trekking, văn hóa dân tộc.
+dir: Biển | The sea, definitely.
+dir: Núi | I prefer the mountains.
+plan: Lựa chọn | Núi.
+plan: Lý do + ví dụ | Mát mẻ, đi bộ; Sa Pa.
+ans:
+I'd choose the mountains, especially in summer. || Tôi sẽ chọn núi, đặc biệt là vào mùa hè.
+Beaches in Vietnam get very crowded and hot, whereas places like Sa Pa are cool and peaceful, and you can go [[trekking]] through rice terraces. || Các bãi biển ở Việt Nam rất đông đúc và nóng, trong khi những nơi như Sa Pa mát mẻ, yên bình, và bạn có thể đi bộ đường dài qua ruộng bậc thang.
+I also enjoy learning about the [[ethnic minority]] cultures there, which makes the trip more than just a rest. || Tôi cũng thích tìm hiểu văn hóa các dân tộc thiểu số ở đó, điều khiến chuyến đi không chỉ là nghỉ ngơi.
+why: Lựa chọn rõ với so sánh đối lập, ví dụ địa danh cụ thể và lý do thứ hai làm phong phú.
+gram: whereas + mệnh đề | Đối lập hai nơi. | The coast is busy, whereas the hills are quiet.
+alt: more than just a rest => not only relaxing but also educational
+mis: Nói "go to mountain" – cần "the mountains".
+prac: Trả lời "Do you prefer holidays in the city or in the countryside?" với so sánh và ví dụ.
+
+### P1 p1-time-concentrate-01
+topic: time_management
+q: Do you find it easy to concentrate?
+vi: Bạn có dễ tập trung không?
+ask: Tự đánh giá + điều gây xao nhãng + mẹo.
+idea: Khó tập trung khi có điện thoại.
+idea: Dùng phương pháp Pomodoro.
+dir: Tùy lúc | It depends.
+dir: Khó | Not really.
+plan: Tự đánh giá | Tùy thời điểm.
+plan: Mẹo | Làm theo khoảng 25 phút.
+ans:
+It depends on the time of day. || Điều đó tùy thời điểm trong ngày.
+In the morning I can focus for a couple of hours without any problem, but after lunch my mind starts to [[wander]]. || Buổi sáng tôi có thể tập trung vài tiếng mà không gặp vấn đề gì, nhưng sau bữa trưa đầu óc tôi bắt đầu lơ đãng.
+What helps is working in short blocks of about twenty-five minutes with a five-minute break, which is called the [[Pomodoro technique]]. || Điều giúp ích là làm việc theo từng khoảng ngắn khoảng hai mươi lăm phút với năm phút nghỉ, được gọi là phương pháp Pomodoro.
+why: Tự đánh giá theo thời điểm, mô tả cụ thể và một phương pháp có tên – thể hiện từ vựng tốt.
+gram: What helps is + V-ing | Câu chẻ nêu giải pháp. | What helps is writing a list.
+alt: my mind starts to wander => I lose focus
+mis: Nói "I'm easy to concentrate" – sai cấu trúc; "I find it easy to concentrate".
+prac: Trả lời "Do you find it easy to wake up early?" với điều kiện và một mẹo.
+
+### P1 p1-lang-easy-01
+topic: languages
+q: Do you think it is easy to learn a new language?
+vi: Bạn có nghĩ học một ngôn ngữ mới là dễ không?
+ask: Quan điểm + yếu tố ảnh hưởng (tuổi, thời gian, môi trường) + ví dụ bản thân.
+idea: Bắt đầu dễ, đạt trình độ cao khó.
+idea: Môi trường sử dụng quan trọng.
+dir: Không dễ | Not at all.
+dir: Dễ bắt đầu | Easy to start, hard to master.
+plan: Quan điểm | Dễ bắt đầu, khó thành thạo.
+plan: Lý do | Cần thời gian, môi trường.
+ans:
+I'd say it's easy to start but very hard to [[master]]. || Tôi cho rằng bắt đầu thì dễ nhưng thành thạo thì rất khó.
+With apps, you can learn basic phrases in a few weeks, but reaching the point where you can follow a fast conversation takes years of [[regular practice]]. || Với các ứng dụng, bạn có thể học những cụm từ cơ bản trong vài tuần, nhưng để đạt đến mức theo kịp một cuộc hội thoại nhanh thì cần nhiều năm luyện tập đều đặn.
+It's much easier if you can actually use the language every day, which is the main problem for most learners in Vietnam. || Mọi thứ dễ hơn nhiều nếu bạn thực sự được dùng ngôn ngữ đó mỗi ngày, đó là vấn đề chính với hầu hết người học ở Việt Nam.
+why: Quan điểm cân bằng có cấu trúc đối lập, so sánh hai giai đoạn và nêu yếu tố môi trường.
+gram: reaching the point where + mệnh đề | Đạt đến mức mà. | Reaching the point where you dream in English takes time.
+alt: master => become fluent in
+mis: Nói "learn a new language is easy" – chủ ngữ cần "Learning".
+prac: Trả lời "Do you think it is easy to learn to play an instrument?" với cấu trúc "easy to start, hard to master".
+
+### P1 p1-clothes-weekdays-01
+topic: clothes
+q: Do you wear different clothes on weekdays and at weekends?
+vi: Bạn có mặc quần áo khác nhau vào ngày thường và cuối tuần không?
+ask: Có/không + so sánh hai bối cảnh + lý do.
+idea: Ngày thường: trang phục công sở; cuối tuần: đồ thoải mái.
+idea: Quần áo như "tín hiệu" chuyển từ làm việc sang nghỉ ngơi.
+dir: Có, khác hẳn | Work clothes vs relaxed clothes.
+dir: Không nhiều | Same simple style every day.
+plan: Trả lời | Có, khác khá nhiều.
+plan: Đối lập | Sơ mi, giày da – áo phông, dép.
+plan: Ý thú vị | Thay đồ tối thứ Sáu như một nghi thức.
+ans:
+Yes, quite a lot. || Có, khác khá nhiều.
+On weekdays I have to look [[smart]] for work, so I usually wear a shirt, dark trousers and leather shoes. || Ngày thường tôi phải trông chỉn chu khi đi làm, nên tôi thường mặc áo sơ mi, quần tối màu và giày da.
+At weekends, though, I practically live in T-shirts, shorts and sandals. || Nhưng cuối tuần thì tôi gần như chỉ mặc áo phông, quần short và dép xăng-đan.
+Changing my clothes on Friday evening is almost a [[ritual]] – it tells my brain that the working week is over. || Thay quần áo vào tối thứ Sáu gần như là một nghi thức – nó báo cho não tôi biết tuần làm việc đã kết thúc.
+why: Trả lời trực tiếp, đối lập rõ hai bối cảnh bằng trang phục cụ thể, và kết thúc bằng một ý thú vị (quần áo như tín hiệu tâm lý) thay vì lặp lại lựa chọn "thoải mái hay thời trang".
+gram: live in + quần áo | (thân mật) gần như lúc nào cũng mặc. | In summer I live in sandals.
+gram: it tells my brain that + mệnh đề | Ẩn dụ gợi hình. | Coffee tells my brain it's time to work.
+alt: smart => well-dressed / formal
+mis: Nói "in weekend" – đúng là "at weekends" (Anh) hoặc "on weekends" (Mỹ).
+prac: Trả lời "Do you dress differently when you go out with friends and when you visit relatives?" với đối lập hai bối cảnh.
+
+### P1 p1-animal-documentary-01
+topic: animals
+q: Do you like watching documentaries about wild animals?
+vi: Bạn có thích xem phim tài liệu về động vật hoang dã không?
+ask: Thái độ + ví dụ một chương trình/cảnh ấn tượng + điều học được.
+idea: Phim tài liệu thiên nhiên đẹp, nhạc hay.
+idea: Học về bảo tồn, tác động của con người.
+dir: Có | I love them.
+dir: Thỉnh thoảng | Now and then.
+plan: Thái độ | Rất thích.
+plan: Ví dụ | Cảnh ấn tượng.
+ans:
+Yes, they're one of my favourite things to watch when I want to [[unwind]]. || Có, đó là một trong những thứ tôi thích xem nhất khi muốn thư giãn.
+I recently watched one about elephants in Africa, and the way the older females lead the family was fascinating. || Gần đây tôi xem một phim về voi ở châu Phi, và cách những con voi cái lớn tuổi dẫn dắt cả đàn thật hấp dẫn.
+They also make me more aware of [[endangered species]], because many episodes end by explaining how human activity threatens these animals. || Chúng cũng khiến tôi ý thức hơn về các loài có nguy cơ tuyệt chủng, vì nhiều tập kết thúc bằng việc giải thích hoạt động của con người đe dọa các loài vật này như thế nào.
+why: Thái độ + mục đích xem, ví dụ cụ thể với chi tiết thú vị, và điều học được có chiều sâu.
+gram: the way + S + V + was + adj | "Cách mà" làm chủ ngữ. | The way she explained it was very clear.
+alt: unwind => relax
+mis: Nói "documentary films about wild animal" – thiếu số nhiều "animals".
+prac: Trả lời "Do you like watching travel programmes?" với ví dụ và điều học được.
+
+### P1 p1-art-handmade-01
+topic: art
+q: Have you ever made something by hand?
+vi: Bạn đã bao giờ tự tay làm ra thứ gì chưa?
+ask: Hiện tại hoàn thành → quá khứ đơn; đồ vật + quá trình + cảm nhận.
+idea: Đan khăn, làm thiệp, đóng kệ gỗ, làm gốm.
+idea: Cảm giác tự hào dù không hoàn hảo.
+dir: Có | Yes, a wooden shelf.
+dir: Có, khi nhỏ | Cards for my parents.
+plan: Đồ vật | Kệ sách gỗ.
+plan: Cảm nhận | Tự hào.
+ans:
+Yes, last year I built a small wooden bookshelf with my uncle, who's a [[carpenter]]. || Có, năm ngoái tôi đóng một chiếc kệ sách gỗ nhỏ cùng chú tôi, một thợ mộc.
+It took us a whole weekend, and I managed to hit my thumb with the hammer more than once! || Chúng tôi mất cả một cuối tuần, và tôi đã lỡ đập búa vào ngón cái hơn một lần!
+It's a bit [[wobbly]], to be honest, but I'm prouder of it than of anything I've bought, because I know exactly how much effort went into it. || Thành thật mà nói, nó hơi lung lay, nhưng tôi tự hào về nó hơn bất kỳ thứ gì tôi từng mua, vì tôi biết rõ bao nhiêu công sức đã bỏ vào đó.
+why: Đúng thì, có người hướng dẫn, chi tiết hài hước, và cảm nhận sâu sắc về giá trị đồ tự làm.
+gram: prouder of X than of Y | So sánh hơn với giới từ lặp lại. | I'm prouder of this than of my degree.
+alt: wobbly => unsteady
+mis: Nói "I have made a shelf last year" – sai thì; dùng quá khứ đơn với "last year".
+prac: Trả lời "Have you ever repaired something yourself?" với quá trình, chi tiết hài hước và cảm nhận.
+
+### P1 p1-gift-handmade-01
+topic: gifts
+q: Do you prefer giving handmade gifts or bought gifts?
+vi: Bạn thích tặng quà tự làm hay quà mua sẵn?
+ask: Lựa chọn + tình huống phù hợp + lý do.
+idea: Tự làm: ý nghĩa, thể hiện tâm huyết.
+idea: Mua: tiện, hữu ích, khi không có thời gian.
+dir: Tự làm | Handmade, when I have time.
+dir: Mua | Bought – I'm not creative.
+plan: Lựa chọn | Tùy người nhận.
+plan: Ví dụ | Bạn thân vs đồng nghiệp.
+ans:
+It depends on who the gift is for. || Còn tùy món quà dành cho ai.
+For close friends and family, I like making something, like a hand-drawn card or a [[photo album]], because it feels more personal. || Với bạn thân và gia đình, tôi thích tự làm thứ gì đó, như tấm thiệp vẽ tay hay cuốn album ảnh, vì nó mang tính cá nhân hơn.
+For colleagues, I usually buy something [[practical]], like a nice notebook or some good coffee, since a handmade gift might feel a bit too intimate. || Với đồng nghiệp, tôi thường mua thứ gì đó thiết thực, như cuốn sổ đẹp hay ít cà phê ngon, vì quà tự làm có thể hơi quá thân mật.
+why: Câu trả lời phân loại theo người nhận với ví dụ cho mỗi nhóm và lý do tinh tế (quá thân mật).
+gram: It depends on who + S + be + for | Phụ thuộc vào đối tượng. | It depends on who the party is for.
+alt: intimate => personal / close
+mis: Nói "hand-make gift" – đúng là "handmade gift".
+prac: Trả lời "Do you prefer sending messages or calling on someone's birthday?" phân loại theo người nhận.
+
+### P1 p1-festival-newyear-01
+topic: festivals
+q: How do people in your country celebrate the New Year?
+vi: Người dân nước bạn đón năm mới như thế nào?
+ask: Phân biệt Tết Dương lịch và Tết Âm lịch; nêu hoạt động tiêu biểu.
+idea: Tết Dương lịch: bắn pháo hoa, đếm ngược ở trung tâm.
+idea: Tết Âm lịch: sum họp gia đình, dọn nhà, lì xì, thăm họ hàng.
+dir: Hai cái Tết | We have two New Years.
+dir: Tết Âm lịch | Tet is the main one.
+plan: Phân biệt | Dương lịch vs Âm lịch.
+plan: Hoạt động | Tiêu biểu cho mỗi dịp.
+ans:
+We actually celebrate two New Years. || Thực ra chúng tôi đón hai cái Tết.
+On the first of January, young people gather in city centres for the [[countdown]] and fireworks, but it's quite a small event. || Vào ngày một tháng Một, người trẻ tụ tập ở trung tâm thành phố để đếm ngược và xem pháo hoa, nhưng đó là sự kiện khá nhỏ.
+The real celebration is the Lunar New Year, Tet, when families clean their houses, visit relatives and give children [[lucky money]] in red envelopes. || Lễ đón năm mới thực sự là Tết Nguyên Đán, khi các gia đình dọn dẹp nhà cửa, đi thăm họ hàng và mừng tuổi trẻ em bằng tiền lì xì trong phong bao đỏ.
+why: Câu trả lời giải thích sự khác biệt văn hóa thú vị (hai cái Tết), so sánh quy mô và liệt kê ba hoạt động Tết tiêu biểu.
+gram: The real + N + is + N, when + mệnh đề | Nhấn mạnh và giải thích. | The real highlight is the night market, when the street fills with food stalls.
+alt: lucky money => red envelopes / li xi
+mis: Nói "Lunar new year" không viết hoa – nên viết "Lunar New Year".
+prac: Trả lời "How do people in your country celebrate birthdays?" với so sánh và ba hoạt động.
+
+### P1 p1-env-recycle-01
+topic: environment
+q: Do you recycle at home?
+vi: Bạn có tái chế ở nhà không?
+ask: Thói quen + cách làm (phân loại, bán ve chai) + khó khăn.
+idea: Bán giấy, chai, lon cho người thu mua ve chai – rất Việt Nam.
+idea: Thiếu thùng phân loại công cộng.
+dir: Có | Yes, in a Vietnamese way.
+dir: Không nhiều | Not as much as I should.
+plan: Thói quen | Có, gom bán ve chai.
+plan: Khó khăn | Hệ thống thu gom.
+ans:
+Yes, in a very Vietnamese way. || Có, theo một cách rất Việt Nam.
+We keep cardboard, plastic bottles and cans in a bag on the balcony, and every few weeks we sell them to a [[scrap collector]] who comes round on a bicycle. || Chúng tôi giữ bìa các-tông, chai nhựa và lon trong một cái túi ở ban công, và cứ vài tuần lại bán cho người thu mua ve chai đạp xe đi quanh khu phố.
+It's harder with things like food waste, because our building doesn't have [[separate bins]] for it yet. || Với những thứ như rác thực phẩm thì khó hơn, vì tòa nhà của chúng tôi chưa có thùng rác riêng cho loại đó.
+why: Câu trả lời có chi tiết văn hóa đặc trưng (người thu mua ve chai), cách làm cụ thể và khó khăn thực tế.
+gram: comes round + on + phương tiện | Đi vòng quanh (khu vực). | The postman comes round on a motorbike.
+alt: scrap collector => recycling collector
+mis: Nói "I recycle the rubbish to sell" – không tự nhiên; "sell recyclable items".
+prac: Trả lời "Do you try to save water at home?" với cách làm cụ thể và một khó khăn.
+
+### P1 p1-pref-sweet-01
+topic: preferences
+q: Do you prefer sweet or savoury food?
+vi: Bạn thích đồ ngọt hay đồ mặn hơn?
+ask: Lựa chọn + ví dụ món + có thể nhắc thói quen.
+idea: Mặn: phở, bánh xèo.
+idea: Ngọt: chè, bánh ngọt.
+dir: Mặn | Savoury, definitely.
+dir: Ngọt | I have a sweet tooth.
+plan: Lựa chọn | Mặn.
+plan: Ngoại lệ | Chè vào mùa hè.
+ans:
+Savoury, definitely. || Đồ mặn, chắc chắn rồi.
+Given the choice between a cake and a bowl of [[crispy]] spring rolls, I'd choose the spring rolls every time. || Nếu được chọn giữa một chiếc bánh ngọt và một đĩa nem rán giòn, lần nào tôi cũng chọn nem rán.
+I'm not completely against sweet things, though – on a hot afternoon, a glass of [[chè|che dessert]] with coconut milk is hard to resist. || Tuy nhiên tôi không hoàn toàn chối từ đồ ngọt – vào một buổi chiều nóng nực, một cốc chè nước cốt dừa thật khó cưỡng.
+why: Lựa chọn rõ, ví dụ so sánh cụ thể, và một ngoại lệ có hoàn cảnh – sinh động, tự nhiên.
+gram: Given the choice between X and Y, S + would + V | Nếu được chọn giữa... | Given the choice between tea and coffee, I'd choose tea.
+alt: hard to resist => too tempting to say no to
+mis: Nói "I prefer salty food" khi ý là "savoury" (mặn theo nghĩa món mặn, không ngọt).
+prac: Trả lời "Do you prefer spicy or mild food?" với so sánh cụ thể và một ngoại lệ.
+
+### P1 p1-social-follow-01
+topic: social_media
+q: Do you follow any famous people on social media?
+vi: Bạn có theo dõi người nổi tiếng nào trên mạng xã hội không?
+ask: Có/không + ai + vì sao (học hỏi, giải trí) + thái độ.
+idea: Theo dõi nhà khoa học, đầu bếp, vận động viên.
+idea: Không theo dõi người nổi tiếng chỉ để khoe.
+dir: Có, chọn lọc | A few.
+dir: Không | Not really.
+plan: Câu trả lời | Vài người.
+plan: Lý do | Học hỏi.
+ans:
+Only a few, and mostly people I can learn something from. || Chỉ vài người, và chủ yếu là những người tôi có thể học hỏi.
+I follow a Vietnamese chef who shares simple home recipes, and an [[astronaut]] who posts amazing photos of Earth from space. || Tôi theo dõi một đầu bếp Việt Nam chia sẻ những công thức nấu ăn đơn giản tại nhà, và một phi hành gia đăng những bức ảnh tuyệt đẹp về Trái Đất từ vũ trụ.
+I [[unfollowed]] most celebrities a while ago, because their posts were mainly about expensive clothes and holidays, which didn't make me feel very good. || Tôi đã bỏ theo dõi phần lớn người nổi tiếng một thời gian trước, vì bài đăng của họ chủ yếu về quần áo đắt tiền và kỳ nghỉ, điều không khiến tôi cảm thấy dễ chịu.
+why: Câu trả lời có nguyên tắc chọn lọc, hai ví dụ cụ thể và một quyết định có lý do – thể hiện thái độ trưởng thành với mạng xã hội.
+gram: people I can learn something from | Mệnh đề quan hệ rút gọn với giới từ cuối. | friends I can rely on
+alt: unfollowed => stopped following
+mis: Nói "I follow some famous people in Facebook" – đúng là "on Facebook".
+prac: Trả lời "Do you follow the news every day?" với nguyên tắc chọn lọc và ví dụ.
+
+### P1 p1-movie-alone-01
+topic: movies
+q: Do you prefer watching films alone or with friends?
+vi: Bạn thích xem phim một mình hay với bạn bè?
+ask: Lựa chọn + loại phim phù hợp + lý do.
+idea: Phim hài, kinh dị: xem cùng bạn vui hơn.
+idea: Phim sâu lắng: xem một mình tập trung hơn.
+dir: Một mình | Alone, to concentrate.
+dir: Tùy thể loại | It depends on the film.
+plan: Lựa chọn | Tùy thể loại.
+plan: Ví dụ | Kinh dị vs phim nghệ thuật.
+ans:
+It depends on the [[genre]]. || Còn tùy thể loại.
+Horror films and comedies are much more fun with friends – half the enjoyment is screaming or laughing together. || Phim kinh dị và phim hài vui hơn nhiều khi xem với bạn bè – một nửa niềm vui là cùng hét lên hoặc cùng cười.
+But for slow, [[thoughtful]] dramas, I prefer to watch alone, because I want to concentrate on every detail without anyone checking their phone. || Nhưng với những bộ phim chính kịch chậm rãi, sâu lắng, tôi thích xem một mình, vì tôi muốn tập trung vào từng chi tiết mà không có ai kiểm tra điện thoại bên cạnh.
+why: Lựa chọn phân loại theo thể loại, mỗi loại có lý do cụ thể và chi tiết hài hước.
+gram: half the + N + is + V-ing | Một nửa... là... | Half the fun is planning the trip.
+alt: thoughtful => serious / reflective
+mis: Nói "I like to see film with friends" – tự nhiên hơn: "watch films with friends".
+prac: Trả lời "Do you prefer eating alone or with others?" phân loại theo tình huống.
+
+### P1 p1-shopping-market-01
+topic: shopping
+q: Do you like going to traditional markets?
+vi: Bạn có thích đi chợ truyền thống không?
+ask: Thái độ + điều thích (tươi, rẻ, không khí, mặc cả) + so sánh siêu thị.
+idea: Đồ tươi, mặc cả, trò chuyện với người bán.
+idea: Siêu thị sạch hơn, giá niêm yết.
+dir: Có | Yes, for fresh food.
+dir: Không | I prefer supermarkets.
+plan: Thái độ | Thích.
+plan: Lý do + so sánh | Tươi, không khí; siêu thị.
+ans:
+Yes, especially early in the morning. || Có, đặc biệt là vào sáng sớm.
+The vegetables and fish are fresher than in supermarkets, and the atmosphere is so lively – people [[bargaining]], [[vendors]] calling out prices, the smell of herbs everywhere. || Rau và cá tươi hơn ở siêu thị, và không khí thật nhộn nhịp – người ta mặc cả, người bán rao giá, mùi rau thơm khắp nơi.
+After a while, the sellers get to know you and sometimes give you a few extra spring onions for free, which a supermarket would never do! || Sau một thời gian, người bán quen bạn và đôi khi cho thêm vài cọng hành miễn phí, điều mà siêu thị không bao giờ làm!
+why: Lý do cụ thể, mô tả giác quan sinh động, và chi tiết quan hệ con người hài hước so với siêu thị.
+gram: get to know + N | Dần quen biết. | You'll get to know your neighbours over time.
+alt: lively => bustling / busy
+mis: Nói "go to the market for buy" – đúng là "to buy".
+prac: Trả lời "Do you like going to shopping malls?" với mô tả giác quan và một so sánh.

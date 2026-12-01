@@ -1,0 +1,413 @@
+### T2 t2-ai-diagnosis
+topic: ai
+qtype: advdis
+title: Artificial intelligence in medical diagnosis
+title_vi: Trí tuệ nhân tạo trong chẩn đoán y khoa
+q: Artificial intelligence is increasingly being used to help doctors diagnose illnesses. Do the advantages of this development outweigh the disadvantages?
+vi: Trí tuệ nhân tạo ngày càng được sử dụng để giúp bác sĩ chẩn đoán bệnh. Lợi ích của xu hướng này có lớn hơn bất lợi không?
+ask: Dạng Advantages vs disadvantages. Từ khóa: "help doctors" – AI hỗ trợ, không thay thế. Lợi ích: phát hiện sớm, nhanh, vùng thiếu bác sĩ. Bất lợi: sai sót, trách nhiệm, dữ liệu bệnh nhân, thiên lệch dữ liệu. Kết luận: lợi lớn hơn nếu bác sĩ vẫn quyết định cuối cùng.
+idea: Lợi: đọc phim X-quang nhanh, phát hiện dấu hiệu nhỏ; hỗ trợ vùng xa.
+idea: Hại: sai sót và ai chịu trách nhiệm; dữ liệu bệnh nhân; AI học từ dữ liệu không đại diện.
+idea: Điều kiện: bác sĩ quyết định cuối, kiểm định, bảo vệ dữ liệu.
+thesis: "I believe the advantages outweigh the disadvantages, provided that AI remains a tool that supports doctors rather than replacing their judgement."
+plan: Mở bài | Paraphrase + lợi lớn hơn có điều kiện.
+plan: Thân bài 1 | Lợi ích.
+plan: Thân bài 2 | Rủi ro và cách kiểm soát.
+plan: Kết bài | Kết luận.
+para: Thân bài 1 | The most important benefit is that AI can detect diseases earlier and more consistently. | Lợi ích. | Phân tích hàng nghìn hình ảnh, không mệt mỏi; hỗ trợ bệnh viện tuyến huyện thiếu chuyên gia; giảm tải cho bác sĩ. | Phần mềm đánh dấu vùng nghi ngờ trên phim X-quang phổi. | Lợi ích có tác động lớn.
+para: Thân bài 2 | Nevertheless, the use of AI in medicine raises real concerns. | Rủi ro. | Sai sót – ai chịu trách nhiệm; dữ liệu nhạy cảm; thuật toán học từ dữ liệu một nhóm dân số có thể kém chính xác với nhóm khác; kiểm soát bằng quy định và bác sĩ xác nhận. | Hệ thống huấn luyện chủ yếu bằng dữ liệu nước ngoài. | Rủi ro có thể quản lý.
+ans:
+In recent years, hospitals have begun to use artificial intelligence to analyse scans, test results and patient records in order to help doctors identify illnesses. || Trong những năm gần đây, các bệnh viện đã bắt đầu sử dụng trí tuệ nhân tạo để phân tích ảnh chụp, kết quả xét nghiệm và hồ sơ bệnh nhân nhằm giúp bác sĩ xác định bệnh. || Mở bài paraphrase: "diagnose" → "identify illnesses".
+{thesis}Although this raises important concerns about accuracy and privacy, I believe the advantages outweigh the disadvantages, provided that AI remains a tool that supports doctors rather than one that replaces their judgement. || Dù điều này làm dấy lên những lo ngại quan trọng về độ chính xác và quyền riêng tư, tôi tin lợi ích lớn hơn bất lợi, với điều kiện AI vẫn là công cụ hỗ trợ bác sĩ chứ không thay thế sự phán đoán của họ. || Thesis kết luận có điều kiện.
+
+{topic}The most important benefit is that AI can help detect diseases earlier and more consistently. || Lợi ích quan trọng nhất là AI có thể giúp phát hiện bệnh sớm hơn và nhất quán hơn. || Câu chủ đề lợi ích.
+A computer program can examine thousands of X-ray images without getting tired, and it can [[highlight]] tiny changes that a busy doctor might [[overlook]] at the end of a long shift. || Một chương trình máy tính có thể xem xét hàng nghìn ảnh X-quang mà không mệt mỏi, và có thể làm nổi bật những thay đổi rất nhỏ mà một bác sĩ bận rộn có thể bỏ sót vào cuối một ca trực dài. || Cơ chế lợi ích – so sánh với giới hạn của con người.
+Since many illnesses are far easier to treat when they are found early, this could save lives. || Vì nhiều bệnh dễ điều trị hơn nhiều khi được phát hiện sớm, điều này có thể cứu sống con người. || Hệ quả.
+AI is also valuable in [[district hospitals]] and remote areas where there are few specialists, as it can give local doctors a [[second opinion]] within minutes. || AI cũng có giá trị ở các bệnh viện tuyến huyện và vùng xa nơi có ít chuyên gia, vì nó có thể cho bác sĩ địa phương ý kiến thứ hai chỉ trong vài phút. || Lợi ích công bằng tiếp cận.
+
+{topic}Nevertheless, the use of AI in medicine raises real concerns. || Tuy nhiên, việc sử dụng AI trong y học làm dấy lên những lo ngại thực sự. || Câu chủ đề bất lợi.
+No system is perfect, and if a program misses a tumour or gives a [[false alarm]], it is unclear who should be held responsible – the doctor, the hospital or the software company. || Không hệ thống nào hoàn hảo, và nếu một chương trình bỏ sót khối u hoặc báo động sai, không rõ ai nên chịu trách nhiệm – bác sĩ, bệnh viện hay công ty phần mềm. || Rủi ro 1: trách nhiệm.
+In addition, these systems need large amounts of [[sensitive]] patient data, which must be protected from leaks. || Ngoài ra, các hệ thống này cần lượng lớn dữ liệu bệnh nhân nhạy cảm, những dữ liệu phải được bảo vệ khỏi rò rỉ. || Rủi ro 2: dữ liệu.
+There is also a risk of [[bias]]: a program trained mainly on data from one population may be less accurate for patients from another. || Cũng có nguy cơ thiên lệch: một chương trình được huấn luyện chủ yếu bằng dữ liệu của một nhóm dân cư có thể kém chính xác hơn với bệnh nhân thuộc nhóm khác. || Rủi ro 3 – nêu thận trọng ("may be").
+However, these problems can be managed if every AI suggestion is [[confirmed]] by a qualified doctor and systems are tested on local patients before they are used. || Tuy nhiên, những vấn đề này có thể được kiểm soát nếu mọi gợi ý của AI đều được bác sĩ có chuyên môn xác nhận và hệ thống được kiểm định trên bệnh nhân trong nước trước khi sử dụng. || Câu then chốt cho kết luận.
+
+{conclusion}[[In conclusion]], AI can help doctors find diseases earlier and bring expert support to places that lack specialists. || Tóm lại, AI có thể giúp bác sĩ phát hiện bệnh sớm hơn và mang sự hỗ trợ chuyên môn đến những nơi thiếu chuyên gia. || Tóm tắt lợi ích.
+As long as final decisions remain with human doctors and patient data is carefully protected, I believe its benefits clearly outweigh its risks. || Miễn là quyết định cuối cùng vẫn thuộc về bác sĩ và dữ liệu bệnh nhân được bảo vệ cẩn thận, tôi tin lợi ích của nó rõ ràng lớn hơn rủi ro. || Kết luận có điều kiện nhất quán với thesis.
+parans: Mở bài: paraphrase; thesis kết luận lợi lớn hơn với điều kiện AI chỉ hỗ trợ.
+parans: Thân bài 1: hai lợi ích – phát hiện sớm và nhất quán, hỗ trợ vùng thiếu chuyên gia.
+parans: Thân bài 2: ba rủi ro – trách nhiệm, dữ liệu, thiên lệch – và cách kiểm soát (bác sĩ xác nhận, kiểm định trong nước).
+parans: Kết bài: tóm tắt và kết luận có điều kiện.
+why: Bài viết khai thác từ khóa "help doctors" để xây dựng điều kiện then chốt (AI hỗ trợ, không thay thế). Thân bài 2 nêu ba rủi ro thực sự rồi chỉ ra cách quản lý – cơ sở cho kết luận "outweigh". Ngôn ngữ thận trọng (could, may, might) khi nói về khả năng.
+gram: in order to + V | Mục đích (trang trọng). | Data is collected in order to improve services.
+gram: a tool that supports X rather than one that replaces Y | "one" thay thế danh từ để tránh lặp. | a teacher who guides rather than one who lectures
+gram: it is unclear who should be + V3 | Câu hỏi gián tiếp sau "unclear". | It is unclear who should pay.
+gram: be tested on + N + before they are used | Bị động + mệnh đề thời gian. | Medicines are tested on volunteers before they are sold.
+alt: diagnose illnesses => identify diseases / detect medical conditions
+alt: increasingly being used => more and more widely used
+alt: outweigh => are more significant than
+mis: Bàn về AI thay thế bác sĩ hoàn toàn – lệch khỏi "help doctors".
+mis: Đưa tỷ lệ chính xác của AI so với bác sĩ không có nguồn.
+mis: Viết "AI help doctors" – thiếu "s": "AI helps".
+prac: Tự viết (40 phút): "Artificial intelligence is increasingly used to mark students' essays. Do the advantages of this outweigh the disadvantages?"
+
+### T2 t2-edu-broad-specialise
+topic: education
+qtype: discuss
+title: Broad education or specialisation at university?
+title_vi: Học rộng hay chuyên sâu ở đại học?
+q: Some people believe that university students should study a wide range of subjects, while others think they should focus on one specific subject. Discuss both views and give your own opinion.
+vi: Một số người tin rằng sinh viên đại học nên học nhiều môn đa dạng, trong khi những người khác cho rằng họ nên tập trung vào một chuyên ngành cụ thể. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss. Học rộng: tư duy liên ngành, linh hoạt khi thị trường thay đổi, khám phá sở thích. Chuyên sâu: kiến thức sâu, phù hợp nghề cần chuyên môn (y, kỹ thuật), tiết kiệm thời gian. Ý kiến: chuyên sâu là chính, kèm một phần học rộng.
+idea: Học rộng: thế giới thay đổi, nghề mới cần kết hợp kỹ năng; sinh viên 18 tuổi chưa chắc sở thích.
+idea: Chuyên sâu: kiến thức chuyên môn sâu, cạnh tranh việc làm; học phí và thời gian.
+idea: Ý kiến: mô hình "chữ T" – sâu một ngành, hiểu biết rộng.
+thesis: "I believe students should specialise in one main field while also taking a smaller number of courses outside it."
+plan: Mở bài | Paraphrase + ý kiến kết hợp.
+plan: Thân bài 1 | Quan điểm học rộng.
+plan: Thân bài 2 | Quan điểm chuyên sâu + ý kiến.
+plan: Kết bài | Mô hình kết hợp.
+para: Thân bài 1 | Supporters of a broad education argue that today's world rewards flexibility. | Quan điểm 1. | Nghề thay đổi nhanh; nhiều vấn đề cần kiến thức liên ngành; sinh viên chưa chắc sở thích ở tuổi 18. | Nhà thiết kế ứng dụng y tế cần hiểu cả công nghệ và tâm lý. | Trình bày công bằng.
+para: Thân bài 2 | On the other hand, those who favour specialisation point out that many professions require deep expertise. | Quan điểm 2 + ý kiến. | Bác sĩ, kỹ sư cần nền tảng sâu; nhà tuyển dụng tìm chuyên môn; học phí cao. Ý kiến: chuyên sâu là chính, thêm vài môn ngoài ngành. | Sinh viên kỹ thuật học thêm môn viết và kinh tế. | Ý kiến riêng kết hợp.
+ans:
+Universities around the world take very different approaches to what students should learn, and there is ongoing debate about whether breadth or depth matters more. || Các trường đại học trên thế giới có cách tiếp cận rất khác nhau về những gì sinh viên nên học, và vẫn còn tranh luận liệu học rộng hay học sâu quan trọng hơn. || Mở bài paraphrase.
+{thesis}In my view, students should [[specialise]] in one main field, but they should also take a smaller number of courses outside it. || Theo tôi, sinh viên nên chuyên sâu vào một lĩnh vực chính, nhưng cũng nên học thêm một số ít môn ngoài ngành. || Thesis kết hợp rõ ràng.
+
+{topic}Supporters of a broad education argue that today's world rewards [[flexibility]]. || Những người ủng hộ việc học rộng lập luận rằng thế giới ngày nay đề cao sự linh hoạt. || Câu chủ đề quan điểm 1.
+Jobs are changing quickly, and many people will [[switch careers]] several times, so a wide range of knowledge makes it easier to adapt. || Việc làm thay đổi nhanh, và nhiều người sẽ chuyển nghề nhiều lần, nên kiến thức đa dạng giúp thích nghi dễ dàng hơn. || Lý do 1.
+Moreover, many modern problems are [[interdisciplinary]]; designing a health app, for instance, requires an understanding of technology, medicine and human behaviour. || Hơn nữa, nhiều vấn đề hiện đại mang tính liên ngành; ví dụ, thiết kế một ứng dụng sức khỏe đòi hỏi hiểu biết về công nghệ, y học và hành vi con người. || Lý do 2 với ví dụ.
+Finally, many eighteen-year-olds are unsure what they want to do, and trying different subjects helps them discover their real interests before committing to a career. || Cuối cùng, nhiều bạn trẻ mười tám tuổi chưa chắc mình muốn làm gì, và thử các môn khác nhau giúp họ khám phá sở thích thực sự trước khi gắn bó với một nghề. || Lý do 3.
+
+{topic}On the other hand, those who favour specialisation point out that many professions require deep [[expertise]]. || Mặt khác, những người ủng hộ chuyên sâu chỉ ra rằng nhiều nghề đòi hỏi chuyên môn sâu. || Câu chủ đề quan điểm 2.
+Doctors, engineers and accountants need years of focused study to master their fields, and employers often look for graduates with specialist skills rather than general knowledge. || Bác sĩ, kỹ sư và kế toán cần nhiều năm học tập trung để làm chủ lĩnh vực của mình, và nhà tuyển dụng thường tìm kiếm sinh viên tốt nghiệp có kỹ năng chuyên môn thay vì kiến thức chung chung. || Lý do 1 – nghề nghiệp.
+In addition, university is expensive, and spreading time across many unrelated subjects may leave students with only a [[superficial]] understanding of each. || Ngoài ra, học đại học rất tốn kém, và dàn trải thời gian cho nhiều môn không liên quan có thể khiến sinh viên chỉ hiểu hời hợt từng môn. || Lý do 2 – chi phí và chiều sâu.
+I find these arguments more persuasive for most students, but I believe the best approach combines the two: a strong main subject, plus a few courses that develop wider skills, such as an engineering student taking classes in writing or economics. || Tôi thấy những lập luận này thuyết phục hơn với phần lớn sinh viên, nhưng tôi tin cách tốt nhất là kết hợp cả hai: một chuyên ngành chính vững chắc, cộng với vài môn phát triển kỹ năng rộng hơn, như một sinh viên kỹ thuật học thêm môn viết hay kinh tế. || Ý kiến riêng với ví dụ.
+
+{conclusion}[[In conclusion]], a broad education encourages flexibility and helps students find their interests, while specialisation provides the depth that many careers demand. || Tóm lại, học rộng khuyến khích sự linh hoạt và giúp sinh viên tìm ra sở thích, trong khi học chuyên sâu mang lại chiều sâu mà nhiều nghề đòi hỏi. || Tóm tắt hai quan điểm.
+I believe universities should combine both, with deep study in one field and a [[well-rounded]] selection of additional courses. || Tôi tin các trường đại học nên kết hợp cả hai, với việc học sâu một lĩnh vực và một số môn học bổ sung giúp phát triển toàn diện. || Ý kiến nhất quán.
+parans: Mở bài: bối cảnh tranh luận; thesis kết hợp chuyên sâu và một số môn ngoài ngành.
+parans: Thân bài 1: ba lý do học rộng – thế giới cần linh hoạt, vấn đề liên ngành, khám phá sở thích.
+parans: Thân bài 2: hai lý do chuyên sâu – chuyên môn nghề nghiệp, chi phí và chiều sâu – rồi nêu ý kiến kết hợp với ví dụ.
+parans: Kết bài: tóm tắt hai quan điểm và mô hình kết hợp.
+why: Bài viết trình bày công bằng hai quan điểm với lý do cụ thể và ví dụ. Ý kiến riêng không chọn một bên đơn thuần mà đưa ra mô hình kết hợp có trọng tâm ("strong main subject"), được minh họa bằng ví dụ cụ thể – thể hiện tư duy cân bằng nhưng rõ ràng.
+gram: whether X or Y matters more | Câu hỏi gián tiếp so sánh. | It is unclear whether price or quality matters more.
+gram: before committing to + N | Trước khi gắn bó với. | Try the job before committing to it.
+gram: may leave + O + with + N | Có thể khiến ai rơi vào tình trạng. | Long hours may leave workers with little energy.
+gram: those who favour + N + point out that... | Giới thiệu nhóm quan điểm. | Those who favour the plan point out that it saves money.
+alt: a wide range of subjects => a broad curriculum / many different disciplines
+alt: focus on one specific subject => specialise in a single field
+alt: Discuss both views => Consider both opinions
+mis: Chỉ trình bày một quan điểm.
+mis: Viết "specialize on" – đúng là "specialise in".
+mis: Ý kiến kết hợp quá mơ hồ ("both are good").
+prac: Tự viết (40 phút): "Some people think that secondary schools should teach students many subjects, while others believe students should choose only the subjects they are interested in. Discuss both views and give your own opinion."
+
+### T2 t2-env-fuel-prices
+topic: environment
+qtype: opinion
+title: Is raising fuel prices the best way to protect the environment?
+title_vi: Tăng giá nhiên liệu có phải cách tốt nhất để bảo vệ môi trường?
+q: Some people say that the best way to reduce environmental problems is to increase the cost of fuel for cars and motorbikes. To what extent do you agree or disagree?
+vi: Một số người cho rằng cách tốt nhất để giảm các vấn đề môi trường là tăng giá nhiên liệu cho ô tô và xe máy. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion. Từ khóa: "the BEST way" – cần đánh giá so với các biện pháp khác; "fuel for cars and motorbikes" – liên hệ Việt Nam. Hướng: đồng ý đây là một công cụ hữu ích nhưng không phải "tốt nhất" nếu đứng một mình.
+idea: Đồng ý: giá tác động trực tiếp hành vi; giảm đi lại không cần thiết; tạo nguồn thu đầu tư.
+idea: Không đồng ý: người nghèo, người cần xe để làm việc bị ảnh hưởng; thiếu phương tiện thay thế thì hành vi không đổi; giá hàng hóa tăng.
+idea: Kết hợp: thuế nhiên liệu + đầu tư giao thông công cộng + hỗ trợ xe điện.
+thesis: "I agree that higher fuel prices can help, but I disagree that they are the best way on their own, because without good alternatives they mainly punish people on low incomes."
+plan: Mở bài | Paraphrase + đồng ý một phần.
+plan: Thân bài 1 | Vì sao giá nhiên liệu có tác dụng.
+plan: Thân bài 2 | Giới hạn và biện pháp kết hợp.
+plan: Kết bài | Nhắc lại.
+para: Thân bài 1 | There is no doubt that fuel prices influence how people travel. | Lý do có tác dụng. | Giá cao khiến người dân bớt chuyến đi không cần thiết, chọn xe tiết kiệm; tiền thuế đầu tư hạ tầng xanh. | Người đi làm chuyển sang xe buýt khi giá xăng tăng. | Thừa nhận.
+para: Thân bài 2 | However, raising fuel prices alone is neither the fairest nor the most effective solution. | Giới hạn. | Người lao động như tài xế giao hàng, nông dân phụ thuộc xe; thiếu xe buýt thì vẫn phải đi; giá hàng hóa tăng. Cần kết hợp giao thông công cộng, xe điện. | Tài xế giao hàng không thể chọn phương tiện khác. | Lý do không đồng ý "the best".
+ans:
+As traffic and air pollution worsen in many cities, some people argue that making petrol more expensive is the most effective way to protect the environment. || Khi giao thông và ô nhiễm không khí ngày càng tồi tệ ở nhiều thành phố, một số người cho rằng làm cho xăng đắt hơn là cách hiệu quả nhất để bảo vệ môi trường. || Mở bài paraphrase.
+{thesis}While I agree that higher fuel prices can play a useful role, I disagree that they are the best solution on their own, because without affordable alternatives they mainly [[penalise]] people on low incomes. || Dù tôi đồng ý rằng giá nhiên liệu cao hơn có thể đóng vai trò hữu ích, tôi không đồng ý rằng đó là giải pháp tốt nhất nếu đứng riêng, vì khi không có lựa chọn thay thế phải chăng, nó chủ yếu trừng phạt người có thu nhập thấp. || Thesis xử lý từ khóa "the best".
+
+{topic}There is no doubt that fuel prices influence how people travel. || Không nghi ngờ gì giá nhiên liệu ảnh hưởng đến cách mọi người đi lại. || Câu chủ đề thừa nhận.
+When petrol becomes more expensive, drivers tend to combine trips, [[share rides]] or leave their vehicles at home for short journeys. || Khi xăng đắt hơn, người lái xe có xu hướng gộp các chuyến đi, đi chung xe hoặc để xe ở nhà khi đi quãng ngắn. || Cơ chế thay đổi hành vi.
+Over time, higher prices also encourage people to choose more [[fuel-efficient]] or electric vehicles. || Theo thời gian, giá cao hơn cũng khuyến khích mọi người chọn phương tiện tiết kiệm nhiên liệu hoặc xe điện. || Tác động dài hạn.
+In addition, if the extra money is collected as tax, governments can invest it in cleaner transport. || Ngoài ra, nếu khoản tiền tăng thêm được thu dưới dạng thuế, chính phủ có thể đầu tư vào giao thông sạch hơn. || Lợi ích tài chính.
+
+{topic}However, raising fuel prices alone is neither the fairest nor the most effective solution. || Tuy nhiên, chỉ tăng giá nhiên liệu không phải là giải pháp công bằng nhất cũng không phải hiệu quả nhất. || Câu chủ đề – trả lời "the best".
+Many people, such as delivery riders, farmers and factory workers who live far from their workplaces, depend on their motorbikes and have no [[realistic alternative]]. || Nhiều người, như tài xế giao hàng, nông dân và công nhân sống xa nơi làm việc, phụ thuộc vào xe máy và không có lựa chọn thay thế thực tế. || Vấn đề công bằng.
+For them, higher prices simply mean less money for food and rent, while their travel habits stay the same. || Với họ, giá cao hơn chỉ đơn giản có nghĩa là ít tiền hơn cho ăn uống và tiền nhà, trong khi thói quen đi lại vẫn như cũ. || Vấn đề hiệu quả – hành vi không đổi.
+Higher transport costs can also [[push up]] the prices of everyday goods. || Chi phí vận chuyển cao hơn cũng có thể đẩy giá hàng hóa thiết yếu lên. || Tác động phụ.
+Price increases are therefore only effective when combined with reliable public transport, safe [[cycling infrastructure]] and support for switching to electric motorbikes. || Vì vậy, việc tăng giá chỉ hiệu quả khi kết hợp với giao thông công cộng đáng tin cậy, hạ tầng an toàn cho xe đạp và hỗ trợ chuyển sang xe máy điện. || Giải pháp kết hợp.
+
+{conclusion}[[In conclusion]], although higher fuel prices can encourage people to drive less and fund greener transport, I do not believe they are the best way to protect the environment by themselves. || Tóm lại, dù giá nhiên liệu cao hơn có thể khuyến khích mọi người lái xe ít hơn và tạo nguồn tài chính cho giao thông xanh, tôi không tin đó là cách tốt nhất để bảo vệ môi trường nếu đứng riêng. || Nhắc lại quan điểm.
+A [[combination of]] fair pricing and genuine alternatives would achieve far more while protecting those who can least afford higher costs. || Sự kết hợp giữa định giá công bằng và các lựa chọn thay thế thực sự sẽ đạt được nhiều hơn rất nhiều đồng thời bảo vệ những người ít có khả năng chi trả chi phí cao nhất. || Câu kết đưa giải pháp tổng hợp.
+parans: Mở bài: paraphrase; thesis đồng ý một phần và xử lý trực tiếp từ khóa "the best".
+parans: Thân bài 1: ba tác dụng của giá nhiên liệu – thay đổi hành vi ngắn hạn, lựa chọn xe dài hạn, nguồn thu đầu tư.
+parans: Thân bài 2: ba giới hạn – bất công với người phụ thuộc xe, hành vi không đổi khi thiếu lựa chọn, giá hàng hóa tăng – và điều kiện để hiệu quả.
+parans: Kết bài: nhắc lại quan điểm và giải pháp kết hợp.
+why: Bài viết nhận ra từ khóa so sánh "the best" và trả lời chính xác: biện pháp có tác dụng nhưng không phải tốt nhất nếu đứng riêng. Lập luận "hành vi không đổi khi thiếu lựa chọn" vừa nói về công bằng vừa về hiệu quả – rất chặt chẽ. Ví dụ phù hợp bối cảnh Việt Nam (xe máy, tài xế giao hàng).
+gram: neither the fairest nor the most effective | So sánh nhất phủ định kép. | It is neither the cheapest nor the quickest option.
+gram: tend to + V | Xu hướng chung. | People tend to drive less when prices rise.
+gram: only effective when combined with + N | Điều kiện hiệu quả (rút gọn bị động). | Exercise is only effective when combined with a healthy diet.
+gram: those who can least afford + N | So sánh nhất với "least". | Price rises hurt those who can least afford them.
+alt: increase the cost of fuel => raise petrol prices / tax fuel more heavily
+alt: environmental problems => pollution / damage to the environment
+alt: the best way => the most effective solution
+mis: Bỏ qua chữ "best" và chỉ liệt kê lợi ích của việc tăng giá.
+mis: Viết "fuels price" – đúng là "fuel prices".
+mis: Đưa số liệu giá xăng cụ thể không cần thiết và không có nguồn.
+prac: Tự viết (40 phút): "Some people think the best way to reduce waste is to make people pay for the amount of rubbish they throw away. To what extent do you agree or disagree?"
+
+### T2 t2-crime-unsafe-night
+topic: crime
+qtype: cause
+title: Why people feel unsafe in cities at night
+title_vi: Vì sao mọi người cảm thấy không an toàn ở thành phố vào ban đêm
+q: In many cities, people say they feel unsafe walking in public places at night. What are the reasons for this, and what can be done to make cities feel safer?
+vi: Ở nhiều thành phố, mọi người nói rằng họ cảm thấy không an toàn khi đi bộ ở nơi công cộng vào ban đêm. Nguyên nhân là gì, và có thể làm gì để thành phố cảm thấy an toàn hơn?
+ask: Dạng Cause – Solution. Chú ý "FEEL unsafe" – cảm giác, không chỉ tỷ lệ tội phạm thực tế. Nguyên nhân: thiết kế đô thị (thiếu ánh sáng, vắng người), tin tức, trải nghiệm quấy rối. Giải pháp: chiếu sáng, không gian hoạt động về đêm, giao thông công cộng ban đêm, tuần tra, ứng dụng hỗ trợ.
+idea: Đèn đường kém, ngõ hẹp, vắng người.
+idea: Tin tức về tội phạm phóng đại cảm giác nguy hiểm.
+idea: Phụ nữ thường gặp quấy rối.
+idea: Giải pháp: đèn, quán xá mở muộn, xe buýt đêm, camera, tuần tra cộng đồng.
+thesis: "People feel unsafe mainly because of poorly lit, empty streets and frightening media coverage, but better urban design and night-time transport can make a real difference."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Nguyên nhân.
+plan: Thân bài 2 | Giải pháp.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The physical environment plays a major role in how safe people feel. | Nguyên nhân. | Đường tối, vắng, ngõ hẹp; tin tức tập trung vào tội phạm; phụ nữ gặp quấy rối khiến cảm giác lo sợ có cơ sở. | Đi bộ từ trạm xe buýt về nhà qua con ngõ không đèn. | Phân tích cả cảm giác và nguy cơ thực.
+para: Thân bài 2 | Cities can do a great deal to address these problems. | Giải pháp. | Đèn đường sáng; khuyến khích quán xá mở muộn tạo "mắt nhìn tự nhiên"; xe buýt đêm; tuần tra và đường dây hỗ trợ. | Phố đi bộ sôi động vào ban đêm cảm giác an toàn hơn. | Giải pháp đối ứng nguyên nhân.
+ans:
+For many city residents, especially women and elderly people, walking home after dark can be a source of [[anxiety]]. || Với nhiều cư dân thành phố, đặc biệt là phụ nữ và người cao tuổi, đi bộ về nhà sau khi trời tối có thể là nguồn gây lo âu. || Mở bài nêu nhóm bị ảnh hưởng.
+{thesis}This feeling is caused mainly by poorly lit, empty streets and by frightening news coverage, but better [[urban design]], night-time transport and community action can make cities feel considerably safer. || Cảm giác này chủ yếu do những con đường thiếu ánh sáng, vắng vẻ và cách đưa tin gây sợ hãi, nhưng thiết kế đô thị tốt hơn, giao thông ban đêm và hành động của cộng đồng có thể khiến thành phố cảm thấy an toàn hơn đáng kể. || Thesis báo trước nguyên nhân và giải pháp.
+
+{topic}The physical environment plays a major role in how safe people feel. || Môi trường vật chất đóng vai trò lớn trong việc mọi người cảm thấy an toàn đến đâu. || Câu chủ đề nguyên nhân 1.
+Dark streets, narrow alleys and areas where shops close early leave pedestrians feeling isolated, because there is nobody nearby to help if something goes wrong. || Những con đường tối, ngõ hẹp và khu vực cửa hàng đóng cửa sớm khiến người đi bộ cảm thấy cô lập, vì không có ai ở gần để giúp nếu có chuyện xảy ra. || Cơ chế tâm lý.
+Someone who has to walk from a bus stop through an unlit lane is likely to feel nervous even if crime in the area is rare. || Một người phải đi bộ từ trạm xe buýt qua một con ngõ không có đèn có khả năng cảm thấy lo lắng ngay cả khi tội phạm trong khu vực hiếm xảy ra. || Ví dụ cho thấy cảm giác ≠ thực tế.
+The media also contributes, since crimes make dramatic headlines and can create the impression that danger is everywhere. || Truyền thông cũng góp phần, vì tội phạm tạo ra những dòng tít gây chú ý và có thể tạo ấn tượng rằng nguy hiểm ở khắp nơi. || Nguyên nhân 2.
+However, the fear is not always exaggerated: many women experience [[harassment]] in public places, which understandably makes them more [[cautious]]. || Tuy nhiên, nỗi sợ không phải lúc nào cũng phóng đại: nhiều phụ nữ bị quấy rối ở nơi công cộng, điều dễ hiểu khiến họ thận trọng hơn. || Nguyên nhân 3 – công nhận nguy cơ thực.
+
+{topic}Cities can do a great deal to address these problems. || Các thành phố có thể làm rất nhiều để giải quyết những vấn đề này. || Câu chủ đề giải pháp.
+The simplest step is better [[street lighting]], particularly on routes between transport stops and residential areas. || Bước đơn giản nhất là chiếu sáng đường phố tốt hơn, đặc biệt trên các tuyến từ trạm giao thông đến khu dân cư. || Giải pháp 1 – đối ứng đường tối.
+Planners can also encourage cafés, shops and markets to stay open later, because busy streets provide "[[natural surveillance]]" – the presence of other people makes everyone feel more secure. || Các nhà quy hoạch cũng có thể khuyến khích quán cà phê, cửa hàng và chợ mở cửa muộn hơn, vì đường phố đông người tạo ra "sự giám sát tự nhiên" – sự hiện diện của người khác khiến mọi người cảm thấy an toàn hơn. || Giải pháp 2 – khái niệm quy hoạch.
+Frequent night buses reduce the need to walk long distances alone, and visible police or community patrols, together with a simple helpline, can reassure people who are worried about harassment. || Xe buýt đêm thường xuyên giảm nhu cầu đi bộ quãng xa một mình, và tuần tra của cảnh sát hoặc cộng đồng dễ thấy, cùng với một đường dây hỗ trợ đơn giản, có thể giúp những người lo ngại bị quấy rối yên tâm hơn. || Giải pháp 3 – đối ứng nguyên nhân 3.
+
+{conclusion}[[In conclusion]], people feel unsafe at night because of dark, empty streets, alarming news stories and real experiences of harassment. || Tóm lại, mọi người cảm thấy không an toàn vào ban đêm vì đường phố tối và vắng, tin tức đáng sợ và những trải nghiệm bị quấy rối thực sự. || Tóm tắt nguyên nhân.
+By improving lighting, keeping streets lively, providing night transport and making help easy to reach, cities can help residents [[reclaim]] public spaces after dark. || Bằng cách cải thiện chiếu sáng, giữ cho đường phố sôi động, cung cấp giao thông ban đêm và giúp mọi người dễ dàng tìm sự trợ giúp, các thành phố có thể giúp cư dân lấy lại không gian công cộng sau khi trời tối. || Tóm tắt giải pháp.
+parans: Mở bài: nhóm người bị ảnh hưởng; thesis báo trước nguyên nhân và giải pháp.
+parans: Thân bài 1: ba nguyên nhân – môi trường vật chất (đường tối, vắng), truyền thông, quấy rối thực tế – phân biệt cảm giác và nguy cơ thật.
+parans: Thân bài 2: ba nhóm giải pháp – chiếu sáng, đường phố sôi động (giám sát tự nhiên), giao thông đêm và tuần tra – đối ứng từng nguyên nhân.
+parans: Kết bài: tóm tắt nguyên nhân và giải pháp.
+why: Bài viết chú ý từ khóa "feel unsafe": phân biệt cảm giác và nguy cơ thực, nhưng vẫn công nhận nỗi sợ có cơ sở (quấy rối) – tránh coi nhẹ trải nghiệm của phụ nữ. Giải pháp "natural surveillance" thể hiện kiến thức quy hoạch, và mỗi giải pháp đối ứng một nguyên nhân.
+gram: plays a major role in how + S + V | Vai trò trong việc gì. | Sleep plays a major role in how well we learn.
+gram: leave + O + V-ing (feeling) | Khiến ai ở trạng thái nào. | The news left everyone feeling worried.
+gram: even if + S + be + adj | Nhượng bộ với điều kiện. | You may feel nervous even if the area is safe.
+gram: which understandably makes + O + adj | Mệnh đề quan hệ + trạng từ bình luận. | He lost his job, which understandably made him upset.
+alt: feel unsafe => feel insecure / feel afraid
+alt: public places => streets and parks / public spaces
+alt: make cities feel safer => improve people's sense of safety
+mis: Chỉ bàn về tỷ lệ tội phạm, bỏ qua yếu tố "cảm giác".
+mis: Đưa số liệu tội phạm của một thành phố cụ thể không có nguồn.
+mis: Đổ lỗi cho nạn nhân ("women should stay at home").
+prac: Tự viết (40 phút): "Many people say they feel unsafe using public transport late at night. What are the reasons for this, and what can be done about it?"
+
+### T2 t2-employment-graduate-mismatch
+topic: employment
+qtype: twopart
+title: Graduates working outside their field
+title_vi: Sinh viên tốt nghiệp làm trái ngành
+q: Many university graduates cannot find jobs related to their degree. Why does this happen? What can be done to solve this problem?
+vi: Nhiều sinh viên tốt nghiệp đại học không tìm được công việc liên quan đến chuyên ngành của mình. Tại sao điều này xảy ra? Có thể làm gì để giải quyết vấn đề này?
+ask: Dạng Two-part question (nguyên nhân + giải pháp). Nguyên nhân: chọn ngành theo xu hướng/áp lực, chương trình học thiếu thực tế, thiếu thông tin thị trường lao động, cung vượt cầu ở một số ngành. Giải pháp: tư vấn hướng nghiệp, thực tập, hợp tác trường – doanh nghiệp, dữ liệu việc làm.
+idea: Chọn ngành theo "ngành hot", điểm thi, mong muốn của bố mẹ.
+idea: Chương trình lý thuyết, thiếu kỹ năng thực tế.
+idea: Cung vượt cầu ở một số ngành (kinh tế, quản trị).
+idea: Giải pháp: hướng nghiệp sớm, công bố tỷ lệ việc làm theo ngành, thực tập bắt buộc.
+thesis: "This mismatch happens mainly because students choose subjects without reliable information and universities do not teach practical skills, so better career guidance and closer links with employers are needed."
+plan: Mở bài | Paraphrase + trả lời ngắn.
+plan: Thân bài 1 | Nguyên nhân.
+plan: Thân bài 2 | Giải pháp.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | One major cause is that many students choose their degree for the wrong reasons. | Nguyên nhân. | Chọn theo xu hướng, điểm thi, cha mẹ; một số ngành đào tạo quá nhiều; chương trình lý thuyết, thiếu kỹ năng. | Hàng nghìn cử nhân quản trị kinh doanh cạnh tranh ít vị trí. | Trả lời câu 1.
+para: Thân bài 2 | Solving this problem requires action from schools, universities and employers. | Giải pháp. | Hướng nghiệp ở trung học; công bố tỷ lệ việc làm theo ngành; thực tập bắt buộc, doanh nghiệp tham gia thiết kế chương trình. | Trường kỹ thuật hợp tác với nhà máy. | Trả lời câu 2.
+ans:
+It has become increasingly common for young people to complete a university degree and then end up working in a completely [[unrelated]] field. || Ngày càng phổ biến việc người trẻ hoàn thành bằng đại học rồi rốt cuộc làm việc trong một lĩnh vực hoàn toàn không liên quan. || Mở bài paraphrase.
+{thesis}This happens mainly because students often choose subjects without reliable information and because universities focus too little on practical skills, and it can be tackled through better [[career guidance]] and closer links between universities and employers. || Điều này xảy ra chủ yếu vì sinh viên thường chọn ngành mà không có thông tin đáng tin cậy và vì các trường đại học quá ít chú trọng kỹ năng thực tế, và có thể được giải quyết thông qua hướng nghiệp tốt hơn và liên kết chặt chẽ hơn giữa trường đại học và doanh nghiệp. || Thesis trả lời cả hai câu hỏi.
+
+{topic}One major cause is that many students choose their degree for the wrong reasons. || Một nguyên nhân lớn là nhiều sinh viên chọn ngành vì những lý do không đúng. || Câu chủ đề nguyên nhân 1.
+Some follow whichever subject is fashionable at the time, others choose based on their exam scores, and many simply follow their parents' wishes, without knowing how many jobs actually exist in that field. || Có người theo ngành đang thịnh hành lúc đó, có người chọn dựa trên điểm thi, và nhiều người đơn giản làm theo mong muốn của cha mẹ, mà không biết thực tế có bao nhiêu việc làm trong lĩnh vực đó. || Ba lý do chọn ngành sai.
+As a result, some popular subjects produce far more graduates than the job market can [[absorb]], so thousands of business administration graduates may be competing for a limited number of positions. || Kết quả là một số ngành phổ biến đào tạo ra nhiều sinh viên tốt nghiệp hơn khả năng tiếp nhận của thị trường lao động, nên hàng nghìn cử nhân quản trị kinh doanh có thể đang cạnh tranh cho một số lượng vị trí hạn chế. || Hệ quả cung vượt cầu.
+In addition, many university programmes are highly theoretical, so graduates lack the practical skills that employers expect, and companies prefer to hire experienced candidates instead. || Ngoài ra, nhiều chương trình đại học mang tính lý thuyết cao, nên sinh viên tốt nghiệp thiếu kỹ năng thực tế mà nhà tuyển dụng mong đợi, và các công ty thích tuyển ứng viên có kinh nghiệm hơn. || Nguyên nhân 2: chương trình học.
+
+{topic}Solving this problem requires action from schools, universities and employers. || Giải quyết vấn đề này đòi hỏi hành động từ trường phổ thông, trường đại học và doanh nghiệp. || Câu chủ đề giải pháp.
+Secondary schools should offer proper career guidance, helping students match their interests and abilities with realistic career paths. || Trường trung học nên tư vấn hướng nghiệp bài bản, giúp học sinh kết nối sở thích và năng lực với những con đường nghề nghiệp thực tế. || Giải pháp 1 – đối ứng chọn ngành sai.
+Universities could also be required to publish [[employment rates]] for each subject, so that applicants know how many graduates find relevant work. || Các trường đại học cũng có thể bị yêu cầu công bố tỷ lệ có việc làm theo từng ngành, để người nộp hồ sơ biết bao nhiêu sinh viên tốt nghiệp tìm được việc đúng ngành. || Giải pháp 2 – thông tin thị trường.
+Finally, compulsory [[internships]] and courses designed together with local employers would ensure that students graduate with skills that are genuinely in [[demand]]. || Cuối cùng, thực tập bắt buộc và các khóa học được thiết kế cùng với doanh nghiệp địa phương sẽ đảm bảo sinh viên tốt nghiệp với những kỹ năng thực sự được cần đến. || Giải pháp 3 – đối ứng chương trình lý thuyết.
+
+{conclusion}[[In conclusion]], graduates often cannot find work in their field because they choose subjects without good information and because their courses lack practical relevance. || Tóm lại, sinh viên tốt nghiệp thường không tìm được việc đúng ngành vì họ chọn ngành mà thiếu thông tin tốt và vì khóa học thiếu tính thực tiễn. || Tóm tắt nguyên nhân.
+Better career guidance, transparent employment data and closer cooperation with employers would help to [[bridge the gap]] between education and the job market. || Hướng nghiệp tốt hơn, dữ liệu việc làm minh bạch và hợp tác chặt chẽ hơn với doanh nghiệp sẽ giúp thu hẹp khoảng cách giữa giáo dục và thị trường lao động. || Tóm tắt giải pháp.
+parans: Mở bài: paraphrase; thesis trả lời ngắn cả nguyên nhân và giải pháp.
+parans: Thân bài 1: hai nguyên nhân – chọn ngành thiếu thông tin (dẫn đến cung vượt cầu) và chương trình thiếu thực tế.
+parans: Thân bài 2: ba giải pháp từ ba bên – hướng nghiệp, công bố tỷ lệ việc làm, thực tập và hợp tác doanh nghiệp.
+parans: Kết bài: tóm tắt hai câu trả lời.
+why: Với đề hai câu hỏi, mỗi thân bài trả lời một câu đầy đủ. Nguyên nhân được phân tích thành chuỗi (chọn ngành sai → cung vượt cầu), và mỗi giải pháp đối ứng một nguyên nhân cụ thể. Bối cảnh phù hợp Việt Nam (chọn ngành theo điểm thi, ý muốn cha mẹ) mà không bịa số liệu.
+gram: It has become increasingly common for + O + to + V | Mô tả xu hướng xã hội. | It has become increasingly common for couples to marry later.
+gram: whichever + N + is + adj | Bất cứ cái nào. | Students choose whichever course is easiest.
+gram: far more + N + than + S + can + V | So sánh với khả năng. | The city produces far more waste than it can recycle.
+gram: so that + S + know + mệnh đề danh từ | Mục đích + câu hỏi gián tiếp. | Prices are displayed so that customers know what they will pay.
+alt: cannot find jobs related to their degree => end up working outside their field
+alt: graduates => degree holders / university leavers
+alt: solve this problem => tackle the issue / address the mismatch
+mis: Chỉ trả lời một trong hai câu hỏi.
+mis: Đưa tỷ lệ cử nhân thất nghiệp cụ thể không có nguồn.
+mis: Viết "graduates cannot find job" – thiếu số nhiều/mạo từ: "find jobs" / "find a job".
+prac: Tự viết (40 phút): "Many young people leave their jobs within the first year. Why does this happen? What can employers do to keep young staff?"
+
+### T2 t2-children-extra-classes
+topic: children
+qtype: posneg
+title: Children attending many after-school classes
+title_vi: Trẻ em học quá nhiều lớp ngoài giờ
+q: Many parents now send their children to several after-school classes, such as extra lessons, music and sports, every week. Is this a positive or negative development?
+vi: Nhiều phụ huynh hiện cho con đi học nhiều lớp ngoài giờ mỗi tuần, như học thêm, âm nhạc và thể thao. Đây là xu hướng tích cực hay tiêu cực?
+ask: Dạng Positive/Negative. Từ khóa: "several" (nhiều lớp – mức độ). Tích cực: kỹ năng, phát hiện năng khiếu, an toàn khi cha mẹ đi làm. Tiêu cực: mệt mỏi, mất thời gian chơi tự do, áp lực, chi phí, học thêm chạy theo điểm. Kết luận: tiêu cực khi quá nhiều.
+idea: Tích cực: âm nhạc, thể thao phát triển toàn diện; có người trông khi cha mẹ làm việc.
+idea: Tiêu cực: lịch kín, thiếu ngủ, không có thời gian chơi tự do – quan trọng cho sáng tạo; áp lực điểm số; chi phí cho gia đình.
+idea: Đánh giá: một hai hoạt động trẻ thích là tốt; nhiều lớp học thêm là tiêu cực.
+thesis: "While one or two activities that children enjoy are clearly beneficial, I believe filling their week with many classes is largely a negative development."
+plan: Mở bài | Paraphrase + đánh giá chủ yếu tiêu cực (khi quá nhiều).
+plan: Thân bài 1 | Lợi ích của hoạt động ngoài giờ.
+plan: Thân bài 2 | Tác hại khi quá nhiều.
+plan: Kết bài | Kết luận + khuyến nghị.
+para: Thân bài 1 | After-school activities can undoubtedly benefit children. | Lợi ích. | Âm nhạc, thể thao phát triển kỹ năng, tự tin; phát hiện năng khiếu; nơi an toàn khi cha mẹ đi làm. | Đứa trẻ nhút nhát tự tin hơn sau khi học võ. | Thừa nhận mặt tích cực.
+para: Thân bài 2 | However, when children attend classes almost every evening, the costs outweigh the benefits. | Tác hại. | Mệt mỏi, thiếu ngủ; mất thời gian chơi tự do – nơi phát triển sáng tạo, kỹ năng xã hội; học thêm tập trung vào điểm số, áp lực; chi phí lớn. | Trẻ mười tuổi học đến chín giờ tối, cuối tuần cũng kín lịch. | Lý do đánh giá tiêu cực.
+ans:
+In many cities, it is now common for children to go straight from school to extra maths lessons, piano classes or football training, sometimes every day of the week. || Ở nhiều thành phố, giờ đây việc trẻ em đi thẳng từ trường đến lớp học thêm toán, lớp piano hay tập bóng đá, đôi khi mọi ngày trong tuần, đã trở nên phổ biến. || Mở bài mô tả hiện tượng.
+{thesis}While one or two activities that children genuinely enjoy are clearly [[beneficial]], I believe filling their week with many classes is largely a negative development. || Dù một hai hoạt động mà trẻ thực sự yêu thích rõ ràng có lợi, tôi tin việc lấp kín tuần của các em bằng nhiều lớp học chủ yếu là xu hướng tiêu cực. || Thesis đánh giá có mức độ – khai thác từ "several".
+
+{topic}After-school activities can undoubtedly benefit children. || Các hoạt động ngoài giờ chắc chắn có thể mang lại lợi ích cho trẻ. || Câu chủ đề lợi ích.
+Learning a musical instrument teaches patience, while team sports build fitness and teach children how to cooperate and cope with losing. || Học một nhạc cụ dạy tính kiên nhẫn, trong khi các môn thể thao đồng đội rèn luyện thể lực và dạy trẻ cách hợp tác và đối mặt với thất bại. || Lợi ích kỹ năng.
+Such activities can also help children discover [[talents]] that school lessons do not reveal, and a shy child who takes up martial arts, for example, may gain considerable confidence. || Những hoạt động như vậy cũng có thể giúp trẻ khám phá tài năng mà giờ học ở trường không bộc lộ, và ví dụ một đứa trẻ nhút nhát học võ có thể tự tin hơn đáng kể. || Lợi ích phát hiện năng khiếu.
+For working parents, organised classes also provide a safe place for their children until the end of the working day. || Với cha mẹ đi làm, các lớp học có tổ chức cũng là nơi an toàn cho con cho đến hết giờ làm việc. || Lợi ích thực tế.
+
+{topic}However, when children attend classes almost every evening, the costs outweigh the benefits. || Tuy nhiên, khi trẻ đi học gần như mỗi tối, cái giá phải trả lớn hơn lợi ích. || Câu chủ đề – điều kiện chuyển sang tiêu cực.
+A ten-year-old who finishes extra lessons at nine o'clock and then does homework is likely to be tired and [[short of sleep]]. || Một đứa trẻ mười tuổi kết thúc lớp học thêm lúc chín giờ tối rồi làm bài tập về nhà có khả năng mệt mỏi và thiếu ngủ. || Tác hại 1: sức khỏe – ví dụ cụ thể.
+More importantly, a packed [[schedule]] leaves no time for [[unstructured play]], which is how children develop creativity, solve problems by themselves and form friendships. || Quan trọng hơn, một lịch kín mít không để lại thời gian cho vui chơi tự do, vốn là cách trẻ phát triển sự sáng tạo, tự giải quyết vấn đề và kết bạn. || Tác hại 2 – lập luận then chốt.
+Many extra lessons also focus narrowly on exam scores, adding to the pressure children already feel at school, and the fees can place a heavy [[financial burden]] on families. || Nhiều lớp học thêm cũng chỉ tập trung hẹp vào điểm thi, làm tăng áp lực mà trẻ vốn đã cảm thấy ở trường, và học phí có thể đặt gánh nặng tài chính lớn lên các gia đình. || Tác hại 3–4.
+
+{conclusion}[[In conclusion]], a small number of activities that match a child's interests can develop valuable skills and confidence. || Tóm lại, một số ít hoạt động phù hợp với sở thích của trẻ có thể phát triển kỹ năng và sự tự tin quý giá. || Thừa nhận mặt tích cực.
+However, when classes take up most of a child's free time, the result is exhaustion, pressure and a loss of the free play that is essential to [[healthy development]], so I consider the trend mainly negative. || Tuy nhiên, khi các lớp học chiếm phần lớn thời gian rảnh của trẻ, kết quả là sự kiệt sức, áp lực và việc mất đi thời gian chơi tự do vốn thiết yếu cho sự phát triển lành mạnh, nên tôi coi xu hướng này chủ yếu là tiêu cực. || Kết luận rõ ràng.
+parans: Mở bài: mô tả hiện tượng; thesis phân biệt "một hai hoạt động" và "lấp kín tuần" – đánh giá chủ yếu tiêu cực.
+parans: Thân bài 1: ba lợi ích – kỹ năng, phát hiện năng khiếu, nơi an toàn khi cha mẹ đi làm.
+parans: Thân bài 2: bốn tác hại khi quá nhiều – thiếu ngủ, mất vui chơi tự do (then chốt), áp lực điểm số, chi phí.
+parans: Kết bài: thừa nhận lợi ích có giới hạn và kết luận tiêu cực có lý do.
+why: Bài viết khai thác chữ "several" để phân biệt mức độ hợp lý và quá mức, nhờ đó đánh giá vừa rõ ràng vừa công bằng. Lập luận về "vui chơi tự do" là điểm sâu sắc, vượt qua những lý do thông thường như "mệt mỏi". Ví dụ cụ thể, phù hợp bối cảnh học thêm ở Việt Nam.
+gram: it is now common for + O + to + V | Mô tả hiện tượng phổ biến. | It is now common for students to work part-time.
+gram: a shy child who takes up + N + may gain + N | Mệnh đề quan hệ + khả năng. | A child who takes up swimming may become more confident.
+gram: leave no time for + N | Không để lại thời gian cho. | Long hours leave no time for hobbies.
+gram: which is how + S + V | Mệnh đề quan hệ giải thích cách thức. | They play outside, which is how they make friends.
+alt: after-school classes => extracurricular activities / private tuition
+alt: send their children to => enrol their children in
+alt: positive or negative development => beneficial or harmful trend
+mis: Không phân biệt mức độ, kết luận tuyệt đối "all extra classes are bad".
+mis: Viết "extra class" số ít khi nói chung – dùng "extra classes".
+mis: Không đưa ra đánh giá cuối cùng.
+prac: Tự viết (40 phút): "Many teenagers now have part-time jobs while they are still at school. Is this a positive or negative development?"
+
+### T2 t2-media-print-newspapers
+topic: media
+qtype: opinion
+title: Will printed newspapers disappear?
+title_vi: Báo in có biến mất không?
+q: Some people believe that printed newspapers will soon disappear because people can read the news online. To what extent do you agree or disagree?
+vi: Một số người tin rằng báo in sẽ sớm biến mất vì mọi người có thể đọc tin tức trực tuyến. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion – dự đoán. Từ khóa: "soon disappear" (biến mất sớm – mạnh). Hướng: đồng ý báo in suy giảm mạnh nhưng không biến mất sớm; sẽ thu hẹp thành sản phẩm ngách (người lớn tuổi, ấn phẩm cuối tuần, chất lượng cao).
+idea: Đồng ý: tin trực tuyến nhanh, miễn phí, cập nhật; quảng cáo chuyển lên mạng; chi phí in ấn.
+idea: Không đồng ý: người lớn tuổi quen đọc báo giấy; trải nghiệm đọc chậm, ít xao nhãng; báo in được tin cậy hơn; ấn phẩm đặc biệt.
+idea: Dự đoán: ít hơn, mỏng hơn, đắt hơn – không biến mất trong tương lai gần.
+thesis: "Although printed newspapers will continue to decline, I disagree that they will soon disappear, because they still serve particular readers and purposes."
+plan: Mở bài | Paraphrase + không đồng ý "biến mất sớm".
+plan: Thân bài 1 | Vì sao báo in suy giảm.
+plan: Thân bài 2 | Vì sao vẫn tồn tại.
+plan: Kết bài | Dự đoán.
+para: Thân bài 1 | It is clear that online news has taken many readers away from printed newspapers. | Suy giảm. | Tin trực tuyến nhanh, miễn phí; người trẻ đọc trên điện thoại; quảng cáo chuyển sang mạng làm giảm doanh thu báo in. | Sinh viên đọc tin trên mạng xã hội khi đi xe buýt. | Thừa nhận phần đúng.
+para: Thân bài 2 | However, I believe printed newspapers will survive, although in a smaller form. | Tồn tại. | Người lớn tuổi quen đọc báo giấy; đọc chậm, không thông báo làm phiền; tờ báo cuối tuần, chuyên đề có giá trị; một số độc giả tin báo in hơn. | Ông đọc báo mỗi sáng bên tách trà. | Lý do không đồng ý.
+ans:
+With news available instantly on every smartphone, sales of printed newspapers have fallen in many countries, leading some people to predict that they will soon vanish completely. || Với tin tức có ngay lập tức trên mọi chiếc điện thoại thông minh, doanh số báo in đã giảm ở nhiều nước, khiến một số người dự đoán rằng chúng sẽ sớm biến mất hoàn toàn. || Mở bài paraphrase.
+{thesis}Although I agree that print newspapers will continue to [[decline]], I disagree that they will disappear in the near future, because they still serve particular readers and purposes that online news cannot fully replace. || Dù tôi đồng ý rằng báo in sẽ tiếp tục suy giảm, tôi không đồng ý rằng chúng sẽ biến mất trong tương lai gần, vì chúng vẫn phục vụ những độc giả và mục đích nhất định mà tin tức trực tuyến không thể thay thế hoàn toàn. || Thesis xử lý từ "soon".
+
+{topic}It is clear that online news has taken many readers away from printed newspapers. || Rõ ràng tin tức trực tuyến đã lấy đi nhiều độc giả của báo in. || Câu chủ đề thừa nhận.
+Online articles are free, updated every minute and can be read anywhere, so many young people now get their news on their phones while commuting rather than buying a paper. || Bài viết trực tuyến miễn phí, cập nhật từng phút và có thể đọc ở bất cứ đâu, nên nhiều người trẻ giờ đọc tin trên điện thoại khi đi làm thay vì mua báo. || Lý do 1: tiện lợi.
+At the same time, advertisers have moved much of their spending to websites and social media, which has reduced the income that newspapers depend on. || Đồng thời, các nhà quảng cáo đã chuyển phần lớn chi tiêu sang trang web và mạng xã hội, điều làm giảm nguồn thu mà báo in phụ thuộc vào. || Lý do 2: kinh tế.
+Rising printing and distribution costs have forced some titles to close or to publish online only. || Chi phí in ấn và phát hành tăng đã buộc một số tờ báo đóng cửa hoặc chỉ xuất bản trực tuyến. || Hệ quả.
+
+{topic}However, I believe printed newspapers will survive, although in a smaller form. || Tuy nhiên, tôi tin báo in sẽ tồn tại, dù ở quy mô nhỏ hơn. || Câu chủ đề lập luận chính.
+Many older readers prefer the [[familiar]] experience of reading a paper over breakfast, and for them, a screen is less comfortable and less enjoyable. || Nhiều độc giả lớn tuổi thích trải nghiệm quen thuộc là đọc báo trong bữa sáng, và với họ, màn hình kém thoải mái và kém thú vị hơn. || Lý do 1: độc giả lớn tuổi.
+Printed papers also offer a [[distraction-free]] way to read: there are no notifications, pop-up adverts or endless links pulling the reader away. || Báo in cũng mang lại cách đọc không bị xao nhãng: không có thông báo, quảng cáo bật lên hay vô số đường link kéo người đọc đi nơi khác. || Lý do 2: trải nghiệm đọc.
+In addition, weekend [[editions]] and specialist magazines with long, carefully edited articles remain popular with readers who want [[in-depth]] analysis rather than quick [[headlines]]. || Ngoài ra, ấn bản cuối tuần và tạp chí chuyên ngành với các bài viết dài, được biên tập kỹ lưỡng vẫn được ưa chuộng bởi những độc giả muốn phân tích chuyên sâu thay vì những dòng tít nhanh. || Lý do 3: nội dung chất lượng.
+
+{conclusion}[[In conclusion]], online news will keep reducing the number of people who buy printed newspapers, but I do not think print will disappear soon. || Tóm lại, tin tức trực tuyến sẽ tiếp tục làm giảm số người mua báo in, nhưng tôi không nghĩ báo in sẽ sớm biến mất. || Nhắc lại quan điểm.
+Instead, it is likely to become a smaller, more specialised product for readers who value [[depth]], reliability and a slower way of reading. || Thay vào đó, nó có khả năng trở thành một sản phẩm nhỏ hơn, chuyên biệt hơn dành cho những độc giả coi trọng chiều sâu, độ tin cậy và cách đọc chậm rãi hơn. || Dự đoán cụ thể.
+parans: Mở bài: paraphrase; thesis đồng ý suy giảm nhưng không đồng ý "biến mất sớm".
+parans: Thân bài 1: ba lý do suy giảm – tiện lợi của tin trực tuyến, quảng cáo chuyển lên mạng, chi phí in ấn.
+parans: Thân bài 2: ba lý do tồn tại – độc giả lớn tuổi, trải nghiệm đọc không xao nhãng, nội dung chuyên sâu.
+parans: Kết bài: nhắc lại quan điểm và dự đoán báo in thành sản phẩm chuyên biệt.
+why: Bài viết phân biệt "suy giảm" (đồng ý) và "biến mất sớm" (không đồng ý), trả lời chính xác "to what extent". Thân bài 1 thừa nhận đầy đủ khiến thân bài 2 thuyết phục hơn, và kết bài đưa dự đoán cụ thể thay vì chung chung.
+gram: With + N + adj, ... | Cấu trúc "with" nêu bối cảnh. | With prices rising, families are spending less.
+gram: leading some people to + V | Mệnh đề phân từ chỉ kết quả. | Sales fell, leading the company to close stores.
+gram: the income that + N + depend on | Mệnh đề quan hệ với giới từ cuối. | the people that we rely on
+gram: be likely to become + N | Dự đoán thận trọng. | Cash is likely to become less common.
+alt: printed newspapers => print media / paper editions
+alt: soon disappear => vanish in the near future / die out
+alt: read the news online => access news digitally
+mis: Bỏ qua chữ "soon" và chỉ bàn chung về báo in.
+mis: Viết "newspapers will disappear soon because internet" – thiếu cấu trúc: "because of the internet".
+mis: Đưa số liệu doanh số báo không có nguồn.
+prac: Tự viết (40 phút): "Some people believe that physical books will soon be replaced by e-books. To what extent do you agree or disagree?"
+
+### T2 t2-health-sports-facilities
+topic: health
+qtype: discuss
+title: Sports facilities or other health measures?
+title_vi: Cơ sở thể thao hay biện pháp y tế khác?
+q: Some people think that the best way to improve public health is to build more sports facilities, while others believe this would have little effect and other measures are needed. Discuss both views and give your own opinion.
+vi: Một số người cho rằng cách tốt nhất để cải thiện sức khỏe cộng đồng là xây thêm cơ sở thể thao, trong khi những người khác tin rằng điều này sẽ ít tác dụng và cần những biện pháp khác. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss. Quan điểm 1: thể thao giảm bệnh mãn tính, cần nơi tập miễn phí. Quan điểm 2: người không có thói quen sẽ không dùng; cần biện pháp khác (dinh dưỡng, giáo dục, y tế dự phòng, môi trường đi bộ). Ý kiến: cơ sở thể thao hữu ích nhưng không phải "tốt nhất"; cần kết hợp.
+idea: Ủng hộ xây: nơi tập miễn phí, an toàn; khuyến khích vận động; người nghèo không trả được phí gym.
+idea: Phản đối: nhiều sân bãi bỏ trống; chế độ ăn, hút thuốc quan trọng hơn; vận động hằng ngày (đi bộ, xe đạp) hiệu quả hơn.
+idea: Ý kiến: kết hợp – thiết kế thành phố khuyến khích vận động hằng ngày, giáo dục dinh dưỡng, sân bãi gần nhà.
+thesis: "While more sports facilities can help, I believe changes to diet, daily travel habits and preventive healthcare would have a greater impact."
+plan: Mở bài | Paraphrase + ý kiến.
+plan: Thân bài 1 | Quan điểm xây cơ sở thể thao.
+plan: Thân bài 2 | Quan điểm cần biện pháp khác + ý kiến.
+plan: Kết bài | Kết hợp.
+para: Thân bài 1 | Supporters of building more sports facilities argue that many people do not exercise simply because they have nowhere suitable to go. | Quan điểm 1. | Thiếu không gian, phòng tập đắt; sân bãi miễn phí khuyến khích tập luyện, đặc biệt người trẻ và người thu nhập thấp; giảm bệnh tim, tiểu đường. | Sân bóng công cộng luôn kín người vào buổi tối. | Trình bày công bằng.
+para: Thân bài 2 | Others, however, argue that facilities alone rarely change people's habits. | Quan điểm 2 + ý kiến. | Người ít vận động không tự nhiên đến sân; ăn uống, hút thuốc, rượu bia ảnh hưởng lớn; vận động hằng ngày qua đi bộ, đạp xe hiệu quả hơn; y tế dự phòng. | Thành phố có vỉa hè tốt, người dân đi bộ nhiều hơn. | Ý kiến riêng.
+ans:
+As rates of obesity, diabetes and heart disease rise in many countries, governments are searching for effective ways to improve the health of their populations. || Khi tỷ lệ béo phì, tiểu đường và bệnh tim tăng ở nhiều quốc gia, các chính phủ đang tìm kiếm những cách hiệu quả để cải thiện sức khỏe người dân. || Mở bài bối cảnh.
+{thesis}While building more sports facilities can certainly help, I believe that changes to diet, daily travel habits and [[preventive healthcare]] would have a much greater impact on [[public health]]. || Dù xây thêm cơ sở thể thao chắc chắn có thể giúp ích, tôi tin rằng những thay đổi về chế độ ăn, thói quen đi lại hằng ngày và y tế dự phòng sẽ có tác động lớn hơn nhiều đến sức khỏe cộng đồng. || Thesis nêu ý kiến rõ ràng, xử lý từ "best".
+
+{topic}Supporters of building more sports facilities argue that many people do not exercise simply because they have nowhere suitable to go. || Những người ủng hộ xây thêm cơ sở thể thao lập luận rằng nhiều người không tập thể dục đơn giản vì không có nơi phù hợp để đến. || Câu chủ đề quan điểm 1.
+In crowded cities, open space is [[scarce]], and private gyms are too expensive for many families. || Ở các thành phố đông đúc, không gian mở khan hiếm, và phòng tập tư nhân quá đắt với nhiều gia đình. || Lý do: thiếu chỗ, chi phí.
+Free public pitches, swimming pools and outdoor exercise equipment give everyone, including young people and those on low incomes, the opportunity to stay active. || Sân bóng, bể bơi công cộng miễn phí và thiết bị tập ngoài trời mang lại cho mọi người, kể cả người trẻ và người thu nhập thấp, cơ hội duy trì vận động. || Lợi ích công bằng.
+Supporters also point out that public football pitches are often full in the evenings, which suggests that demand for such facilities is high. || Những người ủng hộ cũng chỉ ra rằng sân bóng công cộng thường kín người vào buổi tối, điều cho thấy nhu cầu đối với các cơ sở như vậy là cao. || Bằng chứng quan sát (không bịa số liệu).
+
+{topic}Others, however, argue that facilities alone rarely change people's habits. || Tuy nhiên, những người khác lập luận rằng chỉ có cơ sở vật chất thì hiếm khi thay đổi được thói quen của con người. || Câu chủ đề quan điểm 2.
+Those who already enjoy sport will use new pitches, but people who lead [[sedentary]] lives are unlikely to start visiting a sports centre just because one has opened nearby. || Những người vốn thích thể thao sẽ dùng sân mới, nhưng những người có lối sống ít vận động khó có thể bắt đầu đến trung tâm thể thao chỉ vì một trung tâm vừa mở gần nhà. || Lập luận then chốt – ai thực sự dùng.
+Moreover, diet, smoking and alcohol [[arguably]] affect health as much as exercise does. || Hơn nữa, chế độ ăn, hút thuốc và rượu bia có thể nói là ảnh hưởng đến sức khỏe không kém việc tập thể dục. || Lý do 2 – "arguably" thận trọng.
+I find this second view more convincing. || Tôi thấy quan điểm thứ hai thuyết phục hơn. || Ý kiến riêng.
+In my opinion, the most effective approach is to [[build physical activity into]] everyday life through safe pavements and cycle lanes, combined with nutrition education in schools and regular health check-ups, which can detect problems early. || Theo tôi, cách hiệu quả nhất là lồng ghép vận động vào đời sống hằng ngày thông qua vỉa hè và làn xe đạp an toàn, kết hợp với giáo dục dinh dưỡng ở trường học và khám sức khỏe định kỳ, giúp phát hiện vấn đề sớm. || Giải pháp kết hợp cụ thể.
+
+{conclusion}[[In conclusion]], sports facilities give people valuable opportunities to exercise, especially those who cannot [[afford]] private gyms. || Tóm lại, cơ sở thể thao mang lại cho mọi người cơ hội tập luyện quý giá, đặc biệt là những người không đủ khả năng trả phí phòng tập tư nhân. || Thừa nhận quan điểm 1.
+However, because they mainly benefit people who are already active, I believe healthier eating, walkable cities and preventive care offer a more effective way to improve the [[nation's health]]. || Tuy nhiên, vì chúng chủ yếu có lợi cho những người vốn đã năng động, tôi tin rằng ăn uống lành mạnh hơn, thành phố thân thiện với người đi bộ và chăm sóc phòng bệnh là cách hiệu quả hơn để cải thiện sức khỏe quốc gia. || Ý kiến với lý do then chốt.
+parans: Mở bài: bối cảnh bệnh không lây nhiễm; thesis nêu ý kiến – cơ sở thể thao giúp ích nhưng các biện pháp khác hiệu quả hơn.
+parans: Thân bài 1: quan điểm xây cơ sở thể thao – thiếu không gian, chi phí, công bằng, bằng chứng nhu cầu.
+parans: Thân bài 2: quan điểm cần biện pháp khác – ai thực sự dùng sân, vai trò của chế độ ăn; ý kiến riêng với giải pháp kết hợp cụ thể.
+parans: Kết bài: thừa nhận quan điểm 1 và khẳng định ý kiến với lý do then chốt.
+why: Bài viết trình bày công bằng hai quan điểm, và ý kiến riêng dựa trên lập luận sắc bén: cơ sở thể thao chủ yếu phục vụ người vốn đã năng động. Giải pháp "lồng ghép vận động vào đời sống" cụ thể và thuyết phục. Bằng chứng là quan sát chung, không bịa số liệu.
+gram: simply because + mệnh đề | Đơn giản vì. | Many people don't recycle simply because it's inconvenient.
+gram: be unlikely to start + V-ing + just because + mệnh đề | Phản bác giả định nhân quả. | People are unlikely to start reading just because a library opens.
+gram: affect X as much as Y does | So sánh ngang bằng với trợ động từ. | Sleep affects learning as much as diet does.
+gram: build X into Y | Lồng ghép vào. | Build exercise into your daily routine.
+alt: improve public health => make the population healthier
+alt: build more sports facilities => provide more gyms, pitches and pools
+alt: other measures => alternative approaches
+mis: Không nêu rõ ý kiến riêng hoặc ý kiến mâu thuẫn giữa các đoạn.
+mis: Đưa tỷ lệ béo phì của một nước cụ thể không có nguồn.
+mis: Viết "sport facilities" – thường dùng "sports facilities".
+prac: Tự viết (40 phút): "Some people think that the best way to reduce crime is to build more prisons, while others believe other measures are more effective. Discuss both views and give your own opinion."

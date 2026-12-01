@@ -1,0 +1,50 @@
+### T1 t1-line-01
+topic: energy
+qtype: line
+title: Electricity from four sources (2000–2025)
+title_vi: Sản lượng điện từ bốn nguồn (2000–2025)
+q: The graph below shows the amount of electricity generated from four different sources in a European country between 2000 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ dưới đây cho thấy lượng điện được sản xuất từ bốn nguồn khác nhau ở một quốc gia châu Âu từ năm 2000 đến năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"line","title":"Electricity generation by source","unit":"TWh","yLabel":"terawatt hours (TWh)",
+ "x":[2000,2005,2010,2015,2020,2025],
+ "series":[
+  {"name":"Coal","values":[120,115,100,75,45,20]},
+  {"name":"Natural gas","values":[60,70,80,85,80,70]},
+  {"name":"Wind","values":[5,10,25,45,70,95]},
+  {"name":"Solar","values":[0,2,8,20,35,55]}]}
+ask: Biểu đồ đường có trục thời gian (2000–2025) → dùng ngôn ngữ xu hướng và thì quá khứ. Có 4 đường: cần nhóm chúng lại (nhiên liệu hóa thạch vs năng lượng tái tạo) thay vì mô tả lần lượt từng đường. Không cần nêu ý kiến hay lý do.
+feat: Than giảm mạnh và liên tục (120 → 20 TWh), từ nguồn lớn nhất thành gần nhỏ nhất.
+feat: Gió và mặt trời tăng đều đặn; gió vươn lên dẫn đầu (95 TWh) vào năm 2025.
+feat: Khí đốt tăng nhẹ đến đỉnh 85 TWh năm 2015 rồi giảm nhẹ về 70.
+compare: Gió vượt than vào khoảng 2015–2020 (45 vs 75 năm 2015; 70 vs 45 năm 2020).
+compare: Năm 2025, năng lượng tái tạo (gió + mặt trời) chiếm phần lớn sản lượng.
+overview: Hai xu hướng chính cần nêu trong overview: (1) sự chuyển dịch từ than sang năng lượng tái tạo, (2) gió trở thành nguồn lớn nhất. Không đưa số liệu vào overview.
+omit: Không cần nêu mọi mốc 5 năm; chỉ chọn điểm đầu, điểm cuối, đỉnh (khí đốt 2015) và điểm giao nhau.
+plan: Mở bài | Paraphrase đề: graph shows → the line graph illustrates; generated → produced.
+plan: Overview | Than giảm mạnh, năng lượng tái tạo tăng; gió dẫn đầu cuối kỳ.
+plan: Thân bài 1 | Than và khí đốt (nhiên liệu hóa thạch) – số liệu đầu, đỉnh, cuối.
+plan: Thân bài 2 | Gió và mặt trời – mức tăng, thời điểm gió vượt than.
+derived: 25 = số năm từ 2000 đến 2025
+ans:
+The line graph illustrates how much electricity was produced from coal, natural gas, wind and solar power in a European country over a 25-year period from 2000. || Biểu đồ đường minh họa lượng điện được sản xuất từ than, khí đốt tự nhiên, năng lượng gió và năng lượng mặt trời ở một quốc gia châu Âu trong giai đoạn 25 năm kể từ năm 2000. || Câu mở bài paraphrase đề: "shows" → "illustrates", "generated" → "produced", "between 2000 and 2025" → "over a 25-year period from 2000".
+{overview}[[Overall]], there was a [[dramatic shift]] away from coal towards renewable energy, and by the end of the period wind had become the largest source of electricity. || Nhìn chung, đã có một sự chuyển dịch mạnh mẽ từ than sang năng lượng tái tạo, và đến cuối giai đoạn, gió đã trở thành nguồn điện lớn nhất. || Overview nêu 2 đặc điểm lớn nhất, không có số liệu – đây là câu quan trọng nhất cho tiêu chí Task Achievement.
+
+In 2000, coal was by far the most important source, generating 120 terawatt hours (TWh), twice as much as natural gas. || Năm 2000, than là nguồn quan trọng nhất với khoảng cách rất xa, tạo ra 120 terawatt giờ (TWh), gấp đôi khí đốt tự nhiên. || "by far the most" nhấn mạnh khoảng cách lớn; "twice as much as" là cấu trúc so sánh gấp bội.
+Over the following 25 years, however, coal generation [[fell steadily]], before [[plummeting to]] just 20 TWh in 2025. || Tuy nhiên, trong 25 năm sau đó, sản lượng điện từ than giảm đều đặn, trước khi lao dốc xuống chỉ còn 20 TWh vào năm 2025. || Dùng hai động từ khác nhau cho hai giai đoạn giảm: "fell steadily" (đều) và "plummeted" (mạnh).
+Natural gas, by contrast, [[rose gradually]] from 60 to [[a peak of]] 85 TWh in 2015, and then [[declined slightly]] to 70 TWh at the end of the period. || Ngược lại, khí đốt tự nhiên tăng dần từ 60 lên mức đỉnh 85 TWh vào năm 2015, rồi giảm nhẹ xuống 70 TWh vào cuối giai đoạn. || "by contrast" tạo liên kết giữa hai nhiên liệu hóa thạch; "a peak of" giới thiệu điểm cao nhất.
+
+Renewable sources, meanwhile, [[saw remarkable growth]]. || Trong khi đó, các nguồn năng lượng tái tạo có sự tăng trưởng đáng kể. || Câu chủ đề ngắn mở đầu đoạn 2, nhóm gió và mặt trời lại với nhau.
+Wind power produced only 5 TWh in 2000, but it [[climbed steadily]] and [[overtook]] coal between 2015 and 2020, finishing at 95 TWh. || Năng lượng gió chỉ sản xuất 5 TWh vào năm 2000, nhưng tăng đều đặn và vượt qua than trong khoảng 2015–2020, kết thúc ở mức 95 TWh. || "overtook" mô tả điểm giao nhau giữa hai đường – một chi tiết so sánh quan trọng.
+Solar energy was not used at all at the start of the period, yet it grew to 55 TWh by 2025, [[almost three times]] the figure for coal. || Năng lượng mặt trời hoàn toàn chưa được sử dụng vào đầu giai đoạn, nhưng đã tăng lên 55 TWh vào năm 2025, gần gấp ba con số của than. || 55 so với 20 ≈ 2,75 lần → "almost three times"; so sánh chéo giúp bài có chiều sâu.
+parans: Mở bài + overview: giới thiệu biểu đồ (bốn nguồn điện, 2000–2025) và nêu xu hướng chính – chuyển từ than sang năng lượng tái tạo.
+parans: Thân bài 1: than (và nguồn truyền thống) – vị trí dẫn đầu năm 2000 rồi giảm đều.
+parans: Thân bài 2: năng lượng tái tạo – tăng trưởng vượt bậc, thời điểm vượt qua các nguồn khác.
+why: Bài viết nhóm dữ liệu một cách logic (nhiên liệu hóa thạch – năng lượng tái tạo), có overview rõ ràng không chứa số liệu, chọn lọc số liệu quan trọng (đầu, cuối, đỉnh, điểm giao) thay vì liệt kê mọi năm, và dùng đa dạng ngôn ngữ xu hướng (fell steadily, plummeted, rose gradually, climbed, overtook).
+gram: by far the + so sánh nhất | Nhấn mạnh khoảng cách rất lớn so với các đối tượng khác. | Cars were by far the most popular means of transport.
+gram: twice / almost three times as much as / the figure for | So sánh gấp bội – giúp so sánh dữ liệu thay vì chỉ liệt kê. | Exports were almost three times the figure for imports.
+gram: before + V-ing | Nối hai giai đoạn của một xu hướng trong cùng một câu. | Sales rose sharply before levelling off in 2010.
+mis: Viết overview ở cuối bài hoặc không có overview – mất điểm Task Achievement nghiêm trọng.
+mis: Mô tả lần lượt từng năm của từng đường (liệt kê máy móc) thay vì chọn lọc và so sánh.
+mis: Đưa ra lý do không có trong biểu đồ (ví dụ "because the government banned coal").
+prac: Che bài mẫu. Viết lại mở bài và overview bằng lời của bạn trong 5 phút, sau đó viết đoạn thân bài về năng lượng tái tạo (khoảng 70 từ) và so sánh với bài mẫu.

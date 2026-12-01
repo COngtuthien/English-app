@@ -1,0 +1,269 @@
+### T1 t1-line-screen-time
+topic: children
+qtype: line
+src: dep_w2026
+period: 2026-2027_w
+fc_title: Line graph – teenagers' daily screen time, three countries
+fc_note: Daily English Pro (cập nhật 09/11/2026) dự đoán chủ đề biểu đồ "thời gian dùng màn hình của thanh thiếu niên ở ba quốc gia". Đề, số liệu và bài mẫu dưới đây do ứng dụng tự tạo (số liệu giả định, quốc gia ẩn danh) – không phải đề thi được báo cáo.
+title: Teenagers' daily screen time (2010–2025)
+title_vi: Thời gian dùng màn hình hằng ngày của thanh thiếu niên (2010–2025)
+q: The graph below shows the average number of hours teenagers spent on screens each day in three countries between 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ dưới đây cho thấy số giờ trung bình mỗi ngày thanh thiếu niên dùng màn hình ở ba quốc gia trong giai đoạn 2010–2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"line","title":"Average daily screen time of teenagers","unit":" hours","yLabel":"hours per day",
+ "x":[2010,2013,2016,2019,2022,2025],
+ "series":[
+  {"name":"Country A","values":[2.5,3.0,3.8,4.6,5.5,6.0]},
+  {"name":"Country B","values":[1.5,2.0,2.8,3.9,4.5,4.8]},
+  {"name":"Country C","values":[3.0,3.2,3.4,3.5,3.6,3.5]}]}
+ask: Biểu đồ đường với 3 quốc gia và 6 mốc thời gian. Thì quá khứ. Cần nhận ra: A và B tăng mạnh, C gần như ổn định; B vượt C khoảng năm 2019; A luôn cao nhất từ 2013.
+feat: A tăng liên tục, từ 2,5 lên 6 giờ (cao nhất cuối kỳ).
+feat: B tăng mạnh nhất về tỷ lệ (1,5 → 4,8), vượt C vào khoảng 2019.
+feat: C cao nhất năm 2010 nhưng gần như không đổi (3–3,6 giờ).
+compare: Năm 2010 C cao nhất (3,0); năm 2025 A cao nhất (6,0).
+compare: Khoảng cách A–C tăng từ 0,5 giờ (A thấp hơn) lên 2,5 giờ (A cao hơn).
+overview: Overview: (1) thời gian dùng màn hình tăng ở A và B nhưng gần như ổn định ở C; (2) A trở thành nơi cao nhất.
+omit: Không cần nêu mọi mốc 3 năm; chọn 2010, giao điểm, 2025.
+plan: Mở bài | Paraphrase: average number of hours → how long teenagers spent on screens daily.
+plan: Overview | A, B tăng mạnh; C ổn định; A cao nhất cuối kỳ.
+plan: Thân bài 1 | A và B – hai đường tăng.
+plan: Thân bài 2 | C ổn định; so sánh với A, B.
+derived: 2.5 = khoảng cách A – C năm 2025 (6.0 − 3.5)
+ans:
+The line graph illustrates how long teenagers in three countries spent looking at screens each day, on average, over the period from 2010 to 2025. || Biểu đồ đường minh họa thanh thiếu niên ở ba quốc gia trung bình dành bao lâu mỗi ngày để nhìn màn hình, trong giai đoạn từ 2010 đến 2025. || Paraphrase: "the average number of hours... spent on screens" → "how long... spent looking at screens each day, on average".
+{overview}[[Overall]], daily screen time rose considerably in Countries A and B, whereas it remained [[relatively stable]] in Country C, and by 2025 teenagers in Country A were spending the most time on screens. || Nhìn chung, thời gian dùng màn hình hằng ngày tăng đáng kể ở Quốc gia A và B, trong khi tương đối ổn định ở Quốc gia C, và đến năm 2025 thanh thiếu niên ở Quốc gia A dùng màn hình nhiều nhất. || Overview hai ý: xu hướng trái chiều và đối tượng dẫn đầu cuối kỳ.
+
+In 2010, teenagers in Country A used screens for 2.5 hours a day, while the figure for Country B was just 1.5 hours. || Năm 2010, thanh thiếu niên ở Quốc gia A dùng màn hình 2,5 giờ mỗi ngày, trong khi con số của Quốc gia B chỉ là 1,5 giờ. || "the figure for..." giúp so sánh mà không lặp lại cả cụm danh từ dài.
+Both countries then saw a [[steady increase]]. || Sau đó cả hai quốc gia đều chứng kiến sự gia tăng đều đặn. || Câu ngắn chuyển ý, nhóm A và B lại.
+Screen time in Country A climbed every year shown, reaching a peak of 6 hours in 2025, which was more than double its starting level. || Thời gian dùng màn hình ở Quốc gia A tăng qua mọi mốc được thể hiện, đạt mức đỉnh 6 giờ vào năm 2025, gấp hơn hai lần mức ban đầu. || "more than double" là so sánh gấp bội chính xác (6 > 2 × 2,5).
+Country B's figure rose even more sharply in relative terms, [[more than tripling]] to 4.8 hours by the end of the period. || Con số của Quốc gia B còn tăng mạnh hơn xét về tỷ lệ, tăng hơn gấp ba lên 4,8 giờ vào cuối giai đoạn. || "in relative terms" (xét về tỷ lệ) – phân biệt với mức tăng tuyệt đối; 4,8 > 3 × 1,5.
+
+Country C followed a very different pattern. || Quốc gia C theo một xu hướng rất khác. || Câu chủ đề đoạn 2, nhấn mạnh sự đối lập.
+Although it had the highest figure in 2010, at 3 hours, its screen time increased only marginally over the next decade and then [[levelled off]] at around 3.5 hours. || Dù có con số cao nhất năm 2010, ở mức 3 giờ, thời gian dùng màn hình của nước này chỉ tăng nhẹ trong thập kỷ tiếp theo rồi chững lại quanh mức 3,5 giờ. || "levelled off" mô tả xu hướng ổn định; "only marginally" = rất ít.
+As a result, Country B [[overtook]] Country C around 2019, and by 2025 teenagers in Country A were spending 2.5 hours more on screens each day than those in Country C. || Kết quả là Quốc gia B vượt Quốc gia C vào khoảng năm 2019, và đến năm 2025 thanh thiếu niên ở Quốc gia A dùng màn hình nhiều hơn 2,5 giờ mỗi ngày so với thanh thiếu niên ở Quốc gia C. || Điểm giao nhau và khoảng cách cuối kỳ (số liệu được tính: 6,0 − 3,5 = 2,5).
+parans: Mở bài + overview: paraphrase đề và nêu hai xu hướng đối lập – tăng ở hai nước, giảm ở một nước.
+parans: Thân bài 1: hai nước có xu hướng tăng – điểm xuất phát năm 2010 và mức tăng đến cuối giai đoạn.
+parans: Thân bài 2: nước có xu hướng ngược lại – điểm cao nhất ban đầu rồi giảm, so sánh với hai nước còn lại.
+why: Bài viết nhóm hai quốc gia có xu hướng giống nhau, dành một đoạn cho quốc gia khác biệt, chỉ ra điểm giao nhau và khoảng cách cuối kỳ – đúng những "comparisons where relevant". Có phân biệt tinh tế giữa mức tăng tuyệt đối và tương đối ("in relative terms").
+gram: the figure for + N | Thay thế cụm danh từ dài để so sánh. | The figure for women was slightly lower.
+gram: more than double / more than triple + V-ing | So sánh gấp bội. | Sales more than doubled in five years.
+gram: Although + mệnh đề, S + V | Nhượng bộ – đối lập giữa điểm xuất phát và xu hướng. | Although it started high, the figure barely changed.
+mis: Viết "Country C was stable" mà không nêu nó cao nhất lúc đầu – bỏ lỡ so sánh quan trọng.
+mis: Viết "increased 3 times" – tự nhiên hơn: "tripled".
+mis: Dùng thì hiện tại cho dữ liệu đã qua.
+prac: Viết lại đoạn 2 bằng cách bắt đầu với "By contrast, ..." và dùng "remained/stayed" thay cho "levelled off".
+
+### T1 t1-bar-exercise
+topic: health
+qtype: bar
+title: Weekly exercise by age and gender
+title_vi: Thời gian tập thể dục hằng tuần theo độ tuổi và giới tính
+q: The chart below shows the average number of hours per week that men and women in four age groups spent exercising in one country in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ dưới đây cho thấy số giờ trung bình mỗi tuần nam giới và nữ giới ở bốn nhóm tuổi dành cho việc tập thể dục tại một quốc gia vào năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"bar","title":"Average weekly hours of exercise (2024)","unit":" hours","years":[2024],"yLabel":"hours per week",
+ "categories":["18–29","30–44","45–59","60+"],
+ "series":[
+  {"name":"Men","values":[5.5,4.0,3.0,3.5]},
+  {"name":"Women","values":[4.5,3.0,3.5,4.0]}]}
+ask: Biểu đồ cột một thời điểm (2024) → không dùng ngôn ngữ thay đổi theo thời gian (increase/decrease) cho từng giới; nhưng có thể so sánh xu hướng THEO ĐỘ TUỔI ("declined with age"). Có hai biến: giới tính và tuổi.
+feat: Nam giới tập nhiều hơn ở hai nhóm trẻ; nữ giới tập nhiều hơn ở hai nhóm lớn tuổi.
+feat: Nhóm 18–29 tập nhiều nhất (nam 5,5 giờ).
+feat: Mức thấp nhất: nam 45–59 (3 giờ) và nữ 30–44 (3 giờ).
+compare: Thời gian tập giảm theo tuổi đến trung niên, rồi tăng nhẹ ở nhóm 60+ ở cả hai giới.
+overview: Overview: (1) người trẻ nhất tập nhiều nhất; (2) nam nhiều hơn nữ ở nhóm trẻ, ngược lại ở nhóm lớn tuổi.
+omit: Không giải thích lý do (công việc, con cái) vì biểu đồ không đưa ra.
+plan: Mở bài | Paraphrase.
+plan: Overview | Nhóm trẻ nhất cao nhất; đảo chiều giới tính theo tuổi.
+plan: Thân bài 1 | Hai nhóm trẻ: nam > nữ.
+plan: Thân bài 2 | Hai nhóm lớn tuổi: nữ > nam; tăng nhẹ ở 60+.
+derived: 18 = giới hạn dưới nhóm tuổi 18–29
+derived: 29 = giới hạn trên nhóm tuổi 18–29
+derived: 30 = giới hạn dưới nhóm tuổi 30–44
+derived: 44 = giới hạn trên nhóm tuổi 30–44
+derived: 45 = giới hạn dưới nhóm tuổi 45–59
+derived: 59 = giới hạn trên nhóm tuổi 45–59
+derived: 60 = nhóm tuổi 60+
+ans:
+The bar chart compares the average weekly time that men and women in four different age groups spent doing exercise in one country in 2024. || Biểu đồ cột so sánh thời gian trung bình mỗi tuần nam giới và nữ giới ở bốn nhóm tuổi khác nhau dành cho tập thể dục tại một quốc gia vào năm 2024. || Paraphrase; "spent doing exercise" thay "spent exercising".
+{overview}[[Overall]], the youngest adults exercised the most, and while men were more active than women in the two younger age groups, the opposite was true for people aged 45 and over. || Nhìn chung, nhóm người trưởng thành trẻ nhất tập thể dục nhiều nhất, và trong khi nam giới năng động hơn nữ giới ở hai nhóm tuổi trẻ, điều ngược lại đúng với những người từ 45 tuổi trở lên. || Overview hai ý: nhóm cao nhất và sự đảo chiều giới tính – "the opposite was true" là cụm đắt giá.
+
+Among 18- to 29-year-olds, men spent 5.5 hours a week exercising, which was [[the highest figure]] in the chart, compared with 4.5 hours for women in the same age group. || Trong nhóm 18–29 tuổi, nam giới dành 5,5 giờ mỗi tuần để tập, là con số cao nhất trên biểu đồ, so với 4,5 giờ của nữ giới cùng nhóm tuổi. || "Among..." mở đầu nhóm; "which was the highest figure" nhấn mạnh điểm cao nhất.
+Both figures were lower for those aged 30 to 44, at 4 hours for men and just 3 hours for women, the joint [[lowest point]] on the chart. || Cả hai con số đều thấp hơn ở nhóm 30–44 tuổi, với 4 giờ ở nam và chỉ 3 giờ ở nữ, đồng mức thấp nhất trên biểu đồ. || So sánh giữa các nhóm tuổi (không phải thay đổi theo thời gian); "joint lowest" = đồng thấp nhất.
+
+In the older age groups, however, women [[were more active than]] men. || Tuy nhiên, ở các nhóm tuổi lớn hơn, nữ giới năng động hơn nam giới. || Câu chủ đề nêu sự đảo chiều.
+Women aged 45 to 59 exercised for 3.5 hours a week, whereas men in this group recorded only 3 hours, the lowest figure for men. || Phụ nữ 45–59 tuổi tập 3,5 giờ mỗi tuần, trong khi nam giới cùng nhóm chỉ ghi nhận 3 giờ, con số thấp nhất của nam giới. || "whereas" so sánh trực tiếp hai giới.
+Interestingly, exercise time [[picked up|pick up (of figures)]] slightly among the over-60s, rising to 4 hours for women and 3.5 hours for men. || Điều thú vị là thời gian tập thể dục tăng nhẹ trở lại ở nhóm trên 60 tuổi, lên 4 giờ đối với nữ và 3,5 giờ đối với nam. || "picked up" (tăng trở lại) diễn tả sự thay đổi theo nhóm tuổi một cách tự nhiên.
+This means that the gap between the genders was the same size at each end of the age range, but in [[opposite directions]]. || Điều này có nghĩa là khoảng cách giữa hai giới ở hai đầu độ tuổi có cùng mức nhưng theo chiều ngược nhau. || Câu kết đoạn rút ra so sánh tổng hợp (1 giờ ở nhóm trẻ, 0,5 giờ ở nhóm già) – được diễn đạt cẩn trọng không nêu số sai.
+parans: Mở bài + overview: giới thiệu biểu đồ (thời gian tập luyện theo tuổi và giới tính) và nêu hai đặc điểm chính.
+parans: Thân bài 1: hai nhóm tuổi trẻ – nam tập nhiều hơn nữ; so sánh từng cặp số liệu.
+parans: Thân bài 2: hai nhóm tuổi lớn hơn – xu hướng đảo ngược, nữ tập nhiều hơn nam; dùng 'whereas' để đối chiếu.
+why: Bài viết xử lý hai biến (giới tính và tuổi) bằng cách chia đoạn theo nhóm tuổi trẻ/lớn và nêu sự đảo chiều giới tính – đây là đặc điểm quan trọng nhất. Ngôn ngữ so sánh phong phú: the opposite was true, joint lowest, whereas, more active than, picked up.
+gram: the opposite was true for + N | Diễn tả sự đảo chiều – rất hữu ích cho Task 1. | Men preferred football; the opposite was true for women.
+gram: Among + N, ... | Mở đầu nhóm dữ liệu. | Among teenagers, social media was the main source of news.
+gram: the joint + so sánh nhất | Đồng hạng. | Hanoi and Hue had the joint highest rainfall.
+mis: Dùng "increased/decreased" như thể dữ liệu thay đổi theo thời gian, trong khi biểu đồ chỉ có một năm.
+mis: Mô tả lần lượt 8 cột mà không nêu sự đảo chiều giới tính.
+mis: Viết "women aged 45-59 are exercised" – sai bị động.
+prac: Viết overview khác cho biểu đồ, bắt đầu bằng "It is clear that..." và nêu hai đặc điểm chính.
+
+### T1 t1-table-commuting
+topic: transport
+qtype: table
+src: dep_w2026
+period: 2026-2027_w
+fc_title: Table – commuter use of cars, buses, trains and bicycles
+fc_note: Daily English Pro (09/11/2026) dự đoán dạng bảng về phương tiện đi làm qua các năm 2005/2015/2025. Đề, số liệu (giả định) và bài mẫu do ứng dụng tự tạo – không phải đề thi được báo cáo.
+title: How commuters travelled to work (2005, 2015, 2025)
+title_vi: Cách người dân đi làm (2005, 2015, 2025)
+q: The table below shows the percentage of commuters in one city who used different forms of transport to travel to work in 2005, 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Bảng dưới đây cho thấy tỷ lệ phần trăm người đi làm ở một thành phố sử dụng các phương tiện khác nhau vào các năm 2005, 2015 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"table","title":"Commuters by main mode of transport (%)","unit":"%",
+ "columns":["Mode","2005","2015","2025"],
+ "rows":[["Car",42,48,36],["Bus",25,20,22],["Train",8,12,24],["Bicycle",15,10,12],["Walking",10,10,6]]}
+ask: Bảng có trục thời gian (3 năm) → dùng ngôn ngữ xu hướng. Số liệu là tỷ lệ % (mỗi cột cộng lại 100%). Chọn lọc: ô tô (lớn nhất, tăng rồi giảm), tàu (tăng gấp ba), các phương tiện nhỏ.
+feat: Ô tô luôn phổ biến nhất nhưng đạt đỉnh 48% năm 2015 rồi giảm còn 36%.
+feat: Tàu tăng gấp ba (8% → 24%), vượt xe buýt năm 2025.
+feat: Xe buýt, xe đạp giảm rồi phục hồi nhẹ; đi bộ giảm còn 6%.
+compare: Năm 2025, tàu (24%) > xe buýt (22%), trong khi 2005 tàu thấp nhất (8%).
+overview: Overview: ô tô luôn chiếm ưu thế nhưng giảm sau 2015; tàu tăng mạnh nhất và trở thành phương tiện công cộng phổ biến nhất.
+omit: Không giải thích nguyên nhân (tuyến metro mới) – bảng không cho biết.
+plan: Mở bài | Paraphrase.
+plan: Overview | Ô tô dẫn đầu nhưng giảm; tàu tăng mạnh nhất.
+plan: Thân bài 1 | Ô tô và tàu.
+plan: Thân bài 2 | Xe buýt, xe đạp, đi bộ.
+ans:
+The table shows how commuters in one city travelled to work in 2005, 2015 and 2025, expressed as percentages. || Bảng cho thấy người đi làm ở một thành phố di chuyển đến nơi làm việc như thế nào vào các năm 2005, 2015 và 2025, được biểu thị bằng tỷ lệ phần trăm. || Paraphrase gọn; "expressed as percentages" nêu đơn vị.
+{overview}[[Overall]], the car remained the most common way of getting to work throughout the period, although its share fell after 2015, while the train saw the most [[dramatic growth]] and became the most popular form of public transport. || Nhìn chung, ô tô vẫn là cách đi làm phổ biến nhất trong suốt giai đoạn, dù tỷ lệ giảm sau năm 2015, trong khi tàu có sự tăng trưởng mạnh mẽ nhất và trở thành phương tiện công cộng phổ biến nhất. || Overview hai ý chính, không có số liệu.
+
+In 2005, 42% of commuters drove to work, and this proportion rose to a [[high of]] 48% in 2015. || Năm 2005, 42% người đi làm lái ô tô, và tỷ lệ này tăng lên mức cao 48% vào năm 2015. || "a high of" giới thiệu đỉnh trong bảng.
+By 2025, however, it had dropped to 36%, its lowest level in the table. || Tuy nhiên, đến năm 2025, nó đã giảm xuống 36%, mức thấp nhất trong bảng. || "By 2025... had dropped" – quá khứ hoàn thành với "by".
+The train followed the opposite trend, with the percentage of rail commuters tripling from 8% in 2005 to 24% in 2025. || Tàu theo xu hướng ngược lại, với tỷ lệ người đi tàu tăng gấp ba từ 8% năm 2005 lên 24% năm 2025. || "followed the opposite trend" nối hai xu hướng trái chiều; "tripling" chính xác (24 = 3 × 8).
+As a result, the train [[overtook]] the bus, which it [[had trailed by a wide margin]] twenty years earlier. || Kết quả là tàu đã vượt xe buýt, phương tiện mà nó từng thua xa hai mươi năm trước đó. || "trailed by a wide margin" (thua xa) – so sánh sắc sảo.
+
+The bus accounted for a quarter of all journeys in 2005, but this dipped to 20% in 2015 before [[recovering slightly]] to 22%. || Xe buýt chiếm một phần tư tổng số chuyến đi năm 2005, nhưng giảm xuống 20% năm 2015 trước khi phục hồi nhẹ lên 22%. || "a quarter" thay cho 25% – cách diễn đạt phân số tự nhiên.
+Cycling followed a similar pattern, falling from 15% to 10% and then rising to 12%. || Đi xe đạp theo xu hướng tương tự, giảm từ 15% xuống 10% rồi tăng lên 12%. || "followed a similar pattern" nhóm xe đạp với xe buýt.
+Walking, meanwhile, stayed at 10% for the first decade but then declined to just 6%, making it the least common option by 2025. || Trong khi đó, đi bộ giữ nguyên ở mức 10% trong thập kỷ đầu nhưng sau đó giảm xuống chỉ còn 6%, trở thành lựa chọn ít phổ biến nhất vào năm 2025. || "stayed at" (giữ nguyên) và kết luận "the least common option".
+parans: Mở bài + overview: paraphrase bảng (phương tiện đi làm, ba mốc năm) và nêu phương tiện phổ biến nhất cùng xu hướng chung.
+parans: Thân bài 1: phân tích ô tô – tăng rồi giảm, nêu mức cao nhất và thấp nhất.
+parans: Thân bài 2: các phương tiện còn lại – xe buýt và xe đạp có mô hình giảm rồi phục hồi tương tự.
+why: Bài viết chọn lọc tốt: tập trung vào ô tô (đỉnh rồi giảm) và tàu (tăng gấp ba, vượt xe buýt), nhóm xe buýt và xe đạp vì có cùng xu hướng, và nêu đi bộ như phương tiện ít phổ biến nhất cuối kỳ. Diễn đạt tỷ lệ đa dạng: a quarter, proportion, share, percentage of rail commuters.
+gram: By + năm, S + had + V3 | Diễn tả kết quả đã đạt được tại mốc thời gian. | By 2020, the figure had doubled.
+gram: X, which it had trailed by a wide margin | Mệnh đề quan hệ với quá khứ hoàn thành – so sánh trước/sau. | It overtook its rival, which it had trailed for years.
+gram: dipped to X before recovering to Y | Mô tả xu hướng giảm rồi phục hồi. | Sales dipped to 30 before recovering to 45.
+mis: Cộng sai: nói "the car and bus made up 80%" khi không đúng số liệu.
+mis: Viết "the percentage of cars" thay vì "the percentage of commuters who drove".
+mis: Liệt kê toàn bộ 15 ô số liệu theo thứ tự trong bảng.
+prac: Viết một đoạn chỉ về phương tiện công cộng (xe buýt và tàu), dùng ít nhất ba cách diễn đạt tỷ lệ khác nhau.
+
+### T1 t1-mixed-tourism
+topic: tourism
+qtype: mixed
+title: Visitors to a coastal town and their reasons (2016–2024)
+title_vi: Du khách đến một thị trấn ven biển và lý do (2016–2024)
+q: The line graph shows the number of visitors to a coastal town between 2016 and 2024, and the pie chart shows the main reasons for visiting in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ đường cho thấy số lượng du khách đến một thị trấn ven biển từ 2016 đến 2024, và biểu đồ tròn cho thấy các lý do chính của chuyến thăm năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"multi","charts":[
+ {"type":"line","title":"Visitors to the town (thousands)","unit":" thousand","yLabel":"visitors (thousands)",
+  "x":[2016,2018,2020,2022,2024],
+  "series":[{"name":"Visitors","values":[120,150,60,140,210]}]},
+ {"type":"pie","title":"Main reason for visiting, 2024","unit":"%",
+  "charts":[{"title":"2024","slices":[{"label":"Beach","value":45},{"label":"Food","value":20},{"label":"Festivals","value":15},{"label":"Visiting friends/family","value":12},{"label":"Business","value":8}]}]}]}
+ask: Hai biểu đồ khác loại: đường (thay đổi theo thời gian) + tròn (tỷ lệ tại một năm). Overview nên có một ý cho MỖI biểu đồ. Mô tả mỗi biểu đồ một đoạn; không cần liên kết gượng ép.
+feat: Lượng khách tăng, giảm mạnh năm 2020 (60 nghìn), rồi phục hồi và vượt mức cũ (210 nghìn năm 2024).
+feat: Bãi biển là lý do chính (45%), gần bằng tổng các lý do còn lại.
+feat: Công tác là lý do ít nhất (8%).
+compare: 2024 (210) cao hơn nhiều so với đỉnh trước (150 năm 2018).
+compare: Ẩm thực + lễ hội = 35%, đáng kể.
+overview: Overview: lượng khách tăng tổng thể dù giảm mạnh tạm thời năm 2020; bãi biển là lý do hàng đầu.
+omit: Không giải thích nguyên nhân giảm năm 2020 (dù dễ đoán) – không có trong biểu đồ.
+plan: Mở bài | Giới thiệu cả hai biểu đồ.
+plan: Overview | Một ý cho mỗi biểu đồ.
+plan: Thân bài 1 | Biểu đồ đường.
+plan: Thân bài 2 | Biểu đồ tròn.
+derived: 35 = 20 + 15, tổng tỷ lệ ẩm thực và lễ hội
+derived: 55 = 100 − 45, tỷ lệ các lý do ngoài bãi biển (không dùng)
+ans:
+The line graph illustrates changes in the number of people who visited a coastal town from 2016 to 2024, while the pie chart shows why visitors came to the town in the final year. || Biểu đồ đường minh họa sự thay đổi số người đến thăm một thị trấn ven biển từ 2016 đến 2024, trong khi biểu đồ tròn cho thấy lý do du khách đến thị trấn vào năm cuối. || Mở bài giới thiệu cả hai biểu đồ trong một câu bằng "while".
+{overview}[[Overall]], visitor numbers grew over the period despite a [[sharp fall]] in 2020, and enjoying the beach was by far the most common reason for visiting in 2024. || Nhìn chung, lượng du khách tăng trong suốt giai đoạn dù có một đợt giảm mạnh vào năm 2020, và tận hưởng bãi biển là lý do đến thăm phổ biến nhất với khoảng cách rất xa vào năm 2024. || Overview đủ một ý cho MỖI biểu đồ – yêu cầu bắt buộc của dạng biểu đồ kết hợp.
+
+In 2016, the town received 120 thousand visitors, and this figure rose to 150 thousand two years later. || Năm 2016, thị trấn đón 120 nghìn du khách, và con số này tăng lên 150 nghìn hai năm sau đó. || "received" là động từ phù hợp cho lượng khách.
+However, numbers then [[plunged]] to just 60 thousand in 2020, the lowest point in the period. || Tuy nhiên, sau đó số lượng lao dốc xuống chỉ còn 60 nghìn vào năm 2020, mức thấp nhất trong giai đoạn. || "plunged" diễn tả mức giảm mạnh, đột ngột.
+After that, the town made a [[strong recovery]]: visitor numbers more than doubled to 140 thousand in 2022 and continued to climb, reaching 210 thousand in 2024. || Sau đó, thị trấn phục hồi mạnh mẽ: lượng khách tăng hơn gấp đôi lên 140 nghìn năm 2022 và tiếp tục tăng, đạt 210 nghìn vào năm 2024. || "made a strong recovery" + dấu hai chấm giới thiệu chi tiết; 140 > 2 × 60.
+This final figure was considerably higher than the previous peak of 150 thousand. || Con số cuối cùng này cao hơn đáng kể so với mức đỉnh trước đó là 150 nghìn. || So sánh quan trọng giữa đỉnh mới và đỉnh cũ.
+
+As for the reasons for visiting, the beach was the main attraction for 45% of visitors, almost as many as all the other reasons combined. || Về lý do đến thăm, bãi biển là điểm thu hút chính đối với 45% du khách, gần bằng tổng tất cả các lý do khác cộng lại. || "As for..." chuyển sang biểu đồ thứ hai; "almost as many as... combined" là so sánh tinh tế.
+Food and festivals were also significant, together [[accounting for]] 35% of visits, with food alone attracting [[one in five]] visitors. || Ẩm thực và lễ hội cũng đáng kể, cộng lại chiếm 35% số chuyến thăm, riêng ẩm thực thu hút một phần năm du khách. || Số liệu được tính (20 + 15 = 35) và phân số "one in five" thay cho 20%.
+Smaller proportions came to visit friends or family, at 12%, while business trips made up the smallest share, at only 8%. || Tỷ lệ nhỏ hơn đến để thăm bạn bè hoặc gia đình, ở mức 12%, trong khi chuyến công tác chiếm tỷ lệ nhỏ nhất, chỉ 8%. || Kết thúc bằng hai lý do nhỏ, có so sánh nhất.
+parans: Mở bài + overview: giới thiệu hai biểu đồ (đường + tròn) và nêu đặc điểm chính của mỗi biểu đồ.
+parans: Thân bài 1: biểu đồ đường – lượng khách theo thời gian, nhấn mạnh sự sụt giảm mạnh năm 2020 và phục hồi.
+parans: Thân bài 2: biểu đồ tròn – lý do đến thăm, nêu lý do chính và nhóm các lý do nhỏ hơn.
+why: Bài viết đáp ứng đúng yêu cầu của dạng biểu đồ kết hợp: mở bài giới thiệu cả hai, overview có một ý cho mỗi biểu đồ, mỗi thân bài dành cho một biểu đồ. Ngôn ngữ xu hướng (plunged, made a strong recovery, continued to climb) và ngôn ngữ tỷ lệ (accounting for, one in five, made up the smallest share) được dùng đúng loại biểu đồ.
+gram: As for + N, ... | Chuyển sang đối tượng/biểu đồ khác. | As for the second chart, it shows...
+gram: almost as many as + N + combined | So sánh với tổng của nhiều nhóm. | Cars caused almost as much pollution as all other sources combined.
+gram: one in five / two in three | Diễn đạt tỷ lệ bằng phân số tự nhiên. | One in five students lives alone.
+mis: Overview chỉ nói về một biểu đồ.
+mis: Cố liên kết hai biểu đồ bằng suy luận không có căn cứ ("more people came because of festivals").
+mis: Giải thích nguyên nhân năm 2020 giảm (dịch bệnh) – không có trong biểu đồ.
+prac: Viết overview cho một đề kết hợp khác (bạn tự chọn), đảm bảo có một ý cho mỗi biểu đồ.
+
+### T1 t1-process-glass
+topic: environment
+qtype: process
+src: dep_w2026
+period: 2026-2027_w
+fc_title: Process – recycling of used glass bottles
+fc_note: Daily English Pro (09/11/2026) dự đoán sơ đồ quy trình tái chế chai thủy tinh. Sơ đồ và bài mẫu dưới đây do ứng dụng tự tạo – không phải đề thi được báo cáo.
+title: Recycling glass bottles
+title_vi: Tái chế chai thủy tinh
+q: The diagram below shows how used glass bottles are recycled. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy chai thủy tinh đã qua sử dụng được tái chế như thế nào. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Glass bottle recycling","cyclic":true,
+ "stages":[
+  {"label":"Collection","detail":"used bottles are placed in recycling bins"},
+  {"label":"Transport","detail":"bottles are taken by truck to a recycling plant"},
+  {"label":"Sorting","detail":"separated by colour: clear, green and brown"},
+  {"label":"Cleaning","detail":"labels and dirt are washed off"},
+  {"label":"Crushing","detail":"glass is broken into small pieces called cullet"},
+  {"label":"Melting","detail":"cullet is mixed with sand and heated to 1,500°C"},
+  {"label":"Moulding","detail":"liquid glass is shaped into new bottles"},
+  {"label":"Filling and delivery","detail":"new bottles are filled and sent to shops"}]}
+ask: Quy trình nhân tạo và có tính CHU TRÌNH (chai mới quay lại tay người tiêu dùng). Dùng bị động, từ nối trình tự. Overview: số giai đoạn, tính chu trình, hai phần lớn (thu gom – xử lý tại nhà máy).
+feat: Tám giai đoạn, khép kín thành chu trình.
+feat: Phân loại theo màu trước khi xử lý.
+feat: Thủy tinh vụn (cullet) được nấu với cát ở 1.500°C.
+compare: Giai đoạn bên ngoài nhà máy (thu gom, vận chuyển, phân phối) vs bên trong (phân loại → đúc).
+overview: Overview: quy trình 8 bước, theo chu trình – bắt đầu bằng thu gom chai cũ và kết thúc bằng chai mới đến tay người dùng; phần lớn diễn ra tại nhà máy tái chế.
+omit: Không bàn lợi ích môi trường.
+plan: Mở bài | Paraphrase.
+plan: Overview | 8 bước, chu trình, phần lớn ở nhà máy.
+plan: Thân bài 1 | Thu gom → phân loại → làm sạch.
+plan: Thân bài 2 | Nghiền → nấu → đúc → phân phối, quay lại đầu.
+derived: 1500 = nhiệt độ nấu chảy thể hiện trong sơ đồ (1,500°C)
+derived: 8 = số giai đoạn (eight)
+ans:
+The diagram illustrates the process by which used glass bottles are recycled and turned into new ones. || Sơ đồ minh họa quy trình qua đó chai thủy tinh đã qua sử dụng được tái chế và biến thành chai mới. || Mở bài chuẩn cho dạng quy trình: "the process by which...".
+{overview}[[Overall]], there are eight stages in this [[cyclical]] process, which begins with the collection of old bottles and ends with new bottles being delivered back to shops, with most of the work taking place at a recycling plant. || Nhìn chung, có tám giai đoạn trong quy trình theo chu trình này, bắt đầu bằng việc thu gom chai cũ và kết thúc bằng việc chai mới được giao trở lại các cửa hàng, với phần lớn công việc diễn ra tại nhà máy tái chế. || Overview nêu số bước, tính chu trình, điểm đầu – cuối và địa điểm chính.
+
+At the first stage, used bottles are placed in [[recycling bins]], from which they are collected and taken by truck to a recycling plant. || Ở giai đoạn đầu, chai đã qua sử dụng được bỏ vào thùng tái chế, từ đó chúng được thu gom và chở bằng xe tải đến nhà máy tái chế. || "from which" nối hai bước một cách học thuật.
+On arrival, the bottles are [[sorted]] according to their colour into clear, green and brown glass. || Khi đến nơi, chai được phân loại theo màu thành thủy tinh trong, xanh và nâu. || "On arrival" là từ nối trình tự đa dạng; "according to" chỉ tiêu chí phân loại.
+They are then thoroughly washed to remove labels and any remaining dirt. || Sau đó chúng được rửa kỹ để loại bỏ nhãn và bụi bẩn còn sót lại. || Bị động + trạng từ "thoroughly" làm câu chính xác hơn.
+
+Once they are clean, the bottles are crushed into small pieces known as cullet. || Khi đã sạch, chai được nghiền thành những mảnh nhỏ gọi là "cullet". || "Once..." nối bước; "known as" giới thiệu thuật ngữ.
+This cullet is mixed with sand and heated in a [[furnace]] to a temperature of 1,500°C until it melts. || Thủy tinh vụn này được trộn với cát và nung trong lò ở nhiệt độ 1.500°C cho đến khi tan chảy. || Nêu chính xác con số trong sơ đồ; "until" chỉ điểm kết thúc bước.
+The liquid glass is subsequently [[poured into moulds]] and shaped into new bottles. || Thủy tinh lỏng sau đó được rót vào khuôn và tạo hình thành chai mới. || "subsequently" là từ nối trang trọng thay cho "then".
+[[Finally]], the new bottles are filled and delivered to shops, where they are bought by consumers, and the cycle begins again. || Cuối cùng, chai mới được đóng hàng và giao đến cửa hàng, nơi người tiêu dùng mua chúng, và chu trình lại bắt đầu. || Câu cuối khép lại chu trình, nhất quán với overview.
+parans: Mở bài + overview: giới thiệu quy trình tái chế chai thủy tinh, nêu số giai đoạn và tính chất tuần hoàn.
+parans: Thân bài 1: giai đoạn thu gom, vận chuyển và phân loại theo màu.
+parans: Thân bài 2: giai đoạn làm sạch, nghiền, nung chảy và tạo chai mới – khép lại vòng tuần hoàn.
+why: Bài viết dùng bị động nhất quán, từ nối trình tự đa dạng (At the first stage, On arrival, then, Once, subsequently, Finally), giới thiệu thuật ngữ chuyên ngành (cullet, furnace, moulds) kèm giải thích, và nhấn mạnh tính chu trình ở cả overview lẫn câu kết.
+gram: from which + S + be + V3 | Mệnh đề quan hệ với giới từ – nối các bước. | The water is stored in a tank, from which it is pumped.
+gram: known as + N | Giới thiệu tên gọi chuyên ngành. | small pieces of glass known as cullet
+gram: until + mệnh đề | Chỉ thời điểm kết thúc một bước. | The mixture is heated until it boils.
+mis: Không nhận ra quy trình là chu trình (cyclical) trong overview.
+mis: Dùng chủ động với chủ ngữ không rõ ("They crush the glass") liên tục.
+mis: Viết "1500 degree" – nên viết "1,500°C" hoặc "1,500 degrees Celsius".
+prac: Viết lại bài này với chỉ 6 câu thân bài, dùng 6 từ nối khác nhau và nêu rõ tính chu trình ở câu cuối.

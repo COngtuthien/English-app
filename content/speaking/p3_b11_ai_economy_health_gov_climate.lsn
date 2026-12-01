@@ -1,0 +1,399 @@
+### P3 p3-ai-creativity-01
+topic: ai
+qtype: evaluate
+q: Can artificial intelligence ever be truly creative?
+vi: Trí tuệ nhân tạo có thể thực sự sáng tạo không?
+ask: Câu hỏi đánh giá mang tính triết lý. Định nghĩa "sáng tạo", nêu điều AI làm được (tạo tranh, nhạc) và điều còn thiếu (trải nghiệm, ý định, cảm xúc); kết luận có sắc thái.
+idea: AI tạo ra tranh, nhạc, thơ mới từ dữ liệu.
+idea: Nhưng AI không có trải nghiệm sống, không có điều muốn nói.
+idea: Con người dùng AI như công cụ sáng tạo.
+persp: Con người cũng học từ tác phẩm của người khác.
+persp: Khán giả quan tâm câu chuyện đằng sau tác phẩm.
+frame: Definition → What AI can do → What is missing → Conclusion
+plan: Định nghĩa | Sáng tạo là gì.
+plan: AI làm được | Tạo tác phẩm mới.
+plan: Còn thiếu | Ý định, trải nghiệm.
+plan: Kết luận | Công cụ mạnh, chưa phải nghệ sĩ.
+counter: Có người cho rằng con người cũng chỉ "trộn" những gì đã học; điều đó đúng một phần, nhưng con người có lý do để sáng tác.
+ans:
+It depends on what we mean by creativity. || Điều đó phụ thuộc vào cách chúng ta hiểu sự sáng tạo.
+If it simply means producing something new, then AI already can – it can generate paintings, songs and poems that never existed before. || Nếu nó chỉ đơn giản là tạo ra điều gì đó mới, thì AI đã làm được rồi – nó có thể tạo ra tranh, bài hát và bài thơ chưa từng tồn tại.
+But I think real creativity also involves [[intention]] and experience. || Nhưng tôi nghĩ sáng tạo thực sự còn bao gồm ý định và trải nghiệm.
+When a songwriter writes about losing a parent, the song comes from real pain, and that's what makes listeners [[connect with]] it. || Khi một nhạc sĩ viết về việc mất cha mẹ, bài hát đến từ nỗi đau thật, và đó là điều khiến người nghe đồng cảm.
+An AI is [[recombining]] patterns from millions of existing works; it doesn't have anything it actually wants to say. || Một AI đang kết hợp lại các khuôn mẫu từ hàng triệu tác phẩm có sẵn; nó không có điều gì thực sự muốn nói.
+Of course, you could argue that human artists also learn by copying others, so the line isn't completely clear. || Tất nhiên, bạn có thể lập luận rằng nghệ sĩ con người cũng học bằng cách bắt chước người khác, nên ranh giới không hoàn toàn rõ ràng.
+For now, I'd describe AI as a very powerful creative [[tool]] rather than an artist in its own right. || Hiện tại, tôi sẽ mô tả AI như một công cụ sáng tạo rất mạnh hơn là một nghệ sĩ thực thụ.
+why: Câu trả lời bắt đầu bằng định nghĩa – cách lập luận phù hợp với câu hỏi trừu tượng, phân biệt "tạo mới" và "sáng tạo thực sự" với ví dụ cảm động, tự phản biện ("you could argue..."), và kết luận có sắc thái.
+gram: It depends on what we mean by + N | Mở đầu bằng định nghĩa. | It depends on what we mean by success.
+gram: in its own right | Tự thân, thực thụ. | She's a talented writer in her own right.
+alt: recombining patterns => mixing what it has learned
+alt: the line isn't completely clear => the boundary is blurred
+mis: Trả lời "AI is a machine so it can't create" – quá đơn giản.
+mis: Nói "AI can't feel emotion" mà không giải thích vì sao điều đó quan trọng với sáng tạo.
+prac: Trả lời "Can a computer ever truly understand language?" bắt đầu bằng định nghĩa và kết luận có sắc thái.
+
+### P3 p3-ai-regulation-01
+topic: ai
+qtype: opinion
+q: Should the development of artificial intelligence be strictly controlled by governments?
+vi: Việc phát triển trí tuệ nhân tạo có nên được chính phủ kiểm soát chặt chẽ không?
+ask: Câu hỏi quan điểm. Cân nhắc rủi ro (thông tin sai, mất việc, quyền riêng tư, vũ khí) và lợi ích của đổi mới; đề xuất kiểm soát theo mức độ rủi ro.
+idea: Rủi ro: deepfake, lừa đảo, thiên lệch, dữ liệu cá nhân.
+idea: Kiểm soát quá chặt làm chậm đổi mới, doanh nghiệp chuyển sang nước khác.
+idea: Kiểm soát theo mức rủi ro: y tế, tài chính chặt hơn; ứng dụng giải trí nhẹ hơn.
+persp: Hợp tác quốc tế cần thiết vì AI không có biên giới.
+persp: Doanh nghiệp tự điều chỉnh không đủ.
+frame: Position → Risk → Balance → Model
+plan: Quan điểm | Có kiểm soát, nhưng tùy mức rủi ro.
+plan: Rủi ro | Deepfake, thiên lệch.
+plan: Cân bằng | Không cản trở đổi mới.
+plan: Mô hình | Theo lĩnh vực rủi ro.
+counter: Có người muốn để thị trường tự điều chỉnh; nhưng lịch sử cho thấy công nghệ mạnh cần quy tắc.
+ans:
+I think some control is definitely needed, but it should depend on how risky the use is. || Tôi nghĩ chắc chắn cần có sự kiểm soát, nhưng nó nên phụ thuộc vào mức độ rủi ro của cách sử dụng.
+AI is already being used to create [[deepfake]] videos and convincing scam messages, and systems that decide who gets a loan or a job can [[discriminate]] against certain groups without anyone noticing. || AI đã đang được dùng để tạo video giả mạo và tin nhắn lừa đảo đầy thuyết phục, và những hệ thống quyết định ai được vay tiền hay được tuyển dụng có thể phân biệt đối xử với một số nhóm người mà không ai nhận ra.
+Those areas clearly need strict rules and regular checks. || Những lĩnh vực đó rõ ràng cần quy định nghiêm ngặt và kiểm tra thường xuyên.
+On the other hand, if every app had to go through years of approval, innovation would slow down and companies might simply move to countries with looser rules. || Mặt khác, nếu mọi ứng dụng đều phải trải qua nhiều năm xét duyệt, sự đổi mới sẽ chậm lại và các công ty có thể đơn giản chuyển sang những nước có quy định lỏng lẻo hơn.
+So I'd support a [[risk-based]] approach: tight [[oversight]] for AI in healthcare, finance and policing, and lighter rules for things like photo-editing apps. || Vì vậy tôi ủng hộ cách tiếp cận dựa trên rủi ro: giám sát chặt chẽ AI trong y tế, tài chính và an ninh, và quy định nhẹ hơn cho những thứ như ứng dụng chỉnh sửa ảnh.
+And because AI crosses borders so easily, countries will need to [[cooperate]] on common standards. || Và vì AI vượt biên giới quá dễ dàng, các nước sẽ cần hợp tác về các tiêu chuẩn chung.
+why: Câu trả lời đưa quan điểm có điều kiện ngay đầu, nêu rủi ro cụ thể và hiện có, phản biện bằng tác hại của kiểm soát quá mức, đề xuất mô hình cụ thể theo lĩnh vực và mở rộng sang hợp tác quốc tế – tư duy chính sách tốt.
+gram: it should depend on how + adj + S + be | Phụ thuộc vào mức độ. | The fine should depend on how serious the offence is.
+gram: if every X had to + V, S + would + V | Điều kiện loại 2 phản biện. | If every student had to pay, fewer would attend.
+alt: looser rules => less strict regulations
+alt: oversight => supervision / monitoring
+mis: Trả lời một chiều "AI is dangerous, ban it".
+mis: Nói "government should control strictly AI" – trạng từ đặt sai vị trí.
+prac: Trả lời "Should social media companies be strictly controlled by governments?" theo mô hình dựa trên rủi ro.
+
+### P3 p3-economy-shopping-local-01
+topic: economy
+qtype: opinion
+q: Should people try to buy products made in their own country?
+vi: Mọi người có nên cố gắng mua sản phẩm sản xuất trong nước không?
+ask: Câu hỏi quan điểm. Lợi ích (việc làm, giảm vận chuyển, hỗ trợ doanh nghiệp nhỏ) và giới hạn (giá, chất lượng, lựa chọn, thương mại quốc tế có lợi). Kết luận cân bằng.
+idea: Hỗ trợ việc làm trong nước, doanh nghiệp nhỏ.
+idea: Ít vận chuyển → ít khí thải.
+idea: Nhưng không nên bắt buộc; người tiêu dùng cần chất lượng, giá tốt.
+persp: Thương mại quốc tế giúp hàng hóa rẻ hơn.
+persp: Hàng nội địa ngày càng cạnh tranh tốt.
+frame: Benefit → Limitation → Balanced view
+plan: Lợi ích | Việc làm, môi trường.
+plan: Giới hạn | Giá, chất lượng.
+plan: Ví dụ | Thực phẩm địa phương vs điện tử.
+plan: Kết luận | Ưu tiên khi hợp lý.
+counter: Có người cho rằng mua hàng nội là nghĩa vụ; nhưng ép buộc có thể khiến doanh nghiệp trong nước thiếu động lực cải tiến.
+ans:
+I think it's a good idea when it makes sense, but it shouldn't be treated as a duty. || Tôi nghĩ đó là ý tưởng tốt khi hợp lý, nhưng không nên bị coi là nghĩa vụ.
+Buying local products keeps money in the [[domestic economy]] and supports jobs, especially for small farmers and family businesses. || Mua sản phẩm trong nước giữ tiền trong nền kinh tế nội địa và hỗ trợ việc làm, đặc biệt cho nông dân nhỏ và doanh nghiệp gia đình.
+For things like fruit and vegetables, it's also better for the environment, because the food hasn't been flown halfway around the world. || Với những thứ như rau quả, điều đó cũng tốt hơn cho môi trường, vì thực phẩm không phải bay nửa vòng trái đất.
+However, for some products, like laptops or medicines, the best option may come from abroad, and people shouldn't feel guilty about choosing quality or a fair price. || Tuy nhiên, với một số sản phẩm, như máy tính xách tay hay thuốc men, lựa chọn tốt nhất có thể đến từ nước ngoài, và mọi người không nên cảm thấy tội lỗi khi chọn chất lượng hay giá hợp lý.
+I also think competition from [[imports]] pushes local companies to improve. || Tôi cũng nghĩ sự cạnh tranh từ hàng nhập khẩu thúc đẩy các công ty trong nước cải tiến.
+Many Vietnamese brands, in fashion and coffee for example, have become much more [[competitive]] in recent years, so buying local is increasingly a choice based on quality rather than just [[patriotism]]. || Nhiều thương hiệu Việt, ví dụ trong thời trang và cà phê, đã trở nên cạnh tranh hơn nhiều trong những năm gần đây, nên mua hàng nội ngày càng là lựa chọn dựa trên chất lượng chứ không chỉ vì lòng yêu nước.
+why: Câu trả lời có quan điểm có điều kiện, lợi ích kinh tế và môi trường với ví dụ phù hợp (rau quả), giới hạn với ví dụ đối lập (laptop, thuốc), lập luận cạnh tranh tinh tế và liên hệ thương hiệu Việt – cân bằng và thực tế.
+gram: when it makes sense | Khi hợp lý. | Use public transport when it makes sense.
+gram: shouldn't feel guilty about + V-ing | Không nên cảm thấy có lỗi khi. | Don't feel guilty about resting.
+alt: treated as a duty => seen as an obligation
+alt: halfway around the world => from very far away
+mis: Trả lời cảm tính "we must buy Vietnamese goods".
+mis: Nói "buy products of our country" – tự nhiên hơn: "buy locally made products".
+prac: Trả lời "Should people try to eat only seasonal food?" với lợi ích, giới hạn và kết luận cân bằng.
+
+### P3 p3-economy-tipping-01
+topic: economy
+qtype: compare
+q: Why do some people value experiences more than possessions?
+vi: Tại sao một số người coi trọng trải nghiệm hơn của cải vật chất?
+ask: Câu hỏi giải thích – so sánh. Nêu lý do tâm lý (ký ức lâu dài, không so sánh), xã hội (mạng xã hội, kết nối), và kinh tế (người trẻ khó mua nhà nên chi cho du lịch).
+idea: Trải nghiệm tạo ký ức, câu chuyện; đồ vật nhanh chóng nhàm.
+idea: Trải nghiệm thường chia sẻ với người khác.
+idea: Mạng xã hội khuyến khích khoe trải nghiệm.
+persp: Đồ vật bền có giá trị lâu dài (nhà, sách).
+persp: Người trẻ không mua nổi nhà nên chi cho trải nghiệm.
+frame: Psychological → Social → Economic
+plan: Tâm lý | Ký ức không phai.
+plan: Xã hội | Chia sẻ, kết nối.
+plan: Kinh tế | Không mua nổi tài sản lớn.
+plan: Nhận xét | Cả hai đều có giá trị.
+counter: Có người cho rằng đồ vật có giá trị lâu dài hơn; điều đó đúng với tài sản như nhà, nhưng ít đúng với hàng tiêu dùng.
+ans:
+I think the main reason is that experiences [[last longer]] in our minds than the pleasure of owning something. || Tôi nghĩ lý do chính là trải nghiệm tồn tại lâu hơn trong tâm trí chúng ta so với niềm vui sở hữu một thứ gì đó.
+A new phone feels exciting for a few weeks, but then it becomes normal, whereas a trip with friends turns into a story you tell for years. || Một chiếc điện thoại mới gây hào hứng vài tuần, nhưng sau đó trở nên bình thường, trong khi một chuyến đi cùng bạn bè trở thành câu chuyện bạn kể suốt nhiều năm.
+Experiences are also usually shared, so they strengthen [[relationships]]. || Trải nghiệm cũng thường được chia sẻ, nên chúng củng cố các mối quan hệ.
+And unlike possessions, they're harder to compare – someone may have a bigger car than you, but nobody can have a "better" version of your family holiday. || Và không giống đồ vật, chúng khó so sánh hơn – ai đó có thể có ô tô to hơn bạn, nhưng không ai có thể có phiên bản "tốt hơn" của kỳ nghỉ gia đình bạn.
+There may be an economic side too. || Cũng có thể có khía cạnh kinh tế.
+For many young people, big purchases like a house feel [[out of reach]], so they'd rather spend their savings on travel or concerts. || Với nhiều người trẻ, những khoản mua lớn như nhà ở có cảm giác ngoài tầm với, nên họ thà chi tiền tiết kiệm cho du lịch hay hòa nhạc.
+Of course, some possessions, like a good bicycle or a [[well-made]] instrument, can create experiences too, so it's not always one or the other. || Tất nhiên, một số đồ vật, như một chiếc xe đạp tốt hay một nhạc cụ chất lượng, cũng có thể tạo ra trải nghiệm, nên không phải lúc nào cũng là chọn cái này hay cái kia.
+why: Câu trả lời giải thích ba nhóm lý do (tâm lý – xã hội – kinh tế), so sánh sinh động (điện thoại vs chuyến đi), có ý tinh tế (trải nghiệm khó so sánh), và kết thúc bằng nhận xét xóa ranh giới hai lựa chọn.
+gram: turn into + N | Trở thành. | The small shop turned into a successful business.
+gram: nobody can have a "better" version of + N | Phủ định khẳng định tính độc nhất. | Nobody can have a better version of your memories.
+alt: out of reach => unaffordable
+alt: it's not always one or the other => they can go together
+mis: Nói "experience" số ít khi nói chung – "experiences".
+mis: Trả lời "because things are expensive" – không phải lý do chính.
+prac: Trả lời "Why do some people prefer renting things rather than owning them?" với ba nhóm lý do.
+
+### P3 p3-health-sleep-01
+topic: health
+qtype: cause
+q: Why do many people not get enough sleep nowadays?
+vi: Tại sao ngày nay nhiều người không ngủ đủ giấc?
+ask: Câu hỏi nguyên nhân. Nêu công nghệ (màn hình, ánh sáng xanh), công việc, áp lực, giải trí; có thể đề xuất giải pháp ngắn.
+idea: Điện thoại, lướt mạng trước khi ngủ.
+idea: Làm việc muộn, đi lại xa, học thêm.
+idea: Căng thẳng, lo âu.
+persp: Văn hóa coi ngủ ít là chăm chỉ.
+persp: Tiếng ồn thành phố.
+frame: Cause → Cause → Cause → Consequence/solution
+plan: Nguyên nhân 1 | Màn hình.
+plan: Nguyên nhân 2 | Lịch trình bận rộn.
+plan: Nguyên nhân 3 | Căng thẳng, văn hóa.
+plan: Gợi ý | Thói quen trước khi ngủ.
+counter: Có người cho rằng ngủ ít là dấu hiệu chăm chỉ; nhưng thiếu ngủ làm giảm hiệu quả.
+ans:
+Technology is probably the biggest [[culprit]]. || Công nghệ có lẽ là thủ phạm lớn nhất.
+Many people take their phones to bed and keep scrolling long after they meant to sleep, and the bright screen makes it harder for the brain to [[wind down]]. || Nhiều người mang điện thoại lên giường và cứ lướt mãi sau giờ định ngủ, và màn hình sáng khiến não khó thư giãn để vào giấc hơn.
+Busy schedules play a part too. || Lịch trình bận rộn cũng góp phần.
+In cities, people often commute for a long time, work late and still want some free time in the evening, so sleep is the first thing they cut. || Ở thành phố, mọi người thường mất nhiều thời gian đi lại, làm việc muộn và vẫn muốn có chút thời gian rảnh buổi tối, nên giấc ngủ là thứ đầu tiên họ cắt bớt.
+Students are often under a lot of pressure, with extra classes and homework late into the night. || Học sinh thường chịu nhiều áp lực, với lớp học thêm và bài tập đến tận khuya.
+There's also a cultural attitude that sleeping less shows you're [[hard-working]], which I think is a mistake, because a tired person makes more errors and is less [[productive]]. || Còn có quan niệm văn hóa rằng ngủ ít cho thấy bạn chăm chỉ, điều mà tôi nghĩ là sai lầm, vì một người mệt mỏi mắc nhiều lỗi hơn và làm việc kém hiệu quả hơn.
+Simple changes like keeping phones out of the bedroom could make a big [[difference]]. || Những thay đổi đơn giản như để điện thoại ra khỏi phòng ngủ có thể tạo ra khác biệt lớn.
+why: Câu trả lời xếp hạng nguyên nhân (công nghệ lớn nhất), giải thích cơ chế, đưa nguyên nhân thứ hai và thứ ba thuộc nhóm khác (lịch trình, văn hóa), phản biện quan niệm sai và gợi ý giải pháp ngắn gọn.
+gram: long after + S + meant to + V | Lâu sau thời điểm định làm. | We stayed long after we meant to leave.
+gram: the first thing + S + cut | Mệnh đề quan hệ rút gọn. | Exercise is the first thing busy people give up.
+alt: culprit => main cause
+alt: wind down => relax
+mis: Nói "people don't sleep enough because they are lazy" – sai logic.
+mis: Dùng "sleep" như đếm được "a sleep enough" – sai.
+prac: Trả lời "Why do many people not drink enough water?" xếp hạng nguyên nhân và gợi ý giải pháp.
+
+### P3 p3-health-traditional-medicine-01
+topic: health
+qtype: compare
+q: Do you think traditional medicine is as effective as modern medicine?
+vi: Bạn có nghĩ y học cổ truyền hiệu quả như y học hiện đại không?
+ask: Câu hỏi so sánh nhạy cảm. Tôn trọng văn hóa, nhưng phân biệt bệnh nhẹ/mãn tính và bệnh cấp tính nghiêm trọng; nhấn mạnh bằng chứng khoa học; tránh khẳng định y khoa tuyệt đối.
+idea: Y học cổ truyền phổ biến ở Việt Nam (thuốc nam, châm cứu).
+idea: Có thể giúp các vấn đề nhẹ, thư giãn, hỗ trợ.
+idea: Bệnh nghiêm trọng cần y học hiện đại đã được kiểm chứng.
+persp: Một số thuốc hiện đại có nguồn gốc từ thực vật.
+persp: Nguy hiểm khi bỏ điều trị hiện đại.
+frame: Respect → Distinguish → Evidence → Conclusion
+plan: Bối cảnh | Phổ biến ở Việt Nam.
+plan: Phân biệt | Bệnh nhẹ vs nghiêm trọng.
+plan: Bằng chứng | Thử nghiệm khoa học.
+plan: Kết luận | Bổ trợ, không thay thế.
+counter: Có người tin y học cổ truyền chữa được mọi bệnh; điều đó có thể nguy hiểm nếu trì hoãn điều trị.
+ans:
+In Vietnam, traditional medicine is still very popular – my grandmother swears by her herbal remedies for colds. || Ở Việt Nam, y học cổ truyền vẫn rất phổ biến – bà tôi rất tin vào các bài thuốc thảo dược chữa cảm lạnh.
+For minor problems, or for relaxation, some traditional treatments may well help, and acupuncture, for example, is now offered in some modern hospitals too. || Với những vấn đề nhỏ, hoặc để thư giãn, một số phương pháp truyền thống có thể giúp ích, và châm cứu, chẳng hạn, giờ cũng được áp dụng ở một số bệnh viện hiện đại.
+However, for serious illnesses like infections or cancer, I think modern medicine is far more reliable, because its treatments have been tested in large [[clinical trials]]. || Tuy nhiên, với những bệnh nghiêm trọng như nhiễm trùng hay ung thư, tôi nghĩ y học hiện đại đáng tin cậy hơn nhiều, vì các phương pháp điều trị đã được thử nghiệm trong những cuộc thử nghiệm lâm sàng quy mô lớn.
+The danger comes when people [[delay]] proper treatment because they believe a herbal remedy will cure them. || Mối nguy hiểm xuất hiện khi người ta trì hoãn điều trị đúng cách vì tin rằng một bài thuốc thảo dược sẽ chữa khỏi bệnh.
+Interestingly, some modern drugs actually come from plants, so the two aren't completely separate. || Điều thú vị là một số loại thuốc hiện đại thực ra có nguồn gốc từ thực vật, nên hai loại hình này không hoàn toàn tách biệt.
+I'd say traditional medicine can be a useful [[complement]], but it shouldn't [[replace]] treatment that has been scientifically proven. || Tôi cho rằng y học cổ truyền có thể là sự bổ trợ hữu ích, nhưng không nên thay thế phương pháp điều trị đã được khoa học chứng minh.
+why: Câu trả lời tôn trọng văn hóa (ví dụ người bà), dùng ngôn ngữ thận trọng ("may well help"), phân biệt rõ hai loại bệnh, dựa vào tiêu chí bằng chứng khoa học, cảnh báo rủi ro và kết luận cân bằng "bổ trợ, không thay thế".
+gram: swear by + N | Rất tin tưởng vào. | My dad swears by green tea.
+gram: may well + V | Có khả năng cao (thận trọng). | The plan may well work.
+alt: herbal remedies => plant-based treatments
+alt: scientifically proven => supported by research
+mis: Khẳng định "traditional medicine can cure cancer" – sai và nguy hiểm.
+mis: Chê bai văn hóa truyền thống một cách thiếu tôn trọng.
+prac: Trả lời "Do you think natural products are always better than chemical ones?" tôn trọng, phân biệt và dựa vào bằng chứng.
+
+### P3 p3-health-gyms-01
+topic: health
+qtype: explain
+q: Why do many people stop going to the gym after a few weeks?
+vi: Tại sao nhiều người bỏ tập gym sau vài tuần?
+ask: Câu hỏi giải thích hành vi. Lý do: mục tiêu phi thực tế, nhàm chán, thiếu thời gian, không thấy kết quả nhanh; gợi ý cách duy trì.
+idea: Kỳ vọng kết quả nhanh, thất vọng.
+idea: Bài tập nhàm chán, tập một mình.
+idea: Bận rộn, xa nhà.
+persp: Hoạt động có bạn bè, thể thao đồng đội dễ duy trì hơn.
+persp: Hợp đồng dài hạn không tạo động lực.
+frame: Reason → Reason → Reason → Advice
+plan: Lý do 1 | Kỳ vọng phi thực tế.
+plan: Lý do 2 | Nhàm chán.
+plan: Lý do 3 | Bất tiện.
+plan: Lời khuyên | Chọn hoạt động thích, mục tiêu nhỏ.
+counter: Có người cho rằng do thiếu ý chí; nhưng môi trường và cách đặt mục tiêu quan trọng hơn.
+ans:
+I think the biggest reason is [[unrealistic expectations]]. || Tôi nghĩ lý do lớn nhất là kỳ vọng phi thực tế.
+People often start in January with a goal like losing ten kilos by summer, and when they don't see big changes after a few weeks, they lose [[motivation]]. || Mọi người thường bắt đầu vào tháng Một với mục tiêu như giảm mười cân trước mùa hè, và khi không thấy thay đổi lớn sau vài tuần, họ mất động lực.
+Another problem is that running on a treadmill can be quite [[monotonous]], especially if you're on your own. || Một vấn đề khác là chạy trên máy chạy bộ có thể khá đơn điệu, nhất là khi bạn tập một mình.
+And practical things get in the way – if the gym is on the other side of town, it's easy to find an excuse not to go after a long day at work. || Và những trở ngại thực tế cũng xen vào – nếu phòng tập ở đầu kia thành phố, rất dễ tìm cớ không đi sau một ngày làm việc dài.
+In my experience, the people who [[stick with]] exercise are the ones who find something they genuinely enjoy, like badminton with friends or a dance class, and set small, achievable goals. || Theo kinh nghiệm của tôi, những người duy trì được việc tập luyện là những người tìm ra thứ họ thực sự thích, như cầu lông với bạn bè hay lớp nhảy, và đặt mục tiêu nhỏ, khả thi.
+Making it a [[social activity]] helps a lot, because you don't want to let your friends down. || Biến nó thành hoạt động xã hội giúp ích rất nhiều, vì bạn không muốn làm bạn bè thất vọng.
+why: Câu trả lời nêu ba lý do thuộc ba nhóm (tâm lý, trải nghiệm, thực tế), mỗi lý do có ví dụ quen thuộc, và lời khuyên rút ra từ quan sát với cơ chế tâm lý ("don't want to let your friends down").
+gram: get in the way | Cản trở. | Work often gets in the way of my hobbies.
+gram: the people who + V + are the ones who + V | Cấu trúc nhấn mạnh đặc điểm. | The students who succeed are the ones who ask questions.
+alt: monotonous => boring / repetitive
+alt: let your friends down => disappoint your friends
+mis: Nói "people are lazy" – quá đơn giản.
+mis: Nói "go to gym" – thiếu "the": "go to the gym".
+prac: Trả lời "Why do many people give up learning a language?" với ba lý do và lời khuyên.
+
+### P3 p3-gov-public-transport-free-01
+topic: government
+qtype: evaluate
+q: Should governments spend more money on space research or on solving problems on Earth?
+vi: Chính phủ nên chi nhiều tiền hơn cho nghiên cứu vũ trụ hay giải quyết các vấn đề trên Trái Đất?
+ask: Câu hỏi so sánh ưu tiên. Thừa nhận ưu tiên các vấn đề cấp bách; chỉ ra nghiên cứu vũ trụ đóng góp cho Trái Đất (vệ tinh khí hậu); đề xuất tỷ lệ hợp lý.
+idea: Nghèo đói, y tế, biến đổi khí hậu cấp bách.
+idea: Vệ tinh theo dõi khí hậu, thiên tai – vũ trụ giúp Trái Đất.
+idea: Ngân sách vũ trụ thường nhỏ.
+persp: Tư nhân đang đầu tư vào vũ trụ.
+persp: Nước đang phát triển nên tập trung vấn đề trong nước.
+frame: Priority → Connection → Proportion
+plan: Ưu tiên | Vấn đề trên Trái Đất.
+plan: Liên hệ | Vũ trụ giúp Trái Đất.
+plan: Tỷ lệ | Phần nhỏ, có mục tiêu.
+plan: Bối cảnh | Nước đang phát triển.
+counter: Có người cho rằng vũ trụ là lãng phí; nhưng nhiều ứng dụng hằng ngày đến từ nghiên cứu vũ trụ.
+ans:
+Problems on Earth should come first, but I don't think the two are completely separate. || Các vấn đề trên Trái Đất nên được ưu tiên, nhưng tôi không nghĩ hai việc hoàn toàn tách biệt.
+Poverty, disease and climate change affect millions of people right now, so most public money should obviously go there. || Nghèo đói, bệnh tật và biến đổi khí hậu đang ảnh hưởng đến hàng triệu người ngay lúc này, nên phần lớn tiền công rõ ràng nên dành cho những vấn đề đó.
+However, a lot of space research actually helps solve those [[earthly]] problems. || Tuy nhiên, rất nhiều nghiên cứu vũ trụ thực ra giúp giải quyết chính những vấn đề trên Trái Đất.
+Satellites monitor deforestation, track storms and measure rising sea levels, which gives scientists the [[data]] they need to respond to climate change. || Vệ tinh theo dõi nạn phá rừng, theo dõi bão và đo mực nước biển dâng, mang lại cho các nhà khoa học dữ liệu họ cần để ứng phó với biến đổi khí hậu.
+So I'd support a modest space budget focused on [[practical]] goals like Earth observation, rather than [[prestige]] projects such as sending people to Mars. || Vì vậy tôi ủng hộ một ngân sách vũ trụ khiêm tốn tập trung vào mục tiêu thực tế như quan sát Trái Đất, thay vì những dự án phô trương như đưa người lên sao Hỏa.
+For a developing country like Vietnam, it makes sense to [[collaborate]] with other nations rather than spending huge amounts alone. || Với một nước đang phát triển như Việt Nam, hợp tác với các quốc gia khác thay vì tự chi những khoản khổng lồ là hợp lý.
+why: Câu trả lời xác lập ưu tiên rõ ràng, rồi phá vỡ giả định "chọn một" bằng ví dụ cụ thể (vệ tinh theo dõi khí hậu), phân biệt dự án thực tế và dự án phô trương, và đề xuất phù hợp bối cảnh Việt Nam.
+gram: should come first, but + mệnh đề | Ưu tiên kèm điều chỉnh. | Safety should come first, but cost matters too.
+gram: rather than + V-ing + N + alone | Thay vì tự làm. | Work in teams rather than struggling alone.
+alt: prestige projects => projects done mainly for national pride
+alt: modest => small but reasonable
+mis: Trả lời "space is useless" – thiếu hiểu biết về ứng dụng.
+mis: Nói "solve problems in Earth" – đúng là "on Earth".
+prac: Trả lời "Should governments spend more on the arts or on sport?" với ưu tiên, liên hệ và đề xuất tỷ lệ.
+
+### P3 p3-gov-taxes-rich-01
+topic: government
+qtype: opinion
+q: Should people who earn more pay a higher percentage of their income in tax?
+vi: Những người có thu nhập cao hơn có nên đóng thuế với tỷ lệ phần trăm cao hơn không?
+ask: Câu hỏi quan điểm về thuế lũy tiến. Lập luận công bằng (khả năng chi trả), lợi ích xã hội (dịch vụ công); giới hạn (thuế quá cao làm giảm động lực, trốn thuế). Kết luận có mức độ.
+idea: Người giàu đóng góp nhiều hơn vẫn đủ sống thoải mái.
+idea: Tiền thuế cho giáo dục, y tế giảm bất bình đẳng.
+idea: Thuế quá cao → nhân tài ra nước ngoài, trốn thuế.
+persp: Hệ thống phổ biến ở nhiều nước.
+persp: Cần chống trốn thuế hơn là tăng thuế suất.
+frame: Position → Fairness → Benefit → Limit
+plan: Quan điểm | Có.
+plan: Công bằng | Khả năng chi trả.
+plan: Lợi ích | Dịch vụ công.
+plan: Giới hạn | Không quá cao, chống trốn thuế.
+counter: Có người cho rằng ai cũng nên đóng cùng tỷ lệ; nhưng cùng tỷ lệ tác động lên người nghèo nặng hơn.
+ans:
+Yes, I think that's fair, and most countries already do this to some extent. || Có, tôi nghĩ điều đó công bằng, và hầu hết các nước đã làm vậy ở một mức độ nào đó.
+Taking ten percent from someone on a very low salary can mean they can't afford basic things, whereas a higher rate for a wealthy person still leaves them with a comfortable life. || Lấy mười phần trăm từ một người lương rất thấp có thể khiến họ không đủ tiền mua những thứ cơ bản, trong khi một mức cao hơn với người giàu vẫn để lại cho họ cuộc sống thoải mái.
+The extra [[revenue]] can fund schools, hospitals and public transport, which gives children from poorer families a fairer start in life. || Nguồn thu tăng thêm có thể tài trợ cho trường học, bệnh viện và giao thông công cộng, mang lại cho trẻ em từ gia đình nghèo một khởi đầu công bằng hơn.
+That said, rates shouldn't be so high that they discourage people from working hard or starting businesses, or [[encourage]] talented people to move abroad. || Dù vậy, thuế suất không nên cao đến mức làm nản lòng người ta làm việc chăm chỉ hay khởi nghiệp, hoặc khuyến khích người tài ra nước ngoài.
+In fact, I think the bigger problem in many countries isn't the [[tax rate]] itself but [[tax evasion]] – very rich people and large companies often find ways to avoid paying what they owe. || Thực ra, tôi nghĩ vấn đề lớn hơn ở nhiều nước không phải là bản thân thuế suất mà là trốn thuế – người rất giàu và các công ty lớn thường tìm cách tránh trả những gì họ nợ.
+Closing those [[loopholes]] would probably raise more money than simply increasing rates. || Bịt những kẽ hở đó có lẽ sẽ thu được nhiều tiền hơn so với chỉ tăng thuế suất.
+why: Câu trả lời lập luận công bằng bằng so sánh tác động cụ thể, nêu lợi ích xã hội, đặt giới hạn hợp lý, và chuyển hướng sang vấn đề sâu hơn (trốn thuế) – thể hiện tư duy phản biện cao. Dùng số "ten percent" minh họa chung, không khẳng định số liệu thực.
+gram: shouldn't be so high that + mệnh đề | Mức độ giới hạn. | Fines shouldn't be so high that people lose their homes.
+gram: the bigger problem isn't X but Y | Chuyển trọng tâm. | The bigger problem isn't cost but time.
+alt: revenue => income for the government
+alt: loopholes => gaps in the rules
+mis: Trả lời cảm tính "rich people are greedy".
+mis: Nói "rich people should pay more taxes" – nên nói rõ "a higher percentage of their income".
+prac: Trả lời "Should companies that pollute pay higher taxes?" với lý do công bằng, lợi ích và giới hạn.
+
+### P3 p3-global-travel-01
+topic: globalization
+qtype: evaluate
+q: Has international travel made people more tolerant of other cultures?
+vi: Du lịch quốc tế có khiến mọi người khoan dung hơn với các nền văn hóa khác không?
+ask: Câu hỏi đánh giá. Du lịch có thể mở mang (tiếp xúc trực tiếp) nhưng không phải luôn luôn (tour khép kín, chỉ chụp ảnh); điều kiện: cách đi du lịch.
+idea: Gặp gỡ người địa phương, hiểu cách sống khác.
+idea: Du lịch theo tour, ở resort – ít tiếp xúc thật.
+idea: Sống, học tập dài hạn ở nước ngoài có tác động mạnh hơn.
+persp: Một số du khách củng cố định kiến.
+persp: Mạng xã hội cũng giúp tiếp xúc văn hóa.
+frame: Yes → But → Condition
+plan: Có | Tiếp xúc trực tiếp.
+plan: Nhưng | Du lịch "bong bóng".
+plan: Điều kiện | Cách đi quan trọng.
+plan: Ví dụ | Homestay.
+counter: Có người cho rằng du lịch luôn mở mang đầu óc; nhưng nhiều du khách chưa thực sự tiếp xúc người địa phương.
+ans:
+It can, but it depends very much on how people travel. || Có thể, nhưng điều đó phụ thuộc rất nhiều vào cách mọi người đi du lịch.
+When you actually talk to local people, eat what they eat and see how they live, it's much harder to hold simple [[prejudices]] about them. || Khi bạn thực sự nói chuyện với người địa phương, ăn những gì họ ăn và thấy cách họ sống, sẽ khó hơn nhiều để giữ những định kiến đơn giản về họ.
+I stayed with a family in Laos once, and I realised how much we had in common despite the language barrier. || Có lần tôi ở cùng một gia đình ở Lào, và tôi nhận ra chúng tôi có nhiều điểm chung đến mức nào dù có rào cản ngôn ngữ.
+However, a lot of tourism happens in a kind of [[bubble]]. || Tuy nhiên, rất nhiều hoạt động du lịch diễn ra trong một kiểu "bong bóng".
+People travel on a guided tour, stay in an international hotel and only meet locals who are serving them, so they come home with photos but not much [[understanding]]. || Mọi người đi theo tour có hướng dẫn, ở khách sạn quốc tế và chỉ gặp người địa phương đang phục vụ họ, nên họ trở về với những bức ảnh nhưng không có nhiều sự thấu hiểu.
+Some even return with their [[stereotypes]] confirmed. || Một số người thậm chí trở về với định kiến của mình được củng cố.
+So I think travel makes people more [[tolerant]] when it involves genuine contact – things like homestays, volunteering or studying abroad. || Vì vậy tôi nghĩ du lịch khiến con người khoan dung hơn khi nó có sự tiếp xúc thực sự – những thứ như homestay, tình nguyện hay du học.
+why: Câu trả lời đưa quan điểm có điều kiện ngay đầu, ví dụ cá nhân (homestay ở Lào), khái niệm "bubble" mô tả du lịch khép kín, và kết luận chỉ rõ điều kiện – lập luận cân bằng và thuyết phục.
+gram: it's much harder to + V | Khó hơn nhiều để. | It's much harder to hate someone you know.
+gram: come home with X but not Y | Đối lập kết quả. | They came home with souvenirs but not memories.
+alt: in a kind of bubble => separated from local life
+alt: tolerant => open-minded / accepting
+mis: Trả lời "yes, travel opens your mind" mà không có điều kiện.
+mis: Nói "tolerance with other cultures" – đúng là "tolerance of/towards".
+prac: Trả lời "Has the internet made people more understanding of other cultures?" với điều kiện và ví dụ.
+
+### P3 p3-climate-education-01
+topic: climate
+qtype: opinion
+q: Should climate change be taught as a separate subject in schools?
+vi: Biến đổi khí hậu có nên được dạy như một môn học riêng ở trường không?
+ask: Câu hỏi quan điểm về giáo dục. Cân nhắc tầm quan trọng của chủ đề và thời khóa biểu đã quá tải; đề xuất lồng ghép liên môn và hoạt động thực tế.
+idea: Chủ đề quan trọng với tương lai của học sinh.
+idea: Chương trình đã nặng; thêm môn có thể gây áp lực.
+idea: Lồng ghép vào địa, sinh, hóa, kinh tế; dự án thực tế.
+persp: Một số nước đã đưa giáo dục khí hậu vào chương trình bắt buộc.
+persp: Giáo viên cần được đào tạo.
+frame: Importance → Concern → Better approach
+plan: Tầm quan trọng | Ảnh hưởng thế hệ trẻ.
+plan: Lo ngại | Chương trình quá tải.
+plan: Cách tốt hơn | Lồng ghép liên môn.
+plan: Ví dụ | Dự án đo nhiệt độ sân trường.
+counter: Có người muốn môn riêng để đảm bảo được dạy; nhưng lồng ghép có hệ thống cũng đảm bảo điều đó.
+ans:
+I think it's important for every student to understand climate change, but I'm not sure a separate subject is the best way. || Tôi nghĩ việc mọi học sinh hiểu về biến đổi khí hậu là quan trọng, nhưng tôi không chắc một môn học riêng là cách tốt nhất.
+Today's children will live with the consequences of climate change for their whole lives, so they need to understand the science and what can be done about it. || Trẻ em ngày nay sẽ sống với hậu quả của biến đổi khí hậu suốt cuộc đời, nên các em cần hiểu khoa học và những gì có thể làm.
+However, school timetables are already [[overloaded]], and adding another subject with its own exam might just create more pressure. || Tuy nhiên, thời khóa biểu ở trường đã quá tải, và thêm một môn học với kỳ thi riêng có thể chỉ tạo thêm áp lực.
+Climate change is also naturally [[cross-curricular]] – it involves geography, biology, chemistry, economics and even ethics. || Biến đổi khí hậu cũng tự nhiên mang tính liên môn – nó liên quan đến địa lý, sinh học, hóa học, kinh tế và cả đạo đức.
+So I'd prefer it to be built into existing subjects in a planned way, along with [[hands-on]] projects, like measuring temperatures in different parts of the schoolyard or calculating the school's electricity use. || Vì vậy tôi muốn nó được lồng ghép vào các môn sẵn có theo kế hoạch, cùng với các dự án thực hành, như đo nhiệt độ ở các khu vực khác nhau trong sân trường hay tính toán lượng điện trường sử dụng.
+That way, students see that it isn't a distant [[abstract]] problem but something affecting their own lives. || Bằng cách đó, học sinh thấy rằng nó không phải là vấn đề trừu tượng xa vời mà là điều ảnh hưởng đến chính cuộc sống của các em.
+why: Câu trả lời công nhận tầm quan trọng nhưng phản biện hình thức (môn riêng), nêu lý do (quá tải, tính liên môn), đề xuất cách thay thế với ví dụ dự án cụ thể và giải thích tác dụng – lập luận giáo dục có chiều sâu.
+gram: I'm not sure + N + is the best way | Bày tỏ nghi ngờ lịch sự. | I'm not sure a ban is the best way.
+gram: I'd prefer it to be + V3 | Mong muốn bị động. | I'd prefer it to be discussed in class.
+alt: overloaded => too full
+alt: abstract => theoretical / far away
+mis: Trả lời "yes, it's very important" mà không bàn về hình thức "separate subject".
+mis: Nói "teach about climate change for students" – đúng là "teach students about climate change".
+prac: Trả lời "Should financial skills be taught as a separate subject in schools?" với tầm quan trọng, lo ngại và cách thay thế.
+
+### P3 p3-climate-future-generations-01
+topic: climate
+qtype: explain
+q: Why do some people not take climate change seriously?
+vi: Tại sao một số người không coi trọng biến đổi khí hậu?
+ask: Câu hỏi giải thích. Nêu lý do tâm lý (xa về thời gian, không gian), kinh tế (chi phí thay đổi), thông tin (sai lệch, quá tải tin xấu); thái độ không phán xét.
+idea: Hậu quả có vẻ xa xôi, chậm.
+idea: Thay đổi tốn kém, bất tiện.
+idea: Thông tin sai lệch, mệt mỏi với tin xấu.
+persp: Người trải qua lũ lụt, hạn hán thường quan tâm hơn.
+persp: Cảm giác bất lực khiến người ta né tránh.
+frame: Psychological → Economic → Information
+plan: Tâm lý | Xa xôi, chậm.
+plan: Kinh tế | Chi phí thay đổi.
+plan: Thông tin | Sai lệch, mệt mỏi.
+plan: Nhận xét | Kể chuyện địa phương hiệu quả hơn.
+counter: Có người cho rằng họ thiếu hiểu biết; nhưng nhiều người hiểu mà vẫn không hành động vì lý do tâm lý.
+ans:
+I think one reason is that climate change feels distant, both in time and place. || Tôi nghĩ một lý do là biến đổi khí hậu có cảm giác xa xôi, cả về thời gian lẫn không gian.
+The worst effects are often described in terms of the year 2100 or melting ice in the Arctic, which seems very far from most people's daily worries about rent and work. || Những tác động tồi tệ nhất thường được mô tả qua mốc năm 2100 hay băng tan ở Bắc Cực, điều có vẻ rất xa so với nỗi lo hằng ngày của hầu hết mọi người về tiền nhà và công việc.
+Another reason is that taking it seriously would mean changing comfortable habits – driving less, flying less, paying more for electricity – so it's [[tempting]] to look away. || Một lý do khác là coi trọng nó đồng nghĩa với việc thay đổi những thói quen thoải mái – lái xe ít hơn, bay ít hơn, trả nhiều tiền điện hơn – nên rất dễ bị cám dỗ quay đi chỗ khác.
+There's also a lot of [[misinformation]] online, and some people simply feel tired of constant bad news, so they [[switch off]]. || Ngoài ra còn rất nhiều thông tin sai lệch trên mạng, và một số người đơn giản là mệt mỏi với tin xấu liên tục, nên họ không muốn nghe nữa.
+Interestingly, people who have experienced floods or [[droughts]] themselves tend to be much more concerned. || Điều thú vị là những người đã từng trải qua lũ lụt hay hạn hán thường quan tâm hơn nhiều.
+So I think the issue becomes real when it's connected to [[local impacts]], like saltwater reaching rice fields in the Mekong Delta, rather than to distant statistics. || Vì vậy tôi nghĩ vấn đề trở nên thực khi nó được gắn với những tác động tại địa phương, như nước mặn xâm nhập ruộng lúa ở đồng bằng sông Cửu Long, thay vì những con số thống kê xa xôi.
+why: Câu trả lời giải thích ba nhóm nguyên nhân (tâm lý xa xôi, chi phí thay đổi, thông tin), giọng không phán xét, có quan sát thú vị (người từng trải qua thiên tai quan tâm hơn) và rút ra hàm ý với ví dụ Việt Nam cụ thể.
+gram: in terms of + N | Được diễn đạt qua. | The cost was described in terms of lost jobs.
+gram: it's tempting to + V | Rất dễ bị cám dỗ làm gì. | It's tempting to stay in bed on rainy days.
+alt: switch off => stop paying attention
+alt: look away => ignore it
+mis: Nói "people are stupid" – thiếu tôn trọng, không phân tích.
+mis: Nói "climate change is not serious problem" – thiếu "a".
+prac: Trả lời "Why do some people not save money for the future?" với ba nhóm nguyên nhân và một hàm ý.

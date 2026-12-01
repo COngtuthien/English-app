@@ -1,0 +1,391 @@
+### P3 p3-climate-individual-01
+topic: climate
+qtype: evaluate
+q: Can individual actions really make a difference to climate change?
+vi: Hành động của mỗi cá nhân có thực sự tạo ra khác biệt đối với biến đổi khí hậu không?
+ask: Câu hỏi đánh giá. Tránh trả lời "có" hoặc "không" tuyệt đối: hành động cá nhân có giới hạn trực tiếp, nhưng có tác động gián tiếp (thay đổi chuẩn mực, gây áp lực lên doanh nghiệp, chính phủ).
+idea: Tác động trực tiếp nhỏ so với nhà máy điện, công nghiệp.
+idea: Gián tiếp: tạo nhu cầu sản phẩm xanh, lan tỏa thói quen.
+idea: Bầu cử, ý kiến công chúng thúc đẩy chính sách.
+persp: Doanh nghiệp đôi khi đổ trách nhiệm sang người tiêu dùng.
+persp: Người nghèo khó có lựa chọn xanh vì giá cao.
+frame: Concession → Counter-claim → Example → Conclusion
+plan: Nhượng bộ | Một người không giải quyết được.
+plan: Phản biện | Hành động tập thể thay đổi thị trường.
+plan: Ví dụ | Xe điện, ống hút nhựa.
+plan: Kết luận | Cá nhân + chính sách.
+counter: Có người cho rằng chỉ chính phủ mới có tác dụng; nhưng chính phủ thường hành động khi công chúng đòi hỏi.
+ans:
+On its own, one person's [[carbon footprint]] is tiny compared with a coal-fired power station, so I understand why people feel powerless. || Xét riêng lẻ, dấu chân carbon của một người là rất nhỏ so với một nhà máy nhiệt điện than, nên tôi hiểu vì sao mọi người cảm thấy bất lực.
+But I think individual choices matter more than they seem, because they add up and they send signals. || Nhưng tôi nghĩ những lựa chọn cá nhân quan trọng hơn vẻ bề ngoài, vì chúng cộng dồn lại và chúng gửi đi tín hiệu.
+When enough customers refuse plastic straws, restaurants change their [[supply chains]]; when enough people buy electric motorbikes, manufacturers invest more in them and prices fall. || Khi đủ nhiều khách hàng từ chối ống hút nhựa, nhà hàng thay đổi chuỗi cung ứng; khi đủ nhiều người mua xe máy điện, nhà sản xuất đầu tư nhiều hơn và giá giảm xuống.
+Individual behaviour also shapes [[social norms]], and governments are more willing to introduce ambitious policies when they know the public supports them. || Hành vi cá nhân cũng định hình chuẩn mực xã hội, và chính phủ sẵn sàng đưa ra chính sách tham vọng hơn khi biết công chúng ủng hộ.
+So individual action isn't a [[substitute for]] government and business action, but it does help to make that action possible. || Vì vậy hành động cá nhân không thay thế được hành động của chính phủ và doanh nghiệp, nhưng nó thực sự giúp những hành động đó trở nên khả thi.
+why: Câu trả lời bắt đầu bằng nhượng bộ chân thành, sau đó đưa ra hai cơ chế ("add up" và "send signals") với ví dụ song song, mở rộng sang chuẩn mực xã hội, và kết luận chính xác về vai trò của cá nhân – lập luận chặt chẽ, không cực đoan.
+gram: matter more than they seem | So sánh giữa thực tế và vẻ bề ngoài. | Small habits matter more than they seem.
+gram: When enough + N + V, ...; when ... | Câu song song nhấn mạnh hiệu ứng tập thể. | When enough people complain, companies listen.
+alt: add up => accumulate
+alt: feel powerless => feel that nothing they do matters
+mis: Nói "climate change is because of factories only" – đơn giản hóa.
+mis: Dùng "carbon footprint" như động từ.
+prac: Trả lời "Can one person make a difference to poverty in their community?" bắt đầu bằng nhượng bộ và giải thích cơ chế tác động.
+
+### P3 p3-climate-extreme-weather-01
+topic: climate
+qtype: solution
+q: How can countries prepare for more extreme weather in the future?
+vi: Các quốc gia có thể chuẩn bị như thế nào cho thời tiết cực đoan hơn trong tương lai?
+ask: Câu hỏi giải pháp. Đề xuất 2–3 nhóm biện pháp (hạ tầng, cảnh báo sớm, quy hoạch, hỗ trợ cộng đồng) với ví dụ phù hợp Việt Nam (bão, lũ, xâm nhập mặn).
+idea: Hạ tầng: đê, hệ thống thoát nước, nhà chống bão.
+idea: Cảnh báo sớm qua điện thoại, sơ tán.
+idea: Quy hoạch: không xây nhà ở vùng ngập; trồng rừng ngập mặn.
+persp: Chi phí lớn – nước nghèo cần hỗ trợ quốc tế.
+persp: Giải pháp tự nhiên đôi khi rẻ hơn bê tông.
+frame: Problem → Solution 1 → Solution 2 → Solution 3
+plan: Bối cảnh | Bão lũ ngày càng mạnh.
+plan: Hạ tầng | Thoát nước, đê.
+plan: Thiên nhiên | Rừng ngập mặn.
+plan: Con người | Cảnh báo, kế hoạch sơ tán.
+counter: Có người cho rằng chỉ cần giảm khí thải; nhưng thời tiết cực đoan đã đang xảy ra nên phải thích ứng.
+ans:
+I think preparation has to happen at several levels. || Tôi nghĩ việc chuẩn bị phải diễn ra ở nhiều cấp độ.
+The most obvious is [[infrastructure]]: cities need better drainage so that streets don't flood after every heavy storm, and coastal areas need stronger sea walls. || Rõ ràng nhất là cơ sở hạ tầng: các thành phố cần hệ thống thoát nước tốt hơn để đường phố không ngập sau mỗi trận mưa lớn, và vùng ven biển cần đê biển chắc chắn hơn.
+But [[nature-based solutions]] can be just as effective and often cheaper – in the Mekong Delta, for example, restoring [[mangrove forests]] helps protect the coast from waves and erosion. || Nhưng các giải pháp dựa vào thiên nhiên có thể hiệu quả không kém và thường rẻ hơn – ví dụ ở đồng bằng sông Cửu Long, khôi phục rừng ngập mặn giúp bảo vệ bờ biển khỏi sóng và xói lở.
+Planning also matters: governments should stop new housing being built on [[flood plains]]. || Quy hoạch cũng quan trọng: chính phủ nên ngừng việc xây nhà mới trên vùng đồng bằng ngập lũ.
+Finally, people need to know what to do, so reliable [[early warning systems]] and practised evacuation plans can save lives even when damage to property can't be avoided. || Cuối cùng, người dân cần biết phải làm gì, nên hệ thống cảnh báo sớm đáng tin cậy và kế hoạch sơ tán đã được diễn tập có thể cứu sống con người ngay cả khi thiệt hại về tài sản không thể tránh khỏi.
+why: Câu trả lời tổ chức theo bốn cấp độ (hạ tầng – thiên nhiên – quy hoạch – con người), mỗi giải pháp đi kèm mục đích cụ thể, ví dụ thực tế ở Việt Nam, và phân biệt "cứu người" với "bảo vệ tài sản" – chiều sâu phân tích tốt.
+gram: stop + O + being + V3 | Ngăn việc gì bị thực hiện. | We must stop forests being cut down.
+gram: just as + adj + and often + so sánh hơn | So sánh ngang bằng rồi vượt trội. | Buses can be just as fast and often cheaper.
+alt: save lives => prevent deaths
+alt: erosion => the land being washed away
+mis: Chỉ đề xuất "plant more trees" mà không giải thích cơ chế.
+mis: Nói "prepare extreme weather" – thiếu "for".
+prac: Trả lời "How can cities prepare for heatwaves?" với ba cấp độ giải pháp.
+
+### P3 p3-climate-responsibility-01
+topic: climate
+qtype: evaluate
+q: Should rich countries do more than poor countries to tackle climate change?
+vi: Các nước giàu có nên làm nhiều hơn các nước nghèo để giải quyết biến đổi khí hậu không?
+ask: Câu hỏi đánh giá công bằng. Lập luận về trách nhiệm lịch sử và năng lực tài chính; đồng thời nhấn mạnh nước đang phát triển cũng cần hành động.
+idea: Nước giàu phát thải trong lịch sử nhiều hơn.
+idea: Có tiền, công nghệ để chuyển đổi nhanh hơn.
+idea: Nước đang phát triển phát thải ngày càng tăng.
+persp: Nước nghèo chịu thiệt hại nặng nhất dù phát thải ít.
+persp: Nếu chỉ nước giàu hành động, mục tiêu toàn cầu không đạt.
+frame: Position → Reason 1 → Reason 2 → Qualification
+plan: Quan điểm | Có, nên làm nhiều hơn.
+plan: Lý do 1 | Trách nhiệm lịch sử.
+plan: Lý do 2 | Năng lực tài chính, công nghệ.
+plan: Điều kiện | Mọi nước đều phải tham gia.
+counter: Có người nói mỗi nước tự lo; nhưng khí hậu không có biên giới.
+ans:
+Yes, I think they should, for two main reasons. || Có, tôi nghĩ họ nên làm vậy, vì hai lý do chính.
+The first is [[historical responsibility]]: industrialised countries have been burning fossil fuels for about two centuries, so they've contributed far more to the problem overall. || Thứ nhất là trách nhiệm lịch sử: các nước công nghiệp hóa đã đốt nhiên liệu hóa thạch khoảng hai thế kỷ, nên nhìn chung họ đã góp phần vào vấn đề nhiều hơn rất nhiều.
+The second is [[capacity]] – they have the money and technology to switch to clean energy faster, and they can help developing countries [[leapfrog]] the most polluting stage of development. || Thứ hai là năng lực – họ có tiền và công nghệ để chuyển sang năng lượng sạch nhanh hơn, và họ có thể giúp các nước đang phát triển bỏ qua giai đoạn phát triển gây ô nhiễm nhất.
+It also seems fair, given that poorer countries often suffer the worst floods and droughts despite having caused the least damage. || Điều đó cũng có vẻ công bằng, khi các nước nghèo thường chịu lũ lụt và hạn hán nặng nề nhất dù gây ra ít thiệt hại nhất.
+That doesn't mean developing countries can do nothing, though. || Tuy nhiên, điều đó không có nghĩa là các nước đang phát triển có thể không làm gì.
+Their [[emissions]] are rising quickly, so the solution has to be global, with richer nations simply carrying a larger share of the burden. || Lượng phát thải của họ đang tăng nhanh, nên giải pháp phải mang tính toàn cầu, với các quốc gia giàu hơn chỉ đơn giản là gánh phần lớn hơn.
+why: Hai lý do được đánh số rõ ràng (lịch sử – năng lực), bổ sung lý do đạo đức (công bằng), sau đó giới hạn quan điểm để tránh cực đoan. Tránh số liệu cụ thể dễ sai, dùng "about two centuries" là kiến thức phổ thông.
+gram: given that + mệnh đề | Xét rằng (đưa ra căn cứ). | Given that prices are rising, saving is difficult.
+gram: despite + V-ing | Mặc dù đã làm/không làm gì. | She passed despite having little time to study.
+alt: carrying a larger share of the burden => doing more of the work / paying more
+alt: switch to => move to / adopt
+mis: Nói "rich countries must do everything" – cực đoan.
+mis: Dùng "poor countries is" – sai hòa hợp chủ vị.
+prac: Trả lời "Should wealthy people pay higher taxes?" với hai lý do đánh số và một giới hạn.
+
+### P3 p3-global-local-shops-01
+topic: globalization
+qtype: evaluate
+q: Is globalisation a threat to local businesses?
+vi: Toàn cầu hóa có phải là mối đe dọa với doanh nghiệp địa phương không?
+ask: Câu hỏi đánh giá. Phân tích cả rủi ro (cạnh tranh với tập đoàn) và cơ hội (xuất khẩu, bán hàng online quốc tế); cho ví dụ cụ thể.
+idea: Chuỗi cửa hàng quốc tế cạnh tranh về giá, thương hiệu.
+idea: Cơ hội: bán hàng ra thế giới qua sàn thương mại điện tử.
+idea: Doanh nghiệp địa phương có lợi thế về sự độc đáo, gần gũi.
+persp: Người tiêu dùng được lợi từ cạnh tranh.
+persp: Một số ngành truyền thống biến mất.
+frame: Threat → Opportunity → Condition
+plan: Mối đe dọa | Chuỗi quốc tế.
+plan: Cơ hội | Xuất khẩu, thương mại điện tử.
+plan: Ví dụ | Cà phê Việt Nam.
+plan: Điều kiện | Biết khác biệt hóa.
+counter: Có người cho rằng toàn cầu hóa chỉ có hại; nhưng nhiều doanh nghiệp nhỏ đã vươn ra thế giới nhờ nó.
+ans:
+It's both a threat and an opportunity. || Nó vừa là mối đe dọa vừa là cơ hội.
+The threat is obvious: when an international chain opens nearby, it can use its [[economies of scale]] to offer lower prices and spend much more on marketing than a family business ever could. || Mối đe dọa thì rõ ràng: khi một chuỗi quốc tế mở cửa gần đó, họ có thể tận dụng lợi thế kinh tế theo quy mô để đưa ra giá thấp hơn và chi cho tiếp thị nhiều hơn mức một doanh nghiệp gia đình có thể.
+On the other hand, globalisation also opens up [[export markets]]. || Mặt khác, toàn cầu hóa cũng mở ra thị trường xuất khẩu.
+Small Vietnamese coffee roasters, for instance, now sell beans online to customers in Europe, which would have been almost impossible a generation ago. || Ví dụ, những cơ sở rang cà phê nhỏ ở Việt Nam hiện bán hạt cà phê trực tuyến cho khách hàng ở châu Âu, điều gần như không thể một thế hệ trước.
+Interestingly, local coffee shops in Vietnam have mostly held their own against global chains, because they offer something [[distinctive]] – local flavours, cheaper prices and a familiar atmosphere. || Điều thú vị là các quán cà phê địa phương ở Việt Nam phần lớn vẫn trụ vững trước các chuỗi toàn cầu, vì họ mang lại điều gì đó đặc sắc – hương vị địa phương, giá rẻ hơn và không khí quen thuộc.
+So I'd say local businesses survive when they [[differentiate themselves]] rather than trying to compete on price alone. || Vì vậy tôi cho rằng doanh nghiệp địa phương tồn tại được khi họ tạo sự khác biệt thay vì cố cạnh tranh chỉ bằng giá.
+why: Câu trả lời nêu quan điểm hai mặt ngay câu đầu, phát triển mối đe dọa bằng khái niệm kinh tế (economies of scale), cơ hội bằng ví dụ thực tế, rồi dùng ví dụ thứ hai (quán cà phê) để rút ra điều kiện thành công – lập luận theo kiểu phân tích.
+gram: which would have been + adj + a generation ago | Mệnh đề quan hệ với điều kiện quá khứ. | We now video-call abroad, which would have been unthinkable in 1990.
+gram: rather than trying to + V | Thay vì cố gắng làm gì. | Focus on quality rather than trying to be cheapest.
+alt: held their own => competed successfully / survived
+alt: distinctive => unique / special
+mis: Chỉ trình bày một chiều.
+mis: Viết "globalization make" – chủ ngữ số ít: "makes".
+prac: Trả lời "Is online shopping a threat to traditional markets?" với một mối đe dọa, một cơ hội và điều kiện thành công.
+
+### P3 p3-global-english-01
+topic: globalization
+qtype: evaluate
+q: Is it a good thing that English has become a global language?
+vi: Việc tiếng Anh trở thành ngôn ngữ toàn cầu có phải là điều tốt không?
+ask: Câu hỏi đánh giá. Nêu lợi ích (giao tiếp, cơ hội) và mặt trái (ngôn ngữ địa phương bị lấn át, bất bình đẳng cho người không có điều kiện học).
+idea: Ngôn ngữ chung giúp khoa học, kinh doanh, du lịch.
+idea: Người bản ngữ có lợi thế không công bằng.
+idea: Ngôn ngữ thiểu số có thể mai một.
+persp: Song ngữ giúp giữ tiếng mẹ đẻ trong khi học tiếng Anh.
+persp: Tiếng Anh toàn cầu đã có nhiều biến thể, không còn "của riêng" nước nào.
+frame: Benefit → Cost → Balanced conclusion
+plan: Lợi ích | Ngôn ngữ chung cho khoa học, kinh doanh.
+plan: Mặt trái 1 | Lợi thế của người bản ngữ.
+plan: Mặt trái 2 | Ngôn ngữ địa phương bị lấn át.
+plan: Kết luận | Tốt nếu là ngôn ngữ thứ hai, không thay thế.
+counter: Có người cho rằng một ngôn ngữ chung xóa bỏ văn hóa; nhưng nhiều nước vẫn giữ được tiếng mẹ đẻ mạnh mẽ.
+ans:
+Mostly, yes. || Phần lớn là có.
+Having a [[common language]] makes international cooperation much easier – scientists can share research instantly, and a student in Vietnam can take an online course from a university in Canada. || Có một ngôn ngữ chung khiến hợp tác quốc tế dễ dàng hơn nhiều – các nhà khoa học có thể chia sẻ nghiên cứu ngay lập tức, và một sinh viên ở Việt Nam có thể học khóa trực tuyến của một trường đại học ở Canada.
+However, it does create some unfairness. || Tuy nhiên, nó thực sự tạo ra một số bất công.
+[[Native speakers]] start with a huge advantage in job interviews and academic publishing, while people in other countries have to spend years and a lot of money catching up. || Người bản ngữ bắt đầu với lợi thế rất lớn trong phỏng vấn xin việc và xuất bản học thuật, trong khi người ở các nước khác phải mất nhiều năm và nhiều tiền để bắt kịp.
+There's also a risk that young people see their own language as less [[prestigious]], especially in countries with smaller languages. || Cũng có nguy cơ người trẻ coi tiếng mẹ đẻ của họ kém danh giá hơn, đặc biệt ở các nước có ngôn ngữ ít người nói.
+So I think it's positive as long as English is treated as an [[additional]] language rather than a replacement for people's [[mother tongue]]. || Vì vậy tôi nghĩ đó là điều tích cực miễn là tiếng Anh được coi là một ngôn ngữ bổ sung chứ không phải thay thế tiếng mẹ đẻ của mọi người.
+why: Trả lời ngắn gọn ở câu đầu, phát triển lợi ích bằng hai ví dụ, chỉ ra hai mặt trái cụ thể (bất công trong cạnh tranh, uy tín ngôn ngữ địa phương), rồi kết luận có điều kiện "as long as" – thể hiện tư duy cân bằng.
+gram: as long as + mệnh đề | Miễn là (điều kiện). | Technology is useful as long as we control it.
+gram: start with an advantage in + N | Bắt đầu với lợi thế trong lĩnh vực nào. | Rich students start with an advantage in exams.
+alt: catching up => closing the gap
+alt: prestigious => respected / high-status
+mis: Nói "English is the language of the world so everyone must speak it" – thiếu phân tích.
+mis: Dùng "native speaker people" – thừa từ.
+prac: Trả lời "Is it good that people around the world watch the same films?" với lợi ích, hai mặt trái và kết luận "as long as".
+
+### P3 p3-global-food-01
+topic: globalization
+qtype: compare
+q: How has globalisation changed the food people eat in your country?
+vi: Toàn cầu hóa đã thay đổi đồ ăn của người dân nước bạn như thế nào?
+ask: Câu hỏi mô tả thay đổi + đánh giá. Nêu thay đổi cụ thể (đồ ăn nhanh, ẩm thực quốc tế, nguyên liệu nhập khẩu) và ảnh hưởng (sức khỏe, đa dạng, ẩm thực Việt ra thế giới).
+idea: Đồ ăn nhanh, trà sữa, pizza phổ biến ở thành phố.
+idea: Nguyên liệu nhập khẩu trong siêu thị.
+idea: Ẩm thực Việt (phở, bánh mì) lan ra thế giới.
+persp: Đồ ăn nhanh gây lo ngại sức khỏe trẻ em.
+persp: Món truyền thống vẫn chiếm ưu thế trong bữa ăn gia đình.
+frame: Change → Example → Effect → Two-way exchange
+plan: Thay đổi | Đa dạng hơn ở thành phố.
+plan: Ví dụ | Trà sữa, sushi, pizza.
+plan: Ảnh hưởng | Sức khỏe.
+plan: Chiều ngược lại | Món Việt ra thế giới.
+counter: Có người lo món truyền thống biến mất; nhưng phần lớn gia đình vẫn ăn cơm nhà truyền thống.
+ans:
+The change has been huge, especially in the cities. || Sự thay đổi rất lớn, đặc biệt ở các thành phố.
+When I was a child, eating out mostly meant phở or rice dishes, whereas now you can find Korean barbecue, Japanese sushi and Italian pizza on almost every main street. || Khi tôi còn nhỏ, ăn ngoài chủ yếu là phở hay các món cơm, trong khi bây giờ bạn có thể tìm thấy thịt nướng Hàn Quốc, sushi Nhật Bản và pizza Ý trên hầu hết các con phố chính.
+[[Bubble tea]] in particular has become part of teenage culture. || Đặc biệt, trà sữa đã trở thành một phần văn hóa tuổi teen.
+The downside is that [[fast food]] and sweet drinks have contributed to rising rates of [[obesity]] among children in urban areas. || Mặt trái là đồ ăn nhanh và đồ uống ngọt đã góp phần làm tăng tỷ lệ béo phì ở trẻ em thành thị.
+But it's a [[two-way exchange]]: Vietnamese food has gone global too – bánh mì and phở are now sold in cities all over the world, which has made many Vietnamese people prouder of their own [[cuisine]]. || Nhưng đó là sự trao đổi hai chiều: ẩm thực Việt cũng đã ra toàn cầu – bánh mì và phở giờ được bán ở các thành phố khắp thế giới, điều khiến nhiều người Việt tự hào hơn về ẩm thực của chính mình.
+At home, though, most families still eat a very traditional meal of rice, soup and vegetables. || Tuy vậy, ở nhà, hầu hết các gia đình vẫn ăn bữa cơm rất truyền thống gồm cơm, canh và rau.
+why: Câu trả lời so sánh quá khứ – hiện tại bằng ví dụ cụ thể, nêu tác động tiêu cực có căn cứ chung, rồi chuyển hướng thông minh sang "two-way exchange", kết thúc bằng nhận xét cân bằng về bữa cơm gia đình.
+gram: whereas now + mệnh đề | Đối lập quá khứ và hiện tại. | People used to write letters, whereas now they send messages.
+gram: has made + O + adj | Kết quả hiện tại của một thay đổi. | Social media has made people more aware of global events.
+alt: gone global => spread around the world
+alt: part of teenage culture => something every teenager knows
+mis: Nói "foreign food destroys Vietnamese food" – cực đoan, thiếu thực tế.
+mis: Viết "fast foods" khi nói chung – thường dùng không đếm được "fast food".
+prac: Trả lời "How has globalisation changed the way young people dress?" với thay đổi, ví dụ, ảnh hưởng và chiều ngược lại.
+
+### P3 p3-job-loyalty-01
+topic: employment
+qtype: explain
+q: Why do people change jobs more often nowadays than in the past?
+vi: Tại sao ngày nay mọi người thay đổi công việc thường xuyên hơn trước?
+ask: Câu hỏi giải thích thay đổi xã hội. Đưa 2–3 nguyên nhân (cơ hội nhiều hơn, tăng lương nhanh khi nhảy việc, kỳ vọng về sự phát triển) và đánh giá ưu/nhược.
+idea: Thị trường lao động linh hoạt, thông tin việc làm trên mạng.
+idea: Nhảy việc giúp tăng lương nhanh hơn chờ thăng chức.
+idea: Người trẻ muốn học hỏi, ý nghĩa công việc.
+persp: Thế hệ trước coi trọng sự ổn định, "biên chế".
+persp: Nhảy việc quá nhiều khiến hồ sơ thiếu chiều sâu.
+frame: Compare → Cause → Cause → Evaluation
+plan: So sánh | Thế hệ bố mẹ làm một nơi cả đời.
+plan: Nguyên nhân 1 | Thông tin, cơ hội.
+plan: Nguyên nhân 2 | Tăng lương, phát triển kỹ năng.
+plan: Đánh giá | Có lợi nhưng không nên quá thường xuyên.
+counter: Có người cho rằng người trẻ thiếu trung thành; nhưng công ty cũng ít cam kết lâu dài với nhân viên.
+ans:
+My parents' generation often stayed with one employer for their whole career, because a stable job was seen as the [[ultimate]] goal. || Thế hệ bố mẹ tôi thường gắn bó với một nơi làm việc suốt cả sự nghiệp, vì một công việc ổn định được coi là mục tiêu tối thượng.
+Things have changed for a few reasons. || Mọi thứ đã thay đổi vì một vài lý do.
+First, there's far more [[job mobility]] – vacancies are advertised online, and recruiters contact people directly through professional networks. || Thứ nhất, sự dịch chuyển việc làm lớn hơn nhiều – các vị trí tuyển dụng được đăng trực tuyến, và nhà tuyển dụng liên hệ trực tiếp với ứng viên qua mạng lưới nghề nghiệp.
+Second, moving to a new company is often the fastest way to get a [[pay rise]], since internal promotions can be slow. || Thứ hai, chuyển sang công ty mới thường là cách nhanh nhất để được tăng lương, vì việc thăng chức nội bộ có thể chậm.
+And many young people want to build a wide range of skills early in their careers rather than staying in one [[comfort zone]]. || Và nhiều người trẻ muốn xây dựng nhiều kỹ năng đa dạng ngay từ đầu sự nghiệp thay vì ở mãi trong một vùng an toàn.
+It's worth adding that companies themselves offer less [[job security]] than before, so loyalty has become less of a two-way deal. || Cũng nên nói thêm rằng bản thân các công ty cũng ít đảm bảo việc làm hơn trước, nên lòng trung thành không còn là thỏa thuận hai chiều như trước.
+why: Câu trả lời mở đầu bằng bối cảnh so sánh, đưa ba nguyên nhân có đánh dấu, mỗi nguyên nhân giải thích cơ chế, và kết thúc bằng một nhận định sâu sắc về phía doanh nghiệp ("less of a two-way deal") – tránh đổ lỗi một chiều cho người trẻ.
+gram: was seen as + N | Bị động diễn tả quan niệm xã hội. | Teaching was seen as a respected career.
+gram: It's worth adding that + mệnh đề | Bổ sung ý quan trọng. | It's worth adding that prices have also risen.
+alt: comfort zone => familiar, safe situation
+alt: a two-way deal => a mutual commitment
+mis: Nói "young people are not loyal" mà không phân tích.
+mis: Dùng "change job" – cần "change jobs" (số nhiều) trong ngữ cảnh này.
+prac: Trả lời "Why do people move house more often nowadays?" theo khung: so sánh – ba nguyên nhân – nhận định thêm.
+
+### P3 p3-job-remote-01
+topic: employment
+qtype: predict
+q: Do you think more people will work from home in the future?
+vi: Bạn có nghĩ trong tương lai sẽ có nhiều người làm việc tại nhà hơn không?
+ask: Câu hỏi dự đoán. Phân biệt các ngành có thể làm từ xa và không; dự đoán mô hình kết hợp (hybrid); nêu lý do của người lao động và doanh nghiệp.
+idea: Công việc văn phòng có thể làm từ xa; y tế, sản xuất thì không.
+idea: Người lao động thích tiết kiệm thời gian đi lại.
+idea: Doanh nghiệp lo khó quản lý, mất văn hóa công ty.
+persp: Làm tại nhà khó tách biệt công việc và cuộc sống.
+persp: Thành phố có thể giảm ùn tắc.
+frame: Prediction → Reasons → Limitation → Likely model
+plan: Dự đoán | Tăng nhưng chủ yếu là kết hợp.
+plan: Lý do | Đi lại, công nghệ họp trực tuyến.
+plan: Giới hạn | Nhiều nghề cần có mặt.
+plan: Mô hình | Hybrid 2–3 ngày.
+counter: Có người cho rằng ai cũng sẽ làm tại nhà; nhưng nhiều công ty đã yêu cầu nhân viên quay lại văn phòng.
+ans:
+I think more people will, but mostly on a [[hybrid]] basis rather than full-time. || Tôi nghĩ sẽ có nhiều người hơn, nhưng chủ yếu theo hình thức kết hợp chứ không phải toàn thời gian.
+For office workers, the benefits are hard to ignore: no [[commute]], fewer interruptions and more time with family. || Với nhân viên văn phòng, lợi ích rất khó bỏ qua: không phải đi lại, ít bị gián đoạn hơn và nhiều thời gian hơn với gia đình.
+And video-calling technology is now good enough that many meetings work perfectly well online. || Và công nghệ gọi video giờ đã đủ tốt để nhiều cuộc họp diễn ra trực tuyến hoàn toàn suôn sẻ.
+However, a large part of the economy simply can't be done remotely – nobody can be a nurse, a chef or a factory worker from their living room. || Tuy nhiên, một phần lớn nền kinh tế đơn giản là không thể làm từ xa – không ai có thể làm y tá, đầu bếp hay công nhân nhà máy từ phòng khách nhà mình.
+Even in offices, managers worry about [[team spirit]] and about training new staff, who learn a lot just by watching experienced colleagues. || Ngay cả ở văn phòng, các nhà quản lý cũng lo lắng về tinh thần đồng đội và về việc đào tạo nhân viên mới, những người học được rất nhiều chỉ bằng cách quan sát đồng nghiệp có kinh nghiệm.
+So my guess is that two or three days at home each week will become the [[norm]] for desk jobs. || Vì vậy dự đoán của tôi là làm việc tại nhà hai hoặc ba ngày mỗi tuần sẽ trở thành chuẩn mực cho công việc văn phòng.
+why: Câu trả lời đưa dự đoán cụ thể ngay từ đầu (hybrid), lý do từ phía người lao động và công nghệ, giới hạn theo ngành nghề, quan ngại từ phía doanh nghiệp, rồi chốt lại dự đoán chi tiết – mạch lập luận chặt.
+gram: be good enough that + mệnh đề | Đủ tốt đến mức. | The app is good enough that most people don't need help.
+gram: My guess is that + mệnh đề | Đưa ra dự đoán một cách tự nhiên. | My guess is that prices will keep rising.
+alt: hard to ignore => too significant to overlook
+alt: the norm => standard practice
+mis: Trả lời "everybody will work at home" – bỏ qua các ngành cần có mặt.
+mis: Nói "work at home" và "work from home" lẫn lộn – "work from home" là cụm phổ biến hơn.
+prac: Trả lời "Will people still go to cinemas in the future?" với dự đoán cụ thể, lý do, giới hạn và mô hình khả dĩ.
+
+### P3 p3-job-gender-01
+topic: employment
+qtype: opinion
+q: Are there still jobs that are considered more suitable for men or for women?
+vi: Có còn những công việc được coi là phù hợp với nam hơn hoặc với nữ hơn không?
+ask: Câu hỏi quan điểm về định kiến giới. Thừa nhận định kiến còn tồn tại, nêu ví dụ, nguyên nhân và xu hướng thay đổi; giữ giọng tôn trọng, khách quan.
+idea: Định kiến: kỹ thuật, lái xe cho nam; điều dưỡng, mầm non cho nữ.
+idea: Nguyên nhân: giáo dục từ nhỏ, đồ chơi, truyền thông.
+idea: Thay đổi: nữ kỹ sư, nam điều dưỡng tăng dần.
+persp: Một số khác biệt về thể lực có thật nhưng ít ảnh hưởng đến đa số công việc.
+persp: Thiếu đa dạng giới khiến ngành mất nhân tài.
+frame: Observation → Cause → Change → Opinion
+plan: Quan sát | Còn định kiến.
+plan: Ví dụ | Kỹ thuật vs mầm non.
+plan: Nguyên nhân | Giáo dục, kỳ vọng xã hội.
+plan: Quan điểm | Nên dựa vào năng lực.
+counter: Có người cho rằng sự khác biệt là tự nhiên; nhưng nhiều ví dụ cho thấy khi được khuyến khích, cả hai giới đều làm tốt.
+ans:
+Unfortunately, yes, although the picture is slowly changing. || Đáng tiếc là có, dù bức tranh đang dần thay đổi.
+In Vietnam, engineering and IT are still seen as [[male-dominated]] fields, while nursing and early-childhood education are mostly associated with women. || Ở Việt Nam, kỹ thuật và công nghệ thông tin vẫn được coi là lĩnh vực nam giới chiếm ưu thế, trong khi điều dưỡng và giáo dục mầm non chủ yếu gắn với phụ nữ.
+I think these [[stereotypes]] begin very early – boys get building sets and girls get dolls, and teachers sometimes encourage them in different directions without even realising it. || Tôi nghĩ những định kiến này bắt đầu từ rất sớm – con trai được tặng bộ đồ chơi lắp ráp và con gái được tặng búp bê, và giáo viên đôi khi khuyến khích các em theo những hướng khác nhau mà không hề nhận ra.
+That said, I know several female software developers, and male nurses are becoming more common in big hospitals. || Dù vậy, tôi biết nhiều nữ lập trình viên, và nam điều dưỡng đang ngày càng phổ biến ở các bệnh viện lớn.
+In my view, people should be judged on their skills and interests, not their gender, because when a whole profession [[excludes]] half the population, it loses a huge amount of potential [[talent]]. || Theo tôi, con người nên được đánh giá dựa trên kỹ năng và sở thích, chứ không phải giới tính, vì khi cả một ngành nghề loại trừ một nửa dân số, nó đánh mất một lượng lớn nhân tài tiềm năng.
+why: Câu trả lời trung thực về thực trạng, nêu nguyên nhân sâu xa (giáo dục từ nhỏ) với ví dụ cụ thể, ghi nhận xu hướng thay đổi bằng quan sát cá nhân, và kết luận với lý do mang tính kinh tế – thuyết phục mà không cảm tính.
+gram: be associated with + N | Gắn liền với. | Red is associated with luck.
+gram: without even realising it | Mà không hề nhận ra. | We often copy our parents without even realising it.
+alt: male-dominated => mostly done by men
+alt: the picture is slowly changing => things are gradually improving
+mis: Dùng ngôn ngữ khái quát hóa giới tính ("women are bad at technology").
+mis: Nói "jobs for man" – đúng là "jobs for men".
+prac: Trả lời "Should boys and girls be encouraged to play the same sports?" theo khung: quan sát – nguyên nhân – thay đổi – quan điểm.
+
+### P3 p3-city-rural-migration-01
+topic: urbanization
+qtype: cause
+q: Why do so many young people move from the countryside to big cities?
+vi: Tại sao nhiều người trẻ chuyển từ nông thôn lên thành phố lớn?
+ask: Câu hỏi nguyên nhân. Phân tích yếu tố "đẩy" (thiếu việc, thu nhập thấp) và "kéo" (việc làm, giáo dục, lối sống); có thể nêu hậu quả với nông thôn.
+idea: Kéo: việc làm, lương cao, trường đại học, dịch vụ.
+idea: Đẩy: nông nghiệp thu nhập thấp, ít cơ hội.
+idea: Hệ quả: làng quê chỉ còn người già và trẻ nhỏ.
+persp: Chi phí sống ở thành phố cao, chất lượng sống chưa chắc tốt hơn.
+persp: Làm việc từ xa có thể giúp một số người quay về.
+frame: Pull factors → Push factors → Consequence
+plan: Yếu tố kéo | Việc làm, giáo dục.
+plan: Yếu tố kéo 2 | Lối sống, dịch vụ.
+plan: Yếu tố đẩy | Nông nghiệp bấp bênh.
+plan: Hệ quả | Nông thôn già hóa.
+counter: Có người cho rằng thành phố tốt hơn mọi mặt; nhưng nhiều người trẻ gặp khó khăn về nhà ở và cô đơn.
+ans:
+There are both [[pull factors]] and push factors. || Có cả yếu tố kéo và yếu tố đẩy.
+The biggest pull is work: factories, offices and the service sector are concentrated in places like Hanoi and Ho Chi Minh City, and salaries there are much higher. || Yếu tố kéo lớn nhất là việc làm: nhà máy, văn phòng và ngành dịch vụ tập trung ở những nơi như Hà Nội và Thành phố Hồ Chí Minh, và lương ở đó cao hơn nhiều.
+Most good universities are also in big cities, so many students move for their studies and simply never go back. || Hầu hết các trường đại học tốt cũng ở thành phố lớn, nên nhiều sinh viên chuyển đi để học và đơn giản là không bao giờ quay về.
+At the same time, farming can be a hard and [[unpredictable]] way to make a living, with incomes depending on the weather and crop prices. || Đồng thời, làm nông có thể là một cách kiếm sống vất vả và bấp bênh, với thu nhập phụ thuộc vào thời tiết và giá nông sản.
+The [[consequence]] is that in some villages, you mostly see grandparents looking after children while the parents work in the city and send money home. || Hệ quả là ở một số làng quê, bạn chủ yếu thấy ông bà trông cháu trong khi bố mẹ làm việc ở thành phố và gửi tiền về nhà.
+It's a [[trade-off]]: families gain income, but children grow up without their parents nearby. || Đó là một sự đánh đổi: gia đình có thêm thu nhập, nhưng trẻ em lớn lên không có cha mẹ ở gần.
+why: Câu trả lời dùng khung "kéo – đẩy" (thuật ngữ địa lý học) để tổ chức ý, có ví dụ tên thành phố, nêu hệ quả xã hội cụ thể và kết thúc bằng khái niệm "trade-off" – thể hiện năng lực phân tích nguyên nhân – kết quả.
+gram: be concentrated in + nơi | Tập trung ở đâu. | Jobs are concentrated in the capital.
+gram: The consequence is that + mệnh đề | Nêu hệ quả. | The consequence is that rents keep rising.
+alt: make a living => earn money / support a family
+alt: never go back => settle there permanently
+mis: Chỉ nêu "because cities are modern" – mơ hồ.
+mis: Nói "move to city" – thiếu mạo từ: "move to the city".
+prac: Trả lời "Why do people emigrate to other countries?" bằng khung yếu tố kéo – đẩy và một hệ quả.
+
+### P3 p3-city-green-space-01
+topic: urbanization
+qtype: evaluate
+q: How important are parks and green spaces in cities?
+vi: Công viên và không gian xanh quan trọng như thế nào trong thành phố?
+ask: Câu hỏi đánh giá mức độ quan trọng. Nêu lợi ích về sức khỏe thể chất, tinh thần, môi trường và cộng đồng; có thể nói đến áp lực đất đai.
+idea: Không khí, giảm nhiệt, thoát nước mưa.
+idea: Tập thể dục miễn phí, giảm căng thẳng.
+idea: Nơi gặp gỡ cộng đồng, trẻ em vui chơi.
+persp: Đất đô thị đắt, nhà đầu tư muốn xây nhà, trung tâm thương mại.
+persp: Công viên nhỏ trong khu dân cư hữu ích hơn công viên lớn ở xa.
+frame: Claim → Benefit (environment) → Benefit (people) → Challenge
+plan: Nhận định | Cực kỳ quan trọng.
+plan: Môi trường | Giảm nhiệt, thoát nước.
+plan: Con người | Sức khỏe, cộng đồng.
+plan: Thách thức | Áp lực xây dựng.
+counter: Có người cho rằng nhà ở quan trọng hơn công viên; nhưng thành phố không có cây xanh sẽ khó sống.
+ans:
+I'd say they're essential rather than a luxury. || Tôi cho rằng chúng là thiết yếu chứ không phải xa xỉ.
+From an environmental point of view, trees provide shade and lower the temperature, which matters a lot in a hot city where concrete [[absorbs]] heat all day. || Xét về môi trường, cây xanh tạo bóng mát và làm giảm nhiệt độ, điều rất quan trọng ở một thành phố nóng nơi bê tông hấp thụ nhiệt suốt cả ngày.
+Green areas also soak up rainwater, which helps reduce flooding. || Các khu vực xanh cũng thấm nước mưa, giúp giảm ngập lụt.
+For residents, parks are one of the few [[free of charge]] places to exercise, and just walking among trees can reduce stress after a long working day. || Với người dân, công viên là một trong số ít nơi miễn phí để tập thể dục, và chỉ cần đi bộ giữa hàng cây cũng có thể giảm căng thẳng sau một ngày làm việc dài.
+They also bring communities together – in the early morning, Hanoi's parks are full of people doing tai chi, playing badminton or dancing. || Chúng cũng gắn kết cộng đồng – vào sáng sớm, các công viên ở Hà Nội đầy người tập thái cực quyền, chơi cầu lông hay khiêu vũ.
+The challenge is that land in city centres is extremely valuable, so there's constant pressure from [[developers]] to build on it, and city planners need to [[protect]] green spaces by law. || Thách thức là đất ở trung tâm thành phố cực kỳ có giá trị, nên luôn có áp lực từ các nhà phát triển bất động sản muốn xây dựng trên đó, và các nhà quy hoạch đô thị cần bảo vệ không gian xanh bằng luật.
+why: Câu trả lời đánh giá mạnh ("essential rather than a luxury"), phân lợi ích thành hai nhóm (môi trường – con người), mỗi nhóm có cơ chế và ví dụ (Hà Nội buổi sáng), rồi nêu thách thức thực tế kèm giải pháp – rất đầy đủ cho Part 3.
+gram: X rather than Y (nhấn mạnh đánh giá) | Khẳng định bằng cách phủ định cách nhìn khác. | Exercise is a necessity rather than a hobby.
+gram: one of the few + N (số nhiều) + that/to V | Một trong số ít. | It's one of the few shops that still open late.
+alt: soak up rainwater => absorb rain
+alt: bring communities together => help neighbours connect
+mis: Liệt kê lợi ích không có ví dụ.
+mis: Nói "green space is important for human" – đúng là "for people" / "for humans".
+prac: Trả lời "How important are public libraries in cities?" với hai nhóm lợi ích và một thách thức.
+
+### P3 p3-city-traffic-01
+topic: urbanization
+qtype: solution
+q: What can be done to reduce traffic congestion in big cities?
+vi: Có thể làm gì để giảm ùn tắc giao thông ở các thành phố lớn?
+ask: Câu hỏi giải pháp. Đưa 2–3 giải pháp khác loại (giao thông công cộng, quy hoạch, chính sách giá) và nhận xét tính khả thi.
+idea: Mở rộng metro, xe buýt nhanh, làn riêng.
+idea: Phí vào trung tâm, phí đỗ xe cao.
+idea: Quy hoạch: nhà ở gần nơi làm việc, giờ làm linh hoạt.
+persp: Mở rộng đường có thể tạo thêm xe ("induced demand").
+persp: Biện pháp thu phí ảnh hưởng người thu nhập thấp nếu thiếu phương tiện công cộng.
+frame: Solution 1 → Solution 2 → Solution 3 → Priority
+plan: Giải pháp 1 | Phương tiện công cộng.
+plan: Giải pháp 2 | Thu phí, phí đỗ xe.
+plan: Giải pháp 3 | Quy hoạch, giờ làm linh hoạt.
+plan: Ưu tiên | Công cộng trước, phí sau.
+counter: Có người đề xuất mở rộng đường; nhưng đường rộng hơn thường thu hút thêm xe.
+ans:
+Building wider roads is the obvious answer, but it rarely works for long, because more space just encourages more people to drive. || Làm đường rộng hơn là câu trả lời hiển nhiên, nhưng hiếm khi hiệu quả lâu dài, vì nhiều không gian hơn chỉ khuyến khích nhiều người lái xe hơn.
+I think the priority should be [[mass transit]] – metro lines and fast buses with their own lanes, so that public transport is actually quicker than sitting in traffic. || Tôi nghĩ ưu tiên nên là giao thông công cộng khối lượng lớn – các tuyến metro và xe buýt nhanh có làn đường riêng, để phương tiện công cộng thực sự nhanh hơn ngồi kẹt xe.
+Once good alternatives exist, cities can introduce [[congestion charges|congestion charge]] or higher parking fees to [[discourage]] unnecessary car journeys into the centre. || Khi đã có lựa chọn thay thế tốt, các thành phố có thể áp dụng phí chống ùn tắc hoặc phí đỗ xe cao hơn để hạn chế những chuyến đi bằng ô tô không cần thiết vào trung tâm.
+Longer term, [[urban planning]] matters too: if offices, schools and homes are closer together, people don't need to travel so far, and staggered working hours can spread out the [[rush hour]]. || Về lâu dài, quy hoạch đô thị cũng quan trọng: nếu văn phòng, trường học và nhà ở gần nhau hơn, mọi người không cần đi xa như vậy, và giờ làm việc so le có thể dàn trải giờ cao điểm.
+The order matters, though – charging drivers before there's a decent alternative just punishes people who have no choice. || Tuy nhiên, thứ tự rất quan trọng – thu phí người lái xe trước khi có một lựa chọn thay thế tốt chỉ là trừng phạt những người không có sự lựa chọn.
+why: Câu trả lời bác bỏ giải pháp hiển nhiên có lý do, đề xuất ba giải pháp theo thứ tự ưu tiên (công cộng → phí → quy hoạch), và nhấn mạnh trình tự thực hiện – thể hiện tư duy chính sách thực tế, vượt mức liệt kê.
+gram: Once + mệnh đề, S + can + V | Khi điều kiện đã có. | Once the metro opens, people can leave their cars at home.
+gram: spread out + N | Dàn trải. | Flexible hours spread out demand.
+alt: discourage => reduce / put people off
+alt: The order matters => Timing is important
+mis: Chỉ liệt kê "build more roads, more buses" mà không có lập luận.
+mis: Nói "traffic jam is a big problem" – có thể dùng "traffic congestion".
+prac: Trả lời "What can be done to reduce air pollution in cities?" với ba giải pháp theo thứ tự ưu tiên và lưu ý về trình tự.

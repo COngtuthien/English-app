@@ -1,0 +1,391 @@
+### P3 p3-science-space-01
+topic: science
+qtype: evaluate
+q: Is space exploration a waste of money?
+vi: Thám hiểm không gian có phải là sự lãng phí tiền bạc không?
+ask: Câu hỏi đánh giá. Thừa nhận chi phí lớn, nhưng nêu lợi ích gián tiếp (công nghệ vệ tinh, dự báo thời tiết, khoa học) và điều kiện chi tiêu hợp lý.
+idea: Vệ tinh phục vụ GPS, dự báo bão, internet.
+idea: Công nghệ phát minh nhờ nghiên cứu không gian được dùng trong đời sống.
+idea: Truyền cảm hứng cho người trẻ học khoa học.
+persp: Tiền nên dùng giải quyết nghèo đói trước.
+persp: Doanh nghiệp tư nhân đang tham gia, giảm gánh nặng ngân sách.
+frame: Concession → Benefit → Benefit → Condition
+plan: Nhượng bộ | Chi phí rất lớn.
+plan: Lợi ích 1 | Vệ tinh, dự báo thời tiết.
+plan: Lợi ích 2 | Truyền cảm hứng, khoa học.
+plan: Điều kiện | Tập trung vào nghiên cứu có ích cho Trái Đất.
+counter: Có người cho rằng nên tiêu tiền cho các vấn đề trên Trái Đất; nhưng nhiều ứng dụng không gian giúp chính các vấn đề đó.
+ans:
+I can see why people say that, given how [[costly]] a single rocket launch is. || Tôi hiểu vì sao người ta nói vậy, khi xét đến mức chi phí đắt đỏ của chỉ một lần phóng tên lửa.
+But I don't think it's a waste, because a lot of the benefits come back to Earth. || Nhưng tôi không nghĩ đó là lãng phí, vì rất nhiều lợi ích quay trở lại Trái Đất.
+Satellites are behind things we use every day, such as GPS navigation and weather forecasting – in a country hit by typhoons every year, accurate [[storm tracking]] literally saves lives. || Vệ tinh đứng sau những thứ chúng ta dùng hằng ngày, như định vị GPS và dự báo thời tiết – ở một đất nước hứng chịu bão mỗi năm, việc theo dõi bão chính xác thực sự cứu sống con người.
+Space research has also produced [[spin-off]] technologies used in medicine and materials. || Nghiên cứu không gian cũng tạo ra các công nghệ phái sinh được dùng trong y học và vật liệu.
+And there's an [[inspirational]] value that's hard to measure: watching a moon mission can make a child want to become an engineer. || Và còn có giá trị truyền cảm hứng khó đo đếm: xem một sứ mệnh lên mặt trăng có thể khiến một đứa trẻ muốn trở thành kỹ sư.
+That said, I'd [[prioritise]] missions that help us understand our own planet, like monitoring climate change, over sending tourists into orbit. || Dù vậy, tôi sẽ ưu tiên những sứ mệnh giúp chúng ta hiểu về hành tinh của mình, như theo dõi biến đổi khí hậu, hơn là đưa khách du lịch lên quỹ đạo.
+why: Câu trả lời thừa nhận quan điểm đối lập, đưa ba lợi ích theo mức độ cụ thể giảm dần (vệ tinh – công nghệ – cảm hứng), có liên hệ Việt Nam (bão), và kết thúc bằng sự phân biệt ưu tiên – lập luận cân bằng, thuyết phục.
+gram: I can see why + mệnh đề | Thừa nhận quan điểm đối lập lịch sự. | I can see why some people prefer cities.
+gram: prioritise X over Y | Ưu tiên X hơn Y. | Schools should prioritise reading over memorising.
+alt: costly => expensive
+alt: are behind => make possible
+mis: Trả lời "space is useless" mà không cân nhắc ứng dụng.
+mis: Nói "explore space waste money" – thiếu cấu trúc; "Exploring space wastes money".
+prac: Trả lời "Is it worth spending money on research into rare diseases?" theo khung nhượng bộ – lợi ích – điều kiện.
+
+### P3 p3-science-trust-experts-01
+topic: science
+qtype: explain
+q: Why do some people not trust scientists?
+vi: Tại sao một số người không tin các nhà khoa học?
+ask: Câu hỏi giải thích. Nêu nguyên nhân (khoa học thay đổi kết luận, thông tin sai lệch trên mạng, xung đột lợi ích) và cách cải thiện lòng tin.
+idea: Khuyến cáo thay đổi theo thời gian khiến người dân bối rối.
+idea: Thông tin sai lan nhanh trên mạng xã hội.
+idea: Nghiên cứu do doanh nghiệp tài trợ khiến người ta nghi ngờ.
+persp: Khoa học tự sửa sai là điểm mạnh, không phải điểm yếu.
+persp: Nhà khoa học cần giao tiếp dễ hiểu hơn.
+frame: Cause → Cause → Cause → Remedy
+plan: Nguyên nhân 1 | Kết luận thay đổi.
+plan: Nguyên nhân 2 | Tin giả.
+plan: Nguyên nhân 3 | Tài trợ doanh nghiệp.
+plan: Cải thiện | Giao tiếp minh bạch.
+counter: Có người cho rằng hoài nghi khoa học là vô lý; nhưng một số lo ngại về tài trợ là chính đáng.
+ans:
+I think one reason is that people expect science to give fixed answers, when in fact it's a process of [[constant revision]]. || Tôi nghĩ một lý do là mọi người mong đợi khoa học đưa ra câu trả lời cố định, trong khi thực tế đó là một quá trình liên tục được điều chỉnh.
+When advice about diet or health changes, some people [[conclude]] that experts don't know what they're talking about, although updating conclusions with new evidence is actually science's greatest strength. || Khi lời khuyên về ăn uống hay sức khỏe thay đổi, một số người kết luận rằng chuyên gia không biết mình đang nói gì, mặc dù cập nhật kết luận dựa trên bằng chứng mới thực ra là điểm mạnh lớn nhất của khoa học.
+Another factor is [[misinformation]], which spreads quickly on social media because it's often more dramatic than the truth. || Một yếu tố khác là thông tin sai lệch, lan truyền nhanh trên mạng xã hội vì nó thường gây sốc hơn sự thật.
+Also, when a study is paid for by a company that benefits from the result, people naturally suspect a [[conflict of interest]]. || Ngoài ra, khi một nghiên cứu được tài trợ bởi một công ty hưởng lợi từ kết quả, mọi người đương nhiên nghi ngờ có xung đột lợi ích.
+To rebuild trust, scientists probably need to [[communicate]] more openly – explaining not just what they know, but how certain they are and who funded the research. || Để xây dựng lại lòng tin, các nhà khoa học có lẽ cần giao tiếp cởi mở hơn – giải thích không chỉ những gì họ biết, mà còn mức độ chắc chắn của họ và ai tài trợ cho nghiên cứu.
+why: Câu trả lời phân tích ba nguyên nhân thuộc ba loại (hiểu lầm bản chất khoa học – môi trường thông tin – lợi ích tài chính), có lập luận phản biện tinh tế (thay đổi là điểm mạnh), và đề xuất giải pháp cụ thể.
+gram: when in fact + mệnh đề | Đối lập kỳ vọng và thực tế. | People think it's expensive, when in fact it's cheap.
+gram: not just what..., but how... | Mở rộng nội dung giải thích. | Teachers should explain not just what to do, but why.
+alt: don't know what they're talking about => aren't reliable
+alt: dramatic => sensational
+mis: Nói "people who don't trust science are stupid" – thiếu tôn trọng, thiếu phân tích.
+mis: Nhầm "scientist" (nhà khoa học) và "science" (khoa học).
+prac: Trả lời "Why do some people distrust the news?" với ba nguyên nhân khác loại và một giải pháp.
+
+### P3 p3-science-school-01
+topic: science
+qtype: solution
+q: How can schools make science more interesting for students?
+vi: Trường học có thể làm cho môn khoa học trở nên thú vị hơn với học sinh như thế nào?
+ask: Câu hỏi giải pháp. Đề xuất phương pháp dạy (thí nghiệm, dự án thực tế, tham quan, liên hệ đời sống) và giải thích vì sao hiệu quả.
+idea: Thí nghiệm thực hành thay vì chỉ học lý thuyết.
+idea: Dự án giải quyết vấn đề địa phương (nước sạch, rác thải).
+idea: Mời nhà khoa học, tham quan phòng thí nghiệm, bảo tàng.
+persp: Thiếu thiết bị ở trường nông thôn.
+persp: Áp lực thi cử khiến giáo viên dạy theo đề.
+frame: Problem → Solution 1 → Solution 2 → Obstacle
+plan: Vấn đề | Học thuộc công thức.
+plan: Giải pháp 1 | Thí nghiệm thực hành.
+plan: Giải pháp 2 | Dự án gắn với đời sống.
+plan: Trở ngại | Thi cử, thiết bị.
+counter: Có người nói học sinh phải học lý thuyết vững trước; nhưng thực hành giúp hiểu lý thuyết sâu hơn.
+ans:
+The biggest problem, in my experience, is that science is often taught as formulas to memorise for exams, so students never see why it matters. || Vấn đề lớn nhất, theo kinh nghiệm của tôi, là khoa học thường được dạy như những công thức để học thuộc cho kỳ thi, nên học sinh không bao giờ thấy được tầm quan trọng của nó.
+More [[hands-on]] experiments would help enormously – it's one thing to read about chemical reactions, and quite another to see one happen in front of you. || Nhiều thí nghiệm thực hành hơn sẽ giúp ích rất nhiều – đọc về phản ứng hóa học là một chuyện, và tận mắt thấy nó xảy ra là một chuyện hoàn toàn khác.
+Schools could also use [[project-based learning]] linked to local problems, for example testing the water quality in a nearby river or designing a way to reduce plastic waste in the canteen. || Trường học cũng có thể áp dụng học tập theo dự án gắn với các vấn đề địa phương, ví dụ kiểm tra chất lượng nước ở con sông gần đó hay thiết kế cách giảm rác thải nhựa trong căng tin.
+That way, students see science as a tool for solving [[real-world]] problems. || Bằng cách đó, học sinh thấy khoa học là công cụ để giải quyết các vấn đề thực tế.
+The main obstacle is that teachers are under pressure to [[cover the syllabus]] before exams, so exam systems would need to reward practical skills too. || Trở ngại chính là giáo viên chịu áp lực phải dạy hết chương trình trước kỳ thi, nên hệ thống thi cử cũng cần đánh giá cả kỹ năng thực hành.
+why: Câu trả lời xác định gốc rễ vấn đề trước, đề xuất hai giải pháp có ví dụ rất cụ thể (kiểm tra nước sông), giải thích tác động, và chỉ ra trở ngại mang tính hệ thống – thể hiện hiểu biết sâu về giáo dục.
+gram: it's one thing to + V, and quite another to + V | So sánh hai trải nghiệm khác biệt. | It's one thing to plan a trip, and quite another to go on it.
+gram: That way, ... | Nêu kết quả của giải pháp. | Book early. That way, you'll get a cheaper ticket.
+alt: hands-on => practical
+alt: help enormously => make a huge difference
+mis: Chỉ nói "teachers should make lessons fun" – mơ hồ.
+mis: Dùng "experience" thay cho "experiment" (thí nghiệm).
+prac: Trả lời "How can schools make history more interesting?" với vấn đề gốc, hai giải pháp có ví dụ và một trở ngại.
+
+### P3 p3-media-news-sources-01
+topic: media
+qtype: compare
+q: Do people trust news from social media as much as news from newspapers or TV?
+vi: Mọi người có tin tin tức từ mạng xã hội như tin từ báo chí hay truyền hình không?
+ask: Câu hỏi so sánh. Phân tích vì sao người ta vẫn đọc tin trên mạng dù ít tin hơn, và sự khác biệt theo nhóm tuổi.
+idea: Báo chí có biên tập, kiểm chứng; mạng xã hội ai cũng đăng được.
+idea: Người trẻ đọc tin trên mạng vì tiện, nhanh.
+idea: Thuật toán cho thấy tin giật gân, củng cố định kiến.
+persp: Báo chí truyền thống cũng có thể thiên lệch.
+persp: Nhiều báo chính thống cũng đăng tin trên mạng xã hội.
+frame: Compare → Paradox → Explanation → Advice
+plan: So sánh | Mạng xã hội kém đáng tin hơn.
+plan: Nghịch lý | Nhưng được đọc nhiều hơn.
+plan: Giải thích | Tiện lợi, thuật toán.
+plan: Lời khuyên | Kiểm tra nguồn.
+counter: Có người cho rằng báo chí truyền thống luôn đáng tin; nhưng các báo đôi khi cũng mắc sai sót hoặc thiên vị.
+ans:
+Generally, no – most people would say that a newspaper or TV channel is more reliable, because stories are checked by [[editors]] before they're published. || Nhìn chung là không – hầu hết mọi người sẽ nói rằng báo hoặc kênh truyền hình đáng tin cậy hơn, vì các tin bài được biên tập viên kiểm tra trước khi đăng.
+On social media, anyone can post anything, and false stories can go [[viral]] within hours. || Trên mạng xã hội, ai cũng có thể đăng bất cứ thứ gì, và tin sai có thể lan truyền chóng mặt trong vài giờ.
+The [[paradox]] is that many people, especially under thirty, still get most of their news from social media. || Nghịch lý là nhiều người, đặc biệt là người dưới ba mươi tuổi, vẫn lấy phần lớn tin tức từ mạng xã hội.
+It's simply more convenient – the news comes to you while you're scrolling – and [[algorithms]] tend to show us dramatic stories that confirm what we already believe. || Đơn giản vì nó tiện lợi hơn – tin tức tự đến với bạn khi bạn đang lướt – và thuật toán có xu hướng cho chúng ta xem những câu chuyện giật gân xác nhận điều chúng ta vốn đã tin.
+So I think the important skill nowadays is checking the [[source]]: if a shocking story isn't reported by any established news outlet, it's worth being [[suspicious]]. || Vì vậy tôi nghĩ kỹ năng quan trọng ngày nay là kiểm tra nguồn tin: nếu một câu chuyện gây sốc không được bất kỳ cơ quan báo chí uy tín nào đưa tin, thì đáng để nghi ngờ.
+why: Câu trả lời so sánh có lý do (biên tập), chỉ ra một nghịch lý thú vị và giải thích bằng hai cơ chế (tiện lợi – thuật toán), rồi rút ra kỹ năng cần thiết với tiêu chí cụ thể.
+gram: The paradox is that + mệnh đề | Nêu nghịch lý. | The paradox is that we have more friends online but feel lonelier.
+gram: it's worth being + adj | Đáng để (ở trạng thái). | It's worth being careful with cheap offers.
+alt: go viral => spread rapidly online
+alt: established news outlet => well-known newspaper or channel
+mis: Nói "all news on social media is fake" – khái quát quá mức.
+mis: Dùng "a news" – "news" không đếm được: "a piece of news" / "a news story".
+prac: Trả lời "Do people trust online reviews as much as recommendations from friends?" với so sánh, nghịch lý và lời khuyên.
+
+### P3 p3-media-celebrity-01
+topic: media
+qtype: explain
+q: Why are people so interested in the private lives of celebrities?
+vi: Tại sao mọi người lại quan tâm đến đời tư của người nổi tiếng như vậy?
+ask: Câu hỏi giải thích tâm lý. Nêu 2–3 lý do (giải trí, tò mò, cảm giác gần gũi, so sánh bản thân) và đánh giá ngắn về tác động.
+idea: Giải trí, thoát khỏi cuộc sống thường ngày.
+idea: Mạng xã hội tạo cảm giác quen biết người nổi tiếng.
+idea: Tò mò về cuộc sống giàu sang; thấy người nổi tiếng cũng có vấn đề khiến ta dễ chịu hơn.
+persp: Báo lá cải kiếm tiền từ sự tò mò.
+persp: Người nổi tiếng cần được tôn trọng quyền riêng tư.
+frame: Reason → Reason → Reason → Evaluation
+plan: Lý do 1 | Giải trí, thoát ly.
+plan: Lý do 2 | Cảm giác quen biết.
+plan: Lý do 3 | So sánh xã hội.
+plan: Đánh giá | Ranh giới quyền riêng tư.
+counter: Có người cho rằng người nổi tiếng chọn cuộc sống công khai; nhưng họ vẫn có quyền riêng tư.
+ans:
+Part of it is pure [[escapism]] – reading about a singer's wedding or a footballer's new house is a break from our own ordinary routines. || Một phần là để thoát ly thực tại thuần túy – đọc về đám cưới của một ca sĩ hay ngôi nhà mới của một cầu thủ là sự giải lao khỏi những thói quen bình thường của chính chúng ta.
+Social media has made it stronger, because celebrities now share their breakfast, their pets and their feelings, so fans feel as if they actually know them. || Mạng xã hội khiến điều đó mạnh mẽ hơn, vì người nổi tiếng giờ chia sẻ bữa sáng, thú cưng và cảm xúc của họ, nên người hâm mộ cảm thấy như thể họ thực sự quen biết những người này.
+Psychologists call this a "[[one-sided relationship]]". || Các nhà tâm lý học gọi đây là "mối quan hệ một chiều".
+There's also an element of comparison: seeing that rich, beautiful people also go through breakups or [[setbacks]] can make our own problems seem more normal. || Ngoài ra còn có yếu tố so sánh: thấy những người giàu có, xinh đẹp cũng trải qua chia tay hay thất bại có thể khiến những vấn đề của chính chúng ta có vẻ bình thường hơn.
+The downside is that the media sometimes [[intrude]] too far, for instance photographing celebrities' children, and I think there should be firm limits on that. || Mặt trái là truyền thông đôi khi xâm phạm quá mức, chẳng hạn chụp ảnh con cái của người nổi tiếng, và tôi nghĩ nên có giới hạn chặt chẽ cho điều đó.
+why: Câu trả lời đưa ba lý do tâm lý khác nhau, có thuật ngữ chuyên môn được giải thích (one-sided relationship), và kết thúc với đánh giá đạo đức cụ thể – vừa phân tích vừa thể hiện quan điểm.
+gram: feel as if + mệnh đề | Cảm thấy như thể. | I feel as if I've known her for years.
+gram: There's also an element of + N | Còn có yếu tố. | There's also an element of luck.
+alt: a break from => a way to escape
+alt: intrude too far => invade their privacy
+mis: Chỉ trả lời "because they are famous".
+mis: Nói "celebrity's private life" khi nói chung – dùng số nhiều "celebrities' private lives".
+prac: Trả lời "Why do people enjoy watching reality TV shows?" với ba lý do tâm lý và một đánh giá.
+
+### P3 p3-media-short-videos-01
+topic: media
+qtype: evaluate
+q: What effects do short online videos have on people's attention spans?
+vi: Video ngắn trên mạng ảnh hưởng thế nào đến khả năng tập trung của con người?
+ask: Câu hỏi đánh giá tác động. Nêu tác động tiêu cực (khó tập trung lâu, nghiện lướt) và mặt tích cực (học nhanh, sáng tạo), kèm cách sử dụng lành mạnh. Thận trọng khi nói về kết luận khoa học.
+idea: Thói quen chuyển nội dung mỗi vài giây khiến khó đọc sách, học lâu.
+idea: Thuật toán thiết kế để giữ người xem.
+idea: Tích cực: học mẹo nhanh, cơ hội sáng tạo.
+persp: Không phải ai cũng bị ảnh hưởng như nhau.
+persp: Khó tách bạch nguyên nhân – kết quả.
+frame: Observation → Mechanism → Positive side → Advice
+plan: Quan sát | Khó tập trung với nội dung dài.
+plan: Cơ chế | Phần thưởng liên tục.
+plan: Mặt tích cực | Học nhanh, sáng tạo.
+plan: Lời khuyên | Giới hạn thời gian.
+counter: Có người cho rằng lo ngại này bị phóng đại; điều đó có thể đúng, nhưng nhiều người tự nhận thấy mình khó tập trung hơn.
+ans:
+I'm not sure the science is settled, but from my own experience and my friends', they seem to make long tasks harder. || Tôi không chắc khoa học đã có kết luận rõ ràng, nhưng từ kinh nghiệm của tôi và bạn bè, chúng dường như khiến các công việc dài trở nên khó hơn.
+When you're used to something new every fifteen seconds, reading twenty pages of a textbook can feel painfully slow. || Khi bạn đã quen với điều gì đó mới mẻ cứ mười lăm giây một lần, đọc hai mươi trang sách giáo khoa có thể cảm thấy chậm chạp đến khó chịu.
+The apps are designed to keep us watching, with an [[endless feed]] and constant small rewards, which makes it easy to lose an hour without noticing. || Các ứng dụng được thiết kế để giữ chân chúng ta, với dòng nội dung vô tận và những phần thưởng nhỏ liên tục, khiến người ta dễ mất cả giờ mà không để ý.
+To be fair, short videos aren't all bad – you can [[pick up]] a cooking tip or a useful English phrase in under a minute. || Công bằng mà nói, video ngắn không hoàn toàn xấu – bạn có thể học được một mẹo nấu ăn hay một cụm từ tiếng Anh hữu ích trong chưa đầy một phút.
+The key is to stay in control, for example by setting a [[time limit]] or keeping your phone in another room during [[focused work]]. || Điều quan trọng là giữ quyền kiểm soát, ví dụ đặt giới hạn thời gian hoặc để điện thoại ở phòng khác khi làm việc cần tập trung.
+why: Câu trả lời mở đầu thận trọng về bằng chứng khoa học (không khẳng định quá mức), dựa vào trải nghiệm cá nhân với ví dụ cụ thể, giải thích cơ chế thiết kế ứng dụng, cân bằng bằng mặt tích cực và đưa lời khuyên thực tế.
+gram: be used to + N/V-ing | Đã quen với. | I'm used to getting up early.
+gram: To be fair, ... | Thừa nhận mặt tích cực để cân bằng. | To be fair, the service was quick.
+alt: painfully slow => extremely boring
+alt: stay in control => manage your use
+mis: Khẳng định "scientists proved that TikTok destroys the brain" – thiếu căn cứ.
+mis: Nói "attention span is decreasing" – nên nói "people's attention spans are getting shorter".
+prac: Trả lời "What effects does online gaming have on young people?" mở đầu thận trọng, có cơ chế, mặt tích cực và lời khuyên.
+
+### P3 p3-consumer-brands-01
+topic: consumerism
+qtype: explain
+q: Why do people pay more for branded products?
+vi: Tại sao mọi người trả nhiều tiền hơn cho sản phẩm có thương hiệu?
+ask: Câu hỏi giải thích hành vi tiêu dùng. Phân biệt lý do hợp lý (chất lượng, bảo hành, tin cậy) và lý do tâm lý (địa vị, bản sắc).
+idea: Thương hiệu = cam kết chất lượng, giảm rủi ro.
+idea: Biểu tượng địa vị, thể hiện bản thân.
+idea: Quảng cáo tạo cảm xúc gắn bó.
+persp: Nhiều sản phẩm thương hiệu và không thương hiệu được sản xuất ở cùng nhà máy.
+persp: Hàng giả phổ biến vì người ta muốn biểu tượng mà không muốn trả giá.
+frame: Rational reason → Emotional reason → Evaluation
+plan: Lý do hợp lý | Tin cậy, bảo hành.
+plan: Lý do tâm lý | Địa vị.
+plan: Ví dụ | Điện thoại, túi xách.
+plan: Đánh giá | Đáng tiền với một số sản phẩm.
+counter: Có người nói mua hàng hiệu là phí tiền; nhưng với đồ điện tử, thương hiệu uy tín thường đi kèm bảo hành tốt.
+ans:
+There are both practical and emotional reasons. || Có cả lý do thực tế và lý do cảm xúc.
+On the practical side, a well-known brand acts as a kind of [[guarantee]]: if you buy a laptop from a reputable company, you expect it to work well and you know the warranty will be honoured. || Về mặt thực tế, một thương hiệu nổi tiếng đóng vai trò như một sự bảo đảm: nếu bạn mua máy tính xách tay của một công ty uy tín, bạn kỳ vọng nó chạy tốt và biết rằng chế độ bảo hành sẽ được thực hiện.
+That [[peace of mind]] is worth paying for. || Sự yên tâm đó đáng để trả tiền.
+But with fashion and accessories, it's more about image. || Nhưng với thời trang và phụ kiện, vấn đề lại nằm ở hình ảnh nhiều hơn.
+A designer handbag is a [[status symbol]] – it tells other people something about your success or taste, and advertising works very hard to link brands with a particular [[lifestyle]]. || Một chiếc túi hàng hiệu là biểu tượng địa vị – nó nói với người khác điều gì đó về sự thành công hay gu thẩm mỹ của bạn, và quảng cáo nỗ lực rất nhiều để gắn thương hiệu với một phong cách sống nhất định.
+The popularity of [[counterfeit]] goods shows how much people value the logo itself rather than the product. || Sự phổ biến của hàng giả cho thấy mọi người coi trọng chính cái logo hơn là sản phẩm đến mức nào.
+So for electronics I think brands are often worth it, but for clothes you're mainly paying for the name. || Vì vậy với đồ điện tử, tôi nghĩ thương hiệu thường đáng tiền, nhưng với quần áo thì bạn chủ yếu trả tiền cho cái tên.
+why: Câu trả lời phân biệt lý do thực tế và cảm xúc ngay câu đầu, mỗi loại gắn với nhóm sản phẩm phù hợp, dùng bằng chứng gián tiếp thông minh (hàng giả), và kết luận phân loại theo sản phẩm.
+gram: act as a kind of + N | Đóng vai trò như. | Exams act as a kind of filter.
+gram: it's more about + N | Vấn đề nằm ở điều gì hơn. | For many people, travel is more about relaxation than culture.
+alt: honoured => respected / carried out
+alt: worth it => good value
+mis: Nói "brand products" – đúng là "branded products" hoặc "brand-name products".
+mis: Trả lời một lý do duy nhất "because they are rich".
+prac: Trả lời "Why do people buy expensive cars?" phân biệt lý do thực tế và cảm xúc, kết thúc bằng đánh giá.
+
+### P3 p3-consumer-repair-culture-01
+topic: consumerism
+qtype: solution
+q: How can people be encouraged to buy fewer things?
+vi: Làm thế nào để khuyến khích mọi người mua sắm ít hơn?
+ask: Câu hỏi giải pháp. Đề xuất biện pháp cá nhân, doanh nghiệp và chính phủ (quyền sửa chữa, cho thuê, chia sẻ), giải thích vì sao khả thi.
+idea: Cá nhân: danh sách mua sắm, chờ 48 giờ trước khi mua.
+idea: Doanh nghiệp: sản phẩm bền, dịch vụ sửa chữa, cho thuê.
+idea: Chính phủ: luật "quyền sửa chữa", hạn chế quảng cáo, thuế với hàng dùng một lần.
+persp: Kinh tế phụ thuộc vào tiêu dùng.
+persp: Mua ít không có nghĩa là chi tiêu ít – có thể mua đồ tốt hơn.
+frame: Individual → Business → Government
+plan: Cá nhân | Quy tắc chờ trước khi mua.
+plan: Doanh nghiệp | Sửa chữa, cho thuê.
+plan: Chính phủ | Quyền sửa chữa.
+plan: Lưu ý | Mua ít nhưng tốt hơn.
+counter: Có người lo giảm mua sắm làm hại kinh tế; nhưng tiền có thể chuyển sang dịch vụ, trải nghiệm.
+ans:
+I think it needs action at different levels. || Tôi nghĩ cần hành động ở nhiều cấp độ khác nhau.
+Individually, simple habits help – for example, waiting forty-eight hours before buying anything that isn't essential, because many [[impulse purchases]] lose their appeal after a day or two. || Ở cấp độ cá nhân, những thói quen đơn giản có ích – ví dụ chờ bốn mươi tám giờ trước khi mua bất kỳ thứ gì không thiết yếu, vì nhiều món đồ mua theo cảm hứng mất đi sức hấp dẫn sau một hai ngày.
+Businesses can offer alternatives to owning things, such as repair services or renting – there are already shops in Vietnam that rent out evening dresses or camping equipment. || Doanh nghiệp có thể đưa ra các lựa chọn thay thế cho việc sở hữu, như dịch vụ sửa chữa hay cho thuê – ở Việt Nam đã có các cửa hàng cho thuê váy dạ hội hay đồ cắm trại.
+Governments could pass "[[right to repair]]" laws, which require manufacturers to sell spare parts so that a phone doesn't have to be thrown away just because the battery is weak. || Chính phủ có thể thông qua luật "quyền sửa chữa", yêu cầu nhà sản xuất bán linh kiện thay thế để một chiếc điện thoại không bị vứt đi chỉ vì pin yếu.
+It's worth adding that buying less doesn't have to hurt the economy; people can spend on experiences and [[services]] instead of [[possessions]]. || Cũng nên nói thêm rằng mua ít hơn không nhất thiết làm hại nền kinh tế; mọi người có thể chi tiêu cho trải nghiệm và dịch vụ thay vì đồ vật sở hữu.
+why: Câu trả lời tổ chức theo ba cấp độ (cá nhân – doanh nghiệp – chính phủ), mỗi giải pháp cụ thể và có lý do, có ví dụ Việt Nam, rồi trả lời trước phản biện về kinh tế – lập luận đầy đủ.
+gram: require + O + to V ... so that + mệnh đề | Yêu cầu ai làm gì để đạt mục đích. | The law requires shops to display prices so that customers can compare.
+gram: doesn't have to + V | Không nhất thiết. | Healthy food doesn't have to be expensive.
+alt: lose their appeal => stop seeming attractive
+alt: rent out => lend for a fee
+mis: Chỉ nói "people should stop shopping" – không thực tế.
+mis: Nói "buy less things" – trong văn chuẩn dùng "fewer things".
+prac: Trả lời "How can people be encouraged to waste less food?" với giải pháp ba cấp độ và trả lời một phản biện.
+
+### P3 p3-gen-advice-01
+topic: generations
+qtype: evaluate
+q: Should young people follow the advice of older generations?
+vi: Người trẻ có nên làm theo lời khuyên của thế hệ đi trước không?
+ask: Câu hỏi đánh giá. Phân biệt lĩnh vực mà kinh nghiệm của người lớn tuổi có giá trị (quan hệ, tài chính, sức khỏe) và lĩnh vực đã thay đổi (công nghệ, nghề nghiệp mới).
+idea: Kinh nghiệm sống: quản lý tiền, xử lý xung đột.
+idea: Thế giới thay đổi: nghề mới, công nghệ.
+idea: Lắng nghe nhưng tự quyết định.
+persp: Người lớn tuổi đôi khi áp đặt.
+persp: Người trẻ đôi khi bỏ qua bài học đáng giá.
+frame: Distinguish → Example → Example → Conclusion
+plan: Nhận định | Lắng nghe, chọn lọc.
+plan: Lĩnh vực có giá trị | Tiền bạc, quan hệ.
+plan: Lĩnh vực đã thay đổi | Nghề nghiệp, công nghệ.
+plan: Kết luận | Hiểu lý do đằng sau lời khuyên.
+counter: Có người nói người lớn luôn đúng; nhưng nhiều lời khuyên dựa trên một thế giới đã khác.
+ans:
+I think they should listen carefully, but not follow it blindly. || Tôi nghĩ họ nên lắng nghe cẩn thận, nhưng không làm theo một cách mù quáng.
+Some advice is [[timeless]]. || Có những lời khuyên vượt thời gian.
+My grandmother always said "never spend money you haven't earned yet", and that's just as true today, when it's so easy to buy things on credit. || Bà tôi luôn nói "đừng bao giờ tiêu số tiền mà mình chưa kiếm được", và điều đó vẫn đúng như vậy ngày nay, khi mua đồ trả góp quá dễ dàng.
+Older people also have a lot of wisdom about relationships and dealing with difficult times, simply because they've [[been through]] more. || Người lớn tuổi cũng có nhiều sự khôn ngoan về các mối quan hệ và cách vượt qua thời kỳ khó khăn, đơn giản vì họ đã trải qua nhiều hơn.
+On the other hand, advice about careers can be [[out of date]]. || Mặt khác, lời khuyên về nghề nghiệp có thể đã lỗi thời.
+Many parents still push their children towards a few "safe" professions, even though jobs like data analysis or content creation didn't exist when they were young. || Nhiều cha mẹ vẫn hướng con cái vào một vài nghề "an toàn", dù những công việc như phân tích dữ liệu hay sáng tạo nội dung chưa hề tồn tại khi họ còn trẻ.
+So the best approach is to understand the [[reasoning behind]] the advice – the values usually still apply, even if the specific details don't. || Vì vậy cách tốt nhất là hiểu lập luận đằng sau lời khuyên – các giá trị thường vẫn áp dụng được, dù chi tiết cụ thể thì không.
+why: Câu trả lời có quan điểm cân bằng ngay câu đầu, phân biệt hai lĩnh vực với ví dụ cá nhân (lời bà dặn) và xã hội (nghề mới), kết luận bằng ý tưởng tinh tế (giá trị vs chi tiết).
+gram: just as true today, when + mệnh đề | Vẫn đúng trong hoàn cảnh hiện tại. | The rule is just as useful today, when everyone is online.
+gram: even if + S + don't | Rút gọn để tránh lặp. | The ideas still work, even if the tools don't.
+alt: follow it blindly => obey without thinking
+alt: been through more => had more experience
+mis: Trả lời tuyệt đối "young people must obey older people".
+mis: Nói "an advice" – "advice" không đếm được: "a piece of advice".
+prac: Trả lời "Should children always listen to their teachers?" phân biệt lĩnh vực và kết luận về lý do đằng sau.
+
+### P3 p3-gen-tech-gap-01
+topic: generations
+qtype: solution
+q: How can older people be helped to keep up with new technology?
+vi: Làm thế nào để giúp người lớn tuổi theo kịp công nghệ mới?
+ask: Câu hỏi giải pháp. Nêu khó khăn (thiết kế phức tạp, sợ sai, lừa đảo) và giải pháp (lớp học cộng đồng, con cháu hướng dẫn kiên nhẫn, thiết kế đơn giản, dịch vụ trực tiếp).
+idea: Lớp học miễn phí ở phường, thư viện.
+idea: Học sinh tình nguyện dạy người già.
+idea: Ứng dụng có chế độ chữ lớn, giao diện đơn giản.
+persp: Không nên bắt buộc mọi dịch vụ phải trực tuyến.
+persp: Người già sợ bị lừa đảo nên ngại dùng.
+frame: Barrier → Solution → Solution → Safeguard
+plan: Rào cản | Sợ sai, thiết kế khó.
+plan: Giải pháp 1 | Lớp học cộng đồng, tình nguyện viên.
+plan: Giải pháp 2 | Thiết kế đơn giản.
+plan: Bảo vệ | Giữ lựa chọn không trực tuyến.
+counter: Có người cho rằng người già nên tự học; nhưng nhiều người chưa từng dùng máy tính khi đi làm.
+ans:
+The first thing to understand is that the main barrier often isn't ability but confidence. || Điều đầu tiên cần hiểu là rào cản chính thường không phải là khả năng mà là sự tự tin.
+Many older people are afraid of pressing the wrong button or being [[scammed]], so they avoid trying. || Nhiều người lớn tuổi sợ bấm nhầm nút hoặc bị lừa, nên họ tránh không thử.
+Patient, [[step-by-step]] teaching makes a huge difference. || Việc hướng dẫn kiên nhẫn, từng bước một tạo ra khác biệt rất lớn.
+Community centres and libraries could run small classes, and schools could set up [[volunteer]] programmes where teenagers teach elderly residents to video-call their grandchildren or pay bills by phone. || Các trung tâm cộng đồng và thư viện có thể tổ chức lớp học nhỏ, và trường học có thể lập chương trình tình nguyện trong đó thanh thiếu niên dạy người cao tuổi gọi video cho cháu hay thanh toán hóa đơn bằng điện thoại.
+That benefits both generations. || Điều đó có lợi cho cả hai thế hệ.
+Technology companies also have a role: apps should have large text, simple menus and fewer [[pop-ups]]. || Các công ty công nghệ cũng có vai trò: ứng dụng nên có chữ lớn, menu đơn giản và ít cửa sổ bật lên hơn.
+Finally, I think essential services like banking and healthcare should keep an offline option, so that nobody is excluded simply because they can't use a smartphone. || Cuối cùng, tôi nghĩ các dịch vụ thiết yếu như ngân hàng và y tế nên giữ lựa chọn không trực tuyến, để không ai bị loại trừ chỉ vì không dùng được điện thoại thông minh.
+why: Câu trả lời xác định đúng rào cản (sự tự tin, không phải khả năng), đề xuất giải pháp có lợi cho cả hai thế hệ, nêu trách nhiệm của doanh nghiệp, và một biện pháp bảo vệ quyền lợi – lập luận nhân văn và thực tế.
+gram: The first thing to understand is that + mệnh đề | Mở đầu bằng nhận định nền tảng. | The first thing to understand is that every child is different.
+gram: so that nobody is + V3 + simply because + mệnh đề | Mục đích + lý do phủ định. | Prices should be clear so that nobody is cheated simply because they're a tourist.
+alt: makes a huge difference => helps enormously
+alt: an offline option => a non-digital alternative
+mis: Nói "old people can't learn technology" – định kiến.
+mis: Dùng "teach for the elderly" – đúng là "teach the elderly".
+prac: Trả lời "How can young people be helped to manage money better?" với rào cản thật sự, hai giải pháp và một biện pháp bảo vệ.
+
+### P3 p3-gen-living-together-01
+topic: generations
+qtype: compare
+q: What are the advantages and disadvantages of several generations living together?
+vi: Ưu điểm và nhược điểm của việc nhiều thế hệ sống chung là gì?
+ask: Câu hỏi so sánh hai mặt. Lợi ích (chăm sóc lẫn nhau, tiết kiệm, truyền thống) và bất lợi (thiếu riêng tư, xung đột quan điểm nuôi dạy con).
+idea: Ông bà trông cháu, con cái chăm sóc cha mẹ già.
+idea: Tiết kiệm tiền nhà, chia sẻ chi phí.
+idea: Xung đột: cách nuôi dạy trẻ, thiếu không gian riêng.
+persp: Ở Việt Nam đây là truyền thống, ở phương Tây ít phổ biến hơn.
+persp: Nhà chật ở thành phố làm tăng căng thẳng.
+frame: Advantages → Disadvantages → Condition
+plan: Ưu điểm 1 | Hỗ trợ lẫn nhau.
+plan: Ưu điểm 2 | Kinh tế, truyền thống.
+plan: Nhược điểm | Riêng tư, xung đột nuôi dạy.
+plan: Điều kiện | Không gian riêng, tôn trọng.
+counter: Có người cho rằng sống riêng mới tốt; nhưng nhiều gia đình sống chung rất hạnh phúc nếu có ranh giới rõ ràng.
+ans:
+The biggest advantage is [[mutual support]]. || Ưu điểm lớn nhất là sự hỗ trợ lẫn nhau.
+Grandparents can look after the children while the parents work, and in return, the younger adults are there to care for the grandparents as they get older. || Ông bà có thể trông cháu khi bố mẹ đi làm, và đổi lại, những người con trưởng thành ở đó để chăm sóc ông bà khi họ già đi.
+It's also cheaper, since the family shares one home and the bills, and children grow up hearing family stories and learning traditions first-hand. || Nó cũng rẻ hơn, vì cả gia đình dùng chung một ngôi nhà và các hóa đơn, và trẻ em lớn lên được nghe chuyện gia đình và học các truyền thống một cách trực tiếp.
+On the other hand, there's very little [[privacy]], especially in small city houses. || Mặt khác, có rất ít sự riêng tư, nhất là trong những ngôi nhà nhỏ ở thành phố.
+And disagreements about [[parenting]] are common – grandparents might spoil the children or criticise the way the parents raise them. || Và bất đồng về cách nuôi dạy con là phổ biến – ông bà có thể nuông chiều cháu hoặc chỉ trích cách bố mẹ nuôi dạy con.
+I think it works best when everyone has at least some private space and the family agrees on clear [[boundaries]]. || Tôi nghĩ mô hình này hiệu quả nhất khi mọi người đều có ít nhất một không gian riêng và gia đình thống nhất những ranh giới rõ ràng.
+why: Câu trả lời phát triển ưu điểm thành chuỗi trao đổi qua lại ("in return"), thêm lợi ích kinh tế và văn hóa, nêu hai bất lợi cụ thể, và kết thúc bằng điều kiện thành công – rõ ràng và thực tế.
+gram: in return, ... | Đổi lại. | She helped me, and in return I cooked dinner.
+gram: grow up + V-ing | Lớn lên trong khi làm gì. | Children grow up speaking two languages.
+alt: first-hand => directly
+alt: spoil => give children too much
+mis: Nói "living together has many good points" mà không cụ thể.
+mis: Dùng "three generation" – cần số nhiều: "three generations".
+prac: Trả lời "What are the advantages and disadvantages of sharing a flat with friends?" với ưu – nhược điểm và điều kiện thành công.
+
+### P3 p3-gen-respect-01
+topic: generations
+qtype: compare
+q: Do young people today show less respect to older people than in the past?
+vi: Người trẻ ngày nay có ít tôn trọng người lớn tuổi hơn trước không?
+ask: Câu hỏi so sánh có thể gây tranh cãi. Phân biệt hình thức thể hiện sự tôn trọng (nghi thức) và bản chất; tránh khái quát hóa.
+idea: Hình thức thay đổi: ít khoanh tay chào, xưng hô thân mật hơn.
+idea: Người trẻ thẳng thắn bày tỏ ý kiến hơn – có thể bị coi là thiếu tôn trọng.
+idea: Nhưng vẫn chăm sóc ông bà, nhường chỗ trên xe buýt.
+persp: Xã hội cởi mở hơn khuyến khích tranh luận.
+persp: Ít thời gian bên ông bà vì sống xa.
+frame: Distinguish form vs substance → Example → Conclusion
+plan: Nhận định | Hình thức thay đổi, bản chất ít đổi.
+plan: Hình thức | Nghi thức đơn giản hơn.
+plan: Thẳng thắn | Hay bị hiểu nhầm.
+plan: Bản chất | Vẫn quan tâm, chăm sóc.
+counter: Có người nói người trẻ hỗn hơn; nhưng đó thường là sự khác biệt về phong cách giao tiếp.
+ans:
+I think the way respect is shown has changed more than the respect itself. || Tôi nghĩ cách thể hiện sự tôn trọng đã thay đổi nhiều hơn bản thân sự tôn trọng.
+In the past, young people in Vietnam were expected to follow strict [[etiquette]] – bowing slightly, never interrupting, always agreeing in public. || Ngày trước, người trẻ ở Việt Nam được kỳ vọng tuân theo phép tắc nghiêm ngặt – hơi cúi chào, không bao giờ ngắt lời, luôn đồng ý trước mặt người khác.
+Today, they're more [[outspoken]]; they might politely disagree with a grandparent at the dinner table, which some older people see as rude. || Ngày nay, họ thẳng thắn hơn; họ có thể lịch sự phản đối ông bà ngay trên bàn ăn, điều mà một số người lớn tuổi coi là vô lễ.
+But in my experience, most young people still care deeply about their elders – they give up their seats on the bus, visit their grandparents at Tet and look after them when they're ill. || Nhưng theo kinh nghiệm của tôi, hầu hết người trẻ vẫn rất quan tâm đến người lớn tuổi – họ nhường ghế trên xe buýt, về thăm ông bà dịp Tết và chăm sóc ông bà khi ốm đau.
+So I'd say it's less about [[obedience]] and more about [[genuine]] care now, which isn't necessarily a bad thing. || Vì vậy tôi cho rằng bây giờ vấn đề nằm ít ở sự vâng lời và nhiều hơn ở sự quan tâm thực lòng, điều không hẳn là xấu.
+why: Câu trả lời đưa ra sự phân biệt then chốt (cách thể hiện vs bản chất), minh họa bằng so sánh phép tắc xưa – nay rất cụ thể, đưa bằng chứng về sự quan tâm thực tế, và kết luận tinh tế về sự chuyển dịch giá trị.
+gram: the way X is shown has changed more than X itself | So sánh hình thức và bản chất. | The way we shop has changed more than what we buy.
+gram: less about X and more about Y | Chuyển trọng tâm. | Success is less about luck and more about effort.
+alt: outspoken => direct / willing to say what they think
+alt: obedience => doing what you are told
+mis: Khái quát "young people today are rude".
+mis: Nói "respect to older people" – tự nhiên hơn: "respect for older people".
+prac: Trả lời "Are people today less polite than in the past?" phân biệt hình thức và bản chất, có ví dụ và kết luận.

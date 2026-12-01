@@ -1,0 +1,502 @@
+### P1 p1-clothes-01
+topic: clothes
+q: What kind of clothes do you usually wear?
+vi: Bạn thường mặc loại quần áo nào?
+ask: Mô tả phong cách thường ngày, có thể phân biệt khi đi làm/đi học và cuối tuần.
+idea: Thoải mái: áo phông, quần jean.
+idea: Đi làm: sơ mi, trang phục lịch sự.
+dir: Thoải mái | Mostly casual clothes.
+dir: Hai phong cách | It depends on whether I'm working.
+plan: Phong cách chính | Nêu.
+plan: Phân biệt hoàn cảnh | Ví dụ.
+ans:
+On weekdays I have to [[dress smartly]] for work, so I usually wear a shirt and trousers. || Ngày thường tôi phải ăn mặc lịch sự để đi làm, nên tôi thường mặc áo sơ mi và quần âu.
+But at weekends I [[live in]] jeans and T-shirts, because comfort is my top priority. || Nhưng cuối tuần tôi gần như chỉ mặc quần jean và áo phông, vì sự thoải mái là ưu tiên hàng đầu của tôi.
+I'm not really into fashion, so I tend to stick to simple colours like white, black and navy. || Tôi không thực sự quan tâm đến thời trang, nên tôi có xu hướng chọn những màu đơn giản như trắng, đen và xanh hải quân.
+why: Phân biệt hai hoàn cảnh, dùng cụm từ tự nhiên ("live in jeans") và thêm chi tiết về màu sắc làm câu trả lời cụ thể.
+gram: stick to + N | Giữ nguyên, trung thành với lựa chọn. | I stick to the same brand of coffee.
+alt: dress smartly => dress formally / look professional
+mis: Nói "I wear clothes casual" – sai trật tự: "casual clothes".
+prac: Mô tả cách bạn ăn mặc khi đi học và khi đi chơi, dùng "live in" và "stick to".
+
+### P1 p1-clothes-02
+topic: clothes
+q: Do you care about fashion?
+vi: Bạn có quan tâm đến thời trang không?
+ask: Thái độ với thời trang + lý do; có thể nói về xu hướng thời trang bền vững.
+idea: Quan tâm: thể hiện cá tính, theo dõi xu hướng.
+idea: Không: tốn tiền, chạy theo xu hướng lãng phí.
+dir: Không nhiều | Not much – I prefer classic styles.
+dir: Có | Yes, I follow a few fashion accounts.
+plan: Thái độ | Nêu.
+plan: Lý do | Cụ thể.
+ans:
+Not really. || Không thật sự.
+I think trends change so quickly that trying to [[keep up with]] them is expensive and quite wasteful. || Tôi nghĩ xu hướng thay đổi nhanh đến mức cố theo kịp chúng vừa tốn kém vừa khá lãng phí.
+I'd rather buy a few good-quality basics that I can wear for years, which is also better for the environment than buying [[fast fashion]]. || Tôi thà mua vài món cơ bản chất lượng tốt mặc được nhiều năm, điều đó cũng tốt cho môi trường hơn so với mua thời trang nhanh.
+why: Lý do cá nhân (tốn kém) kết hợp lý do xã hội (môi trường), dùng thuật ngữ "fast fashion" chính xác.
+gram: I'd rather + V + than + V | Ưu tiên lựa chọn. | I'd rather walk than wait for the bus.
+alt: good-quality basics => simple, durable clothes
+mis: Nói "I don't care fashion" – thiếu "about".
+prac: Trả lời "Do you care about the latest technology?" với lý do cá nhân và lý do xã hội.
+
+### P1 p1-clothes-03
+topic: clothes
+q: Do you ever wear traditional clothes?
+vi: Bạn có bao giờ mặc trang phục truyền thống không?
+ask: Nêu dịp mặc, loại trang phục, cảm nhận.
+idea: Áo dài dịp Tết, đám cưới, lễ tốt nghiệp.
+idea: Cảm nhận: tự hào, trang trọng.
+dir: Dịp đặc biệt | Only on special occasions like Tet.
+dir: Ở trường | We wore áo dài every Monday in high school.
+plan: Có/khi nào | Dịp.
+plan: Cảm nhận | Ý nghĩa.
+ans:
+Only on special occasions. || Chỉ vào những dịp đặc biệt.
+I wear an áo dài at Tet and at weddings, and I wore one for my graduation photos too. || Tôi mặc áo dài vào dịp Tết và đám cưới, và tôi cũng mặc trong buổi chụp ảnh tốt nghiệp.
+It's not very [[practical]] for everyday life, but whenever I put it on I feel quite [[elegant]] and [[proud of my heritage]]. || Nó không tiện lắm cho cuộc sống hằng ngày, nhưng mỗi khi mặc vào tôi cảm thấy khá thanh lịch và tự hào về di sản của mình.
+why: Dịp cụ thể, đối lập "not practical... but..." và cảm xúc văn hóa sâu sắc.
+gram: whenever + mệnh đề | Mỗi khi. | Whenever I hear this song, I think of my mum.
+alt: elegant => graceful / smart
+mis: Nói "traditional clothes of Vietnam is áo dài" – chủ ngữ số nhiều cần "are", hoặc nói "Vietnam's traditional dress is the áo dài".
+prac: Trả lời về một phong tục truyền thống bạn tham gia, dùng "whenever" và một cảm xúc.
+
+### P1 p1-clothes-04
+topic: clothes
+q: Where do you usually buy your clothes?
+vi: Bạn thường mua quần áo ở đâu?
+ask: Nơi mua + lý do; có thể so sánh online và cửa hàng.
+idea: Online: tiện, rẻ; nhưng sai size.
+idea: Cửa hàng/chợ: thử đồ, mặc cả; đồ cũ (second-hand).
+dir: Online | Mostly online.
+dir: Đồ cũ | I've started buying second-hand clothes.
+plan: Nơi mua | Nêu.
+plan: Lý do/so sánh | Chi tiết.
+ans:
+These days I buy quite a lot of [[second-hand]] clothes from small vintage shops in my city. || Ngày nay tôi mua khá nhiều quần áo cũ từ những cửa hàng đồ vintage nhỏ trong thành phố.
+They're much cheaper than new clothes, and you can sometimes find really unique pieces that nobody else has. || Chúng rẻ hơn nhiều so với đồ mới, và đôi khi bạn có thể tìm được những món thực sự độc đáo mà không ai khác có.
+I avoid buying clothes online because I can never be sure if something will [[fit]] properly. || Tôi tránh mua quần áo online vì tôi không bao giờ chắc món đồ có vừa không.
+why: Lựa chọn có xu hướng mới (đồ cũ), hai lý do và một lý do tránh mua online – thông tin đầy đủ.
+gram: something that nobody else has | Mệnh đề quan hệ với đại từ phủ định. | a skill that few people have
+alt: unique pieces => one-of-a-kind items
+mis: Nói "the clothes is fit me" – đúng là "the clothes fit me".
+prac: Trả lời "Where do you usually buy books?" với hai lý do và một nơi bạn tránh.
+
+### P1 p1-clothes-05
+topic: clothes
+q: Did you wear a uniform at school?
+vi: Hồi đi học bạn có mặc đồng phục không?
+ask: Quá khứ; mô tả đồng phục và cảm nhận về đồng phục (ưu/nhược).
+idea: Áo trắng quần xanh, áo dài thứ Hai.
+idea: Ưu: bình đẳng, không phải chọn đồ; Nhược: nóng, không thể hiện cá tính.
+dir: Có | Yes, a white shirt and blue trousers.
+dir: Cảm nhận | I didn't like it then, but now I see the point.
+plan: Mô tả | Quá khứ.
+plan: Cảm nhận | Ưu/nhược.
+ans:
+Yes, we wore white shirts and dark blue trousers, and the girls wore áo dài on Mondays. || Có, chúng tôi mặc áo sơ mi trắng và quần xanh đậm, còn các bạn nữ mặc áo dài vào thứ Hai.
+I didn't like it much at the time, because it was hot and boring. || Hồi đó tôi không thích lắm, vì nó nóng và nhàm chán.
+But looking back, I can [[see the point]] – it saved time every morning and stopped students from [[competing over]] expensive brands. || Nhưng nhìn lại, tôi có thể hiểu được mục đích – nó tiết kiệm thời gian mỗi sáng và ngăn học sinh ganh đua nhau về hàng hiệu đắt tiền.
+why: Đối lập cảm nhận "khi đó" và "bây giờ" thể hiện sự trưởng thành trong suy nghĩ; hai lợi ích cụ thể.
+gram: stop + O + from + V-ing | Ngăn ai làm gì. | The rule stops students from using phones in class.
+alt: see the point => understand why it exists
+mis: Nói "We must wear uniform" khi kể quá khứ – dùng "had to".
+prac: Kể về một quy định ở trường bạn từng không thích nhưng nay thấy hợp lý.
+
+### P1 p1-clothes-06
+topic: clothes
+q: Do you think people judge others by their clothes?
+vi: Bạn có nghĩ mọi người đánh giá người khác qua quần áo không?
+ask: Nhận xét xã hội – ví dụ (phỏng vấn, cửa hàng sang) và quan điểm cá nhân.
+idea: Có: ấn tượng đầu tiên, phỏng vấn, nhân viên bán hàng.
+idea: Không nên: quần áo không phản ánh tính cách.
+dir: Có | Unfortunately, yes – first impressions matter.
+dir: Tùy | Some people do, others don't.
+plan: Nhận định | Có.
+plan: Ví dụ + quan điểm | Cụ thể.
+ans:
+Unfortunately, yes, especially when they [[first meet]] someone. || Tiếc là có, đặc biệt là khi họ mới gặp ai đó.
+In a job interview, for example, someone who is [[well dressed]] usually makes a better [[first impression]], even if their answers are similar. || Ví dụ trong một buổi phỏng vấn xin việc, người ăn mặc chỉn chu thường tạo ấn tượng đầu tiên tốt hơn, dù câu trả lời có tương tự.
+I don't think it's fair, but I understand why it happens – clothes are the first thing we see. || Tôi không nghĩ điều đó công bằng, nhưng tôi hiểu vì sao nó xảy ra – quần áo là thứ đầu tiên chúng ta nhìn thấy.
+why: Câu trả lời có ví dụ cụ thể (phỏng vấn) và quan điểm cân bằng (không công bằng nhưng dễ hiểu).
+gram: even if + mệnh đề | Ngay cả khi. | I'll go even if it rains.
+alt: makes a better first impression => creates a better impression
+mis: Nói "people judge others through their clothes" – giới từ tự nhiên hơn là "by".
+prac: Trả lời "Do people judge others by their accent?" với ví dụ và quan điểm cân bằng.
+
+### P1 p1-photo-01
+topic: photography
+q: Do you like taking photos?
+vi: Bạn có thích chụp ảnh không?
+ask: Thích hay không, chụp gì, bằng gì.
+idea: Chụp phong cảnh, đồ ăn, bạn bè; bằng điện thoại.
+idea: Không: thích tận hưởng khoảnh khắc hơn.
+dir: Có | I love taking photos of landscapes.
+dir: Không nhiều | I prefer to enjoy the moment.
+plan: Thái độ | Nêu.
+plan: Chụp gì, vì sao | Chi tiết.
+ans:
+Yes, I do, although I only use my phone. || Có, mặc dù tôi chỉ dùng điện thoại.
+I mostly take photos of [[landscapes]] when I travel, and I like playing around with the light early in the morning or just before sunset. || Tôi chủ yếu chụp phong cảnh khi đi du lịch, và tôi thích thử nghiệm với ánh sáng vào sáng sớm hoặc ngay trước hoàng hôn.
+I'm not very good at taking photos of people, though – my friends always say I [[cut off]] their heads! || Tuy nhiên, tôi không giỏi chụp người lắm – bạn bè tôi luôn nói tôi cắt mất đầu họ!
+why: Chi tiết về chủ đề và kỹ thuật (ánh sáng sáng sớm), kết thúc bằng một chi tiết hài hước tự trào.
+gram: play around with + N | Thử nghiệm, nghịch với. | I like playing around with new recipes.
+alt: landscapes => scenery / nature
+mis: Nói "I like to take a photo" khi nói sở thích chung – dùng số nhiều "taking photos".
+prac: Trả lời "Do you like drawing?" với chủ đề, kỹ thuật và một chi tiết hài hước.
+
+### P1 p1-photo-02
+topic: photography
+q: Do you prefer taking photos or being in photos?
+vi: Bạn thích chụp ảnh hay được chụp hơn?
+ask: Lựa chọn + lý do tính cách.
+idea: Chụp: thích sáng tạo, ngại ống kính.
+idea: Được chụp: thích lưu lại kỷ niệm của bản thân.
+dir: Chụp | Taking them – I'm camera-shy.
+dir: Được chụp | Being in them, for the memories.
+plan: Lựa chọn | Nêu.
+plan: Lý do | Tính cách.
+ans:
+Definitely taking them. || Chắc chắn là chụp ảnh.
+I'm quite [[camera-shy]], and I never know what to do with my hands when someone points a camera at me. || Tôi khá ngại ống kính, và tôi không bao giờ biết làm gì với đôi tay khi ai đó chĩa máy ảnh vào mình.
+Being behind the camera feels more natural, and I enjoy [[capturing]] other people's expressions when they're not posing. || Đứng sau máy ảnh cảm thấy tự nhiên hơn, và tôi thích ghi lại biểu cảm của người khác khi họ không tạo dáng.
+why: Tính từ chính xác (camera-shy), chi tiết hài hước cụ thể và lý do tích cực cho lựa chọn.
+gram: V-ing làm chủ ngữ (Being behind the camera) | Danh động từ làm chủ ngữ. | Being on stage makes me nervous.
+alt: camera-shy => don't like having my photo taken
+mis: Nói "I prefer take photos than being in photos" – sai dạng: "prefer taking photos to being in them".
+prac: Trả lời "Do you prefer giving presentations or listening to them?" với lý do tính cách.
+
+### P1 p1-photo-03
+topic: photography
+q: How do you keep your photos?
+vi: Bạn lưu giữ ảnh của mình như thế nào?
+ask: Cách lưu trữ (điện thoại, đám mây, in ảnh, album) và thói quen sắp xếp.
+idea: Lưu trên điện thoại/đám mây; ít khi in.
+idea: Gia đình còn giữ album in.
+dir: Kỹ thuật số | Mostly on my phone and in the cloud.
+dir: In ra | I still print my favourites.
+plan: Cách lưu | Nêu.
+plan: Nhận xét | So sánh với ảnh in.
+ans:
+Mostly on my phone, with an automatic [[backup]] to cloud storage, so I don't lose them if my phone breaks. || Chủ yếu trên điện thoại, có tự động sao lưu lên bộ nhớ đám mây, để không bị mất nếu điện thoại hỏng.
+The problem is that I have thousands of photos and I almost never look at them. || Vấn đề là tôi có hàng nghìn bức ảnh và hầu như không bao giờ xem lại.
+My parents, on the other hand, keep [[printed photos]] in albums, and we actually [[flick through]] them together at Tet. || Ngược lại, bố mẹ tôi giữ ảnh in trong album, và chúng tôi thực sự cùng lật xem chúng vào dịp Tết.
+why: Câu trả lời có nghịch lý thú vị (nhiều ảnh nhưng không xem) và so sánh với thói quen thế hệ trước.
+gram: on the other hand (giữa câu) | Đối lập với người/ý trước. | My brother, on the other hand, hates sport.
+alt: flick through => look through / browse
+mis: Nói "I save my photos in my phone" – giới từ thường dùng: "on my phone".
+prac: Trả lời "How do you keep your important documents?" và so sánh với thế hệ trước.
+
+### P1 p1-photo-04
+topic: photography
+q: Is there a photo that is special to you?
+vi: Có bức ảnh nào đặc biệt với bạn không?
+ask: Mô tả một bức ảnh cụ thể: ai/cái gì trong ảnh, hoàn cảnh, ý nghĩa.
+idea: Ảnh gia đình cũ, ảnh tốt nghiệp, ảnh với ông bà.
+idea: Ý nghĩa: kỷ niệm, người đã mất.
+dir: Ảnh gia đình | An old black-and-white photo of my grandparents.
+dir: Ảnh tốt nghiệp | My graduation photo with my parents.
+plan: Bức ảnh | Mô tả.
+plan: Ý nghĩa | Vì sao đặc biệt.
+ans:
+Yes, there's a black-and-white photo of my grandparents on their wedding day, taken in the 1970s. || Có, có một bức ảnh đen trắng của ông bà tôi trong ngày cưới, chụp vào những năm 1970.
+They look so young and nervous, and my grandmother is wearing a simple áo dài that she made herself. || Ông bà trông rất trẻ và hồi hộp, và bà tôi mặc một chiếc áo dài giản dị do bà tự may.
+My grandfather [[passed away]] a few years ago, so the photo has become even more [[precious]] to our family. || Ông tôi mất vài năm trước, nên bức ảnh càng trở nên quý giá hơn với gia đình tôi.
+why: Mô tả chi tiết bức ảnh (đen trắng, trẻ, hồi hộp, áo dài tự may) và ý nghĩa cảm xúc – câu trả lời giàu hình ảnh.
+gram: N + taken in + thời gian | Phân từ quá khứ rút gọn mô tả bức ảnh. | a photo taken last summer
+alt: precious => meaningful / valuable to us
+mis: Nói "the photo is very special for me" – tự nhiên hơn: "special to me".
+prac: Mô tả một bức ảnh có ý nghĩa với bạn: ai, khi nào, chi tiết, ý nghĩa.
+
+### P1 p1-photo-05
+topic: photography
+q: Do you think people take too many photos nowadays?
+vi: Bạn có nghĩ ngày nay mọi người chụp quá nhiều ảnh không?
+ask: Nhận xét xu hướng – nguyên nhân (điện thoại, mạng xã hội) và hệ quả (không tận hưởng khoảnh khắc).
+idea: Có: chụp mọi bữa ăn, xem hòa nhạc qua màn hình.
+idea: Nhưng: lưu giữ kỷ niệm là tốt.
+dir: Có | Probably, yes.
+dir: Không hẳn | It's fine if it doesn't spoil the moment.
+plan: Nhận định | Có.
+plan: Ví dụ + cân bằng | Cụ thể.
+ans:
+Probably, yes. || Có lẽ là có.
+At concerts, I often see people watching the whole show through their [[phone screens]], which seems a bit sad to me, and they probably never watch those videos again. || Ở các buổi hòa nhạc, tôi thường thấy mọi người xem toàn bộ chương trình qua màn hình điện thoại, điều đó với tôi có vẻ hơi đáng buồn.
+Taking photos is fine, but not if it stops you from [[living in the moment]]. || Chụp ảnh thì không sao, nhưng không nên để nó ngăn bạn sống trọn khoảnh khắc.
+why: Ví dụ hình ảnh rõ ràng (xem hòa nhạc qua màn hình) và quan điểm cân bằng.
+gram: not if + mệnh đề | Rút gọn "nhưng không phải nếu". | Coffee is fine, but not if you drink it at night.
+alt: seems a bit sad => is a shame
+mis: Nói "people take so much photos" – "photos" đếm được: "so many photos".
+prac: Trả lời "Do people spend too much time on their phones at meals?" với ví dụ và quan điểm cân bằng.
+
+### P1 p1-photo-06
+topic: photography
+q: Would you like to learn more about photography?
+vi: Bạn có muốn học thêm về nhiếp ảnh không?
+ask: Mong muốn – would like; học gì, học thế nào.
+idea: Học bố cục, ánh sáng, chỉnh ảnh; khóa online hoặc câu lạc bộ.
+idea: Không: chỉ cần điện thoại là đủ.
+dir: Có | I'd love to learn about composition.
+dir: Không | Not really – my phone is enough.
+plan: Có/không | Trả lời.
+plan: Học gì, thế nào | Cụ thể.
+ans:
+Yes, I'd love to take a short course one day. || Có, tôi rất muốn tham gia một khóa học ngắn vào một ngày nào đó.
+I'd especially like to learn about [[composition]] – how to arrange things in the frame so that a photo looks balanced. || Tôi đặc biệt muốn học về bố cục – cách sắp xếp mọi thứ trong khung hình để bức ảnh trông cân đối.
+Learning to [[edit]] photos properly would be useful too, because my photos often look a bit flat. || Học cách chỉnh sửa ảnh đúng cách cũng sẽ hữu ích, vì ảnh của tôi thường trông hơi nhạt.
+why: Mong muốn cụ thể với thuật ngữ nhiếp ảnh (composition, edit) có giải thích, và lý do thực tế.
+gram: so that + S + V | Mục đích. | I arrange the books so that they're easy to find.
+alt: look a bit flat => look dull / lack contrast
+mis: Nói "learn photography skill" – cần số nhiều "skills".
+prac: Trả lời "Would you like to learn to cook better?" với hai kỹ năng cụ thể.
+
+### P1 p1-animals-01
+topic: animals
+q: Do you like animals?
+vi: Bạn có thích động vật không?
+ask: Thích hay không, loài nào, lý do.
+idea: Chó mèo, động vật hoang dã, chim.
+idea: Không: dị ứng, sợ.
+dir: Có | I love dogs.
+dir: Thích từ xa | I like them, but from a distance!
+plan: Thái độ | Nêu.
+plan: Loài + lý do | Cụ thể.
+ans:
+Yes, especially dogs. || Có, đặc biệt là chó.
+I grew up with a [[loyal]] little dog called Mực, who used to wait for me at the gate every afternoon when I came home from school. || Tôi lớn lên cùng một chú chó nhỏ trung thành tên Mực, nó thường đợi tôi ở cổng mỗi chiều khi tôi đi học về.
+I'm a bit [[nervous around]] big animals, though, like cows or horses. || Tuy nhiên, tôi hơi sợ khi ở gần những con vật lớn, như bò hay ngựa.
+why: Kỷ niệm cụ thể (chú chó đợi ở cổng) và đối lập nhẹ nhàng – câu trả lời ấm áp, tự nhiên.
+gram: N + who used to + V | Mệnh đề quan hệ mô tả thói quen quá khứ (dùng "who" cho vật nuôi thân thiết là chấp nhận được). | my grandmother, who used to sing to me
+alt: nervous around => uncomfortable near / a bit scared of
+mis: Nói "I like animal" – cần số nhiều "animals".
+prac: Kể về một con vật bạn từng nuôi hoặc biết, dùng "used to".
+
+### P1 p1-animals-02
+topic: animals
+q: Have you ever had a pet?
+vi: Bạn đã từng nuôi thú cưng chưa?
+ask: Hiện tại hoàn thành + quá khứ đơn; loại thú cưng, trách nhiệm, kỷ niệm.
+idea: Chó, mèo, cá, chim, hamster.
+idea: Trách nhiệm: cho ăn, dắt đi dạo, đưa đi khám.
+dir: Có | Yes, a cat for ten years.
+dir: Chưa | Never, because our flat is too small.
+plan: Có/chưa | Trả lời.
+plan: Chi tiết | Kỷ niệm, trách nhiệm.
+ans:
+Yes, we have a cat called Bơ, who we [[adopted]] from an animal shelter about three years ago. || Có, chúng tôi có một con mèo tên Bơ, được nhận nuôi từ một trạm cứu hộ động vật khoảng ba năm trước.
+She was very shy at first and spent a week hiding under the sofa, but now she's completely [[spoiled]] and sleeps on my bed. || Ban đầu nó rất nhút nhát và trốn dưới ghế sofa cả tuần, nhưng giờ nó được nuông chiều hết mức và ngủ trên giường tôi.
+Looking after her has taught me to be more responsible. || Chăm sóc nó đã dạy tôi có trách nhiệm hơn.
+why: Câu chuyện có nguồn gốc (nhận nuôi), sự thay đổi (nhút nhát → được chiều) và bài học – ba câu nhưng trọn vẹn.
+gram: adopt + N + from + nơi | Nhận nuôi. | They adopted a dog from a rescue centre.
+alt: completely spoiled => treated like a queen
+mis: Nói "I have a cat since 3 years" – đúng là "I've had a cat for three years".
+prac: Kể về thú cưng của bạn hoặc người quen, có một thay đổi theo thời gian.
+
+### P1 p1-animals-03
+topic: animals
+q: What animals are popular in your country?
+vi: Những loài vật nào phổ biến ở nước bạn?
+ask: Thú cưng phổ biến + động vật có ý nghĩa văn hóa (trâu, rồng trong truyền thuyết...).
+idea: Thú cưng: chó, mèo, cá cảnh, chim.
+idea: Văn hóa: trâu (nông nghiệp), 12 con giáp.
+dir: Thú cưng | Dogs and cats, as everywhere.
+dir: Văn hóa | Buffaloes have a special place in our culture.
+plan: Thú cưng | Nêu.
+plan: Văn hóa | Ví dụ.
+ans:
+As pets, dogs and cats are the most popular, and keeping songbirds is a traditional hobby among older men. || Về thú cưng, chó và mèo phổ biến nhất, và nuôi chim cảnh là thú vui truyền thống của các ông lớn tuổi.
+Culturally, the water buffalo is really important, because it was [[essential]] for growing rice for centuries. || Về văn hóa, con trâu thực sự quan trọng, vì nó đã thiết yếu cho việc trồng lúa trong nhiều thế kỷ.
+It appears in lots of folk songs and paintings as a [[symbol]] of hard work. || Nó xuất hiện trong nhiều bài hát dân gian và tranh vẽ như một biểu tượng của sự cần cù.
+why: Hai góc nhìn (thú cưng – văn hóa), có chi tiết văn hóa sâu sắc (trâu và lúa nước) – thể hiện hiểu biết.
+gram: appear in + N + as + N | Xuất hiện với vai trò. | The dragon appears in many legends as a symbol of power.
+alt: symbol of hard work => represents hard work
+mis: Nói "buffalo is symbol of Vietnam" – thiếu mạo từ.
+prac: Trả lời "What flowers are popular in your country?" với hai góc nhìn: đời sống và văn hóa.
+
+### P1 p1-animals-04
+topic: animals
+q: Have you ever been to a zoo?
+vi: Bạn đã từng đến sở thú chưa?
+ask: Kinh nghiệm + cảm nhận; có thể bày tỏ quan điểm về điều kiện nuôi nhốt.
+idea: Đi với trường/gia đình hồi nhỏ.
+idea: Cảm nhận: vui nhưng thương động vật bị nhốt.
+dir: Có – vui | Yes, it was exciting as a child.
+dir: Có – băn khoăn | Yes, but I felt sorry for the animals.
+plan: Kinh nghiệm | Khi nào, với ai.
+plan: Cảm nhận | Hai chiều.
+ans:
+Yes, I went to the zoo in Saigon quite a few times as a child. || Có, hồi nhỏ tôi đến Thảo Cầm Viên ở Sài Gòn khá nhiều lần.
+I loved seeing the elephants and the giraffes back then. || Hồi đó tôi rất thích ngắm voi và hươu cao cổ.
+But when I went back last year, I felt a bit sorry for some of the animals, because their [[enclosures]] looked quite small, so I'd rather see animals in a [[wildlife sanctuary]] now. || Nhưng khi quay lại năm ngoái, tôi thấy hơi thương một số con vật, vì chuồng của chúng trông khá chật, nên giờ tôi thích xem động vật ở khu bảo tồn hoang dã hơn.
+why: Đối lập cảm nhận trẻ con và người lớn, từ vựng chính xác (enclosures, wildlife sanctuary), thể hiện quan điểm.
+gram: back then | "Hồi đó" – nhấn mạnh quá khứ. | Back then, few people had cars.
+alt: felt sorry for => felt bad for / pitied
+mis: Nói "I went to zoo" – thiếu "the".
+prac: Kể về một nơi bạn từng đến hồi nhỏ và quay lại khi lớn, so sánh cảm nhận.
+
+### P1 p1-animals-05
+topic: animals
+q: Do you think people should keep pets in apartments?
+vi: Bạn có nghĩ mọi người nên nuôi thú cưng trong căn hộ không?
+ask: Quan điểm có điều kiện – loại thú cưng, trách nhiệm, hàng xóm.
+idea: Được: mèo, cá – ít không gian.
+idea: Không nên: chó lớn cần vận động; tiếng ồn làm phiền hàng xóm.
+dir: Tùy loài | It depends on the animal.
+dir: Có | Yes, if owners are responsible.
+plan: Quan điểm | Có điều kiện.
+plan: Ví dụ | Loài phù hợp và không.
+ans:
+It depends on the animal. || Còn tùy vào con vật.
+Cats and fish are fine, because they don't need much space and they're usually quiet. || Mèo và cá thì ổn, vì chúng không cần nhiều không gian và thường yên tĩnh.
+But I don't think it's fair to keep a big, [[energetic]] dog in a small flat all day, and barking can really [[annoy the neighbours]]. || Nhưng tôi không nghĩ việc nuôi một con chó to, năng động trong căn hộ nhỏ cả ngày là công bằng, và tiếng sủa có thể thực sự làm phiền hàng xóm.
+why: Phân loại theo loài với lý do cho cả con vật (công bằng) và con người (hàng xóm) – suy nghĩ đa chiều.
+gram: it's (not) fair to + V | Bày tỏ quan điểm đạo đức. | It's not fair to blame children for this.
+alt: annoy the neighbours => disturb the people next door
+mis: Nói "raise pets in apartment" – thường dùng "keep pets", và cần mạo từ "an apartment".
+prac: Trả lời "Should people keep pets in the city?" phân loại theo loài và nêu lý do hai phía.
+
+### P1 p1-animals-06
+topic: animals
+q: Are there any animals you are afraid of?
+vi: Có con vật nào bạn sợ không?
+ask: Nêu con vật, lý do (trải nghiệm, bản năng) và mức độ sợ.
+idea: Rắn, nhện, gián, chó dữ.
+idea: Nguồn gốc nỗi sợ: bị cắn, phim ảnh.
+dir: Rắn | Snakes, definitely.
+dir: Gián | Cockroaches, which is embarrassing.
+plan: Con vật | Nêu.
+plan: Lý do | Trải nghiệm.
+ans:
+I'm terrified of cockroaches, which is quite embarrassing because they're harmless. || Tôi cực kỳ sợ gián, điều này khá xấu hổ vì chúng vô hại.
+It started when one flew into my face when I was about eight, and I've been [[scared of]] them ever since. || Nó bắt đầu khi một con bay vào mặt tôi lúc khoảng tám tuổi, và tôi sợ chúng từ đó đến nay.
+If I see one in the kitchen, I just leave the room and call my brother to [[deal with]] it. || Nếu thấy một con trong bếp, tôi chỉ rời khỏi phòng và gọi anh trai đến xử lý.
+why: Câu trả lời thành thật, hài hước, có nguồn gốc nỗi sợ (hiện tại hoàn thành "ever since") và phản ứng cụ thể.
+gram: have been + adj + ever since | Trạng thái kéo dài từ một sự kiện quá khứ. | I've been interested in cars ever since I was a child.
+alt: terrified of => really scared of / afraid of
+mis: Nói "I'm scary of cockroaches" – "scary" mô tả thứ gây sợ; người sợ là "scared".
+prac: Kể về một nỗi sợ của bạn, dùng "ever since" và một phản ứng cụ thể.
+
+### P1 p1-plants-01
+topic: plants
+q: Do you have any plants at home?
+vi: Nhà bạn có trồng cây không?
+ask: Có/không, loại cây, ai chăm, cảm nhận.
+idea: Cây cảnh trong nhà, chậu hoa ban công, rau thơm.
+idea: Không: không có thời gian, cây hay chết.
+dir: Có | Yes, a few on my balcony.
+dir: Không | No, I kill every plant I buy.
+plan: Có/không | Trả lời.
+plan: Chi tiết | Loại cây, chăm sóc.
+ans:
+Yes, I have a few small plants on my balcony, mainly herbs like basil and mint. || Có, tôi có vài chậu cây nhỏ ngoài ban công, chủ yếu là rau thơm như húng quế và bạc hà.
+They're really [[low-maintenance]] – I just water them every evening – and it's nice to pick fresh herbs when I'm cooking. || Chúng thực sự ít tốn công chăm sóc – tôi chỉ tưới mỗi tối – và thật tuyệt khi hái rau thơm tươi lúc nấu ăn.
+I've also got a [[succulent]] on my desk, which is almost impossible to kill! || Tôi cũng có một cây mọng nước trên bàn làm việc, loại gần như không thể chết được!
+why: Chi tiết cụ thể (húng quế, bạc hà), lợi ích thực tế (hái khi nấu ăn) và kết thúc vui vẻ.
+gram: it's nice to + V | Bày tỏ niềm vui. | It's nice to have friends nearby.
+alt: low-maintenance => easy to look after
+mis: Nói "I plant some trees at home" khi nói cây chậu – tự nhiên hơn: "I have some plants".
+prac: Trả lời "Do you have a garden?" với chi tiết loại cây và cách chăm sóc.
+
+### P1 p1-plants-02
+topic: plants
+q: Are you good at looking after plants?
+vi: Bạn có giỏi chăm sóc cây không?
+ask: Tự đánh giá + ví dụ thành công/thất bại.
+idea: Giỏi: có "bàn tay xanh".
+idea: Kém: quên tưới, tưới quá nhiều.
+dir: Không | Not at all – I've killed quite a few.
+dir: Có | I'm getting better.
+plan: Tự đánh giá | Nêu.
+plan: Ví dụ | Cụ thể.
+ans:
+Not really – I definitely don't have [[green fingers]]. || Không hẳn – tôi chắc chắn không có tài trồng cây.
+I once [[overwatered]] an orchid my mum gave me until its roots rotted, and I felt terrible. || Có lần tôi tưới quá nhiều cho một chậu lan mẹ tặng đến mức rễ bị thối, và tôi cảm thấy rất tệ.
+Now I stick to tough plants that can survive a bit of [[neglect]]. || Giờ tôi chỉ trồng những cây khỏe có thể sống sót dù bị bỏ bê một chút.
+why: Thành ngữ chính xác (green fingers – Anh Anh), câu chuyện thất bại cụ thể và giải pháp hài hước.
+gram: until + mệnh đề | Cho đến khi (hậu quả). | I worked until I fell asleep.
+alt: green fingers => a green thumb (Anh–Mỹ)
+mis: Nói "I'm not good at caring plants" – thiếu "for": "caring for plants" hoặc "looking after plants".
+prac: Trả lời "Are you good at cooking?" với một thất bại cụ thể và cách bạn điều chỉnh.
+
+### P1 p1-plants-03
+topic: plants
+q: Do you think cities should have more trees?
+vi: Bạn có nghĩ các thành phố nên có nhiều cây xanh hơn không?
+ask: Quan điểm + lợi ích (bóng mát, không khí, tâm trạng); có thể đề cập thách thức.
+idea: Bóng mát, giảm nhiệt, lọc không khí, đẹp.
+idea: Thách thức: không gian, cây đổ khi bão.
+dir: Chắc chắn | Absolutely, especially in hot cities.
+dir: Có nhưng... | Yes, but they need proper care.
+plan: Quan điểm | Có.
+plan: Lợi ích + thách thức | Cụ thể.
+ans:
+Absolutely, especially in a hot country like Vietnam. || Chắc chắn rồi, đặc biệt ở một đất nước nóng như Việt Nam.
+Trees provide shade, [[cool down]] the streets and help to [[filter]] the polluted air. || Cây xanh tạo bóng mát, làm mát đường phố và giúp lọc không khí ô nhiễm.
+The only thing is that they need to be well maintained, because old trees sometimes fall during storms. || Điều duy nhất là chúng cần được chăm sóc tốt, vì cây già đôi khi bị đổ trong bão.
+why: Ba lợi ích ngắn gọn trong một câu song song và một thách thức thực tế – câu trả lời cân bằng.
+gram: The only thing is that... | Nêu một lưu ý/vấn đề nhỏ. | The flat is great. The only thing is that it's noisy.
+alt: well maintained => properly looked after
+mis: Nói "trees make the air fresh" – đúng nhưng đơn giản; dùng "filter the air" chính xác hơn.
+prac: Trả lời "Should cities have more parks?" với ba lợi ích và một thách thức.
+
+### P1 p1-plants-04
+topic: plants
+q: Did you grow any plants when you were a child?
+vi: Hồi nhỏ bạn có trồng cây không?
+ask: Kỷ niệm quá khứ – trồng gì, ở đâu, với ai.
+idea: Thí nghiệm hạt đậu ở trường, vườn của ông bà.
+idea: Cảm xúc khi thấy cây lớn.
+dir: Ở trường | We grew beans in a science lesson.
+dir: Với ông bà | I helped my grandparents in their vegetable garden.
+plan: Kỷ niệm | Trồng gì, ở đâu.
+plan: Cảm xúc | Chi tiết.
+ans:
+Yes, I remember growing [[bean sprouts]] in a plastic cup for a science project in primary school. || Có, tôi nhớ đã trồng giá đỗ trong một chiếc cốc nhựa cho một dự án khoa học ở trường tiểu học.
+I checked it every morning and got really excited when the first little shoots appeared. || Tôi kiểm tra nó mỗi sáng và vô cùng hào hứng khi những mầm nhỏ đầu tiên nhú lên.
+I also used to help my grandmother [[water]] her vegetable garden during the summer holidays. || Tôi cũng thường giúp bà tưới vườn rau trong những kỳ nghỉ hè.
+why: Kỷ niệm cụ thể với cảm xúc trẻ thơ chân thật (kiểm tra mỗi sáng, hào hứng), dùng "remember + V-ing" chính xác.
+gram: remember + V-ing | Nhớ đã làm gì (trong quá khứ). | I remember meeting her at a party.
+alt: shoots appeared => the seeds started to grow
+mis: Nhầm "remember to do" (nhớ phải làm) với "remember doing" (nhớ đã làm).
+prac: Kể về một dự án khoa học hồi nhỏ, dùng "remember + V-ing".
+
+### P1 p1-plants-05
+topic: plants
+q: What is your favourite flower?
+vi: Loài hoa yêu thích của bạn là gì?
+ask: Nêu loài hoa, mô tả (màu, mùi), ý nghĩa hoặc kỷ niệm.
+idea: Hoa sen (biểu tượng), hoa đào (Tết), hoa sữa (Hà Nội mùa thu).
+idea: Lý do: mùi hương, kỷ niệm.
+dir: Hoa sen | The lotus.
+dir: Hoa đào | Peach blossoms, because of Tet.
+plan: Loài hoa | Nêu.
+plan: Mô tả + ý nghĩa | Cụ thể.
+ans:
+My favourite is the lotus. || Loài hoa tôi thích nhất là hoa sen.
+I love its soft pink colour and the [[delicate]] scent, and I find it amazing that such a beautiful flower grows out of muddy water. || Tôi thích màu hồng nhạt và hương thơm thanh nhẹ của nó, và tôi thấy thật kỳ diệu khi một loài hoa đẹp như vậy mọc lên từ bùn.
+That's why it's a [[symbol]] of purity in Vietnamese culture. || Đó là lý do vì sao nó là biểu tượng của sự thanh khiết trong văn hóa Việt Nam.
+why: Mô tả bằng giác quan (màu, hương), một nhận xét sâu sắc (đẹp từ bùn) và ý nghĩa văn hóa.
+gram: I find it amazing that + mệnh đề | Bày tỏ sự ngạc nhiên/ngưỡng mộ. | I find it amazing that birds can fly so far.
+alt: delicate scent => light, gentle smell
+mis: Nói "the lotus is the symbol for purity" – giới từ tự nhiên hơn: "symbol of".
+prac: Mô tả một loài cây/hoa có ý nghĩa văn hóa, dùng "I find it amazing that...".
+
+### P1 p1-plants-06
+topic: plants
+q: Would you like to have a garden in the future?
+vi: Bạn có muốn có một khu vườn trong tương lai không?
+ask: Giả định – would; trồng gì, lý do.
+idea: Có: trồng rau sạch, thư giãn, cho con chơi.
+idea: Không: không có thời gian, sống ở căn hộ.
+dir: Có | I'd love a small vegetable garden.
+dir: Có thể | Maybe a rooftop garden.
+plan: Mong muốn | Nêu.
+plan: Trồng gì + lý do | Cụ thể.
+ans:
+I'd love to, although it might only be a small rooftop garden if I stay in the city. || Tôi rất muốn, dù có thể chỉ là một khu vườn nhỏ trên sân thượng nếu tôi ở lại thành phố.
+I'd grow my own vegetables, partly because I'm worried about [[pesticides]] in food from the market, and partly because gardening seems so [[relaxing]]. || Tôi sẽ tự trồng rau, một phần vì tôi lo về thuốc trừ sâu trong thực phẩm ở chợ, một phần vì làm vườn có vẻ rất thư giãn.
+why: Mong muốn có điều kiện thực tế (sân thượng), hai lý do với cấu trúc "partly because... and partly because...".
+gram: partly because..., and partly because... | Nêu hai lý do song song. | I moved here partly because of work and partly because of family.
+alt: grow my own vegetables => have my own vegetable patch
+mis: Nói "I would like to have a garden for planting vegetable" – cần số nhiều "vegetables".
+prac: Trả lời "Would you like to live in the countryside one day?" với "partly because... and partly because...".

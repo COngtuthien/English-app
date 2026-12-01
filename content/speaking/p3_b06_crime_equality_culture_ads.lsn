@@ -1,0 +1,396 @@
+### P3 p3-crime-youth-01
+topic: crime
+qtype: cause
+q: Why do some young people commit crimes?
+vi: Tại sao một số người trẻ phạm tội?
+ask: Câu hỏi nguyên nhân về chủ đề nhạy cảm. Nêu các nguyên nhân xã hội (gia đình, bạn bè, nghèo đói, thiếu cơ hội), tránh quy chụp; có thể gợi ý hướng phòng ngừa.
+idea: Áp lực bạn bè, muốn được công nhận trong nhóm.
+idea: Gia đình thiếu quan tâm, bạo lực gia đình.
+idea: Nghèo, bỏ học, không có việc làm.
+persp: Phần lớn người trẻ nghèo không phạm tội – cần tránh định kiến.
+persp: Bộ não thanh thiếu niên dễ hành động bốc đồng.
+frame: Cause 1 → Cause 2 → Cause 3 → Implication
+plan: Nguyên nhân 1 | Áp lực nhóm.
+plan: Nguyên nhân 2 | Gia đình.
+plan: Nguyên nhân 3 | Thiếu cơ hội.
+plan: Hàm ý | Phòng ngừa tốt hơn trừng phạt.
+counter: Có người nói do bản tính xấu; nhưng hoàn cảnh đóng vai trò rất lớn.
+ans:
+There's rarely a single cause, but a few factors come up again and again. || Hiếm khi chỉ có một nguyên nhân, nhưng có một vài yếu tố xuất hiện lặp đi lặp lại.
+One is [[peer pressure]]: teenagers want to be accepted by a group, so if their friends are involved in petty theft or street racing, they may join in just to fit in. || Một là áp lực từ bạn bè: thanh thiếu niên muốn được nhóm chấp nhận, nên nếu bạn bè dính vào trộm vặt hay đua xe, các em có thể tham gia chỉ để hòa nhập.
+Another is the home environment – young people who are neglected or who witness violence at home are more likely to [[go off the rails]]. || Một yếu tố khác là môi trường gia đình – những người trẻ bị bỏ bê hoặc chứng kiến bạo lực trong gia đình dễ đi chệch hướng hơn.
+Lack of opportunity matters too; someone who has [[dropped out of]] school and can't find work may see crime as the only way to make money. || Thiếu cơ hội cũng là một yếu tố; người đã bỏ học và không tìm được việc có thể coi phạm tội là cách duy nhất để kiếm tiền.
+It's important to stress, though, that most young people in difficult situations never break the law. || Tuy nhiên, cần nhấn mạnh rằng phần lớn người trẻ trong hoàn cảnh khó khăn không bao giờ phạm pháp.
+That's why I think [[prevention]] – youth clubs, mentoring, job training – is more effective than simply [[locking people up]]. || Đó là lý do tôi nghĩ phòng ngừa – câu lạc bộ thanh thiếu niên, chương trình cố vấn, đào tạo nghề – hiệu quả hơn việc đơn giản là nhốt họ vào tù.
+why: Câu trả lời mở đầu thận trọng ("rarely a single cause"), đưa ba nguyên nhân thuộc ba cấp độ (bạn bè – gia đình – xã hội), nhấn mạnh để tránh định kiến, rồi rút ra hàm ý chính sách – lập luận trưởng thành và có trách nhiệm.
+gram: be more likely to + V | Có khả năng cao hơn. | Tired drivers are more likely to cause accidents.
+gram: It's important to stress that + mệnh đề | Nhấn mạnh một lưu ý quan trọng. | It's important to stress that this is rare.
+alt: fit in => be accepted
+alt: break the law => commit an offence
+mis: Quy chụp "poor people are criminals".
+mis: Nói "do a crime" – collocation đúng là "commit a crime".
+prac: Trả lời "Why do some people drive dangerously?" với ba nguyên nhân khác cấp độ và một hàm ý.
+
+### P3 p3-crime-punishment-01
+topic: crime
+qtype: evaluate
+q: Is prison the best way to deal with people who commit crimes?
+vi: Nhà tù có phải là cách tốt nhất để xử lý người phạm tội không?
+ask: Câu hỏi đánh giá. Phân biệt loại tội (nghiêm trọng vs nhẹ), mục đích của hình phạt (bảo vệ xã hội, răn đe, cải tạo) và các biện pháp thay thế.
+idea: Tội nghiêm trọng, bạo lực: cần tù để bảo vệ xã hội.
+idea: Tội nhẹ: lao động công ích, phạt tiền, giáo dục.
+idea: Nhà tù có thể biến người phạm tội nhẹ thành tội phạm chuyên nghiệp.
+persp: Nạn nhân muốn công lý, cảm giác được bảo vệ.
+persp: Chi phí nhà tù cao.
+frame: Distinguish → Evaluate → Alternative
+plan: Phân biệt | Tội nghiêm trọng vs tội nhẹ.
+plan: Đánh giá | Tù hiệu quả với tội nguy hiểm.
+plan: Hạn chế | Tái phạm, chi phí.
+plan: Thay thế | Lao động công ích, cải tạo.
+counter: Có người cho rằng hình phạt nặng mới răn đe; nhưng tái phạm cao cho thấy tù không phải lúc nào cũng hiệu quả.
+ans:
+It depends on the crime. || Điều đó phụ thuộc vào loại tội.
+For violent or dangerous offenders, prison is necessary, simply because it protects the public. || Với những kẻ phạm tội bạo lực hoặc nguy hiểm, nhà tù là cần thiết, đơn giản vì nó bảo vệ công chúng.
+But for minor, [[non-violent]] offences like shoplifting, I'm not convinced it's the best option. || Nhưng với các tội nhẹ, không bạo lực như trộm đồ trong cửa hàng, tôi không tin đó là lựa chọn tốt nhất.
+Prisons can actually make things worse, because young offenders spend months surrounded by experienced criminals, and when they come out they often have no job and a [[criminal record]]. || Nhà tù thực ra có thể khiến mọi chuyện tệ hơn, vì những người phạm tội trẻ tuổi dành nhiều tháng bị vây quanh bởi tội phạm lâu năm, và khi ra tù họ thường không có việc làm và mang tiền án.
+That's partly why [[reoffending]] rates are so high in many countries. || Đó một phần là lý do tỷ lệ tái phạm cao như vậy ở nhiều quốc gia.
+For less serious cases, [[community service]] or programmes that help offenders repay the victim seem more sensible – they cost less and give people a real chance to [[turn their lives around]]. || Với những trường hợp ít nghiêm trọng hơn, lao động công ích hay các chương trình giúp người phạm tội bồi hoàn cho nạn nhân có vẻ hợp lý hơn – chúng tốn ít chi phí hơn và cho con người một cơ hội thực sự để làm lại cuộc đời.
+why: Câu trả lời phân loại ngay từ đầu, khẳng định vai trò của nhà tù với tội nguy hiểm, phân tích cơ chế khiến nhà tù phản tác dụng với tội nhẹ, và đề xuất biện pháp thay thế có lý do (chi phí, cơ hội) – cân bằng và có chiều sâu.
+gram: I'm not convinced (that) + N/mệnh đề | Bày tỏ hoài nghi lịch sự. | I'm not convinced that banning phones works.
+gram: That's partly why + mệnh đề | Giải thích một phần nguyên nhân. | That's partly why rents are so high.
+alt: protects the public => keeps society safe
+alt: seem more sensible => appear more reasonable
+mis: Trả lời một chiều "Criminals must go to prison".
+mis: Nói "prisoner" thay cho "offender" khi người đó chưa vào tù.
+prac: Trả lời "Should young offenders be punished in the same way as adults?" theo khung phân biệt – đánh giá – thay thế.
+
+### P3 p3-crime-online-01
+topic: crime
+qtype: solution
+q: How can people protect themselves from online fraud?
+vi: Mọi người có thể tự bảo vệ mình khỏi lừa đảo trực tuyến như thế nào?
+ask: Câu hỏi giải pháp. Đưa ra thói quen cá nhân cụ thể, vai trò của ngân hàng/nhà mạng, và nhóm người dễ bị lừa (người già).
+idea: Không chia sẻ mã OTP, mật khẩu; kiểm tra đường link.
+idea: Xác thực hai lớp, cập nhật phần mềm.
+idea: Gọi lại cho người thân qua số quen thuộc khi nhận tin nhắn xin tiền.
+persp: Kẻ lừa đảo ngày càng tinh vi (giả giọng bằng AI).
+persp: Ngân hàng và nhà mạng cũng có trách nhiệm.
+frame: Habit 1 → Habit 2 → Vulnerable groups → Shared responsibility
+plan: Thói quen 1 | Không chia sẻ mã OTP.
+plan: Thói quen 2 | Xác minh qua kênh khác.
+plan: Nhóm dễ bị lừa | Người cao tuổi.
+plan: Trách nhiệm chung | Ngân hàng, nhà mạng.
+counter: Có người cho rằng chỉ người cả tin mới bị lừa; nhưng nhiều thủ đoạn đánh lừa cả người am hiểu công nghệ.
+ans:
+The golden rule is never to share passwords or one-time codes with anyone, however [[convincing]] the message seems – a real bank will never ask for them. || Nguyên tắc vàng là không bao giờ chia sẻ mật khẩu hay mã dùng một lần với bất kỳ ai, dù tin nhắn trông thuyết phục đến đâu – ngân hàng thật sẽ không bao giờ yêu cầu những thứ đó.
+It also helps to [[double-check]] through a different channel. || Kiểm tra lại qua một kênh khác cũng rất hữu ích.
+If a "relative" texts asking for money urgently, call them on the number you already have, because scammers can now even [[imitate]] someone's voice. || Nếu một "người thân" nhắn tin xin tiền gấp, hãy gọi cho họ bằng số bạn đã có, vì kẻ lừa đảo giờ thậm chí có thể giả giọng của ai đó.
+Turning on [[two-factor authentication]] makes accounts much harder to break into. || Bật xác thực hai lớp khiến tài khoản khó bị đột nhập hơn nhiều.
+Elderly people tend to be the main targets, so younger family members should take time to explain common tricks to them. || Người cao tuổi thường là mục tiêu chính, nên các thành viên trẻ trong gia đình nên dành thời gian giải thích những thủ đoạn phổ biến cho họ.
+Still, individuals can't do everything; banks and phone companies have a [[duty]] to detect suspicious activity and warn customers. || Tuy vậy, cá nhân không thể làm được mọi thứ; ngân hàng và nhà mạng có nghĩa vụ phát hiện hoạt động đáng ngờ và cảnh báo khách hàng.
+why: Câu trả lời đưa ra các biện pháp cụ thể, có thể làm ngay (không chia sẻ mã, gọi lại xác minh, xác thực hai lớp), mỗi biện pháp kèm lý do; mở rộng sang nhóm dễ bị tổn thương và trách nhiệm thể chế – câu trả lời thực tế, hữu ích.
+gram: however + adj + S + V | Dù... đến đâu. | However busy you are, check your messages carefully.
+gram: have a duty to + V | Có nghĩa vụ làm gì. | Schools have a duty to protect children.
+alt: golden rule => most important principle
+alt: break into => hack
+mis: Đưa lời khuyên chung chung "be careful online".
+mis: Nói "online scam people" – đúng là "scammers".
+prac: Trả lời "How can people protect their personal data online?" với hai thói quen cụ thể, nhóm dễ bị tổn thương và trách nhiệm chung.
+
+### P3 p3-crime-cctv-01
+topic: crime
+qtype: evaluate
+q: Do security cameras in public places do more good than harm?
+vi: Camera an ninh ở nơi công cộng mang lại nhiều lợi hơn hại không?
+ask: Câu hỏi đánh giá lợi – hại. Cân nhắc an ninh (răn đe, điều tra) và quyền riêng tư; đưa điều kiện sử dụng hợp lý.
+idea: Giúp tìm thủ phạm, bằng chứng tai nạn giao thông.
+idea: Răn đe trộm cắp.
+idea: Lo ngại: giám sát quá mức, dữ liệu bị lạm dụng, nhận diện khuôn mặt.
+persp: Người dân cảm thấy an toàn hơn.
+persp: Tội phạm có thể chuyển sang nơi không có camera.
+frame: Benefit → Risk → Condition
+plan: Lợi ích | Điều tra, răn đe.
+plan: Rủi ro | Quyền riêng tư, lạm dụng.
+plan: Điều kiện | Quy định lưu trữ, ai được xem.
+plan: Kết luận | Lợi nhiều hơn nếu có kiểm soát.
+counter: Có người nói "không làm gì sai thì không sợ"; nhưng dữ liệu có thể bị dùng sai mục đích.
+ans:
+On balance, I think they do more good, provided there are clear rules. || Xét tổng thể, tôi nghĩ chúng mang lại nhiều lợi hơn, với điều kiện có quy định rõ ràng.
+Cameras are extremely useful after something has gone wrong – footage can [[identify]] a thief or show who caused a traffic accident, which saves a lot of argument. || Camera cực kỳ hữu ích sau khi có chuyện xảy ra – đoạn ghi hình có thể nhận diện kẻ trộm hoặc cho thấy ai gây ra tai nạn giao thông, điều giúp tránh nhiều tranh cãi.
+They probably also act as a [[deterrent]] in places like car parks and shopping streets. || Chúng có lẽ cũng đóng vai trò răn đe ở những nơi như bãi đỗ xe và phố mua sắm.
+The risk is [[surveillance]] going too far. || Rủi ro là việc giám sát đi quá xa.
+With facial recognition, it's technically possible to track where someone goes all day, and that information could be [[misused]]. || Với nhận diện khuôn mặt, về mặt kỹ thuật có thể theo dõi một người đi đâu cả ngày, và thông tin đó có thể bị lạm dụng.
+So the important questions are how long recordings are kept, who is allowed to watch them, and whether people are told where cameras are. || Vì vậy những câu hỏi quan trọng là đoạn ghi hình được lưu bao lâu, ai được phép xem, và người dân có được thông báo camera ở đâu hay không.
+If those rules are [[transparent]], I think most people would accept the trade-off. || Nếu những quy định đó minh bạch, tôi nghĩ hầu hết mọi người sẽ chấp nhận sự đánh đổi.
+why: Câu trả lời nêu kết luận có điều kiện ngay đầu ("provided there are clear rules"), phát triển lợi ích và rủi ro, rồi chuyển rủi ro thành ba câu hỏi chính sách cụ thể – cách lập luận rất phù hợp Band 7+.
+gram: provided (that) + mệnh đề | Với điều kiện là. | You can borrow it provided you return it tomorrow.
+gram: whether + mệnh đề (trong chuỗi câu hỏi gián tiếp) | Câu hỏi gián tiếp song song. | We need to know who pays and whether it's legal.
+alt: On balance => Overall
+alt: saves a lot of argument => avoids disputes
+mis: Chỉ nói "cameras make us safe" mà không đề cập quyền riêng tư.
+mis: Dùng "camera security" – đúng là "security cameras".
+prac: Trả lời "Should employers be allowed to monitor their employees' emails?" với kết luận có điều kiện và ba câu hỏi chính sách.
+
+### P3 p3-equality-education-01
+topic: equality
+qtype: solution
+q: How can the gap in educational opportunities between rich and poor children be reduced?
+vi: Làm thế nào để thu hẹp khoảng cách về cơ hội giáo dục giữa trẻ em giàu và nghèo?
+ask: Câu hỏi giải pháp. Nêu nguyên nhân ngắn gọn (học thêm, thiết bị, môi trường gia đình) rồi đề xuất 2–3 giải pháp khả thi.
+idea: Trẻ giàu học thêm, có máy tính, sách vở; trẻ nghèo phải phụ giúp gia đình.
+idea: Giải pháp: học bổng, bữa ăn miễn phí, giáo viên giỏi cho vùng khó khăn.
+idea: Thư viện, kết nối internet công cộng, tài liệu trực tuyến miễn phí.
+persp: Học thêm ngoài giờ làm khoảng cách lớn hơn.
+persp: Giáo dục mầm non quan trọng nhất.
+frame: Cause → Solution 1 → Solution 2 → Solution 3
+plan: Nguyên nhân | Học thêm, thiết bị.
+plan: Giải pháp 1 | Mầm non chất lượng.
+plan: Giải pháp 2 | Ưu đãi giáo viên vùng khó.
+plan: Giải pháp 3 | Hỗ trợ thiết bị, bữa ăn.
+counter: Có người cho rằng chỉ cần học sinh nỗ lực; nhưng điều kiện xuất phát rất khác nhau.
+ans:
+The gap often starts outside the classroom. || Khoảng cách thường bắt đầu từ bên ngoài lớp học.
+Better-off families can pay for private tutoring, computers and books, while poorer children may have to help their parents after school and have nowhere quiet to study. || Những gia đình khá giả có thể chi trả cho gia sư, máy tính và sách vở, trong khi trẻ em nghèo hơn có thể phải phụ giúp bố mẹ sau giờ học và không có chỗ yên tĩnh để học.
+I think the most effective step is investing in high-quality [[early childhood education]], because children who start school behind tend to stay behind. || Tôi nghĩ bước hiệu quả nhất là đầu tư vào giáo dục mầm non chất lượng cao, vì những đứa trẻ bắt đầu đi học với xuất phát điểm thấp thường vẫn tụt lại phía sau.
+Secondly, governments could offer [[incentives]], such as higher salaries or housing, to attract good teachers to [[disadvantaged]] areas. || Thứ hai, chính phủ có thể đưa ra các ưu đãi, như lương cao hơn hay nhà ở, để thu hút giáo viên giỏi đến các vùng khó khăn.
+And practical support makes a real difference: free school meals, [[subsidised]] laptops and libraries that stay open in the evening give poorer students the basics that richer students take for granted. || Và hỗ trợ thiết thực tạo ra khác biệt thực sự: bữa ăn miễn phí ở trường, máy tính xách tay được trợ giá và thư viện mở cửa buổi tối mang lại cho học sinh nghèo những điều cơ bản mà học sinh giàu hơn coi là đương nhiên.
+why: Câu trả lời phân tích nguyên nhân trước khi đưa giải pháp, ba giải pháp thuộc ba cấp độ (giai đoạn sớm – nhân lực – vật chất), mỗi giải pháp có lý do; câu kết dùng "take for granted" tạo đối lập mạnh.
+gram: children who start behind tend to stay behind | Mệnh đề quan hệ + tend to diễn tả quy luật. | Students who read more tend to write better.
+gram: take something for granted | Coi điều gì là đương nhiên. | We take clean water for granted.
+alt: Better-off families => wealthier families
+alt: makes a real difference => has a significant impact
+mis: Chỉ nói "the government should give money" mà không nói cụ thể cho việc gì.
+mis: Nói "poor children" lặp lại nhiều lần – thay bằng "children from low-income families", "disadvantaged pupils".
+prac: Trả lời "How can the gap in healthcare between cities and the countryside be reduced?" với nguyên nhân và ba giải pháp khác cấp độ.
+
+### P3 p3-equality-wealth-01
+topic: equality
+qtype: opinion
+q: Is it acceptable for some people to earn much more than others?
+vi: Việc một số người kiếm được nhiều tiền hơn hẳn người khác có chấp nhận được không?
+ask: Câu hỏi quan điểm về bất bình đẳng thu nhập. Phân biệt khác biệt "hợp lý" (kỹ năng, trách nhiệm, rủi ro) và khác biệt "quá mức"; nêu vai trò của thuế và cơ hội.
+idea: Chênh lệch khuyến khích nỗ lực, học tập, khởi nghiệp.
+idea: Chênh lệch quá lớn gây bất ổn xã hội, giảm cơ hội của người nghèo.
+idea: Một số nghề quan trọng (y tá, giáo viên) lương thấp.
+persp: Thị trường quyết định lương.
+persp: Thuế lũy tiến và dịch vụ công giúp cân bằng.
+frame: Concession → Limit → Example → Condition
+plan: Nhượng bộ | Một mức chênh lệch là hợp lý.
+plan: Giới hạn | Khi quá lớn thì có hại.
+plan: Ví dụ | Y tá vs người có ảnh hưởng trên mạng.
+plan: Điều kiện | Cơ hội bình đẳng, thuế công bằng.
+counter: Có người cho rằng mọi người nên được trả như nhau; nhưng điều đó làm mất động lực.
+ans:
+Up to a point, yes. || Đến một mức độ nhất định thì có.
+It seems fair that a surgeon who trained for years, or an entrepreneur who [[took a big risk]], earns more than someone in an entry-level job – otherwise there'd be little [[incentive]] to work hard or innovate. || Có vẻ công bằng khi một bác sĩ phẫu thuật đã đào tạo nhiều năm, hay một doanh nhân đã chấp nhận rủi ro lớn, kiếm được nhiều hơn người làm công việc mới vào nghề – nếu không sẽ có rất ít động lực để làm việc chăm chỉ hay đổi mới.
+The problem is when the gap becomes extreme. || Vấn đề nằm ở chỗ khi khoảng cách trở nên cực đoan.
+It's hard to justify a social media influencer earning more in a week than a nurse earns in a year, especially when society clearly depends more on the nurse. || Khó có thể biện minh cho việc một người có ảnh hưởng trên mạng xã hội kiếm được trong một tuần nhiều hơn một y tá kiếm được trong một năm, nhất là khi xã hội rõ ràng phụ thuộc vào người y tá nhiều hơn.
+Very large [[inequalities]] also tend to be [[passed down]] through generations, because wealthy families can buy their children better education and connections. || Bất bình đẳng rất lớn cũng có xu hướng được truyền qua các thế hệ, vì gia đình giàu có thể mua cho con cái nền giáo dục và các mối quan hệ tốt hơn.
+So I'd accept income differences as long as everyone has a genuinely [[equal opportunity]] to succeed, and the tax system asks those who earn the most to contribute more. || Vì vậy tôi chấp nhận chênh lệch thu nhập miễn là mọi người đều có cơ hội thành công thực sự bình đẳng, và hệ thống thuế yêu cầu những người kiếm nhiều nhất đóng góp nhiều hơn.
+why: Câu trả lời ngắn ở câu đầu ("Up to a point"), lập luận cho chênh lệch hợp lý, xác định ranh giới bằng ví dụ đối lập mạnh (influencer – y tá), thêm lập luận về tính di truyền của bất bình đẳng, và kết luận bằng hai điều kiện cụ thể.
+gram: It's hard to justify + N/V-ing | Khó biện minh cho điều gì. | It's hard to justify spending so much on a wedding.
+gram: there'd be little + N + to + V | Câu điều kiện ẩn với "otherwise". | Without exams, there'd be little reason to revise.
+alt: Up to a point => To some extent
+alt: entry-level job => junior position
+mis: Trả lời cảm tính "rich people are greedy".
+mis: Nói "earn more money than others people" – đúng là "other people".
+prac: Trả lời "Should top footballers be paid so much?" theo khung: nhượng bộ – giới hạn – ví dụ – điều kiện.
+
+### P3 p3-equality-disability-01
+topic: equality
+qtype: solution
+q: What can society do to make life easier for people with disabilities?
+vi: Xã hội có thể làm gì để cuộc sống của người khuyết tật dễ dàng hơn?
+ask: Câu hỏi giải pháp. Đề cập hạ tầng tiếp cận, việc làm, thái độ xã hội và công nghệ hỗ trợ; dùng ngôn ngữ tôn trọng ("people with disabilities").
+idea: Hạ tầng: dốc lên xuống, thang máy, vỉa hè bằng phẳng, xe buýt sàn thấp.
+idea: Việc làm: doanh nghiệp tuyển dụng, làm việc linh hoạt.
+idea: Thái độ: giáo dục trẻ em từ sớm, tránh thương hại.
+persp: Thiết kế tiếp cận cũng giúp người già, cha mẹ đẩy xe nôi.
+persp: Công nghệ (đọc màn hình, phụ đề) mở ra cơ hội.
+frame: Physical → Economic → Social
+plan: Vật chất | Hạ tầng tiếp cận.
+plan: Kinh tế | Việc làm.
+plan: Xã hội | Thái độ.
+plan: Lợi ích chung | Thiết kế cho mọi người.
+counter: Có người cho rằng chi phí cải tạo quá cao; nhưng thiết kế từ đầu thì rẻ hơn nhiều.
+ans:
+The most visible problem is physical access. || Vấn đề dễ thấy nhất là khả năng tiếp cận vật lý.
+In many Vietnamese cities, pavements are broken or blocked by parked motorbikes, which makes them almost impossible for wheelchair users. || Ở nhiều thành phố Việt Nam, vỉa hè bị hư hỏng hoặc bị xe máy đỗ chắn, khiến người dùng xe lăn gần như không thể đi được.
+So ramps, lifts and low-floor buses should be [[standard]] in all new buildings and transport. || Vì vậy dốc lên xuống, thang máy và xe buýt sàn thấp nên là tiêu chuẩn ở mọi công trình và phương tiện giao thông mới.
+Interestingly, this kind of [[inclusive design]] benefits everyone – elderly people, parents with prams, travellers with heavy suitcases. || Điều thú vị là kiểu thiết kế bao trùm này có lợi cho tất cả mọi người – người cao tuổi, cha mẹ đẩy xe nôi, du khách mang vali nặng.
+Employment is just as important. || Việc làm cũng quan trọng không kém.
+Many people with disabilities are perfectly capable of office or technical work but face [[discrimination]] at interviews, so tax benefits for employers who hire them could help. || Nhiều người khuyết tật hoàn toàn có khả năng làm công việc văn phòng hay kỹ thuật nhưng gặp phải sự phân biệt đối xử khi phỏng vấn, nên ưu đãi thuế cho các doanh nghiệp tuyển dụng họ có thể giúp ích.
+Finally, attitudes need to change: people with disabilities want [[respect]] and independence, not pity. || Cuối cùng, thái độ cần thay đổi: người khuyết tật muốn được tôn trọng và tự lập, chứ không phải sự thương hại.
+why: Câu trả lời tổ chức theo ba lĩnh vực (vật chất – kinh tế – xã hội), mở đầu bằng ví dụ quan sát được ở Việt Nam, có điểm nhấn thú vị ("benefits everyone"), và kết thúc bằng thông điệp mạnh về thái độ – đầy đủ và có tính nhân văn.
+gram: make + O + adj + for + N | Khiến điều gì trở nên thế nào với ai. | Steep stairs make the station difficult for elderly people.
+gram: X, not Y | Đối lập ngắn gọn ở cuối câu. | Children need encouragement, not criticism.
+alt: wheelchair users => people who use wheelchairs
+alt: perfectly capable of => fully able to do
+mis: Dùng từ thiếu tôn trọng như "handicapped people" hoặc "the disabled".
+mis: Chỉ đề xuất "give them money" mà không nói đến sự độc lập.
+prac: Trả lời "What can be done to help elderly people live independently?" theo ba lĩnh vực vật chất – kinh tế – xã hội.
+
+### P3 p3-culture-traditions-young-01
+topic: culture
+qtype: explain
+q: Why are some young people less interested in traditional culture?
+vi: Tại sao một số người trẻ ít quan tâm đến văn hóa truyền thống?
+ask: Câu hỏi giải thích. Nêu nguyên nhân (giải trí hiện đại, cách giảng dạy khô khan, ít liên quan đến cuộc sống) và chỉ ra xu hướng người trẻ làm mới truyền thống.
+idea: Mạng xã hội, phim ảnh quốc tế hấp dẫn hơn.
+idea: Truyền thống được dạy như môn học thuộc lòng.
+idea: Nhưng có xu hướng người trẻ làm mới: áo dài cách tân, nhạc dân gian phối lại.
+persp: Người lớn tuổi đôi khi áp đặt, khiến người trẻ phản kháng.
+persp: Du lịch văn hóa khiến người trẻ quan tâm hơn.
+frame: Cause → Cause → Counter-trend
+plan: Nguyên nhân 1 | Cạnh tranh từ giải trí toàn cầu.
+plan: Nguyên nhân 2 | Cách truyền đạt khô khan.
+plan: Xu hướng ngược | Làm mới truyền thống.
+plan: Gợi ý | Kết nối truyền thống với đời sống hiện đại.
+counter: Có người nói người trẻ không yêu văn hóa dân tộc; nhưng họ thể hiện theo cách mới.
+ans:
+Part of it is simply competition. || Một phần đơn giản là do sự cạnh tranh.
+Traditional music or theatre has to compete with K-pop, Netflix and endless short videos, which are designed to be instantly [[entertaining]]. || Âm nhạc hay sân khấu truyền thống phải cạnh tranh với K-pop, Netflix và vô số video ngắn, những thứ được thiết kế để giải trí ngay lập tức.
+Another reason is the way tradition is often presented – as a list of dates and facts to [[memorise]] for exams, rather than something living and enjoyable. || Một lý do khác là cách truyền thống thường được trình bày – như danh sách ngày tháng và sự kiện để học thuộc cho kỳ thi, thay vì một điều gì đó sống động và thú vị.
+That said, I've noticed a real [[revival]] recently. || Dù vậy, tôi nhận thấy một sự hồi sinh thực sự gần đây.
+Young designers are creating modern versions of the áo dài, and some singers [[blend]] folk melodies with electronic music, which has made traditional sounds popular again among teenagers. || Các nhà thiết kế trẻ đang tạo ra phiên bản hiện đại của áo dài, và một số ca sĩ pha trộn giai điệu dân gian với nhạc điện tử, điều khiến âm thanh truyền thống được thanh thiếu niên yêu thích trở lại.
+So I think young people aren't rejecting tradition; they just want to [[engage with]] it in their own way. || Vì vậy tôi nghĩ người trẻ không chối bỏ truyền thống; họ chỉ muốn tiếp cận nó theo cách của riêng mình.
+why: Câu trả lời đưa hai nguyên nhân khác nhau (cạnh tranh – cách truyền đạt), rồi "That said" giới thiệu xu hướng ngược với ví dụ cụ thể (áo dài cách tân, nhạc dân gian điện tử), kết luận đảo ngược giả định ban đầu một cách thuyết phục.
+gram: be designed to + V | Được thiết kế để. | These apps are designed to keep you scrolling.
+gram: aren't rejecting X; they just want to + V | Phủ định rồi đưa cách hiểu đúng. | Students aren't lazy; they just need clearer goals.
+alt: revival => comeback / renewed interest
+alt: living and enjoyable => relevant and fun
+mis: Đổ lỗi "young people don't respect tradition".
+mis: Nói "traditional culture is boring" mà không phân tích nguyên nhân.
+prac: Trả lời "Why do fewer young people learn traditional crafts?" với hai nguyên nhân và một xu hướng ngược.
+
+### P3 p3-culture-museums-01
+topic: culture
+qtype: opinion
+q: Should museums be free for everyone?
+vi: Bảo tàng có nên miễn phí cho mọi người không?
+ask: Câu hỏi quan điểm. Cân nhắc lợi ích tiếp cận, nguồn kinh phí, và các mô hình trung gian (miễn phí cho học sinh, ngày miễn phí, quyên góp).
+idea: Miễn phí giúp học sinh, người thu nhập thấp tiếp cận văn hóa.
+idea: Bảo tàng cần tiền bảo trì, bảo quản hiện vật.
+idea: Mô hình kết hợp: miễn phí cho trẻ em, du khách nước ngoài trả phí.
+persp: Thuế của người dân đã tài trợ cho bảo tàng.
+persp: Khách du lịch có thể trả nhiều hơn.
+frame: Position → Reason → Practical concern → Compromise
+plan: Quan điểm | Miễn phí cho phần lớn người dân.
+plan: Lý do | Tiếp cận giáo dục.
+plan: Lo ngại | Chi phí vận hành.
+plan: Dung hòa | Vé cho du khách, triển lãm đặc biệt.
+counter: Có người cho rằng điều gì miễn phí thì không được trân trọng; nhưng số khách tăng mạnh ở các bảo tàng miễn phí cho thấy điều ngược lại.
+ans:
+I'd like the permanent collections to be free for local residents, especially children and students. || Tôi muốn các bộ sưu tập thường trực được miễn phí cho người dân địa phương, đặc biệt là trẻ em và học sinh, sinh viên.
+Museums are a kind of [[public education]], and even a small ticket price can [[put off]] families who are already careful with money. || Bảo tàng là một hình thức giáo dục công, và ngay cả một mức giá vé nhỏ cũng có thể khiến các gia đình vốn đã chi tiêu dè dặt ngại đến.
+However, museums are expensive to run – [[preserving]] old documents and objects needs special equipment and trained staff. || Tuy nhiên, vận hành bảo tàng rất tốn kém – bảo quản tài liệu và hiện vật cổ cần thiết bị đặc biệt và nhân viên được đào tạo.
+So a [[compromise]] might work best: free entry for residents, a fee for foreign tourists, who are usually willing to pay, and paid tickets for special [[exhibitions]]. || Vì vậy một giải pháp dung hòa có thể hiệu quả nhất: miễn phí vào cửa cho người dân, thu phí với du khách nước ngoài, những người thường sẵn sàng trả tiền, và bán vé cho các triển lãm đặc biệt.
+Some museums abroad also ask for voluntary donations, which seems like a nice way to let people pay what they can. || Một số bảo tàng ở nước ngoài cũng kêu gọi quyên góp tự nguyện, điều có vẻ là cách hay để mọi người trả theo khả năng của mình.
+why: Câu trả lời đưa quan điểm cụ thể (miễn phí cho ai, phần nào), lý do có tính khái niệm (giáo dục công), thừa nhận chi phí với chi tiết cụ thể, và đề xuất mô hình dung hòa nhiều tầng – lập luận thực tế, sáng tạo.
+gram: be expensive to + V | Tốn kém khi làm gì. | Old buildings are expensive to maintain.
+gram: a way to let + O + V | Cách để ai đó được làm gì. | It's a good way to let students choose.
+alt: put off => discourage
+alt: pay what they can => contribute according to their means
+mis: Chỉ nói "free is better" mà không giải quyết vấn đề kinh phí.
+mis: Nói "museums should be free charge" – đúng là "free of charge" / "free".
+prac: Trả lời "Should public transport be free?" với quan điểm cụ thể, lo ngại về chi phí và mô hình dung hòa.
+
+### P3 p3-culture-tourism-impact-01
+topic: culture
+qtype: evaluate
+q: Does tourism help or harm local cultures?
+vi: Du lịch giúp ích hay gây hại cho văn hóa địa phương?
+ask: Câu hỏi đánh giá hai mặt. Nêu lợi ích (giữ gìn nghề truyền thống nhờ thu nhập) và tác hại (thương mại hóa, biểu diễn giả tạo); đưa điều kiện du lịch bền vững.
+idea: Thu nhập giúp duy trì lễ hội, nghề thủ công.
+idea: Thương mại hóa: nghi lễ biến thành màn trình diễn cho khách.
+idea: Cộng đồng địa phương cần được tham gia quyết định.
+persp: Du khách khuyến khích người dân tự hào về văn hóa.
+persp: Giá đất, nhà tăng đẩy người dân đi nơi khác.
+frame: Help → Harm → Condition
+plan: Lợi ích | Kinh tế cho nghề truyền thống.
+plan: Tác hại | Thương mại hóa.
+plan: Ví dụ | Bản làng vùng cao.
+plan: Điều kiện | Cộng đồng tự quản lý.
+counter: Có người muốn hạn chế du lịch hoàn toàn; nhưng nhiều cộng đồng phụ thuộc vào thu nhập đó.
+ans:
+It can do both, depending on how it's managed. || Nó có thể vừa giúp vừa hại, tùy vào cách quản lý.
+On the positive side, tourism can give traditional crafts a new market. || Về mặt tích cực, du lịch có thể mang lại thị trường mới cho các nghề thủ công truyền thống.
+Weaving villages in the northern mountains, for example, survive partly because visitors buy their textiles, which encourages young people to learn the skills instead of leaving. || Ví dụ, các làng dệt ở vùng núi phía Bắc tồn tại một phần nhờ du khách mua hàng dệt của họ, điều khuyến khích người trẻ học nghề thay vì rời đi.
+On the negative side, culture can become a [[commodity]]. || Về mặt tiêu cực, văn hóa có thể trở thành một món hàng.
+Sacred ceremonies are sometimes shortened or changed into shows that fit a tour schedule, and they gradually lose their original meaning. || Những nghi lễ linh thiêng đôi khi bị rút ngắn hoặc biến thành những màn trình diễn phù hợp với lịch trình tour, và dần dần mất đi ý nghĩa ban đầu.
+I think the key is who stays in control. || Tôi nghĩ mấu chốt là ai nắm quyền kiểm soát.
+When [[local communities]] decide what is shared with visitors and receive a fair share of the income, tourism tends to [[strengthen]] their culture rather than [[dilute]] it. || Khi cộng đồng địa phương quyết định điều gì được chia sẻ với du khách và nhận được phần thu nhập công bằng, du lịch có xu hướng củng cố văn hóa của họ thay vì làm phai nhạt nó.
+why: Câu trả lời đưa kết luận "cả hai" có điều kiện, phát triển mỗi mặt bằng ví dụ cụ thể (làng dệt, nghi lễ), rồi xác định yếu tố quyết định ("who stays in control") – vượt khỏi việc liệt kê ưu/nhược đơn thuần.
+gram: depending on + mệnh đề danh từ | Tùy vào. | The cost varies depending on where you live.
+gram: strengthen X rather than dilute it | Đối lập hai động từ. | Good teachers inspire students rather than scare them.
+alt: a commodity => something to be sold
+alt: who stays in control => who makes the decisions
+mis: Trả lời một chiều "tourism destroys culture".
+mis: Nói "local culture is losing" – thiếu tân ngữ: "losing its meaning".
+prac: Trả lời "Does social media help or harm friendships?" với hai mặt có ví dụ và yếu tố quyết định.
+
+### P3 p3-ads-children-01
+topic: advertising
+qtype: opinion
+q: Should advertising aimed at children be banned?
+vi: Quảng cáo nhắm vào trẻ em có nên bị cấm không?
+ask: Câu hỏi quan điểm. Lập luận về khả năng phân biệt quảng cáo của trẻ, các sản phẩm có hại; cân nhắc cấm toàn bộ hay hạn chế một số loại.
+idea: Trẻ nhỏ chưa phân biệt được quảng cáo và nội dung.
+idea: Quảng cáo đồ ăn vặt, đồ chơi đắt tiền gây áp lực cho cha mẹ.
+idea: Quảng cáo trong game, video của người có ảnh hưởng khó nhận biết.
+persp: Doanh nghiệp có quyền quảng cáo hợp pháp.
+persp: Cha mẹ nên kiểm soát thay vì chính phủ.
+frame: Position → Reason → New problem → Specific rule
+plan: Quan điểm | Hạn chế mạnh, đặc biệt với trẻ nhỏ.
+plan: Lý do | Trẻ chưa hiểu mục đích quảng cáo.
+plan: Vấn đề mới | Quảng cáo ẩn trên mạng.
+plan: Quy định | Cấm đồ ăn vặt, ghi nhãn rõ.
+counter: Có người cho rằng cha mẹ chịu trách nhiệm; nhưng cha mẹ khó kiểm soát mọi nội dung con xem.
+ans:
+For young children, I think strict limits are justified. || Với trẻ nhỏ, tôi nghĩ những giới hạn nghiêm ngặt là hợp lý.
+Children under about seven can't really tell the difference between an advert and a cartoon, so it hardly seems fair to target them with [[persuasive]] techniques. || Trẻ dưới khoảng bảy tuổi chưa thể thực sự phân biệt quảng cáo với phim hoạt hình, nên nhắm vào các em bằng các kỹ thuật thuyết phục là khó có thể coi là công bằng.
+Adverts for sweets and fast food are a particular concern, because they shape eating habits that can last a lifetime. || Quảng cáo kẹo và đồ ăn nhanh là mối lo ngại đặc biệt, vì chúng định hình thói quen ăn uống có thể kéo dài cả đời.
+The bigger problem today, though, is online. || Tuy nhiên, vấn đề lớn hơn ngày nay là trên mạng.
+Many children's favourite YouTubers receive free toys and then [[promote]] them in their videos, and in-game purchases are designed to make kids feel they're [[missing out]]. || Nhiều YouTuber mà trẻ em yêu thích nhận đồ chơi miễn phí rồi quảng bá chúng trong video, và việc mua hàng trong game được thiết kế để khiến trẻ cảm thấy mình bị bỏ lỡ.
+So rather than a total ban, I'd support clear rules: no junk food adverts in children's programmes, and [[sponsored content]] must be [[clearly labelled]] so that both children and parents know what they're watching. || Vì vậy, thay vì cấm hoàn toàn, tôi ủng hộ những quy định rõ ràng: không quảng cáo đồ ăn vặt trong chương trình thiếu nhi, và nội dung được tài trợ phải được ghi nhãn rõ ràng để cả trẻ em lẫn cha mẹ biết mình đang xem gì.
+why: Câu trả lời đưa lập luận dựa trên khả năng nhận thức của trẻ, chỉ ra loại sản phẩm đáng lo ngại, mở rộng sang hình thức quảng cáo mới (YouTuber, mua trong game) và đề xuất quy định cụ thể thay vì lệnh cấm chung chung.
+gram: it hardly seems fair to + V | Diễn đạt sự không công bằng một cách nhẹ nhàng. | It hardly seems fair to blame the students.
+gram: rather than a total ban, ... | Đề xuất phương án thay thế. | Rather than a total ban, we need better education.
+alt: target them => aim adverts at them
+alt: shape eating habits => influence what they eat
+mis: Nói "advertisements are bad for children" mà không phân tích vì sao.
+mis: Dùng "advertise" (động từ) thay cho "advert/advertisement" (danh từ).
+prac: Trả lời "Should advertising for gambling be banned?" với lý do, hình thức mới và quy định cụ thể.
+
+### P3 p3-ads-influencers-01
+topic: advertising
+qtype: compare
+q: Is advertising through social media influencers more effective than traditional advertising?
+vi: Quảng cáo qua người có ảnh hưởng trên mạng xã hội có hiệu quả hơn quảng cáo truyền thống không?
+ask: Câu hỏi so sánh. Giải thích vì sao influencer hiệu quả (tin tưởng, nhắm đúng đối tượng) và hạn chế (thiếu minh bạch, mất uy tín, phạm vi hẹp).
+idea: Người theo dõi tin tưởng như bạn bè.
+idea: Nhắm đúng nhóm khách hàng nhỏ, chi phí thấp.
+idea: Rủi ro: scandal, quảng cáo trá hình khiến người xem mất niềm tin.
+persp: Quảng cáo truyền hình vẫn hiệu quả với người lớn tuổi.
+persp: Người xem ngày càng nhận ra nội dung được trả tiền.
+frame: Compare → Reason → Limitation → Conclusion by audience
+plan: Nhận định | Hiệu quả hơn với người trẻ.
+plan: Lý do | Lòng tin, nhắm đúng đối tượng.
+plan: Hạn chế | Mất uy tín, scandal.
+plan: Kết luận | Tùy đối tượng khách hàng.
+counter: Có người cho rằng quảng cáo truyền hình đã lỗi thời; nhưng nó vẫn tiếp cận rộng và đáng tin với người lớn tuổi.
+ans:
+For younger audiences, I think influencers are often more effective. || Với khán giả trẻ, tôi nghĩ người có ảnh hưởng thường hiệu quả hơn.
+People follow influencers because they like their personality, so a recommendation feels more like advice from a friend than a [[sales pitch]]. || Mọi người theo dõi người có ảnh hưởng vì thích tính cách của họ, nên một lời giới thiệu có cảm giác giống lời khuyên của bạn bè hơn là lời chào hàng.
+Brands can also target very specific groups – a small skincare company can reach thousands of potential customers by working with a beauty vlogger, which is much cheaper than a TV advert. || Các thương hiệu cũng có thể nhắm vào những nhóm rất cụ thể – một công ty mỹ phẩm nhỏ có thể tiếp cận hàng nghìn khách hàng tiềm năng bằng cách hợp tác với một vlogger làm đẹp, rẻ hơn nhiều so với một quảng cáo truyền hình.
+However, this effectiveness depends entirely on [[credibility]]. || Tuy nhiên, hiệu quả này phụ thuộc hoàn toàn vào độ tin cậy.
+Once followers realise someone will promote anything for money, or the influencer is caught up in a [[scandal]], the trust disappears overnight and can even damage the brand's [[reputation]]. || Một khi người theo dõi nhận ra ai đó sẵn sàng quảng cáo bất cứ thứ gì vì tiền, hoặc người có ảnh hưởng vướng vào bê bối, lòng tin biến mất chỉ sau một đêm và thậm chí có thể làm tổn hại danh tiếng thương hiệu.
+Traditional advertising still has a much [[wider reach]], especially among older people, so most companies now use a mix of both. || Quảng cáo truyền thống vẫn có phạm vi tiếp cận rộng hơn nhiều, đặc biệt với người lớn tuổi, nên hầu hết các công ty hiện dùng kết hợp cả hai.
+why: Câu trả lời giới hạn nhận định theo đối tượng ngay từ đầu, giải thích hai cơ chế hiệu quả với ví dụ (công ty mỹ phẩm nhỏ), chỉ ra điểm yếu then chốt (credibility) và kết luận thực tế về chiến lược kết hợp.
+gram: feel more like X than Y | Có cảm giác giống X hơn Y. | The course felt more like a holiday than work.
+gram: Once + mệnh đề, ... | Một khi điều gì xảy ra. | Once customers lose trust, they rarely return.
+alt: a sales pitch => an advertisement
+alt: disappears overnight => vanishes immediately
+mis: Nói "influencer advertising always works" – thiếu điều kiện.
+mis: Nhầm "effective" (hiệu quả) và "efficient" (năng suất, ít lãng phí).
+prac: Trả lời "Is online advertising more effective than billboards?" theo khung so sánh – lý do – hạn chế – kết luận theo đối tượng.

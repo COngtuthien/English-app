@@ -1,0 +1,258 @@
+### T1 t1-bar-01
+topic: education
+qtype: bar
+title: International students in five cities (2015 vs 2025)
+title_vi: Sinh viên quốc tế ở năm thành phố (2015 và 2025)
+q: The bar chart below shows the number of international students studying in five cities in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ cột dưới đây cho thấy số lượng sinh viên quốc tế đang theo học tại năm thành phố vào năm 2015 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"bar","title":"International students (thousands)","unit":" thousand","yLabel":"students (thousands)",
+ "categories":["London","Sydney","Toronto","Seoul","Hanoi"],
+ "series":[
+  {"name":"2015","values":[110,75,60,30,8]},
+  {"name":"2025","values":[95,105,120,62,21]}]}
+ask: Biểu đồ cột so sánh 5 thành phố tại HAI thời điểm → vừa so sánh giữa các thành phố, vừa nói về thay đổi. Dùng thì quá khứ (2015, 2025 đều là quá khứ so với hiện tại 2026). Không cần mô tả mọi cột – nhóm thành phố tăng và giảm.
+feat: London là thành phố duy nhất giảm (110 → 95), mất vị trí dẫn đầu.
+feat: Toronto tăng gấp đôi (60 → 120) và trở thành nơi đông nhất năm 2025.
+feat: Seoul và Hà Nội tuy nhỏ nhưng tăng mạnh (Seoul gần gấp đôi, Hà Nội gần gấp ba).
+compare: Thứ hạng thay đổi: 2015 London > Sydney > Toronto; 2025 Toronto > Sydney > London.
+compare: Hà Nội vẫn thấp nhất dù tăng nhanh nhất về tỷ lệ.
+overview: Overview: (1) tất cả đều tăng trừ London; (2) Toronto vượt lên dẫn đầu. Không đưa số liệu.
+omit: Không cần tính phần trăm chính xác; dùng "doubled", "nearly tripled". Không giải thích lý do (chính sách visa...) vì biểu đồ không cho biết.
+plan: Mở bài | Paraphrase: shows the number of → compares how many international students...
+plan: Overview | Bốn thành phố tăng, London giảm; Toronto dẫn đầu năm 2025.
+plan: Thân bài 1 | Ba thành phố lớn: London giảm, Sydney và Toronto tăng, thay đổi thứ hạng.
+plan: Thân bài 2 | Hai thành phố châu Á: nhỏ nhưng tăng nhanh.
+derived: 2 = hai thời điểm (không dùng trong bài)
+ans:
+The bar chart compares how many international students were studying in five major cities in 2015 and a decade later, in 2025. || Biểu đồ cột so sánh số lượng sinh viên quốc tế theo học tại năm thành phố lớn vào năm 2015 và một thập kỷ sau đó, năm 2025. || Paraphrase: "shows the number of" → "compares how many"; "2015 and 2025" → "2015 and a decade later".
+{overview}[[Overall]], the number of international students rose in every city except London, and Toronto replaced London as the most popular destination by the end of the period. || Nhìn chung, số lượng sinh viên quốc tế tăng ở mọi thành phố ngoại trừ London, và Toronto đã thay London trở thành điểm đến được ưa chuộng nhất vào cuối giai đoạn. || Overview nêu hai đặc điểm chính (xu hướng chung + thay đổi vị trí dẫn đầu), không có số liệu.
+
+In 2015, London [[attracted]] the largest number of overseas students, at 110 thousand, followed by Sydney with 75 thousand and Toronto with 60 thousand. || Năm 2015, London thu hút số lượng sinh viên nước ngoài lớn nhất, ở mức 110 nghìn, tiếp theo là Sydney với 75 nghìn và Toronto với 60 nghìn. || "followed by" giúp liệt kê thứ hạng gọn gàng mà không lặp động từ.
+Over the following ten years, however, London's figure [[fell]] to 95 thousand, whereas both of the other cities saw considerable growth. || Tuy nhiên, trong mười năm sau đó, con số của London giảm xuống 95 nghìn, trong khi cả hai thành phố còn lại đều tăng đáng kể. || "whereas" đối lập London với hai thành phố kia; "saw considerable growth" tránh lặp "increased".
+Toronto's student population [[doubled]] to 120 thousand, making it the leading destination, while Sydney climbed to 105 thousand and [[moved ahead of]] London. || Số sinh viên ở Toronto tăng gấp đôi lên 120 nghìn, đưa thành phố này trở thành điểm đến dẫn đầu, trong khi Sydney tăng lên 105 nghìn và vượt qua London. || "doubled" là cách mô tả gấp bội tự nhiên; mệnh đề phân từ "making it..." chỉ kết quả.
+
+The two Asian cities had much smaller numbers but grew even more rapidly. || Hai thành phố châu Á có số lượng nhỏ hơn nhiều nhưng tăng còn nhanh hơn. || Câu chủ đề nhóm Seoul và Hà Nội – cách nhóm dữ liệu thông minh.
+Seoul's figure [[almost doubled]], from 30 thousand to 62 thousand. || Con số của Seoul gần như tăng gấp đôi, từ 30 nghìn lên 62 nghìn. || "almost doubled" chính xác vì 62 ≈ 2 × 30.
+Hanoi, which had only 8 thousand international students in 2015, saw its number [[nearly triple]] to 21 thousand, although it still had the lowest total of the five cities. || Hà Nội, nơi chỉ có 8 nghìn sinh viên quốc tế năm 2015, chứng kiến con số này tăng gần gấp ba lên 21 nghìn, dù vẫn có tổng số thấp nhất trong năm thành phố. || Mệnh đề quan hệ không xác định bổ sung số liệu 2015; "although" thêm so sánh quan trọng (vẫn thấp nhất).
+parans: Mở bài + overview: paraphrase đề (bar chart, năm thành phố, 2015 và 2025) và nêu hai xu hướng chính – tăng ở mọi nơi trừ một thành phố, hai thành phố châu Á tăng nhanh nhất.
+parans: Thân bài 1: nhóm các thành phố có số lượng lớn – so sánh năm 2015 và nêu thành phố duy nhất giảm (London) với số liệu.
+parans: Thân bài 2: nhóm hai thành phố châu Á – số lượng nhỏ hơn nhưng tăng nhanh nhất; dùng cách diễn đạt tỷ lệ (almost doubled).
+why: Bài viết nhóm dữ liệu hợp lý (ba thành phố lớn – hai thành phố châu Á), có overview rõ ràng, và chọn lọc số liệu: chỉ nêu những con số cần thiết cho so sánh. Ngôn ngữ so sánh và gấp bội đa dạng (followed by, doubled, almost doubled, nearly triple, moved ahead of) tránh lặp lại "increased".
+gram: followed by + N | Liệt kê thứ hạng gọn gàng. | Coffee was the most popular drink, followed by tea.
+gram: V-ing (making it...) – mệnh đề phân từ chỉ kết quả | Nối hệ quả vào câu. | Sales doubled, making it the company's best year.
+gram: see its number + V (bare infinitive) | "Chứng kiến con số của nó..." – cách diễn đạt xu hướng học thuật. | The city saw its population double in ten years.
+mis: Mô tả lần lượt 10 cột (5 thành phố × 2 năm) mà không nhóm – lặp và thiếu so sánh.
+mis: Đưa lý do ngoài biểu đồ ("because Canada has easier visa rules").
+mis: Viết "the number of students in Toronto increased double" – đúng là "doubled".
+prac: Che bài mẫu, viết overview (2 câu) và đoạn về hai thành phố châu Á bằng lời của bạn, dùng "almost doubled/nearly tripled". So sánh với bài mẫu.
+
+### T1 t1-pie-01
+topic: economy
+qtype: pie
+title: Household spending in one country (1995 and 2025)
+title_vi: Chi tiêu hộ gia đình ở một quốc gia (1995 và 2025)
+q: The pie charts below show how the average household budget was spent in one country in 1995 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các biểu đồ tròn dưới đây cho thấy ngân sách trung bình của hộ gia đình được chi tiêu như thế nào ở một quốc gia vào năm 1995 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"pie","unit":"%",
+ "charts":[
+  {"title":"1995","slices":[{"label":"Food","value":38},{"label":"Housing","value":22},{"label":"Transport","value":12},{"label":"Education","value":8},{"label":"Leisure","value":6},{"label":"Other","value":14}]},
+  {"title":"2025","slices":[{"label":"Food","value":21},{"label":"Housing","value":31},{"label":"Transport","value":15},{"label":"Education","value":12},{"label":"Leisure","value":11},{"label":"Other","value":10}]}]}
+ask: Hai biểu đồ tròn = tỷ lệ % của một tổng thể ở hai thời điểm. Dùng ngôn ngữ tỷ lệ (accounted for, made up, the proportion of) và so sánh thay đổi. Không dùng "increased by 17 people" – đây là phần trăm.
+feat: Thực phẩm giảm mạnh từ khoản lớn nhất (38%) xuống 21%.
+feat: Nhà ở tăng lên 31% và trở thành khoản chi lớn nhất năm 2025.
+feat: Giao thông, giáo dục, giải trí đều tăng nhẹ.
+compare: Vị trí đứng đầu đổi chỗ: thực phẩm (1995) → nhà ở (2025).
+compare: Giải trí gần gấp đôi (6% → 11%).
+overview: Overview: (1) nhà ở thay thực phẩm thành khoản chi lớn nhất; (2) phần lớn các khoản khác tăng, chỉ thực phẩm và "khác" giảm.
+omit: Không cần nêu mọi lát cắt ở cả hai năm; nhóm các khoản tăng nhẹ lại với nhau.
+plan: Mở bài | Paraphrase: how the budget was spent → how households divided their spending.
+plan: Overview | Nhà ở thay thực phẩm đứng đầu; đa số khoản khác tăng.
+plan: Thân bài 1 | Hai khoản lớn nhất: thực phẩm và nhà ở.
+plan: Thân bài 2 | Các khoản nhỏ: giao thông, giáo dục, giải trí, khác.
+derived: 17 = 38 − 21, mức giảm điểm phần trăm của thực phẩm
+ans:
+The two pie charts illustrate how households in one country divided their spending between six categories in 1995 and 2025. || Hai biểu đồ tròn minh họa cách các hộ gia đình ở một quốc gia phân chia chi tiêu giữa sáu hạng mục vào năm 1995 và 2025. || Paraphrase: "show how the average household budget was spent" → "illustrate how households divided their spending".
+{overview}[[Overall]], housing replaced food as the largest [[expense]], and most other categories took up a bigger [[share]] of the budget by 2025. || Nhìn chung, nhà ở đã thay thế thực phẩm trở thành khoản chi lớn nhất, và hầu hết các hạng mục khác chiếm tỷ lệ lớn hơn trong ngân sách vào năm 2025. || Overview hai ý: sự đổi chỗ đứng đầu và xu hướng chung của các khoản còn lại.
+
+In 1995, food [[accounted for]] 38% of household spending, considerably more than any other item. || Năm 1995, thực phẩm chiếm 38% chi tiêu hộ gia đình, nhiều hơn đáng kể so với bất kỳ khoản nào khác. || "accounted for" là động từ chuẩn cho biểu đồ tròn; "considerably more than any other item" là so sánh nhất gián tiếp.
+Thirty years later, however, this figure had dropped by 17 percentage points to 21%. || Tuy nhiên, ba mươi năm sau, con số này đã giảm 17 điểm phần trăm xuống 21%. || Lưu ý "percentage points" (điểm phần trăm) – chính xác khi so sánh hai tỷ lệ %.
+Housing followed the opposite pattern, rising from 22% to 31% and becoming the biggest single category. || Nhà ở theo xu hướng ngược lại, tăng từ 22% lên 31% và trở thành hạng mục lớn nhất. || "followed the opposite pattern" là cách nối hai xu hướng trái chiều rất học thuật.
+
+The remaining categories were much smaller, but most of them grew over the thirty-year period. || Các hạng mục còn lại nhỏ hơn nhiều, nhưng phần lớn đều tăng trong giai đoạn ba mươi năm. || Câu chủ đề nhóm các khoản nhỏ.
+The proportion spent on transport increased slightly, from 12% to 15%, while education went up from 8% to 12%. || Tỷ lệ chi cho giao thông tăng nhẹ, từ 12% lên 15%, trong khi giáo dục tăng từ 8% lên 12%. || "The proportion spent on..." đa dạng hóa cách diễn đạt; dùng "while" ghép hai khoản tương tự.
+The most striking change in this group was leisure, which [[almost doubled]] from 6% to 11%. || Thay đổi nổi bật nhất trong nhóm này là giải trí, gần như tăng gấp đôi từ 6% lên 11%. || "The most striking change" làm nổi bật chi tiết đáng chú ý.
+By contrast, spending on other items [[fell]] from 14% to 10%, making it the only category apart from food to [[shrink]] over the period. || Ngược lại, chi tiêu cho các khoản khác giảm từ 14% xuống 10%, khiến đây là hạng mục duy nhất ngoài thực phẩm bị thu hẹp trong giai đoạn này. || Kết đoạn bằng ngoại lệ (khoản giảm) với "By contrast"; mệnh đề phân từ "making it the only..." nhấn mạnh so sánh.
+parans: Mở bài + overview: giới thiệu hai biểu đồ tròn (1995 và 2025) và thay đổi lớn nhất – nhà ở thay thế thực phẩm thành khoản chi lớn nhất.
+parans: Thân bài 1: tập trung vào hai hạng mục lớn (thực phẩm, nhà ở) – so sánh hai năm, dùng 'percentage points' cho chênh lệch.
+parans: Thân bài 2: các hạng mục nhỏ hơn được nhóm lại – phần lớn tăng nhẹ, nêu số liệu chọn lọc thay vì liệt kê tất cả.
+why: Bài viết dùng ngôn ngữ tỷ lệ chính xác (accounted for, share, proportion, percentage points), nhóm dữ liệu thành "hai khoản lớn" và "các khoản nhỏ", và có overview nêu đúng hai thay đổi quan trọng nhất. Số liệu được chọn lọc, mọi con số đều khớp biểu đồ.
+gram: accounted for + X% | Động từ chuẩn cho tỷ lệ trong biểu đồ tròn. | Rice accounted for 40% of exports.
+gram: had dropped by X percentage points to Y% | Quá khứ hoàn thành + "by" (mức thay đổi) + "to" (mức cuối). | Unemployment had fallen by 2 percentage points to 5%.
+gram: followed the opposite pattern | Nối hai xu hướng trái chiều. | Exports rose, while imports followed the opposite pattern.
+mis: Viết "food decreased 17%" khi muốn nói giảm 17 điểm phần trăm – dễ gây hiểu sai.
+mis: Dùng "increase" cho mọi khoản – nên dùng "took up a bigger share", "went up", "almost doubled".
+mis: Bỏ qua overview hoặc đặt overview ở cuối bài.
+prac: Viết lại đoạn thân bài 2 bằng cách khác: bắt đầu bằng "Of the smaller categories, ..." và dùng ít nhất ba động từ khác nhau.
+
+### T1 t1-table-01
+topic: culture
+qtype: table
+title: Library use in four cities (2024)
+title_vi: Việc sử dụng thư viện ở bốn thành phố (2024)
+q: The table below shows the number of library visits, book loans and e-book downloads in four cities in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Bảng dưới đây cho thấy số lượt đến thư viện, lượt mượn sách và lượt tải sách điện tử ở bốn thành phố vào năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"table","title":"Public library use in 2024 (millions)","unit":"millions","years":[2024],
+ "columns":["City","Library visits","Book loans","E-book downloads"],
+ "rows":[["Northport",4.2,3.1,0.9],["Riverton",2.8,1.6,2.5],["Eastfield",1.5,1.9,0.4],["Lakeside",3.6,2.2,3.0]]}
+ask: Bảng có 12 con số – thách thức là CHỌN LỌC. Không có yếu tố thời gian (chỉ năm 2024) → không dùng ngôn ngữ xu hướng (increase/decrease); dùng ngôn ngữ so sánh (the highest, more than, by contrast). Có thể tổ chức theo thành phố hoặc theo loại hình sử dụng.
+feat: Northport cao nhất về lượt đến (4,2 triệu) và lượt mượn sách (3,1 triệu).
+feat: Lakeside dẫn đầu sách điện tử (3,0 triệu); Riverton có lượt tải gần bằng lượt mượn sách giấy.
+feat: Eastfield thấp nhất ở hầu hết hạng mục nhưng là nơi duy nhất có lượt mượn nhiều hơn lượt đến.
+compare: Northport ưa sách giấy, Lakeside và Riverton mạnh về sách điện tử.
+compare: Eastfield: lượt mượn (1,9) > lượt đến (1,5).
+overview: Overview: Northport và Lakeside sử dụng thư viện nhiều nhất; sách điện tử phổ biến rõ rệt ở Lakeside và Riverton nhưng ít ở Northport và Eastfield.
+omit: Không cần liệt kê toàn bộ 12 số; chọn số cao nhất, thấp nhất và các trường hợp bất thường.
+plan: Mở bài | Paraphrase bảng.
+plan: Overview | Hai thành phố sử dụng nhiều nhất; khác biệt về sách điện tử.
+plan: Thân bài 1 | Lượt đến và mượn sách giấy: Northport cao nhất, Eastfield thấp nhất (và điểm bất thường).
+plan: Thân bài 2 | Sách điện tử: Lakeside, Riverton cao; Northport, Eastfield thấp.
+ans:
+The table gives information about how much public libraries were used in four cities in 2024, in terms of visits, book loans and e-book downloads. || Bảng cung cấp thông tin về mức độ sử dụng thư viện công cộng ở bốn thành phố vào năm 2024, xét theo lượt đến, lượt mượn sách và lượt tải sách điện tử. || Paraphrase; "in terms of" giới thiệu ba tiêu chí gọn gàng.
+{overview}[[Overall]], Northport and Lakeside were the cities where libraries were used most, but there was a clear difference in [[preferences]]: e-books were far more popular in Lakeside and Riverton than in the other two cities. || Nhìn chung, Northport và Lakeside là những thành phố sử dụng thư viện nhiều nhất, nhưng có sự khác biệt rõ ràng về sở thích: sách điện tử phổ biến hơn nhiều ở Lakeside và Riverton so với hai thành phố còn lại. || Overview hai ý: mức sử dụng chung + khác biệt về hình thức; không có số liệu.
+
+Northport recorded the highest number of library visits, at 4.2 million, as well as the most book loans, at 3.1 million. || Northport ghi nhận số lượt đến thư viện cao nhất, 4,2 triệu, cũng như số lượt mượn sách nhiều nhất, 3,1 triệu. || "recorded" là động từ trung tính hữu ích cho bảng; "as well as" gộp hai số liệu của cùng thành phố.
+Lakeside came second for visits with 3.6 million, while Riverton and Eastfield had [[noticeably]] lower figures of 2.8 million and 1.5 million respectively. || Lakeside đứng thứ hai về lượt đến với 3,6 triệu, trong khi Riverton và Eastfield có số liệu thấp hơn rõ rệt, lần lượt là 2,8 triệu và 1,5 triệu. || "respectively" (lần lượt) giúp nêu hai số liệu trong một câu.
+Interestingly, Eastfield was the only city where book loans, at 1.9 million, [[exceeded]] the number of visits. || Điều thú vị là Eastfield là thành phố duy nhất có lượt mượn sách, 1,9 triệu, vượt quá số lượt đến. || Chỉ ra điểm bất thường – dấu hiệu của việc chọn lọc thông minh.
+
+The pattern for e-books was quite different. || Xu hướng đối với sách điện tử khá khác biệt. || Câu chủ đề ngắn chuyển sang nhóm dữ liệu thứ hai.
+Lakeside had the highest number of downloads, at 3.0 million, which was [[higher than]] its total for printed book loans. || Lakeside có số lượt tải cao nhất, 3,0 triệu, cao hơn cả tổng lượt mượn sách in của thành phố này. || So sánh chéo trong cùng một thành phố làm nổi bật xu hướng số hóa.
+Riverton also showed strong digital use, with 2.5 million downloads, compared with only 1.6 million physical loans. || Riverton cũng cho thấy mức sử dụng kỹ thuật số cao, với 2,5 triệu lượt tải, so với chỉ 1,6 triệu lượt mượn sách giấy. || "compared with" tạo phép so sánh trực tiếp.
+By contrast, e-books were relatively [[unpopular]] in Northport and Eastfield, where downloads reached just 0.9 million and 0.4 million. || Ngược lại, sách điện tử tương đối ít được ưa chuộng ở Northport và Eastfield, nơi lượt tải chỉ đạt 0,9 triệu và 0,4 triệu. || "By contrast" và "relatively" giúp so sánh có sắc thái.
+parans: Mở bài + overview: paraphrase bảng (thư viện ở bốn thành phố năm 2024) và nêu hai thành phố sử dụng nhiều nhất.
+parans: Thân bài 1: phân tích lượt đến thư viện – xếp hạng từ cao xuống thấp với so sánh giữa các thành phố.
+parans: Thân bài 2: phân tích lượt tải sách điện tử – chỉ ra mô hình khác với lượt đến (thành phố dẫn đầu khác).
+why: Bài viết không dùng ngôn ngữ xu hướng vì bảng không có trục thời gian – một lỗi rất phổ biến. Dữ liệu được tổ chức theo loại hình (sách giấy vs sách điện tử), chọn lọc số cao nhất/thấp nhất và các điểm bất thường (Eastfield, Lakeside). Các cấu trúc so sánh đa dạng: respectively, exceeded, compared with, by contrast.
+gram: A and B had ... figures of X and Y respectively | "respectively" nêu số liệu tương ứng theo thứ tự. | Hanoi and Hue had 8 and 3 museums respectively.
+gram: the only + N + where... | Nhấn mạnh trường hợp duy nhất. | It was the only country where sales fell.
+gram: in terms of + N | "Xét về..." – giới thiệu các tiêu chí. | The cities differ in terms of size and cost.
+mis: Dùng "increased/decreased" khi bảng chỉ có một năm – không có sự thay đổi theo thời gian.
+mis: Liệt kê toàn bộ 12 con số theo từng hàng.
+mis: Viết "Northport has the highest visits" – nên là "the highest number of visits".
+prac: Viết một overview khác cho bảng, tổ chức theo thành phố thay vì theo loại hình, rồi so sánh ưu nhược của hai cách tổ chức.
+
+### T1 t1-process-01
+topic: water
+qtype: process
+title: Rainwater harvesting for household use
+title_vi: Thu gom nước mưa để sử dụng trong gia đình
+q: The diagram below shows how rainwater is collected and treated so that it can be used in a house. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy cách nước mưa được thu gom và xử lý để có thể sử dụng trong một ngôi nhà. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Household rainwater system",
+ "stages":[
+  {"label":"Rain falls on the roof","detail":"collected by gutters along the edge of the roof"},
+  {"label":"Leaf filter","detail":"leaves and large debris are removed"},
+  {"label":"First-flush diverter","detail":"the first, dirtiest water is sent away"},
+  {"label":"Storage tank","detail":"underground tank; sediment settles at the bottom"},
+  {"label":"Pump","detail":"water is pumped up to the house"},
+  {"label":"Fine filter + UV lamp","detail":"small particles removed; bacteria killed"},
+  {"label":"Household use","detail":"washing, toilets and garden; drinking only after boiling"}]}
+ask: Sơ đồ quy trình nhân tạo → dùng câu BỊ ĐỘNG (is collected, is removed, is pumped) và từ nối trình tự. Không có số liệu nên không so sánh; overview nêu số bước, điểm đầu – cuối và các giai đoạn lớn.
+feat: Bảy giai đoạn, từ mái nhà đến sử dụng trong nhà.
+feat: Hai giai đoạn lớn: thu gom – lọc thô – lưu trữ; rồi bơm – lọc tinh – sử dụng.
+feat: Nước chỉ được uống sau khi đun sôi.
+compare: Lọc thô (lá) trước khi vào bể; lọc tinh + UV sau khi bơm.
+overview: Overview: quy trình 7 bước, tuyến tính, bắt đầu khi mưa rơi xuống mái và kết thúc khi nước được dùng trong nhà; gồm hai phần chính: thu gom & lưu trữ, xử lý & phân phối.
+omit: Không thêm thông tin ngoài sơ đồ (ví dụ lợi ích môi trường).
+plan: Mở bài | Paraphrase: how rainwater is collected and treated.
+plan: Overview | 7 bước, tuyến tính, 2 phần chính.
+plan: Thân bài 1 | Thu gom, lọc lá, tách nước đầu, lưu trữ.
+plan: Thân bài 2 | Bơm, lọc tinh + UV, sử dụng.
+derived: 7 = số bước của quy trình (seven)
+ans:
+The diagram illustrates the process by which rainwater is collected from a roof and treated so that it can be used in the home. || Sơ đồ minh họa quy trình mà qua đó nước mưa được thu gom từ mái nhà và xử lý để có thể sử dụng trong gia đình. || "the process by which..." là cụm mở bài chuẩn cho dạng quy trình.
+{overview}[[Overall]], there are seven stages in this [[linear]] process, which can be divided into two main phases: collection and storage, followed by treatment and distribution to the house. || Nhìn chung, có bảy giai đoạn trong quy trình tuyến tính này, có thể chia thành hai phần chính: thu gom và lưu trữ, tiếp theo là xử lý và phân phối vào nhà. || Overview nêu số bước, tính chất (tuyến tính) và hai phần lớn – khung cho hai đoạn thân bài.
+
+At the first stage, rain falls onto the roof and is channelled into gutters that run along its edges. || Ở giai đoạn đầu, mưa rơi xuống mái nhà và được dẫn vào các máng xối chạy dọc theo mép mái. || Kết hợp chủ động (rain falls) và bị động (is channelled) tự nhiên.
+The water then passes through a leaf filter, where leaves and other large [[debris]] are removed. || Sau đó nước đi qua một bộ lọc lá, nơi lá cây và các mảnh vụn lớn khác được loại bỏ. || "where" nối mệnh đề quan hệ chỉ nơi xảy ra bước xử lý.
+Next, a first-flush diverter sends away the initial flow of water, which tends to be the dirtiest, before the rest is stored in an underground tank. || Tiếp theo, một bộ tách nước đầu loại bỏ dòng nước ban đầu, vốn thường bẩn nhất, trước khi phần còn lại được trữ trong một bể ngầm. || Từ nối "Next", mệnh đề "which" giải thích lý do, "before" nối hai hành động.
+While the water is held in the tank, any remaining [[sediment]] settles at the bottom. || Trong khi nước được giữ trong bể, cặn còn sót lại lắng xuống đáy. || "While" mô tả hai việc diễn ra đồng thời.
+
+In the second phase, the stored water is pumped up to the house. || Ở phần thứ hai, nước dự trữ được bơm lên nhà. || Câu chủ đề chuyển sang giai đoạn hai, dùng bị động.
+Before it reaches the taps, it goes through a fine filter, which removes small particles, and an ultraviolet lamp that kills [[bacteria]]. || Trước khi đến vòi nước, nó đi qua một bộ lọc tinh loại bỏ các hạt nhỏ, và một đèn tia cực tím tiêu diệt vi khuẩn. || Hai mệnh đề quan hệ mô tả chức năng của hai thiết bị.
+[[Finally]], the treated water is used for washing, flushing toilets and watering the garden, although it must be boiled before it is safe to drink. || Cuối cùng, nước đã xử lý được dùng để giặt giũ, xả bồn cầu và tưới vườn, mặc dù phải được đun sôi trước khi an toàn để uống. || "Finally" kết thúc trình tự; "although" bổ sung lưu ý quan trọng trong sơ đồ.
+parans: Mở bài + overview: giới thiệu quy trình thu nước mưa, nêu số giai đoạn và hai pha chính.
+parans: Thân bài 1: pha thu gom và lưu trữ – mô tả tuần tự bằng câu bị động và từ nối trình tự.
+parans: Thân bài 2: pha xử lý và sử dụng – bơm, lọc, đến vòi; kết thúc quy trình.
+why: Bài viết dùng bị động nhất quán cho quy trình nhân tạo, từ nối trình tự đa dạng (At the first stage, then, Next, While, In the second phase, Before, Finally), và overview chia quy trình thành hai phần – giúp người đọc nắm cấu trúc ngay. Không thêm thông tin ngoài sơ đồ.
+gram: the process by which + mệnh đề | Giới thiệu quy trình trang trọng. | The diagram shows the process by which glass is recycled.
+gram: is + V3 (bị động hiện tại) | Mô tả các bước của quy trình nhân tạo. | The leaves are dried and then crushed.
+gram: before + S + is + V3 / before + V-ing | Nối hai bước theo thứ tự. | The bottles are cleaned before they are refilled.
+mis: Dùng chủ động sai chủ thể ("The roof collects the rain and the filter removes...") liên tục – nên dùng bị động để tập trung vào nước.
+mis: Bỏ overview vì nghĩ quy trình không cần – overview vẫn bắt buộc.
+mis: Thêm lợi ích "saves money and helps the environment" – không có trong sơ đồ.
+prac: Viết lại quy trình chỉ bằng 6 câu, mỗi câu dùng một từ nối trình tự khác nhau và ít nhất 5 câu bị động.
+
+### T1 t1-map-01
+topic: urbanization
+qtype: map
+title: A town centre in 2000 and today
+title_vi: Trung tâm một thị trấn năm 2000 và hiện nay
+q: The maps below show the centre of a small town called Brookton in 2000 and today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các bản đồ dưới đây cho thấy trung tâm của một thị trấn nhỏ tên là Brookton vào năm 2000 và hiện nay. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"map",
+ "maps":[
+  {"title":"2000","north":true,"features":[
+   {"label":"Main Street","kind":"road","x":0,"y":45,"w":100,"h":8},
+   {"label":"Market square","kind":"shop","x":8,"y":12,"w":30,"h":28},
+   {"label":"Car park","kind":"parking","x":45,"y":12,"w":22,"h":28},
+   {"label":"Fire station","kind":"facility","x":72,"y":12,"w":20,"h":28},
+   {"label":"Houses","kind":"residential","x":8,"y":60,"w":40,"h":30},
+   {"label":"Farmland","kind":"farm","x":55,"y":60,"w":40,"h":30}]},
+  {"title":"Today","north":true,"features":[
+   {"label":"Main Street (pedestrian)","kind":"road","x":0,"y":45,"w":100,"h":8},
+   {"label":"Market square","kind":"shop","x":8,"y":12,"w":30,"h":28},
+   {"label":"Shopping centre","kind":"shop","x":45,"y":12,"w":22,"h":28},
+   {"label":"Library","kind":"facility","x":72,"y":12,"w":20,"h":28},
+   {"label":"Houses","kind":"residential","x":8,"y":60,"w":40,"h":30},
+   {"label":"Apartments","kind":"residential","x":55,"y":60,"w":22,"h":30},
+   {"label":"Park","kind":"green","x":79,"y":60,"w":16,"h":30}]}]}
+ask: Bản đồ so sánh hai thời điểm – mô tả THAY ĐỔI. Dùng bị động quá khứ/hiện tại hoàn thành (was replaced by, has been converted into, was built) và ngôn ngữ vị trí (north of, to the east, opposite). "Today" → dùng hiện tại hoàn thành hoặc hiện tại đơn cho hiện trạng.
+feat: Phố chính đã trở thành phố đi bộ.
+feat: Phía bắc: bãi đỗ xe → trung tâm mua sắm; trạm cứu hỏa → thư viện; quảng trường chợ giữ nguyên.
+feat: Phía nam: đất nông nghiệp → căn hộ và công viên; khu nhà ở phía tây không đổi.
+compare: Những gì giữ nguyên: quảng trường chợ, khu nhà ở phía tây nam.
+compare: Từ thị trấn có đất nông nghiệp → trung tâm đô thị hơn với dịch vụ công cộng.
+overview: Overview: thị trấn được hiện đại hóa và đô thị hóa – thêm dịch vụ, nhà ở, không gian xanh; đất nông nghiệp biến mất; một số đặc điểm giữ nguyên.
+omit: Không đoán lý do thay đổi; không mô tả màu sắc bản đồ.
+plan: Mở bài | Paraphrase: show the centre... in 2000 and today.
+plan: Overview | Hiện đại hóa, đô thị hóa; nông nghiệp biến mất; vài thứ giữ nguyên.
+plan: Thân bài 1 | Phố chính + phía bắc.
+plan: Thân bài 2 | Phía nam.
+ans:
+The maps compare the centre of Brookton, a small town, in 2000 with its layout today. || Các bản đồ so sánh trung tâm của Brookton, một thị trấn nhỏ, vào năm 2000 với bố cục hiện nay. || Paraphrase: "show the centre... in 2000 and today" → "compare the centre... in 2000 with its layout today".
+{overview}[[Overall]], the town centre has become more [[urbanised]] and more [[pedestrian-friendly]], with new public facilities and housing replacing a car park, a fire station and farmland, although some features have remained unchanged. || Nhìn chung, trung tâm thị trấn đã trở nên đô thị hóa hơn và thân thiện với người đi bộ hơn, với các cơ sở công cộng và nhà ở mới thay thế bãi đỗ xe, trạm cứu hỏa và đất nông nghiệp, dù một số đặc điểm vẫn giữ nguyên. || Overview tóm tắt bản chất thay đổi và nêu điều không đổi – không đi vào chi tiết vị trí.
+
+The most noticeable change is that Main Street, which runs from west to east through the centre, has been [[pedestrianised]]. || Thay đổi dễ nhận thấy nhất là Phố Chính, chạy từ tây sang đông qua trung tâm, đã được chuyển thành phố đi bộ. || Hiện tại hoàn thành bị động "has been pedestrianised"; mệnh đề "which runs..." định vị con đường.
+To the north of this street, the market square is still in the same place, but the car park next to it has been replaced by a shopping centre. || Ở phía bắc con phố này, quảng trường chợ vẫn ở vị trí cũ, nhưng bãi đỗ xe bên cạnh đã được thay thế bằng một trung tâm mua sắm. || Ngôn ngữ vị trí (To the north of, next to) + "has been replaced by".
+In the north-east corner, the fire station that stood there in 2000 has been [[converted into]] a library. || Ở góc đông bắc, trạm cứu hỏa từng ở đó vào năm 2000 đã được chuyển đổi thành thư viện. || "converted into" chính xác hơn "changed to"; mệnh đề quan hệ nhắc thời điểm cũ.
+
+South of Main Street, the houses in the west have not changed. || Phía nam Phố Chính, khu nhà ở phía tây không thay đổi. || Câu ngắn nêu điều giữ nguyên – cũng là thông tin quan trọng.
+However, the farmland that used to occupy the south-east of the centre has disappeared completely. || Tuy nhiên, khu đất nông nghiệp từng chiếm phía đông nam của trung tâm đã biến mất hoàn toàn. || "used to occupy" diễn tả hiện trạng trong quá khứ nay không còn.
+In its place, a block of apartments has been built, together with a small park in the far south-east corner. || Thay vào đó, một khu căn hộ đã được xây dựng, cùng với một công viên nhỏ ở góc xa phía đông nam. || "In its place" là cụm nối rất hữu ích cho bản đồ; "together with" thêm chi tiết.
+This means that the area now offers both new homes and more [[green space]] for residents. || Điều này có nghĩa là khu vực hiện nay mang lại cả nhà ở mới và nhiều không gian xanh hơn cho cư dân. || Câu kết đoạn khái quát tác động – vẫn dựa trên bản đồ, không suy đoán lý do.
+parans: Mở bài + overview: so sánh hai bản đồ (2000 và hiện nay) và nêu xu hướng chung – đô thị hóa và ưu tiên người đi bộ.
+parans: Thân bài 1: thay đổi ở khu vực trung tâm và phía bắc Main Street – nêu những gì thay đổi và những gì giữ nguyên.
+parans: Thân bài 2: thay đổi ở phía nam – nhà ở không đổi, đất nông nghiệp được thay thế bằng công trình mới.
+why: Bài viết tổ chức theo khu vực (bắc – nam của Phố Chính), dùng bị động hiện tại hoàn thành cho thay đổi đến hiện nay, và nhiều cụm chỉ vị trí/thay đổi chuẩn cho dạng bản đồ (has been replaced by, converted into, In its place, used to occupy). Overview tóm lược bản chất thay đổi và cả những gì giữ nguyên.
+gram: has been + V3 (bị động hiện tại hoàn thành) | Mô tả thay đổi đến hiện tại. | The old school has been demolished.
+gram: In its place, ... | "Thay vào đó (ở vị trí đó)" – nối thay đổi trên bản đồ. | The factory closed. In its place, a park was created.
+gram: N + that used to + V | Mệnh đề quan hệ mô tả hiện trạng cũ. | the cinema that used to stand on the corner
+mis: Dùng thì hiện tại đơn cho thay đổi ("The car park changes into a shopping centre").
+mis: Mô tả hai bản đồ riêng biệt (đoạn 2000, đoạn hiện nay) thay vì so sánh trực tiếp.
+mis: Nhầm hướng: "on the north" – đúng là "in the north" hoặc "to the north of".
+prac: Viết lại đoạn thân bài 1 nhưng tổ chức theo loại thay đổi (được thay thế / được chuyển đổi / giữ nguyên) thay vì theo khu vực.

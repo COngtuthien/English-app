@@ -1,0 +1,274 @@
+### T1 t1-pie-electricity-sources
+topic: energy
+qtype: pie
+title: Sources of electricity in one country (2005 and 2025)
+title_vi: Nguồn sản xuất điện ở một quốc gia (2005 và 2025)
+q: The pie charts below show the sources of electricity generated in one country in 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các biểu đồ tròn dưới đây cho thấy các nguồn sản xuất điện ở một quốc gia vào năm 2005 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"pie","unit":"%","charts":[
+ {"title":"2005","slices":[{"label":"Coal","value":45},{"label":"Gas","value":25},{"label":"Hydropower","value":20},{"label":"Oil","value":7},{"label":"Solar","value":1},{"label":"Wind","value":2}]},
+ {"title":"2025","slices":[{"label":"Coal","value":30},{"label":"Gas","value":22},{"label":"Hydropower","value":18},{"label":"Oil","value":2},{"label":"Solar","value":18},{"label":"Wind","value":10}]}]}
+ask: Hai biểu đồ tròn, sáu nguồn. Đặc điểm: (1) than vẫn lớn nhất nhưng giảm mạnh; (2) điện mặt trời và gió tăng vọt; (3) khí đốt, thủy điện gần như ổn định; (4) dầu gần như biến mất. Nhóm hóa thạch vs tái tạo.
+feat: Than giảm từ 45% xuống 30% nhưng vẫn lớn nhất.
+feat: Điện mặt trời tăng từ 1% lên 18%, gió từ 2% lên 10%.
+feat: Khí đốt và thủy điện giảm nhẹ.
+compare: Năm 2025, điện mặt trời ngang bằng thủy điện (18%).
+compare: Tổng mặt trời và gió (28%) gần bằng than (30%).
+overview: Overview: than vẫn là nguồn lớn nhất nhưng tỷ trọng giảm mạnh, trong khi điện mặt trời và gió tăng vọt; các nguồn khác thay đổi ít, trừ dầu.
+omit: Không giải thích nguyên nhân chính sách.
+plan: Mở bài | Paraphrase.
+plan: Overview | Than giảm nhưng vẫn lớn nhất; năng lượng tái tạo mới tăng mạnh.
+plan: Thân bài 1 | Nhiên liệu hóa thạch.
+plan: Thân bài 2 | Thủy điện, mặt trời, gió.
+derived: 15 = mức giảm của than (45 − 30)
+derived: 28 = tổng mặt trời và gió năm 2025 (18 + 10)
+derived: 3 = tổng mặt trời và gió năm 2005 (1 + 2)
+ans:
+The two pie charts compare the proportion of electricity that one country generated from six different sources in 2005 and 2025. || Hai biểu đồ tròn so sánh tỷ lệ điện mà một quốc gia sản xuất từ sáu nguồn khác nhau vào năm 2005 và 2025. || Mở bài paraphrase.
+{overview}Overall, coal remained the largest single source throughout, but its share fell considerably, while solar and wind power [[expanded]] dramatically and most other sources changed relatively little. || Nhìn chung, than vẫn là nguồn đơn lẻ lớn nhất trong suốt giai đoạn, nhưng tỷ trọng của nó giảm đáng kể, trong khi điện mặt trời và điện gió tăng mạnh và hầu hết các nguồn khác thay đổi tương đối ít. || Overview nêu xu hướng chính, không số liệu.
+
+{topic}In 2005, [[fossil fuels]] dominated electricity production, with coal alone [[accounting for]] 45% and gas a further 25%. || Năm 2005, nhiên liệu hóa thạch chiếm ưu thế trong sản xuất điện, riêng than đã chiếm 45% và khí đốt thêm 25%. || Bắt đầu với nhóm lớn nhất.
+By 2025, the share of coal had fallen by 15 percentage points to 30%, although it was still the largest source. || Đến năm 2025, tỷ trọng của than đã giảm 15 điểm phần trăm xuống 30%, dù vẫn là nguồn lớn nhất. || Thay đổi chính – số đã khai báo.
+Gas saw only a slight decline, to 22%, whereas oil, which had provided 7% of electricity in 2005, became almost [[insignificant]], at just 2%. || Khí đốt chỉ giảm nhẹ xuống 22%, trong khi dầu, vốn cung cấp 7% điện năm 2005, trở nên gần như không đáng kể, chỉ còn 2%. || So sánh trong nhóm.
+
+{topic}Among the [[renewable]] sources, hydropower remained fairly stable, decreasing marginally from 20% to 18%. || Trong số các nguồn tái tạo, thủy điện tương đối ổn định, giảm nhẹ từ 20% xuống 18%. || Câu chủ đề nhóm tái tạo.
+The most striking change, however, was the growth of solar power, which rose from a [[negligible]] 1% to 18%, the same level as hydropower. || Tuy nhiên, thay đổi nổi bật nhất là sự tăng trưởng của điện mặt trời, tăng từ mức không đáng kể 1% lên 18%, ngang bằng thủy điện. || Đặc điểm nổi bật nhất + so sánh chéo.
+Wind power also increased fivefold, from 2% to 10%. || Điện gió cũng tăng gấp năm lần, từ 2% lên 10%. || "fivefold" chính xác (2 → 10).
+Together, solar and wind went from producing just 3% of the country's electricity to 28%, almost as much as coal. || Cộng lại, điện mặt trời và gió đi từ chỗ chỉ sản xuất 3% điện của cả nước lên 28%, gần bằng than. || Câu tổng hợp – số đã khai báo.
+parans: Mở bài + overview: paraphrase; overview nêu than giảm nhưng vẫn lớn nhất, mặt trời và gió tăng mạnh, các nguồn khác ít đổi.
+parans: Thân bài 1: nhóm nhiên liệu hóa thạch – than (giảm 15 điểm), khí đốt (giảm nhẹ), dầu (gần như biến mất).
+parans: Thân bài 2: nhóm tái tạo – thủy điện ổn định, điện mặt trời tăng vọt, điện gió tăng gấp năm, và câu tổng hợp so sánh với than.
+why: Bài viết nhóm sáu nguồn thành hai nhóm (hóa thạch – tái tạo), giúp so sánh rõ ràng. Số liệu tổng hợp (15 điểm, 3% → 28%) được khai báo là số suy ra, đảm bảo chính xác. Từ vựng mô tả mức độ phong phú (marginally, negligible, insignificant, fivefold).
+gram: with + N + alone + V-ing + số liệu | Cấu trúc nhấn mạnh một thành phần. | with Hanoi alone accounting for 20% of sales
+gram: which had provided + số liệu + in + năm | Mệnh đề quan hệ với quá khứ hoàn thành. | Oil, which had provided 7% in 2005, fell to 2%.
+gram: go from X to Y | Mô tả thay đổi ngắn gọn. | Sales went from 10 to 50 units.
+alt: generated => produced
+alt: share => proportion / percentage
+alt: expanded dramatically => grew rapidly / surged
+mis: Viết "coal decreased 15%" – đúng là "15 percentage points".
+mis: Giải thích chính sách năng lượng – không có trong biểu đồ.
+mis: Liệt kê sáu nguồn theo thứ tự trong biểu đồ mà không nhóm lại.
+prac: Tự viết (20 phút): hai biểu đồ tròn về phương tiện đi học của học sinh năm 2010 và 2025 – nhóm phương tiện và dùng "percentage points".
+
+### T1 t1-mixed-library
+topic: reading
+qtype: mixed
+title: Library visits and loans by type (2015–2025)
+title_vi: Lượt đến thư viện và lượt mượn theo loại (2015–2025)
+q: The line graph shows the number of visits to public libraries in one city between 2015 and 2025, and the bar chart shows the number of items borrowed by type in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ đường cho thấy số lượt đến thư viện công cộng ở một thành phố từ năm 2015 đến năm 2025, và biểu đồ cột cho thấy số lượng tài liệu được mượn theo loại vào năm 2015 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"multi","charts":[
+ {"type":"line","title":"Library visits (thousands)","unit":" thousand","yLabel":"visits (thousands)","x":[2015,2017,2019,2021,2023,2025],
+  "series":[{"name":"Visits","values":[850,800,760,420,610,700]}]},
+ {"type":"bar","title":"Items borrowed (thousands)","unit":" thousand","yLabel":"items (thousands)","categories":["Printed books","E-books","Audiobooks","DVDs"],
+  "series":[{"name":"2015","values":[620,40,15,90]},{"name":"2025","values":[410,380,120,10]}]}]}
+ask: Dạng kết hợp: đường (lượt đến) + cột (lượt mượn theo loại). Overview phải nói về cả hai: lượt đến giảm rồi phục hồi một phần; sách in giảm, sách điện tử và sách nói tăng mạnh, DVD gần như biến mất. Mỗi thân bài một biểu đồ.
+feat: Lượt đến giảm từ 850 xuống 760 (2019), sụt còn 420 (2021), phục hồi lên 700 (2025).
+feat: Sách in giảm từ 620 xuống 410 nghìn nhưng vẫn nhiều nhất.
+feat: Sách điện tử tăng từ 40 lên 380 nghìn.
+compare: Năm 2025, sách điện tử gần bằng sách in.
+compare: DVD giảm từ 90 xuống 10.
+overview: Overview: lượt đến thư viện giảm và chưa phục hồi về mức 2015; mượn sách in và DVD giảm trong khi tài liệu số tăng mạnh.
+omit: Không giải thích nguyên nhân năm 2021.
+plan: Mở bài | Paraphrase cả hai biểu đồ.
+plan: Overview | Một ý cho mỗi biểu đồ.
+plan: Thân bài 1 | Biểu đồ đường.
+plan: Thân bài 2 | Biểu đồ cột.
+ans:
+The line graph illustrates how many visits were made to public libraries in one city every two years from 2015 to 2025, while the bar chart compares the number of printed books, e-books, audiobooks and DVDs that were borrowed at the beginning and end of the period. || Biểu đồ đường minh họa số lượt đến thư viện công cộng ở một thành phố cứ hai năm một lần từ 2015 đến 2025, trong khi biểu đồ cột so sánh số sách in, sách điện tử, sách nói và DVD được mượn vào đầu và cuối giai đoạn. || Mở bài paraphrase cả hai biểu đồ.
+{overview}Overall, library visits declined and had not fully recovered by 2025, and borrowing shifted significantly from physical items towards [[digital formats]]. || Nhìn chung, lượt đến thư viện giảm và đến năm 2025 vẫn chưa phục hồi hoàn toàn, và việc mượn tài liệu đã chuyển dịch đáng kể từ tài liệu vật lý sang định dạng số. || Overview bao quát cả hai biểu đồ.
+
+{topic}In 2015, libraries received 850 thousand visits, but this figure [[edged down]] to 760 thousand by 2019. || Năm 2015, các thư viện đón 850 nghìn lượt khách, nhưng con số này giảm dần xuống 760 nghìn vào năm 2019. || Điểm xuất phát + xu hướng nhẹ.
+It then [[plunged]] to just 420 thousand in 2021, the lowest point in the period. || Sau đó nó lao dốc xuống chỉ còn 420 nghìn vào năm 2021, điểm thấp nhất trong giai đoạn. || Đặc điểm nổi bật.
+Visits [[recovered]] steadily afterwards, reaching 610 thousand in 2023 and 700 thousand in 2025, but this was still well below the 2015 level. || Lượt đến phục hồi đều đặn sau đó, đạt 610 nghìn năm 2023 và 700 nghìn năm 2025, nhưng vẫn thấp hơn nhiều so với mức năm 2015. || Phục hồi + so sánh với điểm đầu.
+
+{topic}[[Turning to]] borrowing, printed books were the most popular type in both years, although the number fell from 620 thousand to 410 thousand. || Chuyển sang việc mượn tài liệu, sách in là loại phổ biến nhất trong cả hai năm, dù số lượng giảm từ 620 nghìn xuống 410 nghìn. || Câu chủ đề biểu đồ cột.
+E-books showed the opposite trend, rising almost tenfold from 40 thousand to 380 thousand, so that by 2025 they were [[almost as popular as]] printed books. || Sách điện tử có xu hướng ngược lại, tăng gần mười lần từ 40 nghìn lên 380 nghìn, nên đến năm 2025 chúng gần như phổ biến ngang sách in. || So sánh nổi bật – "almost tenfold" (40 → 380).
+Audiobooks also grew considerably, from 15 thousand to 120 thousand loans. || Sách nói cũng tăng đáng kể, từ 15 nghìn lên 120 nghìn lượt mượn. || Xu hướng tăng thứ hai.
+By contrast, DVD borrowing almost disappeared, dropping from 90 thousand to just 10 thousand. || Ngược lại, việc mượn DVD gần như biến mất, giảm từ 90 nghìn xuống chỉ còn 10 nghìn. || Ngoại lệ giảm mạnh.
+parans: Mở bài + overview: paraphrase cả hai biểu đồ; overview có một ý cho mỗi biểu đồ.
+parans: Thân bài 1: biểu đồ đường – giảm nhẹ, lao dốc năm 2021, phục hồi nhưng chưa về mức ban đầu.
+parans: Thân bài 2: biểu đồ cột – sách in giảm nhưng vẫn dẫn đầu, sách điện tử và sách nói tăng mạnh, DVD gần như biến mất.
+why: Với dạng kết hợp, bài viết dành mỗi thân bài cho một biểu đồ và overview bao quát cả hai. Từ vựng xu hướng phân cấp chính xác (edged down → plunged → recovered steadily) và phép so sánh tỷ lệ "almost tenfold" khớp với số liệu. Không suy đoán nguyên nhân năm 2021.
+gram: had not fully recovered by + năm | Quá khứ hoàn thành với mốc thời gian. | Sales had not fully recovered by 2022.
+gram: the lowest point in the period | Cụm mô tả điểm thấp nhất. | 2020 was the lowest point in the period.
+gram: so that by + năm + S + were + adj | Kết quả với mốc thời gian. | Prices rose, so that by 2020 they were double.
+alt: visits => trips / attendance
+alt: borrowed => loaned / taken out
+alt: shifted towards => moved towards
+mis: Overview chỉ nói về một biểu đồ.
+mis: Giải thích "because of the pandemic" – không có trong biểu đồ.
+mis: Viết "e-book increased 340" – thiếu đơn vị và giới từ: "by 340 thousand".
+prac: Tự viết (20 phút): biểu đồ đường về lượt khách đến rạp chiếu phim và biểu đồ cột về thể loại phim được xem nhiều nhất – mỗi thân bài một biểu đồ.
+
+### T1 t1-map-park-redesign
+topic: public_places
+qtype: map
+title: A city park before and after redevelopment
+title_vi: Một công viên thành phố trước và sau khi cải tạo
+q: The maps below show a city park in 2015 and after it was redeveloped in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các bản đồ dưới đây cho thấy một công viên thành phố vào năm 2015 và sau khi được cải tạo vào năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"map","maps":[
+ {"title":"2015","north":true,"features":[
+  {"label":"Lake","kind":"water","x":30,"y":30,"w":40,"h":35},
+  {"label":"Footpath around lake","kind":"road","x":25,"y":25,"w":50,"h":4},
+  {"label":"Grass area","kind":"green","x":5,"y":5,"w":20,"h":55},
+  {"label":"Car park","kind":"parking","x":75,"y":5,"w":20,"h":30},
+  {"label":"Old kiosk","kind":"shop","x":75,"y":45,"w":12,"h":12},
+  {"label":"Main entrance (south)","kind":"road","x":40,"y":88,"w":20,"h":8}]},
+ {"title":"2025","north":true,"features":[
+  {"label":"Lake (smaller)","kind":"water","x":35,"y":32,"w":30,"h":30},
+  {"label":"Cycle and walking path","kind":"road","x":25,"y":25,"w":50,"h":4},
+  {"label":"Children's playground","kind":"sport","x":5,"y":5,"w":20,"h":25},
+  {"label":"Outdoor gym","kind":"sport","x":5,"y":35,"w":20,"h":25},
+  {"label":"Café","kind":"shop","x":75,"y":5,"w":20,"h":30},
+  {"label":"Flower garden","kind":"green","x":75,"y":45,"w":20,"h":20},
+  {"label":"Main entrance (south)","kind":"road","x":40,"y":88,"w":20,"h":8},
+  {"label":"New entrance (east)","kind":"road","x":92,"y":70,"w":8,"h":10}]}]}
+ask: So sánh bản đồ. Overview: công viên được hiện đại hóa với nhiều tiện ích vui chơi, thư giãn; bãi đỗ xe bị bỏ; hồ thu nhỏ; lối vào chính giữ nguyên. Mô tả theo khu vực (tây, đông, trung tâm). Dùng bị động hiện tại hoàn thành.
+feat: Bãi cỏ phía tây thay bằng sân chơi trẻ em và khu tập thể dục ngoài trời.
+feat: Bãi đỗ xe phía đông bắc thành quán cà phê.
+feat: Hồ thu nhỏ; lối đi thành đường cho cả xe đạp và đi bộ.
+compare: Lối vào chính phía nam giữ nguyên; thêm lối vào phía đông.
+compare: Quầy bán hàng cũ thành vườn hoa.
+overview: Overview: công viên trở nên đa dạng tiện ích hơn và thân thiện với người đi bộ, xe đạp; không còn chỗ cho ô tô; một số đặc điểm cũ (hồ, lối vào chính) vẫn còn nhưng có thay đổi.
+omit: Không cần tọa độ.
+plan: Mở bài | Paraphrase.
+plan: Overview | Nhiều tiện ích, bỏ bãi xe, giữ một số đặc điểm.
+plan: Thân bài 1 | Trung tâm và phía tây.
+plan: Thân bài 2 | Phía đông và lối vào.
+ans:
+The two maps illustrate the changes that were made to a city park when it was [[redeveloped]] between 2015 and 2025. || Hai bản đồ minh họa những thay đổi được thực hiện đối với một công viên thành phố khi nó được cải tạo từ năm 2015 đến năm 2025. || Mở bài paraphrase.
+{overview}Overall, the park has been transformed into a more varied space for recreation, with new facilities for children, exercise and relaxation, while the car park has been removed and only a few original features remain. || Nhìn chung, công viên đã được chuyển đổi thành một không gian giải trí đa dạng hơn, với các tiện ích mới cho trẻ em, tập luyện và thư giãn, trong khi bãi đỗ xe đã bị dỡ bỏ và chỉ còn lại một vài đặc điểm ban đầu. || Overview: thay đổi chung + điểm còn lại.
+
+{topic}In the centre of the park, the lake is still there but has been reduced in size. || Ở trung tâm công viên, hồ vẫn còn nhưng đã bị thu nhỏ. || Bắt đầu từ trung tâm.
+The footpath that ran around it has been widened into a shared path for both cyclists and [[pedestrians]]. || Lối đi bộ chạy quanh hồ đã được mở rộng thành con đường dùng chung cho cả người đi xe đạp và người đi bộ. || Thay đổi lối đi.
+To the west, the large grass area has been divided into two new facilities: a children's [[playground]] in the north-west and an [[outdoor gym]] to the south of it. || Ở phía tây, bãi cỏ lớn đã được chia thành hai tiện ích mới: một sân chơi trẻ em ở phía tây bắc và một khu tập thể dục ngoài trời ở phía nam sân chơi. || Thay đổi phía tây – từ chỉ hướng.
+
+{topic}The most significant changes on the eastern side are that the car park in the north-east has been replaced by a café and the old kiosk has made way for a [[flower garden]]. || Những thay đổi đáng kể nhất ở phía đông là bãi đỗ xe ở phía đông bắc đã được thay bằng một quán cà phê và quầy bán hàng cũ đã nhường chỗ cho một vườn hoa. || Hai thay đổi phía đông trong một câu.
+As a result, it is no longer possible to drive into the park. || Kết quả là không còn có thể lái xe vào công viên. || Hệ quả rút ra trực tiếp từ bản đồ.
+The main entrance on the southern side remains unchanged, but a new entrance has been added on the eastern edge of the park, making it more [[accessible]] from that direction. || Lối vào chính ở phía nam vẫn giữ nguyên, nhưng một lối vào mới đã được thêm ở rìa phía đông công viên, giúp việc tiếp cận từ hướng đó dễ dàng hơn. || Lối vào – điểm không đổi và điểm mới.
+parans: Mở bài + overview: paraphrase; overview nêu sự chuyển đổi thành không gian giải trí đa dạng, bỏ bãi xe, còn vài đặc điểm cũ.
+parans: Thân bài 1: trung tâm và phía tây – hồ thu nhỏ, lối đi mở rộng, bãi cỏ thành sân chơi và khu tập thể dục.
+parans: Thân bài 2: phía đông và lối vào – bãi xe thành quán cà phê, quầy cũ thành vườn hoa, lối vào chính giữ nguyên, thêm lối vào phía đông.
+why: Bài viết mô tả theo khu vực (trung tâm – tây – đông), dùng nhất quán bị động hiện tại hoàn thành và nhiều cách diễn đạt thay đổi (has been reduced, widened, divided, replaced by, made way for). Câu hệ quả "no longer possible to drive" được rút ra trực tiếp từ bản đồ, không suy đoán.
+gram: has been reduced in size | Bị động hiện tại hoàn thành mô tả thu nhỏ. | The car park has been reduced in size.
+gram: has been divided into + N | Bị động mô tả chia tách. | The hall has been divided into three classrooms.
+gram: has made way for + N | Nhường chỗ cho. | The old cinema has made way for a hotel.
+gram: making it more + adj | Mệnh đề phân từ chỉ kết quả. | A bridge was built, making the island more accessible.
+alt: redeveloped => renovated / redesigned
+alt: replaced by => turned into / converted into
+alt: remains unchanged => is still in the same place
+mis: Dùng thì hiện tại đơn cho thay đổi ("the car park becomes a café").
+mis: Nhầm phía tây bắc và đông bắc.
+mis: Suy đoán "because people wanted fewer cars" – không có trong bản đồ.
+prac: Tự viết (20 phút): hai bản đồ một sân trường trước và sau khi cải tạo – mô tả theo khu vực và nêu điểm không đổi trong overview.
+
+### T1 t1-table-commute-satisfaction
+topic: transport
+qtype: table
+title: Commuting time and satisfaction by transport mode
+title_vi: Thời gian đi làm và mức độ hài lòng theo phương tiện
+q: The table below shows the average commuting time and the percentage of commuters who were satisfied with their journey, by type of transport, in one city in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Bảng dưới đây cho thấy thời gian đi làm trung bình và tỷ lệ phần trăm người đi làm hài lòng với hành trình của mình, theo loại phương tiện, ở một thành phố năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"table","title":"Commuting in one city, 2025","unit":"","years":[2025],"columns":["Mode","Average time (minutes)","Satisfied (%)"],
+ "rows":[["Car",48,42],["Motorbike",32,55],["Bus",55,38],["Metro",30,78],["Bicycle",22,81],["Walking",15,85]]}
+ask: Bảng có hai loại số liệu: thời gian (phút) và mức hài lòng (%). Nhận ra mối liên hệ: thời gian ngắn thường đi kèm hài lòng cao; ngoại lệ thú vị: metro mất thời gian ngang xe máy nhưng hài lòng cao hơn nhiều. Không suy diễn lý do.
+feat: Đi bộ ngắn nhất (15 phút) và hài lòng nhất (85%).
+feat: Xe buýt lâu nhất (55 phút) và ít hài lòng nhất (38%).
+feat: Metro 30 phút nhưng hài lòng 78%, cao hơn xe máy (32 phút, 55%).
+compare: Ô tô mất 48 phút, chỉ 42% hài lòng.
+compare: Ba phương tiện "chủ động" (đi bộ, xe đạp) có mức hài lòng trên 80%.
+overview: Overview: nhìn chung hành trình càng ngắn thì càng hài lòng; đi bộ và xe đạp đứng đầu, xe buýt và ô tô cuối bảng; metro là ngoại lệ đáng chú ý.
+omit: Không suy diễn nguyên nhân.
+plan: Mở bài | Paraphrase hai loại số liệu.
+plan: Overview | Mối liên hệ thời gian – hài lòng; ngoại lệ.
+plan: Thân bài 1 | Phương tiện ngắn, hài lòng cao.
+plan: Thân bài 2 | Phương tiện dài, hài lòng thấp; metro.
+derived: 2 = chênh lệch thời gian metro và xe máy (32 − 30)
+derived: 23 = chênh lệch mức hài lòng metro và xe máy (78 − 55)
+ans:
+The table compares six types of transport in one city in 2025 [[in terms of]] how long the average journey to work took and what proportion of commuters were satisfied with it. || Bảng so sánh sáu loại phương tiện ở một thành phố năm 2025 về thời gian trung bình của hành trình đi làm và tỷ lệ người đi làm hài lòng với hành trình đó. || Mở bài paraphrase hai loại số liệu.
+{overview}Overall, shorter journeys were generally [[associated with]] higher [[satisfaction]], with walking and cycling at the top of the table and the bus and car at the bottom, although the metro was a notable exception to this pattern. || Nhìn chung, hành trình ngắn hơn thường đi kèm với mức hài lòng cao hơn, với đi bộ và xe đạp đứng đầu bảng còn xe buýt và ô tô ở cuối, dù metro là một ngoại lệ đáng chú ý của xu hướng này. || Overview nêu mối liên hệ và ngoại lệ.
+
+{topic}People who walked to work had the shortest commute, at 15 minutes on average, and the highest level of satisfaction, at 85%. || Những người đi bộ đến chỗ làm có hành trình ngắn nhất, trung bình 15 phút, và mức hài lòng cao nhất, ở mức 85%. || Bắt đầu với đầu bảng.
+Cyclists [[followed closely|follow closely]], with an average journey of 22 minutes and a satisfaction rate of 81%. || Người đi xe đạp theo sát phía sau, với hành trình trung bình 22 phút và tỷ lệ hài lòng 81%. || "followed closely" – so sánh.
+Motorbike riders spent 32 minutes travelling, and just over half of them, 55%, were happy with their journey. || Người đi xe máy mất 32 phút di chuyển, và chỉ hơn một nửa trong số họ, 55%, hài lòng với hành trình. || Mức trung bình.
+
+{topic}[[At the other end of the scale|at the other end of the scale]], bus passengers had the longest journeys, at 55 minutes, and only 38% were satisfied, the lowest figure in the table. || Ở đầu kia của thang đo, hành khách xe buýt có hành trình dài nhất, 55 phút, và chỉ 38% hài lòng, con số thấp nhất trong bảng. || Câu chủ đề cuối bảng.
+Car drivers [[fared|fare]] only slightly better, taking 48 minutes on average, with a satisfaction rate of 42%. || Người lái ô tô chỉ khá hơn một chút, mất trung bình 48 phút, với tỷ lệ hài lòng 42%. || So sánh với xe buýt.
+The metro [[stood out|stand out]] from this pattern: its average journey time of 30 minutes was only 2 minutes shorter than that of motorbikes, yet its satisfaction rate was 23 percentage points higher, at 78%. || Metro nổi bật khỏi xu hướng này: thời gian hành trình trung bình 30 phút của nó chỉ ngắn hơn xe máy 2 phút, nhưng tỷ lệ hài lòng lại cao hơn 23 điểm phần trăm, ở mức 78%. || Ngoại lệ – số chênh lệch đã khai báo.
+parans: Mở bài + overview: paraphrase hai loại số liệu; overview nêu mối liên hệ thời gian – hài lòng và ngoại lệ metro.
+parans: Thân bài 1: ba phương tiện có hành trình ngắn và hài lòng cao – đi bộ, xe đạp, xe máy (mức trung bình).
+parans: Thân bài 2: hai phương tiện cuối bảng – xe buýt, ô tô – và ngoại lệ metro với so sánh chéo chính xác.
+why: Bài viết không mô tả từng dòng riêng lẻ mà tìm ra mối liên hệ giữa hai cột số liệu (thời gian – hài lòng) và một ngoại lệ, thể hiện khả năng phân tích dữ liệu cao. Phép so sánh chéo metro – xe máy dùng số chênh lệch đã khai báo. Không suy diễn nguyên nhân.
+gram: be associated with + N | Đi kèm với (mối liên hệ, không khẳng định nhân quả). | Higher income was associated with longer life.
+gram: At the other end of the scale, ... | Chuyển sang nhóm đối lập. | At the other end of the scale, rural areas had the lowest rates.
+gram: X was only N minutes shorter than that of Y, yet... | So sánh nhỏ + đối lập lớn. | Its price was only $5 higher than that of the old model, yet sales doubled.
+alt: commuters => people travelling to work
+alt: satisfied with => happy with
+alt: stood out from => was an exception to
+mis: Mô tả từng phương tiện lần lượt mà không tìm mối liên hệ.
+mis: Khẳng định "short journeys cause satisfaction" – chỉ có tương quan.
+mis: Viết "metro satisfaction is higher 23%" – đúng là "23 percentage points higher".
+prac: Tự viết (20 phút): bảng về giá vé và mức độ hài lòng của khách với năm hãng xe khách – tìm mối liên hệ và một ngoại lệ.
+
+### T1 t1-process-green-tea
+topic: agriculture
+qtype: process
+title: How green tea is produced
+title_vi: Quy trình sản xuất trà xanh
+q: The diagram below shows the stages in the production of green tea. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy các giai đoạn trong quy trình sản xuất trà xanh. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Green tea production",
+ "stages":[
+  {"label":"Picking","detail":"young leaves and buds are picked by hand in the early morning"},
+  {"label":"Withering","detail":"leaves are spread out indoors for 2 to 3 hours to lose some moisture"},
+  {"label":"Pan-firing","detail":"leaves are heated in large iron pans at about 250°C to stop them changing colour"},
+  {"label":"Rolling","detail":"warm leaves are rolled by hand or machine to shape them"},
+  {"label":"Drying","detail":"leaves are dried again until only 5% of their moisture remains"},
+  {"label":"Sorting","detail":"broken leaves and stems are removed"},
+  {"label":"Packing","detail":"tea is sealed in airtight bags and sold"}]}
+ask: Sơ đồ quy trình sản xuất tuyến tính, bảy bước, có số liệu thời gian, nhiệt độ, độ ẩm. Dùng bị động và từ nối trình tự đa dạng; overview nêu số bước, điểm đầu – cuối và có thể chia pha (thu hái – chế biến nhiệt – hoàn thiện).
+feat: Bảy giai đoạn, tuyến tính, từ thu hái lá đến đóng gói.
+feat: Ba giai đoạn nhiệt: héo, sao chảo (250°C), sấy (còn 5% độ ẩm).
+feat: Hoàn thiện: phân loại và đóng túi kín.
+compare: Héo mất 2–3 giờ.
+overview: Overview: quy trình tuyến tính bảy bước, bắt đầu bằng hái lá non và kết thúc bằng đóng gói; phần lớn các bước nhằm giảm độ ẩm và giữ màu xanh của lá.
+omit: Không thêm chi tiết không có trong sơ đồ.
+plan: Mở bài | Paraphrase.
+plan: Overview | Bảy bước; mục đích giảm ẩm, giữ màu.
+plan: Thân bài 1 | Hái, héo, sao chảo.
+plan: Thân bài 2 | Vò, sấy, phân loại, đóng gói.
+ans:
+The diagram illustrates the process by which fresh tea leaves are turned into packaged green tea. || Sơ đồ minh họa quy trình biến lá trà tươi thành trà xanh đóng gói. || Mở bài paraphrase.
+{overview}Overall, there are seven stages in this linear process, which begins with picking the leaves and ends with packing the finished tea, and most of the steps are designed to reduce the [[moisture]] in the leaves while keeping their green colour. || Nhìn chung, quy trình tuyến tính này có bảy giai đoạn, bắt đầu bằng việc hái lá và kết thúc bằng việc đóng gói trà thành phẩm, và phần lớn các bước nhằm giảm độ ẩm trong lá đồng thời giữ màu xanh của chúng. || Overview: số bước, điểm đầu – cuối, mục đích chung.
+
+{topic}First, young leaves and buds are picked by hand in the early morning. || Đầu tiên, lá non và búp được hái bằng tay vào sáng sớm. || Bị động + thời điểm.
+They are then spread out indoors to [[wither]] for 2 to 3 hours, during which they lose some of their moisture and become soft. || Sau đó chúng được trải ra trong nhà để héo trong 2 đến 3 giờ, trong thời gian đó lá mất bớt độ ẩm và trở nên mềm. || Mệnh đề quan hệ "during which".
+At the next stage, the leaves are heated in large iron pans at a temperature of about 250°C. || Ở giai đoạn tiếp theo, lá được làm nóng trong những chiếc chảo sắt lớn ở nhiệt độ khoảng 250°C. || Số liệu nhiệt độ có trong sơ đồ.
+This [[pan-firing]] stage is crucial, because it stops the leaves from changing colour. || Giai đoạn sao chảo này rất quan trọng, vì nó ngăn lá đổi màu. || Giải thích mục đích có trong sơ đồ.
+
+{topic}Once they have been heated, the warm leaves are rolled, either by hand or by machine, to give them their shape. || Sau khi được làm nóng, lá còn ấm được vò, bằng tay hoặc bằng máy, để tạo hình. || "Once" + bị động hoàn thành.
+They are then dried a second time until only 5% of their moisture [[remains]]. || Sau đó chúng được sấy lần thứ hai cho đến khi chỉ còn 5% độ ẩm. || Số liệu độ ẩm.
+After drying, any broken leaves and stems are [[sorted]] out and removed. || Sau khi sấy, lá vụn và cọng được phân loại và loại bỏ. || Bước hoàn thiện.
+Finally, the tea is sealed in [[airtight]] bags, ready to be sold. || Cuối cùng, trà được hàn kín trong túi kín khí, sẵn sàng để bán. || Bước cuối.
+parans: Mở bài + overview: paraphrase; overview nêu bảy bước, điểm đầu – cuối và mục đích chung (giảm ẩm, giữ màu).
+parans: Thân bài 1: ba bước đầu – hái, làm héo (thời gian), sao chảo (nhiệt độ và mục đích).
+parans: Thân bài 2: bốn bước cuối – vò, sấy lần hai (độ ẩm), phân loại, đóng gói.
+why: Bài viết dùng bị động nhất quán, từ nối trình tự đa dạng (First, then, At the next stage, Once, After drying, Finally) và nêu chính xác các số liệu có trong sơ đồ. Overview có thêm mục đích chung của quy trình – điểm cộng cho khả năng tổng quát hóa.
+gram: during which + S + V | Mệnh đề quan hệ chỉ khoảng thời gian. | The tea rests for an hour, during which it cools.
+gram: stop + O + from + V-ing | Ngăn điều gì xảy ra. | Salt stops the fish from going bad.
+gram: Once they have been + V3, ... | Mệnh đề thời gian bị động hoàn thành. | Once the bricks have been dried, they are fired.
+alt: produced => made / manufactured
+alt: picked => harvested / gathered
+alt: sealed => packed tightly
+mis: Bỏ qua số liệu nhiệt độ và độ ẩm có trong sơ đồ.
+mis: Dùng chủ động không chủ ngữ như công thức ("Pick the leaves").
+mis: Thêm bước không có (lên men) – đó là trà đen, không phải trà xanh.
+prac: Tự viết (20 phút): sơ đồ quy trình sản xuất cà phê rang xay (6–7 bước) – dùng bị động và nêu mục đích chung trong overview.

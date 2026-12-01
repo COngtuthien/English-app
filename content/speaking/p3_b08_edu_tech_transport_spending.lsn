@@ -1,0 +1,395 @@
+### P3 p3-edu-exams-01
+topic: education
+qtype: evaluate
+q: Are exams a good way to measure students' abilities?
+vi: Thi cử có phải là cách tốt để đánh giá năng lực học sinh không?
+ask: Câu hỏi đánh giá. Nêu ưu điểm (khách quan, so sánh được) và hạn chế (áp lực, học tủ, không đo kỹ năng mềm); đề xuất kết hợp với hình thức khác.
+idea: Ưu: công bằng, cùng đề, dễ so sánh, khuyến khích ôn tập.
+idea: Hạn chế: đo trí nhớ hơn tư duy; áp lực; một ngày không tốt.
+idea: Kết hợp: dự án, thuyết trình, đánh giá quá trình.
+persp: Ở Việt Nam, thi cử quyết định nhiều cơ hội nên áp lực rất lớn.
+persp: Nhà tuyển dụng quan tâm kỹ năng thực tế hơn điểm số.
+frame: Strength → Limitation → Better system
+plan: Ưu điểm | Khách quan, so sánh được.
+plan: Hạn chế | Đo trí nhớ, áp lực.
+plan: Ví dụ | Kỹ năng làm việc nhóm không đo được.
+plan: Đề xuất | Kết hợp nhiều hình thức.
+counter: Có người muốn bỏ thi hoàn toàn; nhưng thiếu tiêu chuẩn chung sẽ khó công bằng.
+ans:
+They're useful, but only for measuring certain things. || Chúng hữu ích, nhưng chỉ để đo một số thứ nhất định.
+The main strength of exams is that they're [[objective]]: everyone answers the same questions under the same conditions, so it's easy to compare students fairly. || Điểm mạnh chính của thi cử là tính khách quan: mọi người trả lời cùng câu hỏi trong cùng điều kiện, nên dễ so sánh học sinh một cách công bằng.
+However, a typical written exam mostly tests memory and the ability to work quickly under pressure. || Tuy nhiên, một bài thi viết thông thường chủ yếu kiểm tra trí nhớ và khả năng làm việc nhanh dưới áp lực.
+It can't really show whether a student can work in a team, present ideas [[persuasively]] or solve an open-ended problem. || Nó không thực sự cho thấy học sinh có thể làm việc nhóm, trình bày ý tưởng thuyết phục hay giải quyết một vấn đề mở hay không.
+And some talented students simply perform badly on the day because of [[nerves]]. || Và một số học sinh giỏi đơn giản là làm bài kém hôm thi vì căng thẳng.
+So I think the best approach is a mix – exams for core knowledge, combined with projects and presentations that are [[assessed]] throughout the year. || Vì vậy tôi nghĩ cách tốt nhất là kết hợp – thi cho kiến thức cốt lõi, cùng với các dự án và bài thuyết trình được đánh giá suốt năm học.
+why: Câu trả lời giới hạn ngay giá trị của thi cử ("only for measuring certain things"), nêu điểm mạnh có lý do, ba hạn chế cụ thể, rồi đề xuất mô hình kết hợp – lập luận cân bằng, mang tính xây dựng.
+gram: The main strength of X is that + mệnh đề | Nêu điểm mạnh chính. | The main strength of the plan is that it's cheap.
+gram: can't really show whether + mệnh đề | Câu hỏi gián tiếp sau động từ. | Grades can't really show whether someone is creative.
+alt: objective => impartial / fair
+alt: perform badly on the day => have a bad day in the exam
+mis: Nói "exams are useless" – cực đoan.
+mis: Dùng "examine" thay cho "exam" (danh từ).
+prac: Trả lời "Are job interviews a good way to choose employees?" theo khung điểm mạnh – hạn chế – hệ thống tốt hơn.
+
+### P3 p3-edu-university-everyone-01
+topic: education
+qtype: opinion
+q: Should everyone go to university?
+vi: Có nên để mọi người đều học đại học không?
+ask: Câu hỏi quan điểm. Phản đối quan niệm "đại học là con đường duy nhất", nêu giá trị của đào tạo nghề và điều kiện nên học đại học.
+idea: Đại học phù hợp với nghề cần kiến thức học thuật (bác sĩ, kỹ sư).
+idea: Đào tạo nghề: thợ điện, đầu bếp, kỹ thuật viên – thu nhập tốt, xã hội cần.
+idea: Ở Việt Nam, áp lực "phải vào đại học" dẫn đến thừa cử nhân, thiếu thợ lành nghề.
+persp: Đại học mở rộng tầm nhìn, không chỉ để có việc làm.
+persp: Chi phí và thời gian bốn năm là lớn.
+frame: Position → Reason → Example → Condition
+plan: Quan điểm | Không.
+plan: Lý do | Có nhiều con đường thành công.
+plan: Ví dụ | Thiếu thợ lành nghề.
+plan: Điều kiện | Nên học nếu phù hợp mục tiêu.
+counter: Có người cho rằng bằng đại học luôn mở ra cơ hội tốt hơn; nhưng nhiều cử nhân thất nghiệp hoặc làm trái ngành.
+ans:
+No, I don't think university is the right path for everyone. || Không, tôi không nghĩ đại học là con đường đúng cho tất cả mọi người.
+It makes sense for careers that require deep [[academic knowledge]], like medicine or engineering. || Nó hợp lý với những nghề cần kiến thức học thuật sâu, như y khoa hay kỹ thuật.
+But many valuable jobs are learned better through practical training – electricians, chefs and car mechanics, for example. || Nhưng nhiều công việc có giá trị được học tốt hơn qua đào tạo thực hành – ví dụ như thợ điện, đầu bếp và thợ sửa ô tô.
+In Vietnam, there's still a strong belief that a degree is the only route to success, and as a result we have many graduates working in jobs unrelated to their studies, while companies [[struggle to find]] [[skilled workers]]. || Ở Việt Nam, vẫn còn niềm tin mạnh mẽ rằng bằng đại học là con đường duy nhất dẫn đến thành công, và kết quả là chúng ta có nhiều cử nhân làm những công việc không liên quan đến chuyên ngành, trong khi các công ty khó tìm được lao động lành nghề.
+I think [[vocational training]] should be given more respect, and young people should choose university because it fits their goals, not because of [[social pressure]]. || Tôi nghĩ đào tạo nghề nên được coi trọng hơn, và người trẻ nên chọn đại học vì nó phù hợp với mục tiêu của họ, chứ không phải vì áp lực xã hội.
+why: Câu trả lời trực tiếp, phân loại nghề nghiệp phù hợp với đại học và đào tạo nghề, đưa bối cảnh Việt Nam (thừa cử nhân, thiếu thợ) làm bằng chứng, và kết luận về tiêu chí lựa chọn đúng.
+gram: make sense for + N | Hợp lý với. | Buying a car makes sense for families in the suburbs.
+gram: X, not because of Y | Đối lập lý do. | Choose a job because you enjoy it, not because of the salary.
+alt: the only route to success => the only way to succeed
+alt: struggle to find => have difficulty finding
+mis: Nói "university is not important" – cực đoan, sai ý.
+mis: Dùng "go to the university" khi nói chung – không cần "the".
+prac: Trả lời "Should everyone learn to drive?" với quan điểm, phân loại và tiêu chí.
+
+### P3 p3-edu-teacher-role-01
+topic: education
+qtype: predict
+q: How will the role of teachers change in the future?
+vi: Vai trò của giáo viên sẽ thay đổi như thế nào trong tương lai?
+ask: Câu hỏi dự đoán. Nêu xu hướng (công nghệ cung cấp kiến thức) và vai trò mới (hướng dẫn, truyền động lực, dạy kỹ năng mềm, hỗ trợ cảm xúc).
+idea: Kiến thức có sẵn trên mạng, AI giải thích bài.
+idea: Giáo viên thành người hướng dẫn, giúp học sinh đặt câu hỏi, đánh giá thông tin.
+idea: Kỹ năng xã hội, cảm xúc, động lực không thể thay thế.
+persp: Giáo viên cần học công nghệ liên tục.
+persp: Vùng nông thôn có thể chậm thay đổi hơn.
+frame: Trend → New role → Example → Conclusion
+plan: Xu hướng | Ít truyền đạt kiến thức hơn.
+plan: Vai trò mới | Người hướng dẫn.
+plan: Kỹ năng | Đánh giá thông tin, kỹ năng mềm.
+plan: Kết luận | Quan trọng hơn chứ không kém đi.
+counter: Có người cho rằng giáo viên sẽ bị thay thế; nhưng động lực và cảm xúc vẫn cần con người.
+ans:
+I think teachers will spend less time simply delivering information, because students can already find explanations online or ask an AI tutor at any time. || Tôi nghĩ giáo viên sẽ dành ít thời gian hơn cho việc chỉ truyền đạt thông tin, vì học sinh đã có thể tìm lời giải thích trên mạng hoặc hỏi gia sư AI bất cứ lúc nào.
+Instead, their role will shift towards being a [[facilitator]] – someone who designs projects, asks good questions and helps students decide which sources are reliable. || Thay vào đó, vai trò của họ sẽ chuyển dần sang người điều phối – người thiết kế dự án, đặt câu hỏi hay và giúp học sinh quyết định nguồn nào đáng tin cậy.
+They'll also need to focus more on skills that machines can't teach well, such as teamwork, [[resilience]] and communication. || Họ cũng sẽ cần tập trung nhiều hơn vào những kỹ năng mà máy móc không dạy tốt được, như làm việc nhóm, khả năng phục hồi sau khó khăn và giao tiếp.
+For example, a history teacher might ask students to compare two online articles about the same event and work out why they [[contradict]] each other. || Ví dụ, một giáo viên lịch sử có thể yêu cầu học sinh so sánh hai bài viết trên mạng về cùng một sự kiện và tìm ra vì sao chúng mâu thuẫn nhau.
+So rather than becoming less important, I think good teachers will become even more [[valuable]], because motivating a child is something technology still can't do. || Vì vậy, thay vì trở nên kém quan trọng, tôi nghĩ giáo viên giỏi sẽ còn có giá trị hơn, vì truyền động lực cho một đứa trẻ là điều công nghệ vẫn chưa làm được.
+why: Câu trả lời dự đoán có lý do (thông tin có sẵn), mô tả vai trò mới cụ thể, ví dụ minh họa rõ ràng (so sánh hai bài viết), và kết luận đảo ngược giả định "giáo viên bị thay thế" một cách thuyết phục.
+gram: shift towards + V-ing/N | Chuyển dần sang. | The economy is shifting towards services.
+gram: rather than becoming + adj, S + will become + so sánh hơn | Đối lập hai khả năng tương lai. | Rather than disappearing, cash will become less common.
+alt: delivering information => lecturing / passing on facts
+alt: work out => figure out
+mis: Dự đoán cực đoan "robots will replace teachers".
+mis: Nói "the role of teachers will be change" – sai cấu trúc; "will change".
+prac: Trả lời "How will the role of doctors change in the future?" với xu hướng, vai trò mới, ví dụ và kết luận.
+
+### P3 p3-edu-online-degree-01
+topic: education
+qtype: compare
+q: Is an online degree as valuable as one from a traditional university?
+vi: Bằng cấp trực tuyến có giá trị như bằng của trường đại học truyền thống không?
+ask: Câu hỏi so sánh. Phân tích chất lượng nội dung, kỹ năng đạt được, nhận thức của nhà tuyển dụng và trải nghiệm xã hội.
+idea: Nội dung có thể tương đương nếu từ trường uy tín.
+idea: Thiếu trải nghiệm: mạng lưới bạn bè, hoạt động ngoại khóa, phòng thí nghiệm.
+idea: Nhà tuyển dụng ngày càng chấp nhận, nhất là ngành công nghệ.
+persp: Phù hợp người đi làm, ở xa, chi phí thấp.
+persp: Đòi hỏi tự giác cao.
+frame: Compare content → Compare experience → Employer view → Conclusion
+plan: Nội dung | Có thể ngang bằng.
+plan: Trải nghiệm | Thiếu mạng lưới, thực hành.
+plan: Nhà tuyển dụng | Đang thay đổi.
+plan: Kết luận | Tùy ngành và người học.
+counter: Có người cho rằng bằng trực tuyến kém giá trị; nhưng nhiều trường danh tiếng cũng cấp bằng trực tuyến.
+ans:
+In terms of knowledge, it can be just as good, especially if the course comes from a [[reputable]] university. || Về mặt kiến thức, nó có thể tốt ngang bằng, đặc biệt nếu khóa học đến từ một trường đại học uy tín.
+Online students often watch the same lectures and complete the same assignments as those on campus. || Sinh viên trực tuyến thường xem cùng bài giảng và làm cùng bài tập như sinh viên học tại trường.
+What they miss is the wider experience – building a [[professional network]], joining clubs, and in subjects like chemistry or nursing, getting [[hands-on]] practice in labs and hospitals. || Điều họ bỏ lỡ là trải nghiệm rộng hơn – xây dựng mạng lưới quan hệ nghề nghiệp, tham gia câu lạc bộ, và với những ngành như hóa học hay điều dưỡng, được thực hành trong phòng thí nghiệm và bệnh viện.
+Employers' attitudes are changing, though, particularly in the tech industry, where what you can do matters more than where you studied. || Tuy nhiên, thái độ của nhà tuyển dụng đang thay đổi, nhất là trong ngành công nghệ, nơi những gì bạn làm được quan trọng hơn nơi bạn học.
+An online degree also shows real [[self-discipline]], because you have to motivate yourself without anyone checking on you. || Bằng trực tuyến cũng cho thấy tính tự giác thực sự, vì bạn phải tự tạo động lực mà không ai kiểm tra bạn.
+So I'd say it depends on the field: for theoretical subjects it's almost equal, but for practical ones, a campus degree still has the [[edge]]. || Vì vậy tôi cho rằng nó phụ thuộc vào ngành học: với các môn lý thuyết thì gần như ngang bằng, nhưng với các ngành thực hành, bằng học tại trường vẫn có lợi thế hơn.
+why: Câu trả lời so sánh theo ba tiêu chí (kiến thức, trải nghiệm, nhà tuyển dụng), nêu một điểm cộng bất ngờ của học trực tuyến (tự giác), và kết luận phân loại theo ngành – trả lời so sánh có chiều sâu.
+gram: In terms of + N, ... | Xét về mặt. | In terms of cost, the bus is cheaper.
+gram: What they miss is + N | Câu chẻ nêu điểm thiếu. | What I miss most is my mother's cooking.
+alt: reputable => well-respected / prestigious
+alt: has the edge => has an advantage
+mis: Trả lời một chiều "online degree is worse".
+mis: Nói "online degree is as valuable than..." – sai so sánh: "as valuable as".
+prac: Trả lời "Is learning a language with an app as effective as learning in a class?" so sánh theo ba tiêu chí.
+
+### P3 p3-tech-children-screens-01
+topic: technology
+qtype: opinion
+q: At what age should children be allowed to use computers and tablets?
+vi: Trẻ em nên được phép dùng máy tính và máy tính bảng từ độ tuổi nào?
+ask: Câu hỏi quan điểm có tính cụ thể. Không cần con số tuyệt đối; phân biệt theo độ tuổi và cách dùng (có giám sát, mục đích học tập, thời lượng).
+idea: Trẻ rất nhỏ cần vận động, giao tiếp trực tiếp.
+idea: Tiểu học: dùng có giám sát cho học tập.
+idea: Lớn hơn: học kỹ năng số, tự quản lý thời gian.
+persp: Một số trường tiểu học đã dùng máy tính bảng trong lớp.
+persp: Cha mẹ dùng thiết bị để "giữ trẻ" – thói quen xấu.
+frame: Stage 1 → Stage 2 → Stage 3 → Key principle
+plan: Giai đoạn nhỏ | Hạn chế tối đa.
+plan: Tiểu học | Có giám sát, mục đích rõ.
+plan: Thiếu niên | Tự quản lý dần.
+plan: Nguyên tắc | Cách dùng quan trọng hơn tuổi.
+counter: Có người nói trẻ nên học công nghệ càng sớm càng tốt; nhưng kỹ năng số dễ học, còn thời gian vận động thì không lấy lại được.
+ans:
+I don't think there's a single right age, but I'd divide it into stages. || Tôi không nghĩ có một độ tuổi đúng duy nhất, nhưng tôi sẽ chia thành các giai đoạn.
+For very young children, under about four, screens should be kept to a minimum, because that's when they learn language and movement through real play and conversation. || Với trẻ rất nhỏ, dưới khoảng bốn tuổi, màn hình nên được hạn chế tối đa, vì đó là lúc các em học ngôn ngữ và vận động qua vui chơi và trò chuyện thực.
+At primary school, using a tablet for reading apps or simple coding games is fine, as long as it's [[supervised]] and limited to a short time each day. || Ở tiểu học, dùng máy tính bảng cho ứng dụng đọc sách hay trò chơi lập trình đơn giản là ổn, miễn là có giám sát và giới hạn thời gian ngắn mỗi ngày.
+By their early teens, children need to learn how to use computers [[independently]], because they'll need those skills for school and work. || Đến đầu tuổi thiếu niên, trẻ cần học cách dùng máy tính một cách độc lập, vì các em sẽ cần những kỹ năng đó cho việc học và làm việc.
+What worries me is when parents hand a phone to a toddler just to keep them quiet in a restaurant. || Điều khiến tôi lo ngại là khi cha mẹ đưa điện thoại cho một đứa trẻ chập chững chỉ để giữ nó im lặng trong nhà hàng.
+In the end, how children use technology matters more than the exact age they start, so parents should [[set a good example]] with their own [[screen time]]. || Rốt cuộc, cách trẻ dùng công nghệ quan trọng hơn độ tuổi chính xác các em bắt đầu, nên cha mẹ nên làm gương với thời gian dùng màn hình của chính họ.
+why: Câu trả lời tránh đưa một con số máy móc, chia theo ba giai đoạn với lý do phát triển cho mỗi giai đoạn, nêu một thói quen đáng lo ngại cụ thể, và kết luận về nguyên tắc "cách dùng quan trọng hơn tuổi".
+gram: be kept to a minimum | Được giữ ở mức tối thiểu (bị động). | Noise should be kept to a minimum.
+gram: How + S + V + matters more than + N | Mệnh đề danh từ làm chủ ngữ. | How you study matters more than how long you study.
+alt: toddler => very young child
+alt: set a good example => be a role model
+mis: Trả lời "children should never use computers" – không thực tế.
+mis: Nói "children under 4 years" – thêm "old" hoặc "under the age of four".
+prac: Trả lời "At what age should children be allowed to have their own phone?" chia theo giai đoạn và kết luận bằng một nguyên tắc.
+
+### P3 p3-tech-privacy-01
+topic: technology
+qtype: explain
+q: Why are many people willing to give up their privacy for free online services?
+vi: Tại sao nhiều người sẵn sàng đánh đổi quyền riêng tư để dùng dịch vụ trực tuyến miễn phí?
+ask: Câu hỏi giải thích hành vi. Nêu lý do (tiện lợi, không thấy rủi ro ngay, không có lựa chọn, điều khoản khó hiểu) và nhận xét.
+idea: Lợi ích tức thì, rủi ro vô hình và xa.
+idea: Không có lựa chọn thay thế – bạn bè đều dùng.
+idea: Điều khoản quá dài, khó hiểu.
+persp: Người trẻ ít lo về quyền riêng tư hơn.
+persp: Một số người trả phí để không bị quảng cáo.
+frame: Reason → Reason → Reason → Comment
+plan: Lý do 1 | Lợi ích tức thì vs rủi ro vô hình.
+plan: Lý do 2 | Áp lực mạng lưới.
+plan: Lý do 3 | Điều khoản khó hiểu.
+plan: Nhận xét | Cần luật bảo vệ mặc định.
+counter: Có người nói người dùng tự chọn nên tự chịu; nhưng sự lựa chọn đó không thực sự tự do.
+ans:
+I think the main reason is that the benefits are [[immediate]] while the costs are invisible. || Tôi nghĩ lý do chính là lợi ích thì tức thì còn cái giá phải trả thì vô hình.
+When you sign up for a free map or messaging app, you get something useful straight away, but you never actually see your data being collected or sold. || Khi bạn đăng ký một ứng dụng bản đồ hay nhắn tin miễn phí, bạn nhận được thứ hữu ích ngay lập tức, nhưng bạn không bao giờ thực sự thấy dữ liệu của mình bị thu thập hay bán đi.
+There's also a [[network effect]]: if all your friends and colleagues communicate on one platform, refusing to join means being left out. || Ngoài ra còn có hiệu ứng mạng lưới: nếu tất cả bạn bè và đồng nghiệp của bạn liên lạc trên một nền tảng, từ chối tham gia đồng nghĩa với bị bỏ rơi.
+And honestly, the [[terms and conditions]] are so long and complicated that almost nobody reads them, so people agree without knowing what they're [[giving away]]. || Và thành thật mà nói, các điều khoản và điều kiện dài và phức tạp đến mức gần như không ai đọc, nên mọi người đồng ý mà không biết mình đang cho đi những gì.
+Because of this, I don't think it's really a free choice. || Vì điều này, tôi không nghĩ đó thực sự là một lựa chọn tự do.
+Governments should require companies to protect privacy [[by default]], rather than expecting ordinary users to understand complex legal documents. || Chính phủ nên yêu cầu các công ty bảo vệ quyền riêng tư theo mặc định, thay vì kỳ vọng người dùng bình thường hiểu những văn bản pháp lý phức tạp.
+why: Câu trả lời đưa ba nguyên nhân tâm lý – xã hội – thực tế có khái niệm rõ (lợi ích tức thì, hiệu ứng mạng lưới), và kết luận phản biện ngầm quan điểm "người dùng tự chọn" – lập luận sâu sắc.
+gram: the benefits are X while the costs are Y | Đối lập song song. | The rewards are small while the risks are huge.
+gram: so + adj + that almost nobody + V | Mức độ dẫn đến kết quả. | The form is so long that almost nobody finishes it.
+alt: straight away => immediately
+alt: being left out => being excluded
+mis: Nói "people are careless" mà không giải thích cơ chế.
+mis: Dùng "privacies" – "privacy" không đếm được.
+prac: Trả lời "Why do people accept long working hours?" với ba nguyên nhân và một nhận xét.
+
+### P3 p3-tech-repair-or-replace-01
+topic: technology
+qtype: cause
+q: Why do people replace their electronic devices so often?
+vi: Tại sao mọi người thay thiết bị điện tử thường xuyên như vậy?
+ask: Câu hỏi nguyên nhân. Nêu nguyên nhân từ người tiêu dùng (muốn mới, áp lực xã hội), từ nhà sản xuất (thiết kế khó sửa, ngừng cập nhật) và từ chi phí sửa chữa.
+idea: Quảng cáo, mẫu mới mỗi năm, địa vị.
+idea: Pin không thay được, phần mềm ngừng hỗ trợ.
+idea: Sửa đắt gần bằng mua mới.
+persp: Rác thải điện tử gây hại môi trường.
+persp: Một số người giữ điện thoại nhiều năm.
+frame: Consumer side → Producer side → Cost → Consequence
+plan: Người tiêu dùng | Thích mới, quảng cáo.
+plan: Nhà sản xuất | Khó sửa, ngừng cập nhật.
+plan: Chi phí | Sửa đắt.
+plan: Hệ quả | Rác điện tử.
+counter: Có người cho rằng thay mới là để có công nghệ tốt hơn; nhưng nhiều nâng cấp hằng năm rất nhỏ.
+ans:
+Partly it's down to consumers themselves. || Một phần là do chính người tiêu dùng.
+Companies release new models every year and advertise them very [[aggressively]], so many people feel their phone is out of date even when it works perfectly well. || Các công ty ra mẫu mới mỗi năm và quảng cáo rất rầm rộ, nên nhiều người cảm thấy điện thoại của mình lỗi thời ngay cả khi nó vẫn chạy hoàn toàn tốt.
+But manufacturers also play a role. || Nhưng nhà sản xuất cũng có vai trò.
+Many devices are designed in a way that makes them hard to repair – batteries are glued in, for instance – and after a few years they stop receiving [[software updates]], which makes them slower and less secure. || Nhiều thiết bị được thiết kế theo cách khiến chúng khó sửa – ví dụ pin được dán cố định – và sau vài năm chúng ngừng nhận bản cập nhật phần mềm, khiến chúng chậm hơn và kém an toàn hơn.
+Some people call this "[[planned obsolescence]]". || Một số người gọi đây là "lỗi thời có kế hoạch".
+On top of that, repairs can be so expensive that buying a new device seems more sensible. || Thêm vào đó, việc sửa chữa có thể đắt đến mức mua thiết bị mới có vẻ hợp lý hơn.
+The result is a huge amount of [[electronic waste]], which is difficult to recycle and often ends up in poorer countries. || Kết quả là một lượng khổng lồ rác thải điện tử, thứ khó tái chế và thường kết thúc ở các nước nghèo hơn.
+why: Câu trả lời phân tích nguyên nhân từ ba phía (người tiêu dùng, nhà sản xuất, chi phí), có thuật ngữ chính xác ("planned obsolescence") được giới thiệu thận trọng ("Some people call this"), và kết thúc bằng hệ quả môi trường – logic nguyên nhân – kết quả rõ ràng.
+gram: It's down to + N | Là do (văn nói). | Success is down to hard work.
+gram: be designed in a way that + mệnh đề | Được thiết kế theo cách. | The app is designed in a way that keeps you scrolling.
+alt: aggressively => heavily / intensively
+alt: ends up in => is eventually sent to
+mis: Chỉ đổ lỗi cho người tiêu dùng "people like new things".
+mis: Nói "electronic wastes" – thường dùng không đếm được "e-waste/electronic waste".
+prac: Trả lời "Why do people buy new clothes so often?" từ ba phía và một hệ quả.
+
+### P3 p3-transport-cars-future-01
+topic: transport
+qtype: predict
+q: Do you think people will still own cars in fifty years' time?
+vi: Bạn có nghĩ năm mươi năm nữa mọi người vẫn sở hữu ô tô không?
+ask: Câu hỏi dự đoán dài hạn. Phân biệt thành phố và nông thôn; xu hướng chia sẻ xe, xe tự lái, giao thông công cộng.
+idea: Thành phố: chia sẻ xe, xe tự lái gọi qua ứng dụng, metro.
+idea: Nông thôn: vẫn cần xe riêng.
+idea: Xe vẫn là biểu tượng địa vị với nhiều người.
+persp: Xe tự lái có thể giảm nhu cầu sở hữu.
+persp: Hạ tầng thay đổi chậm.
+frame: Prediction → City → Countryside → Conclusion
+plan: Dự đoán | Ít người sở hữu hơn ở thành phố.
+plan: Thành phố | Chia sẻ, tự lái, metro.
+plan: Nông thôn | Vẫn cần xe riêng.
+plan: Kết luận | Sở hữu giảm nhưng không biến mất.
+counter: Có người cho rằng ô tô sẽ biến mất; nhưng ở vùng thưa dân, xe riêng vẫn cần thiết.
+ans:
+Fewer people will, I think, at least in big cities. || Tôi nghĩ sẽ ít người sở hữu hơn, ít nhất là ở các thành phố lớn.
+Owning a car in a city is already expensive and inconvenient – parking is hard to find and you spend hours in traffic. || Sở hữu ô tô ở thành phố đã đắt đỏ và bất tiện – khó tìm chỗ đỗ và bạn mất hàng giờ kẹt xe.
+If [[self-driving cars]] become reliable, it will probably be cheaper to call one through an app when you need it, rather than paying for a car that sits [[idle]] most of the day. || Nếu xe tự lái trở nên đáng tin cậy, có lẽ sẽ rẻ hơn khi gọi một chiếc qua ứng dụng khi cần, thay vì trả tiền cho một chiếc xe nằm không phần lớn thời gian trong ngày.
+Better metro networks would [[accelerate]] that trend. || Mạng lưới metro tốt hơn sẽ đẩy nhanh xu hướng đó.
+In the countryside, though, it's a different story. || Tuy nhiên, ở nông thôn thì lại khác.
+Distances are longer and public transport is limited, so families will probably still need their own vehicles. || Khoảng cách xa hơn và giao thông công cộng hạn chế, nên các gia đình có lẽ vẫn cần phương tiện riêng.
+So I don't think private cars will disappear, but [[car ownership]] will become much less [[universal]] than it is in many countries today. || Vì vậy tôi không nghĩ xe riêng sẽ biến mất, nhưng việc sở hữu ô tô sẽ ít phổ biến hơn nhiều so với hiện nay ở nhiều quốc gia.
+why: Câu trả lời dự đoán có mức độ ("Fewer people will"), phân tích theo hai bối cảnh (thành phố – nông thôn), dùng câu điều kiện cho giả định công nghệ, và kết luận cân bằng – dự đoán thận trọng, có lý lẽ.
+gram: If + S + become + adj, it will probably be + adj + to + V | Điều kiện loại 1 cho dự đoán. | If prices fall, it will probably be cheaper to rent.
+gram: a car that sits idle | Mệnh đề quan hệ mô tả sự lãng phí. | machines that sit idle at night
+alt: it's a different story => the situation is different
+alt: universal => common / widespread
+mis: Dự đoán tuyệt đối "nobody will have cars".
+mis: Nói "in 50 years later" – đúng là "in fifty years' time" / "fifty years from now".
+prac: Trả lời "Will people still use cash in thirty years?" phân biệt hai bối cảnh và kết luận có mức độ.
+
+### P3 p3-transport-motorbikes-01
+topic: transport
+qtype: evaluate
+q: Should motorbikes be banned from city centres?
+vi: Có nên cấm xe máy vào trung tâm thành phố không?
+ask: Câu hỏi đánh giá chính sách có tính địa phương (Việt Nam). Cân nhắc lợi ích (giảm ô nhiễm, ùn tắc) và hệ quả (sinh kế, thiếu phương tiện thay thế); đề xuất lộ trình.
+idea: Xe máy gây ô nhiễm, tiếng ồn, chiếm vỉa hè.
+idea: Nhiều người phụ thuộc xe máy để đi làm, kiếm sống (xe ôm, giao hàng).
+idea: Cần giao thông công cộng tốt trước; chuyển sang xe điện.
+persp: Kinh nghiệm các thành phố khác: cấm sau khi có metro.
+persp: Người thu nhập thấp bị ảnh hưởng nhiều nhất.
+frame: Benefit → Problem → Condition → Gradual plan
+plan: Lợi ích | Không khí, tiếng ồn, vỉa hè.
+plan: Vấn đề | Sinh kế, thiếu lựa chọn.
+plan: Điều kiện | Metro, xe buýt tốt trước.
+plan: Lộ trình | Khu vực nhỏ, xe điện.
+counter: Có người muốn cấm ngay; nhưng không có phương tiện thay thế thì giao thông sẽ hỗn loạn.
+ans:
+In the long term, reducing motorbikes in city centres makes sense, but an immediate ban would be a mistake. || Về lâu dài, giảm xe máy ở trung tâm thành phố là hợp lý, nhưng cấm ngay lập tức sẽ là một sai lầm.
+Motorbikes are a major source of noise and [[air pollution]] in cities like Hanoi, and parked bikes often take over the pavements so pedestrians have to walk in the road. || Xe máy là nguồn tiếng ồn và ô nhiễm không khí lớn ở các thành phố như Hà Nội, và xe đỗ thường chiếm hết vỉa hè khiến người đi bộ phải đi xuống lòng đường.
+On the other hand, millions of people rely on motorbikes to get to work, and many earn their [[livelihood]] from them, as delivery riders or motorbike taxi drivers. || Mặt khác, hàng triệu người dựa vào xe máy để đi làm, và nhiều người kiếm sống bằng xe máy, như tài xế giao hàng hay xe ôm.
+Without a good [[alternative]], a ban would simply make life much harder for ordinary people. || Không có lựa chọn thay thế tốt, lệnh cấm sẽ đơn giản là khiến cuộc sống của người dân bình thường khó khăn hơn nhiều.
+So I'd suggest a [[gradual approach]]: first expand metro lines and bus routes, then restrict motorbikes in a few central streets, and encourage a switch to [[electric]] bikes with subsidies. || Vì vậy tôi đề xuất một lộ trình từng bước: trước tiên mở rộng các tuyến metro và xe buýt, sau đó hạn chế xe máy ở một vài tuyến phố trung tâm, và khuyến khích chuyển sang xe điện bằng trợ giá.
+why: Câu trả lời phân biệt mục tiêu dài hạn và biện pháp tức thời, nêu lợi ích có ví dụ địa phương, chỉ ra tác động sinh kế, và đề xuất lộ trình ba bước có thứ tự hợp lý – thể hiện tư duy chính sách thực tế.
+gram: an immediate ban would be a mistake | Điều kiện ẩn với "would". | Raising taxes now would be a mistake.
+gram: Without + N, S + would + V | Điều kiện phủ định với "without". | Without help, many families would struggle.
+alt: makes sense => is sensible
+alt: rely on => depend on
+mis: Trả lời "Yes, ban them all" mà không xét hậu quả.
+mis: Nói "motorbike is too much" – nên nói "there are too many motorbikes".
+prac: Trả lời "Should cars be banned from city centres?" phân biệt dài hạn – tức thời và đề xuất lộ trình.
+
+### P3 p3-spending-libraries-01
+topic: public_spending
+qtype: evaluate
+q: Are public libraries still worth funding in the digital age?
+vi: Thư viện công cộng có còn đáng được tài trợ trong thời đại số không?
+ask: Câu hỏi đánh giá. Lập luận về vai trò mới của thư viện (không gian học tập, internet miễn phí, sự kiện cộng đồng, hỗ trợ người không có thiết bị).
+idea: Không phải ai cũng có máy tính, internet, chỗ yên tĩnh.
+idea: Thư viện thành trung tâm cộng đồng: lớp học, câu lạc bộ đọc.
+idea: Cần đổi mới: sách điện tử, không gian làm việc nhóm.
+persp: Người dùng sách in giảm.
+persp: Chi phí bảo trì tòa nhà.
+frame: Concession → New role → Example → Condition
+plan: Nhượng bộ | Ít người mượn sách in.
+plan: Vai trò mới | Không gian học, internet.
+plan: Ví dụ | Sinh viên ôn thi, người già học máy tính.
+plan: Điều kiện | Phải đổi mới.
+counter: Có người cho rằng mọi thứ đã có trên mạng; nhưng không phải ai cũng tiếp cận được.
+ans:
+I believe they are, although their role has changed. || Tôi tin là có, dù vai trò của chúng đã thay đổi.
+It's true that fewer people borrow printed books than before, since so much is available online. || Đúng là ngày càng ít người mượn sách in hơn trước, vì có quá nhiều thứ trên mạng.
+But libraries now offer something just as important: free, quiet space and free internet. || Nhưng thư viện giờ mang lại điều cũng quan trọng không kém: không gian yên tĩnh miễn phí và internet miễn phí.
+Not everyone has a good computer or a quiet room at home – think of students from large families revising for exams, or [[job seekers]] who need to print a CV. || Không phải ai cũng có máy tính tốt hay một căn phòng yên tĩnh ở nhà – hãy nghĩ đến những học sinh từ gia đình đông con đang ôn thi, hay người tìm việc cần in hồ sơ xin việc.
+Many libraries have also become [[community hubs]] that run reading clubs for children and computer classes for older people. || Nhiều thư viện cũng đã trở thành trung tâm cộng đồng, tổ chức câu lạc bộ đọc sách cho trẻ em và lớp học máy tính cho người lớn tuổi.
+So in a way, they help to close the [[digital divide]]. || Vì vậy, theo một cách nào đó, chúng giúp thu hẹp khoảng cách số.
+The condition is that they need to [[modernise]] – offering e-books, comfortable study areas and longer opening hours – rather than staying exactly as they were thirty years ago. || Điều kiện là chúng cần hiện đại hóa – cung cấp sách điện tử, khu học tập thoải mái và giờ mở cửa dài hơn – thay vì giữ nguyên như ba mươi năm trước.
+why: Câu trả lời thừa nhận sự suy giảm của sách in, rồi xác định vai trò mới với ví dụ cụ thể về người hưởng lợi, đưa khái niệm "digital divide", và đặt điều kiện đổi mới – lập luận hiện đại, thuyết phục.
+gram: It's true that + mệnh đề, but + mệnh đề | Thừa nhận rồi phản biện. | It's true that the course is expensive, but it's worth it.
+gram: think of + N + V-ing | Đưa ví dụ để người nghe hình dung. | Think of nurses working night shifts.
+alt: worth funding => deserve public money
+alt: community hubs => community centres / meeting places
+mis: Trả lời "libraries are old-fashioned" mà không xét vai trò xã hội.
+mis: Nhầm "library" (thư viện) và "bookshop" (hiệu sách).
+prac: Trả lời "Are post offices still useful today?" theo khung nhượng bộ – vai trò mới – ví dụ – điều kiện.
+
+### P3 p3-spending-sport-facilities-01
+topic: public_spending
+qtype: solution
+q: How can governments encourage people to do more exercise?
+vi: Chính phủ có thể khuyến khích người dân tập thể dục nhiều hơn như thế nào?
+ask: Câu hỏi giải pháp. Đề xuất các biện pháp thuộc hạ tầng (công viên, đường xe đạp), giáo dục (thể dục ở trường), kinh tế (giá rẻ, bảo hiểm), truyền thông.
+idea: Không gian tập miễn phí: công viên, máy tập ngoài trời, làn xe đạp an toàn.
+idea: Trường học: giờ thể dục chất lượng, câu lạc bộ thể thao.
+idea: Nơi làm việc: ưu đãi, giờ linh hoạt.
+persp: Cá nhân phải tự giác – chính phủ chỉ tạo điều kiện.
+persp: Người thu nhập thấp thiếu thời gian và chỗ tập.
+frame: Infrastructure → Education → Incentive
+plan: Hạ tầng | Công viên, máy tập ngoài trời.
+plan: Giáo dục | Thói quen từ nhỏ.
+plan: Khuyến khích | Đi bộ, xe đạp an toàn.
+plan: Nhận xét | Làm cho vận động dễ dàng.
+counter: Có người cho rằng tập thể dục là việc cá nhân; nhưng môi trường ảnh hưởng mạnh đến lựa chọn.
+ans:
+The most effective thing governments can do is make exercise easy and free. || Điều hiệu quả nhất chính phủ có thể làm là làm cho việc tập thể dục dễ dàng và miễn phí.
+Outdoor gym equipment in parks, for instance, has become very popular in Vietnamese cities, because people can use it on their way home without paying [[membership fees]]. || Ví dụ, thiết bị tập thể dục ngoài trời trong công viên đã trở nên rất phổ biến ở các thành phố Việt Nam, vì mọi người có thể dùng trên đường về nhà mà không phải trả phí thành viên.
+Safe [[cycle lanes]] and pleasant pavements also encourage people to walk or cycle for short journeys, which builds exercise into daily life instead of treating it as an extra task. || Làn đường xe đạp an toàn và vỉa hè dễ chịu cũng khuyến khích mọi người đi bộ hoặc đạp xe cho các quãng đường ngắn, điều lồng ghép việc vận động vào đời sống hằng ngày thay vì coi đó là một nhiệm vụ thêm.
+Schools play a big role too. || Trường học cũng đóng vai trò lớn.
+If children enjoy sport, they're more likely to stay active as adults, so PE lessons should focus on fun and variety rather than just running laps. || Nếu trẻ em yêu thích thể thao, các em có nhiều khả năng duy trì vận động khi trưởng thành, nên giờ thể dục nên tập trung vào niềm vui và sự đa dạng thay vì chỉ chạy vòng quanh sân.
+Ultimately, it's an individual choice, but the [[environment]] people live in has a huge [[influence on]] that choice. || Rốt cuộc, đó là lựa chọn cá nhân, nhưng môi trường nơi con người sống có ảnh hưởng rất lớn đến lựa chọn đó.
+why: Câu trả lời đặt nguyên tắc chung ngay đầu ("easy and free"), đưa ví dụ thực tế ở Việt Nam (máy tập ngoài trời), ý tưởng "lồng ghép vận động vào đời sống", vai trò trường học có lý do, và kết luận hài hòa giữa cá nhân và môi trường.
+gram: build X into Y | Lồng ghép vào. | Build reading into your daily routine.
+gram: be more likely to + V | Có nhiều khả năng hơn. | Children who read at home are more likely to enjoy school.
+alt: make exercise easy => remove barriers to exercise
+alt: stay active => keep fit
+mis: Chỉ đề xuất "build more gyms" – có thể tốn kém và không tiếp cận người nghèo.
+mis: Nói "do more exercises" khi nói chung – thường dùng "do more exercise".
+prac: Trả lời "How can governments encourage people to eat more healthily?" theo khung hạ tầng – giáo dục – khuyến khích.
+
+### P3 p3-spending-space-vs-poverty-01
+topic: public_spending
+qtype: compare
+q: Should governments spend more on helping poor people at home or on international aid?
+vi: Chính phủ nên chi nhiều hơn cho việc giúp người nghèo trong nước hay cho viện trợ quốc tế?
+ask: Câu hỏi so sánh ưu tiên. Lập luận rằng trong nước là ưu tiên chính nhưng viện trợ quốc tế vẫn có giá trị (thảm họa, dịch bệnh toàn cầu, quan hệ quốc tế).
+idea: Trách nhiệm trước tiên với công dân nộp thuế.
+idea: Viện trợ khẩn cấp khi thiên tai cứu nhiều người với chi phí nhỏ.
+idea: Vấn đề toàn cầu (dịch bệnh, khí hậu) ảnh hưởng tất cả.
+persp: Viện trợ đôi khi bị tham nhũng, sử dụng kém hiệu quả.
+persp: Việt Nam từng nhận viện trợ, nay cũng hỗ trợ nước khác.
+frame: Priority → Exception → Global reason → Balance
+plan: Ưu tiên | Trong nước.
+plan: Ngoại lệ | Thiên tai khẩn cấp.
+plan: Lý do toàn cầu | Dịch bệnh không biên giới.
+plan: Cân bằng | Phần nhỏ, minh bạch.
+counter: Có người cho rằng không nên viện trợ khi trong nước còn nghèo; nhưng một phần nhỏ ngân sách có thể cứu nhiều người.
+ans:
+I think the priority should be people at home, because a government's first [[responsibility]] is to its own citizens. || Tôi nghĩ ưu tiên nên là người dân trong nước, vì trách nhiệm đầu tiên của một chính phủ là với công dân của mình.
+That said, I don't think it has to be one or the other. || Dù vậy, tôi không nghĩ đó phải là chọn cái này hay cái kia.
+International aid is usually a very small part of a national budget, and in emergencies like earthquakes or floods, even a modest amount can save many lives. || Viện trợ quốc tế thường chỉ là một phần rất nhỏ trong ngân sách quốc gia, và trong những tình huống khẩn cấp như động đất hay lũ lụt, ngay cả một khoản khiêm tốn cũng có thể cứu nhiều mạng người.
+There's also a practical argument: problems like [[pandemics]] and climate change don't respect borders, so helping other countries deal with them protects us too. || Còn có một lập luận thực tế: những vấn đề như đại dịch và biến đổi khí hậu không có biên giới, nên giúp các nước khác đối phó với chúng cũng là bảo vệ chính chúng ta.
+Vietnam itself received a lot of [[foreign aid]] in the past, so I think it's fair for us to [[give back]] now that the economy is stronger. || Bản thân Việt Nam đã nhận rất nhiều viện trợ nước ngoài trong quá khứ, nên tôi nghĩ việc chúng ta đáp lại khi nền kinh tế đã mạnh hơn là công bằng.
+The key is to make sure aid is spent [[transparently]], so that it reaches the people who need it. || Điều then chốt là đảm bảo viện trợ được sử dụng minh bạch, để nó đến được với những người cần.
+why: Câu trả lời đặt ưu tiên rõ ràng có lý do, phá vỡ giả định "chọn một", đưa ba lý do cho viện trợ (chi phí nhỏ – lợi ích lớn, vấn đề toàn cầu, đạo lý "đáp lại"), và kết thúc bằng điều kiện minh bạch.
+gram: don't respect borders | Ẩn dụ "không tôn trọng biên giới" – vấn đề lan rộng. | Pollution doesn't respect borders.
+gram: now that + mệnh đề | Bây giờ khi mà. | Now that I have a job, I can help my parents.
+alt: one or the other => an either-or choice
+alt: give back => return the favour / help in return
+mis: Trả lời cực đoan "never help other countries".
+mis: Dùng "aids" – "aid" (viện trợ) không đếm được.
+prac: Trả lời "Should rich people be expected to give money to charity?" với ưu tiên, ngoại lệ và điều kiện.

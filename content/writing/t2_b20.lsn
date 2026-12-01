@@ -1,0 +1,212 @@
+### T2 t2-water-scarcity
+topic: water
+qtype: problem
+title: Fresh water becoming scarce
+title_vi: Nước ngọt ngày càng khan hiếm
+q: In many parts of the world, fresh water is becoming increasingly scarce. What problems does this cause, and what solutions can you suggest?
+vi: Ở nhiều nơi trên thế giới, nước ngọt ngày càng trở nên khan hiếm. Điều này gây ra những vấn đề gì, và bạn có thể đề xuất những giải pháp nào?
+ask: Dạng Problem – Solution. Vấn đề: sinh hoạt (thiếu nước sạch, bệnh tật), nông nghiệp (mất mùa, giá lương thực), xung đột giữa các vùng/ngành dùng nước. Giải pháp: giảm thất thoát (sửa đường ống), tưới tiết kiệm, tái sử dụng nước thải đã xử lý, giá nước hợp lý, giáo dục người dân.
+idea: Thiếu nước sạch → phải dùng nguồn bẩn → bệnh đường ruột.
+idea: Nông nghiệp dùng nhiều nước nhất → hạn hán làm mất mùa, giá lương thực tăng.
+idea: Tranh chấp nước giữa nông dân, nhà máy và thành phố.
+idea: Rò rỉ đường ống cũ làm mất nhiều nước trước khi tới nhà dân.
+idea: Tưới nhỏ giọt, tái sử dụng nước thải đã xử lý, giá theo bậc, giáo dục.
+thesis: "Water scarcity threatens public health, food production and social stability, but these problems can be reduced if governments repair supply systems, farmers adopt efficient irrigation and households are encouraged to use water more carefully."
+plan: Mở bài | Paraphrase + nêu vấn đề và hướng giải pháp.
+plan: Thân bài 1 | Vấn đề: sức khỏe, lương thực, xung đột.
+plan: Thân bài 2 | Giải pháp: hạ tầng, nông nghiệp, hộ gia đình.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The most serious problem is the effect on public health. | Vấn đề. | Thiếu nước sạch → bệnh; nông nghiệp mất mùa → giá lương thực; xung đột giữa các bên dùng nước. | Gia đình nông thôn dùng nước giếng bẩn mùa khô. | Phân tích hậu quả nhiều cấp độ.
+para: Thân bài 2 | Fortunately, there are practical ways to make water supplies go further. | Giải pháp. | Sửa đường ống rò rỉ; tưới nhỏ giọt; tái sử dụng nước thải đã xử lý; giá theo bậc; giáo dục. | Tưới nhỏ giọt đưa nước thẳng tới gốc cây. | Giải pháp tương ứng từng vấn đề.
+ans:
+Although water covers most of the planet, only a small fraction of it is fresh water that people can drink or use for farming, and in many regions even this limited supply is under growing pressure. || Dù nước bao phủ phần lớn hành tinh, chỉ một phần nhỏ trong đó là nước ngọt mà con người có thể uống hoặc dùng cho nông nghiệp, và ở nhiều vùng, ngay cả nguồn cung hạn chế này cũng đang chịu áp lực ngày càng lớn. || Mở bài nêu bối cảnh bằng sự tương phản.
+{thesis}[[Water scarcity]] threatens public health, food production and social stability, but these problems can be reduced if governments repair supply systems, farmers adopt efficient irrigation and households are encouraged to use water more carefully. || Tình trạng khan hiếm nước đe dọa sức khỏe cộng đồng, sản xuất lương thực và sự ổn định xã hội, nhưng những vấn đề này có thể được giảm bớt nếu chính phủ sửa chữa hệ thống cấp nước, nông dân áp dụng cách tưới tiết kiệm và các hộ gia đình được khuyến khích dùng nước cẩn thận hơn. || Thesis nêu ba vấn đề và ba hướng giải pháp.
+
+{topic}The most serious problem is the effect on [[public health]]. || Vấn đề nghiêm trọng nhất là tác động đến sức khỏe cộng đồng. || Câu chủ đề vấn đề.
+When clean water runs short, poorer families may have no choice but to drink from polluted wells or rivers, which can spread diseases such as diarrhoea, especially among young children. || Khi nước sạch cạn kiệt, những gia đình nghèo hơn có thể không còn lựa chọn nào khác ngoài uống nước từ giếng hoặc sông bị ô nhiễm, điều có thể lây lan các bệnh như tiêu chảy, đặc biệt ở trẻ nhỏ. || Vấn đề 1: sức khỏe.
+Agriculture is also badly affected, because farming uses more fresh water than any other activity; during a long [[drought]], crops can fail, and the resulting shortages may push up food prices for everyone. || Nông nghiệp cũng bị ảnh hưởng nặng nề, vì canh tác dùng nhiều nước ngọt hơn bất kỳ hoạt động nào khác; trong một đợt hạn hán kéo dài, mùa màng có thể thất bát, và tình trạng thiếu hụt sau đó có thể đẩy giá lương thực lên với tất cả mọi người. || Vấn đề 2: nông nghiệp.
+Finally, when farmers, factories and growing cities all [[compete for]] the same river, disputes can arise between communities and even between neighbouring countries. || Cuối cùng, khi nông dân, nhà máy và các thành phố đang phát triển cùng tranh giành một dòng sông, tranh chấp có thể nảy sinh giữa các cộng đồng và thậm chí giữa các quốc gia láng giềng. || Vấn đề 3: xung đột.
+
+{topic}Fortunately, there are practical ways to make water supplies go further. || May mắn là có những cách thiết thực để sử dụng nguồn nước được lâu hơn. || Câu chủ đề giải pháp.
+In many cities, a considerable amount of treated water is lost through [[leaking]] pipes before it reaches homes, so investing in modern [[infrastructure]] would save water without asking anyone to use less. || Ở nhiều thành phố, một lượng đáng kể nước đã qua xử lý bị thất thoát qua các đường ống rò rỉ trước khi tới các hộ dân, vì vậy đầu tư vào cơ sở hạ tầng hiện đại sẽ tiết kiệm được nước mà không cần yêu cầu ai phải dùng ít đi. || Giải pháp 1: hạ tầng.
+In agriculture, [[drip irrigation]], which delivers water directly to the roots of plants, uses far less water than flooding entire fields, and governments could help farmers with the cost of installing it. || Trong nông nghiệp, tưới nhỏ giọt, phương pháp đưa nước thẳng tới gốc cây, dùng ít nước hơn nhiều so với tưới ngập cả cánh đồng, và chính phủ có thể hỗ trợ nông dân chi phí lắp đặt. || Giải pháp 2: nông nghiệp.
+Treated [[wastewater]] can also be reused for irrigation and industry, leaving more fresh water for drinking. || Nước thải đã qua xử lý cũng có thể được tái sử dụng cho tưới tiêu và công nghiệp, để dành nhiều nước ngọt hơn cho nhu cầu uống. || Giải pháp 3: tái sử dụng.
+At home, pricing systems in which the first units of water are cheap but heavy use costs more, combined with public campaigns, can encourage people to [[conserve]] water without making basic needs unaffordable. || Ở hộ gia đình, cách tính giá trong đó những khối nước đầu tiên rẻ nhưng dùng nhiều thì phải trả cao hơn, kết hợp với các chiến dịch cộng đồng, có thể khuyến khích người dân tiết kiệm nước mà không khiến nhu cầu cơ bản trở nên quá đắt đỏ. || Giải pháp 4: giá bậc thang và giáo dục.
+
+{conclusion}[[In conclusion]], a shortage of fresh water can damage health, reduce harvests and create conflict over [[scarce]] resources. || Tóm lại, tình trạng thiếu nước ngọt có thể gây hại cho sức khỏe, làm giảm sản lượng mùa màng và tạo ra xung đột về nguồn tài nguyên khan hiếm. || Tóm tắt vấn đề.
+By repairing supply networks, modernising irrigation, reusing treated water and pricing it sensibly, societies can protect this vital resource for future generations. || Bằng cách sửa chữa mạng lưới cấp nước, hiện đại hóa hệ thống tưới, tái sử dụng nước đã xử lý và định giá hợp lý, xã hội có thể bảo vệ nguồn tài nguyên thiết yếu này cho các thế hệ tương lai. || Tóm tắt giải pháp.
+parans: Mở bài: tương phản giữa lượng nước trên Trái Đất và lượng nước ngọt dùng được; thesis nêu ba vấn đề và ba hướng giải pháp.
+parans: Thân bài 1: ba vấn đề theo mức độ – sức khỏe (nước bẩn, bệnh), nông nghiệp (hạn hán, giá lương thực), xung đột giữa các bên dùng nước.
+parans: Thân bài 2: bốn giải pháp tương ứng – sửa đường ống rò rỉ, tưới nhỏ giọt, tái sử dụng nước thải đã xử lý, giá bậc thang kèm chiến dịch cộng đồng.
+parans: Kết bài: tóm tắt vấn đề và giải pháp.
+why: Mỗi giải pháp gắn với một nguồn gây lãng phí cụ thể (rò rỉ, tưới ngập, dùng nước sạch cho công nghiệp, thói quen hộ gia đình), nên phần giải pháp trả lời trực tiếp phần vấn đề. Các nhận định dùng "can", "may", "a considerable amount" thay vì số liệu bịa; "farming uses more fresh water than any other activity" là nhận định khái quát được chấp nhận rộng rãi, không kèm con số.
+gram: have no choice but to + V | Không còn lựa chọn nào khác ngoài. | Many families have no choice but to buy bottled water.
+gram: which can + V | Mệnh đề quan hệ không xác định chỉ hệ quả. | Prices rose sharply, which can hurt poorer households.
+gram: without + V-ing | Mà không cần. | We can save energy without changing our lifestyle.
+alt: fresh water is becoming scarce => supplies of fresh water are shrinking
+alt: what solutions can you suggest => how can this be tackled
+alt: water shortages => a lack of water
+mis: Chỉ viết về tiết kiệm nước trong gia đình, bỏ qua nông nghiệp và hạ tầng.
+mis: Viết "the water is lack" – đúng là "there is a lack of water" / "water is in short supply".
+mis: Đưa phần trăm nước bị thất thoát cụ thể không có nguồn.
+prac: Tự viết (40 phút): "In many cities, air quality is getting worse. What problems does this cause, and what solutions can you suggest?"
+
+### T2 t2-water-pricing
+topic: water
+qtype: discuss
+title: Should people pay more for the water they use?
+title_vi: Người dân có nên trả tiền nhiều hơn cho lượng nước họ dùng?
+q: Some people believe that water should be provided free of charge because it is a basic need, while others think people should pay for the amount they use in order to reduce waste. Discuss both views and give your own opinion.
+vi: Một số người tin rằng nước nên được cung cấp miễn phí vì đó là nhu cầu cơ bản, trong khi những người khác cho rằng mọi người nên trả tiền theo lượng nước họ dùng để giảm lãng phí. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss both views. Miễn phí: nhu cầu sống còn, công bằng cho người nghèo, sức khỏe cộng đồng. Trả theo lượng dùng: tín hiệu giá giảm lãng phí, tài trợ bảo trì hệ thống, công bằng (dùng nhiều trả nhiều). Ý kiến: giải pháp trung gian – lượng cơ bản miễn phí/rất rẻ, phần vượt mức trả giá cao.
+idea: Nước là quyền cơ bản; không ai nên bị cắt nước vì nghèo.
+idea: Miễn phí → không có động lực tiết kiệm (rửa xe, tưới cỏ).
+idea: Tiền nước dùng để sửa đường ống, xử lý nước.
+idea: Người dùng nhiều (bể bơi, sân vườn lớn) nên trả nhiều hơn.
+idea: Ý kiến: định mức miễn phí cho nhu cầu thiết yếu + giá bậc thang.
+thesis: "In my view, the fairest approach combines both ideas: a basic amount of water for drinking, cooking and washing should be free or very cheap, while additional use should be charged at a higher rate."
+plan: Mở bài | Paraphrase + ý kiến trung gian.
+plan: Thân bài 1 | Quan điểm miễn phí.
+plan: Thân bài 2 | Quan điểm trả theo lượng dùng + ý kiến.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | Those who support free water argue that it is a basic human need rather than a product. | Quan điểm 1. | Sống còn, công bằng với người nghèo, sức khỏe cộng đồng. | Gia đình nghèo phải chọn giữa tiền nước và tiền ăn. | Trình bày công bằng.
+para: Thân bài 2 | On the other hand, many people believe that charging for water is the most effective way to prevent waste. | Quan điểm 2 + ý kiến. | Không trả tiền → lãng phí; tiền nước bảo trì hệ thống; dùng nhiều trả nhiều; ý kiến: định mức miễn phí + bậc thang. | Tưới cỏ sân vườn lớn mỗi ngày. | Ý kiến kết hợp có lý lẽ.
+ans:
+Water is essential for life, yet supplying clean water to millions of homes requires expensive treatment plants and pipe networks, which raises the question of who should pay for it. || Nước là thiết yếu cho sự sống, nhưng việc cung cấp nước sạch đến hàng triệu hộ gia đình đòi hỏi các nhà máy xử lý và mạng lưới đường ống tốn kém, từ đó đặt ra câu hỏi ai nên trả tiền cho việc này. || Mở bài nêu mâu thuẫn.
+{thesis}In my view, the fairest approach combines both ideas: a basic amount of water for drinking, cooking and washing should be free or very cheap, while additional use should be charged at a higher rate. || Theo tôi, cách tiếp cận công bằng nhất là kết hợp cả hai ý tưởng: một lượng nước cơ bản để uống, nấu ăn và tắm giặt nên miễn phí hoặc rất rẻ, còn phần sử dụng thêm nên bị tính giá cao hơn. || Thesis: ý kiến trung gian cụ thể.
+
+{topic}Those who support free water argue that it is a [[basic human need]] rather than a product. || Những người ủng hộ nước miễn phí cho rằng nước là nhu cầu cơ bản của con người chứ không phải một món hàng. || Câu chủ đề quan điểm 1.
+Unlike a television or a car, nobody can choose to live without it, so they believe it is wrong for anyone to lose access to clean water simply because they cannot pay a bill. || Không giống ti vi hay ô tô, không ai có thể chọn sống thiếu nước, vì vậy họ tin rằng thật sai trái khi bất kỳ ai bị mất quyền tiếp cận nước sạch chỉ vì không trả được hóa đơn. || Lý do 1: quyền cơ bản.
+For [[low-income households]], water bills can force difficult choices between paying for water and paying for food or school fees. || Với các hộ thu nhập thấp, hóa đơn nước có thể buộc họ phải lựa chọn khó khăn giữa trả tiền nước và trả tiền ăn hay học phí. || Lý do 2: công bằng.
+Supporters also point out that clean water benefits the whole of society, since good [[hygiene]] prevents diseases from spreading. || Những người ủng hộ cũng chỉ ra rằng nước sạch mang lại lợi ích cho toàn xã hội, vì vệ sinh tốt ngăn bệnh tật lây lan. || Lý do 3: lợi ích chung.
+
+{topic}On the other hand, many people believe that charging for water is the most effective way to prevent [[waste]]. || Mặt khác, nhiều người tin rằng thu tiền nước là cách hiệu quả nhất để ngăn lãng phí. || Câu chủ đề quan điểm 2.
+When something is free, people tend to use it carelessly, for example by leaving taps running or watering large gardens every day in the middle of summer. || Khi thứ gì đó miễn phí, con người có xu hướng dùng nó một cách bất cẩn, chẳng hạn để vòi nước chảy hoặc tưới những khu vườn rộng mỗi ngày giữa mùa hè. || Lý do 1: lãng phí.
+Payments also provide the money needed to maintain pipes and [[treatment plants]], and it seems fair that someone who fills a private swimming pool pays more than a family that only uses water for daily needs. || Tiền thu được cũng cung cấp kinh phí cần thiết để bảo trì đường ống và nhà máy xử lý, và có vẻ công bằng khi người bơm đầy một bể bơi riêng trả nhiều hơn một gia đình chỉ dùng nước cho nhu cầu hằng ngày. || Lý do 2: kinh phí và công bằng.
+I believe a [[tiered pricing]] system answers both concerns: a fixed amount per person could be provided at little or no cost, and each additional unit would become progressively more expensive. || Tôi tin rằng hệ thống giá bậc thang giải quyết được cả hai mối lo: một lượng cố định cho mỗi người có thể được cung cấp với chi phí rất thấp hoặc miễn phí, còn mỗi khối nước dùng thêm sẽ ngày càng đắt hơn. || Ý kiến cá nhân.
+In this way, nobody is denied water for essential needs, but there is a clear [[incentive]] to avoid waste. || Bằng cách này, không ai bị từ chối nước cho nhu cầu thiết yếu, nhưng vẫn có động lực rõ ràng để tránh lãng phí. || Hệ quả của giải pháp.
+
+{conclusion}[[In conclusion]], free water protects the poor and public health, while charging for it discourages waste and pays for the systems that deliver it. || Tóm lại, nước miễn phí bảo vệ người nghèo và sức khỏe cộng đồng, trong khi thu tiền nước hạn chế lãng phí và chi trả cho hệ thống cung cấp nước. || Tóm tắt hai quan điểm.
+A system in which essential use is [[affordable]] but heavy use is expensive would, in my opinion, combine the strengths of both views. || Theo tôi, một hệ thống mà việc sử dụng thiết yếu thì vừa túi tiền còn dùng nhiều thì đắt sẽ kết hợp được điểm mạnh của cả hai quan điểm. || Ý kiến cuối.
+parans: Mở bài: mâu thuẫn giữa nhu cầu thiết yếu và chi phí cung cấp; thesis nêu giải pháp trung gian cụ thể.
+parans: Thân bài 1: quan điểm miễn phí – nhu cầu sống còn, gánh nặng với hộ nghèo, lợi ích vệ sinh cho toàn xã hội.
+parans: Thân bài 2: quan điểm trả tiền – tránh lãng phí, kinh phí bảo trì, dùng nhiều trả nhiều; ý kiến giá bậc thang và hệ quả.
+parans: Kết bài: tóm tắt và khẳng định giải pháp kết hợp.
+why: Bài viết không chọn một phía mà đề xuất cơ chế cụ thể (định mức miễn phí + giá bậc thang) giải quyết được lập luận mạnh nhất của cả hai bên. Ví dụ đối lập (bể bơi riêng vs nhu cầu hằng ngày) làm lập luận công bằng dễ hiểu. Không có số liệu bịa.
+gram: Unlike + N, ... | Không giống như. | Unlike coal, solar power produces no smoke.
+gram: it seems fair that + mệnh đề | Có vẻ công bằng khi. | It seems fair that polluters pay for the damage.
+gram: become progressively more + adj | Ngày càng... hơn. | The questions become progressively more difficult.
+alt: free of charge => at no cost
+alt: reduce waste => discourage people from wasting water
+alt: basic need => essential resource
+mis: Chỉ trình bày một quan điểm.
+mis: Viết "water should be free fee" – đúng là "free of charge".
+mis: Nêu giá nước cụ thể của một quốc gia như số liệu thật.
+prac: Tự viết (40 phút): "Some people think public transport should be free for everyone, while others believe passengers should pay for it. Discuss both views and give your own opinion."
+
+### T2 t2-water-supply-public
+topic: water
+qtype: opinion
+title: Should governments or private companies supply drinking water?
+title_vi: Chính phủ hay doanh nghiệp tư nhân nên cung cấp nước uống?
+q: Some people believe that supplying clean drinking water should be the responsibility of governments rather than private companies. To what extent do you agree or disagree?
+vi: Một số người tin rằng việc cung cấp nước uống sạch nên là trách nhiệm của chính phủ thay vì các công ty tư nhân. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion. Đồng ý phần lớn: nước là độc quyền tự nhiên (một mạng lưới ống), lợi nhuận có thể đi ngược lợi ích công, cần phục vụ cả vùng không sinh lời. Thừa nhận: doanh nghiệp tư nhân có vốn và công nghệ, có thể hiệu quả hơn. Kết luận: chính phủ giữ trách nhiệm cuối cùng và quyền sở hữu; có thể thuê tư nhân vận hành theo hợp đồng chặt chẽ.
+idea: Một thành phố chỉ có một mạng lưới ống → người dân không thể "đổi nhà cung cấp".
+idea: Công ty tư nhân có thể tăng giá, cắt giảm bảo trì để tăng lợi nhuận.
+idea: Vùng nông thôn xa ít lợi nhuận → dễ bị bỏ quên.
+idea: Tư nhân có vốn, công nghệ, quản lý hiệu quả.
+idea: Hợp đồng vận hành có tiêu chuẩn chất lượng, giá trần.
+thesis: "I largely agree that governments should be responsible for drinking water, because it is a natural monopoly and an essential service, although private firms can play a useful role under strict public control."
+plan: Mở bài | Paraphrase + đồng ý phần lớn.
+plan: Thân bài 1 | Lý do đồng ý.
+plan: Thân bài 2 | Vai trò hợp lý của tư nhân + điều kiện.
+plan: Kết bài | Nhắc lại.
+para: Thân bài 1 | The main reason is that water supply is a natural monopoly. | Lý do đồng ý. | Một mạng lưới ống – không có cạnh tranh; lợi nhuận vs bảo trì và giá; vùng xa không sinh lời. | Không thể đổi nhà cung cấp nước như đổi nhà mạng điện thoại. | Chứng minh lập trường.
+para: Thân bài 2 | That said, private companies can contribute in certain ways. | Giới hạn. | Vốn, công nghệ, quản lý; hợp đồng vận hành với tiêu chuẩn chất lượng, giá trần, chính phủ sở hữu. | Thuê công ty vận hành nhà máy xử lý. | Thể hiện mức độ đồng ý.
+ans:
+In some countries, water is supplied by state-owned utilities, while in others private companies own the pipes and charge customers for their service. || Ở một số quốc gia, nước được cung cấp bởi các công ty tiện ích nhà nước, trong khi ở những nước khác, công ty tư nhân sở hữu đường ống và thu tiền khách hàng cho dịch vụ của mình. || Mở bài nêu hai mô hình.
+{thesis}I largely agree that governments should be responsible for drinking water, because it is a natural monopoly and an [[essential service|essential services]], although private firms can play a useful role under strict public control. || Tôi phần lớn đồng ý rằng chính phủ nên chịu trách nhiệm về nước uống, vì đây là một độc quyền tự nhiên và một dịch vụ thiết yếu, dù các công ty tư nhân có thể đóng vai trò hữu ích dưới sự kiểm soát chặt chẽ của nhà nước. || Thesis: mức độ đồng ý + giới hạn.
+
+{topic}The main reason is that water supply is a [[natural monopoly]]. || Lý do chính là cung cấp nước là một độc quyền tự nhiên. || Câu chủ đề.
+A city usually has only one network of pipes, so residents cannot switch to a cheaper or better supplier in the way that they can change their mobile phone company. || Một thành phố thường chỉ có một mạng lưới đường ống, nên cư dân không thể chuyển sang nhà cung cấp rẻ hơn hoặc tốt hơn theo cách họ có thể đổi nhà mạng điện thoại di động. || Giải thích khái niệm.
+Without competition, a private owner whose main goal is profit could raise prices or reduce spending on maintenance, and customers would have little choice but to accept it. || Không có cạnh tranh, một chủ sở hữu tư nhân với mục tiêu chính là lợi nhuận có thể tăng giá hoặc cắt giảm chi tiêu cho bảo trì, và khách hàng sẽ gần như không có lựa chọn nào khác ngoài chấp nhận. || Lý do 1: rủi ro lợi nhuận.
+In addition, connecting remote villages to the network is expensive and rarely profitable, so a company might [[neglect]] these areas, whereas a government has a duty to serve every citizen. || Ngoài ra, kết nối các ngôi làng xa xôi vào mạng lưới rất tốn kém và hiếm khi có lãi, nên một công ty có thể bỏ bê những khu vực này, trong khi chính phủ có nghĩa vụ phục vụ mọi công dân. || Lý do 2: vùng xa.
+Because unsafe water can cause serious illness, its quality is also a matter of [[public health]] that should not depend on a company's balance sheet. || Vì nước không an toàn có thể gây bệnh nghiêm trọng, chất lượng nước còn là vấn đề sức khỏe cộng đồng không nên phụ thuộc vào bảng cân đối kế toán của một công ty. || Lý do 3: sức khỏe.
+
+{topic}That said, private companies can contribute in certain ways. || Dù vậy, các công ty tư nhân có thể đóng góp theo những cách nhất định. || Câu chủ đề giới hạn.
+Some public water utilities are poorly managed and lack the [[investment]] needed to replace ageing pipes, while experienced private firms may have both the capital and the technical expertise to improve efficiency. || Một số công ty cấp nước công được quản lý kém và thiếu vốn đầu tư cần thiết để thay thế đường ống cũ, trong khi các công ty tư nhân giàu kinh nghiệm có thể có cả vốn lẫn chuyên môn kỹ thuật để nâng cao hiệu quả. || Thừa nhận ưu điểm tư nhân.
+A sensible solution is for the government to keep ownership of the system and set the rules, but to hire private companies to build or operate particular facilities, such as a treatment plant, under contracts that fix maximum prices and strict quality standards. || Một giải pháp hợp lý là chính phủ giữ quyền sở hữu hệ thống và đặt ra quy tắc, nhưng thuê công ty tư nhân xây dựng hoặc vận hành những cơ sở cụ thể, như một nhà máy xử lý, theo hợp đồng quy định giá trần và tiêu chuẩn chất lượng nghiêm ngặt. || Giải pháp kết hợp.
+If a company fails to meet these standards, the contract can be ended, so [[accountability]] remains with the public authority. || Nếu công ty không đáp ứng các tiêu chuẩn này, hợp đồng có thể bị chấm dứt, nên trách nhiệm giải trình vẫn thuộc về cơ quan nhà nước. || Đảm bảo kiểm soát.
+
+{conclusion}[[In conclusion]], I believe governments must remain responsible for drinking water, since it is a monopoly service that is vital for health and must reach every household. || Tóm lại, tôi tin rằng chính phủ phải luôn chịu trách nhiệm về nước uống, vì đây là dịch vụ độc quyền, thiết yếu cho sức khỏe và phải đến được với mọi hộ gia đình. || Nhắc lại lập trường.
+Private firms can still help to improve the service, but only as [[contractors]] working under clear public rules. || Các công ty tư nhân vẫn có thể giúp cải thiện dịch vụ, nhưng chỉ với tư cách nhà thầu làm việc theo các quy tắc công rõ ràng. || Giới hạn vai trò tư nhân.
+parans: Mở bài: hai mô hình cung cấp nước; thesis đồng ý phần lớn và nêu điều kiện.
+parans: Thân bài 1: giải thích "độc quyền tự nhiên" bằng ví dụ đổi nhà mạng; ba lý do – rủi ro lợi nhuận, vùng xa bị bỏ quên, chất lượng là vấn đề sức khỏe.
+parans: Thân bài 2: thừa nhận ưu điểm của tư nhân (vốn, chuyên môn); giải pháp chính phủ sở hữu + thuê vận hành theo hợp đồng có giá trần và tiêu chuẩn.
+parans: Kết bài: nhắc lại lập trường và giới hạn vai trò tư nhân.
+why: Bài viết giải thích một khái niệm kinh tế (natural monopoly) bằng ví dụ đời thường, giúp lập luận vừa học thuật vừa dễ hiểu. Phần nhượng bộ thừa nhận điểm yếu của khu vực công rồi đưa ra cơ chế cụ thể, thể hiện "to what extent" rõ ràng. Không có số liệu hay ví dụ quốc gia bịa đặt.
+gram: in the way that + mệnh đề | Theo cách mà. | Children learn languages in the way that they learn to walk.
+gram: have little choice but to + V | Gần như không có lựa chọn nào khác ngoài. | Residents had little choice but to move.
+gram: That said, ... | Dù vậy (nhượng bộ). | The plan is expensive. That said, it would save money in the long run.
+alt: responsibility of governments => a public responsibility
+alt: private companies => private firms / the private sector
+alt: clean drinking water => safe drinking water
+mis: Lập luận chung chung "governments are better" mà không giải thích vì sao.
+mis: Viết "the government should responsible for" – thiếu "be".
+mis: Nêu tên quốc gia và số liệu tăng giá nước như sự thật không có nguồn.
+prac: Tự viết (40 phút): "Some people believe that public transport should be run by governments rather than private companies. To what extent do you agree or disagree?"
+
+### T2 t2-household-energy-use
+topic: energy
+qtype: cause
+title: Why households use more energy
+title_vi: Vì sao các hộ gia đình dùng nhiều năng lượng hơn
+q: In many countries, households are using more energy than in the past. What are the reasons for this, and how can people be encouraged to use less?
+vi: Ở nhiều quốc gia, các hộ gia đình đang dùng nhiều năng lượng hơn trước. Nguyên nhân là gì, và làm thế nào để khuyến khích mọi người dùng ít hơn?
+ask: Dạng Causes – Solutions. Nguyên nhân: nhiều thiết bị điện hơn (điều hòa, máy giặt, thiết bị điện tử), nhà rộng hơn, khí hậu nóng hơn → điều hòa, thói quen để chế độ chờ, ít ý thức vì không thấy chi phí theo thời gian thực. Khuyến khích: nhãn năng lượng, công tơ thông minh, giá giờ cao điểm, hỗ trợ cách nhiệt/thiết bị tiết kiệm, giáo dục.
+idea: Mỗi nhà có nhiều thiết bị: điều hòa, tủ lạnh lớn, máy tính, điện thoại sạc.
+idea: Thu nhập tăng → nhà rộng hơn, mua thêm thiết bị.
+idea: Mùa hè nóng hơn → điều hòa chạy nhiều giờ.
+idea: Hóa đơn hằng tháng → không biết thiết bị nào tốn điện.
+idea: Giải pháp: nhãn năng lượng, công tơ thông minh, hỗ trợ cách nhiệt, giá theo giờ.
+thesis: "Households use more energy mainly because they own more electrical appliances and rely heavily on air conditioning, but clearer information, financial incentives and better building standards could persuade them to use less."
+plan: Mở bài | Paraphrase + thesis hai phần.
+plan: Thân bài 1 | Nguyên nhân.
+plan: Thân bài 2 | Cách khuyến khích.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The main reason is the growing number of appliances in the average home. | Nguyên nhân. | Nhiều thiết bị; thu nhập tăng → nhà rộng; điều hòa vì nóng; không thấy chi phí theo thời gian thực. | Cả nhà sạc nhiều thiết bị, điều hòa chạy cả đêm. | Giải thích nguyên nhân.
+para: Thân bài 2 | Several measures could encourage people to use less energy. | Giải pháp. | Nhãn năng lượng; công tơ thông minh; hỗ trợ thiết bị tiết kiệm và cách nhiệt; tiêu chuẩn xây dựng; giá cao điểm. | Màn hình công tơ hiện chi phí đang dùng. | Giải pháp tương ứng nguyên nhân.
+ans:
+A generation ago, a typical family might have owned a fridge, a television and a few light bulbs, whereas today the same home is likely to contain air conditioners, computers, a washing machine and a growing number of devices that need charging every night. || Một thế hệ trước, một gia đình điển hình có thể chỉ có tủ lạnh, ti vi và vài bóng đèn, trong khi ngày nay cùng ngôi nhà đó nhiều khả năng có máy điều hòa, máy tính, máy giặt và ngày càng nhiều thiết bị cần sạc mỗi tối. || Mở bài so sánh xưa – nay.
+{thesis}Households use more energy mainly because they own more electrical [[appliances]] and rely heavily on air conditioning, but clearer information, financial incentives and better building standards could persuade them to use less. || Các hộ gia đình dùng nhiều năng lượng hơn chủ yếu vì họ sở hữu nhiều thiết bị điện hơn và phụ thuộc nhiều vào điều hòa, nhưng thông tin rõ ràng hơn, ưu đãi tài chính và tiêu chuẩn xây dựng tốt hơn có thể thuyết phục họ dùng ít đi. || Thesis trả lời hai phần.
+
+{topic}The main reason is the growing number of appliances in the average home. || Lý do chính là số lượng thiết bị điện ngày càng nhiều trong một gia đình bình thường. || Câu chủ đề nguyên nhân.
+As incomes rise, families buy larger fridges, second televisions and computers for each child, and many of these devices are left on [[standby]] when nobody is using them. || Khi thu nhập tăng, các gia đình mua tủ lạnh lớn hơn, ti vi thứ hai và máy tính cho từng đứa con, và nhiều thiết bị trong số này bị để ở chế độ chờ khi không ai dùng. || Nguyên nhân 1: nhiều thiết bị.
+Homes themselves have also become larger, so there is more space to light, heat or cool. || Bản thân những ngôi nhà cũng rộng hơn, nên có nhiều không gian hơn cần chiếu sáng, sưởi ấm hoặc làm mát. || Nguyên nhân 2: nhà rộng hơn.
+In hot countries, hotter summers have made air conditioning seem essential rather than a [[luxury]], and an air conditioner running all night can use more electricity than all the other appliances in the house together. || Ở các nước nóng, những mùa hè nóng hơn khiến điều hòa có vẻ là thứ thiết yếu chứ không còn là xa xỉ, và một chiếc điều hòa chạy suốt đêm có thể tiêu thụ nhiều điện hơn tất cả các thiết bị khác trong nhà cộng lại. || Nguyên nhân 3: điều hòa.
+Finally, most people only see one bill at the end of the month, so they have little idea which habits are actually costing them money. || Cuối cùng, hầu hết mọi người chỉ nhìn thấy một hóa đơn vào cuối tháng, nên họ hầu như không biết thói quen nào thực sự đang làm họ tốn tiền. || Nguyên nhân 4: thiếu thông tin.
+
+{topic}Several measures could encourage people to use less energy. || Một số biện pháp có thể khuyến khích mọi người dùng ít năng lượng hơn. || Câu chủ đề giải pháp.
+Clear [[energy labels]] on appliances help shoppers compare running costs before they buy, and [[smart meters]] that show how much electricity is being used at any moment make waste visible. || Nhãn năng lượng rõ ràng trên thiết bị giúp người mua so sánh chi phí vận hành trước khi mua, và công tơ thông minh hiển thị lượng điện đang được dùng ở mọi thời điểm khiến sự lãng phí trở nên dễ thấy. || Giải pháp 1: thông tin.
+Governments could also offer [[subsidies]] for replacing old, inefficient appliances or for adding [[insulation]] and shading to homes, which reduces the need for heating and cooling. || Chính phủ cũng có thể trợ giá cho việc thay thiết bị cũ, kém hiệu quả hoặc lắp vật liệu cách nhiệt và che nắng cho nhà ở, giúp giảm nhu cầu sưởi ấm và làm mát. || Giải pháp 2: hỗ trợ tài chính.
+For new buildings, stricter energy standards would ensure that homes stay cool or warm naturally. || Với các tòa nhà mới, tiêu chuẩn năng lượng nghiêm ngặt hơn sẽ đảm bảo nhà ở giữ được mát hoặc ấm một cách tự nhiên. || Giải pháp 3: tiêu chuẩn xây dựng.
+Finally, charging a higher price for electricity at [[peak times]] would encourage families to run washing machines and dishwashers when demand is lower. || Cuối cùng, tính giá điện cao hơn vào giờ cao điểm sẽ khuyến khích các gia đình chạy máy giặt và máy rửa bát khi nhu cầu thấp hơn. || Giải pháp 4: giá theo giờ.
+
+{conclusion}[[In conclusion]], household energy use has risen because homes contain more appliances, are larger and depend more on air conditioning, while people rarely see what their habits cost. || Tóm lại, lượng năng lượng hộ gia đình sử dụng đã tăng vì nhà ở có nhiều thiết bị hơn, rộng hơn và phụ thuộc nhiều hơn vào điều hòa, trong khi mọi người hiếm khi thấy thói quen của mình tốn kém ra sao. || Tóm tắt nguyên nhân.
+Better information, financial support for efficient technology and smarter pricing could help families cut their [[consumption]] without sacrificing comfort. || Thông tin tốt hơn, hỗ trợ tài chính cho công nghệ tiết kiệm và cách định giá thông minh hơn có thể giúp các gia đình cắt giảm mức tiêu thụ mà không phải hy sinh sự thoải mái. || Tóm tắt giải pháp.
+parans: Mở bài: so sánh thiết bị trong nhà một thế hệ trước và ngày nay; thesis trả lời nguyên nhân và cách khuyến khích.
+parans: Thân bài 1: bốn nguyên nhân – nhiều thiết bị và chế độ chờ, nhà rộng hơn, điều hòa vì mùa hè nóng hơn, thiếu thông tin chi phí theo thời gian thực.
+parans: Thân bài 2: bốn biện pháp tương ứng – nhãn năng lượng và công tơ thông minh, trợ giá thiết bị và cách nhiệt, tiêu chuẩn xây dựng, giá giờ cao điểm.
+parans: Kết bài: tóm tắt nguyên nhân và giải pháp, nhấn mạnh không hy sinh sự thoải mái.
+why: Mỗi giải pháp trả lời trực tiếp một nguyên nhân (thiếu thông tin → công tơ thông minh; nóng → cách nhiệt, che nắng), làm bài mạch lạc. Câu "an air conditioner running all night can use more electricity than all the other appliances together" dùng "can" để chỉ khả năng, không đưa con số cụ thể.
+gram: A generation ago, ... whereas today ... | So sánh xưa – nay. | A generation ago, few people flew abroad, whereas today it is common.
+gram: seem essential rather than a luxury | Có vẻ là... chứ không phải. | A smartphone now seems essential rather than a luxury.
+gram: without + V-ing | Mà không phải. | We can cut costs without reducing quality.
+alt: households => families / homes
+alt: use less => reduce their energy consumption
+alt: encourage => persuade / motivate
+mis: Chỉ nêu "people are lazy" mà không phân tích nguyên nhân khách quan.
+mis: Viết "electric devices" và "electrical devices" lẫn lộn – "electrical appliances" là cụm chuẩn cho đồ gia dụng.
+mis: Đưa phần trăm điện năng của điều hòa không có nguồn.
+prac: Tự viết (40 phút): "In many cities, people are producing more household waste than in the past. What are the reasons for this, and how can people be encouraged to produce less?"

@@ -1,0 +1,285 @@
+### T1 t1-bar-sleep
+topic: health
+qtype: bar
+title: Average hours of sleep by age group (weekdays and weekends)
+title_vi: Số giờ ngủ trung bình theo nhóm tuổi (ngày thường và cuối tuần)
+q: The bar chart below shows the average number of hours that people in five age groups in one country slept per night on weekdays and at weekends. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ cột dưới đây cho thấy số giờ ngủ trung bình mỗi đêm của người dân thuộc năm nhóm tuổi ở một quốc gia vào ngày thường và cuối tuần. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"bar","title":"Average sleep per night (hours)","unit":" hours","yLabel":"hours",
+ "categories":["13–18","19–29","30–44","45–64","65+"],
+ "series":[
+  {"name":"Weekdays","values":[7.0,6.5,6.2,6.6,7.4]},
+  {"name":"Weekends","values":[9.5,8.4,7.3,7.0,7.5]}]}
+ask: Biểu đồ cột nhóm: năm nhóm tuổi × hai loại ngày. Điểm chính: (1) mọi nhóm ngủ nhiều hơn vào cuối tuần, (2) chênh lệch giảm dần theo tuổi – lớn nhất ở thanh thiếu niên, gần như không có ở người già, (3) nhóm 30–44 ngủ ít nhất ngày thường. Dùng thì quá khứ.
+feat: Mọi nhóm đều ngủ nhiều hơn vào cuối tuần.
+feat: Chênh lệch lớn nhất ở nhóm 13–18 (7 → 9.5 giờ).
+feat: Nhóm 65+ gần như không đổi (7.4 → 7.5 giờ) và ngủ nhiều nhất ngày thường.
+compare: Nhóm 30–44 ngủ ít nhất ngày thường (6.2 giờ).
+compare: Khoảng cách ngày thường – cuối tuần thu hẹp dần theo tuổi.
+overview: Overview: mọi nhóm ngủ nhiều hơn vào cuối tuần, nhưng mức chênh lệch giảm dần khi tuổi tăng; người già ngủ đều đặn nhất.
+omit: Không cần nêu đủ 10 số liệu.
+plan: Mở bài | Paraphrase.
+plan: Overview | Cuối tuần nhiều hơn; chênh lệch giảm theo tuổi.
+plan: Thân bài 1 | Ba nhóm trẻ: chênh lệch lớn.
+plan: Thân bài 2 | Hai nhóm lớn tuổi: chênh lệch nhỏ.
+derived: 13 = giới hạn dưới nhóm 13–18
+derived: 18 = giới hạn trên nhóm 13–18
+derived: 19 = giới hạn dưới nhóm 19–29
+derived: 29 = giới hạn trên nhóm 19–29
+derived: 30 = giới hạn dưới nhóm 30–44
+derived: 44 = giới hạn trên nhóm 30–44
+derived: 45 = giới hạn dưới nhóm 45–64
+derived: 64 = giới hạn trên nhóm 45–64
+derived: 65 = nhóm 65+
+derived: 2.5 = chênh lệch của nhóm 13–18 (9.5 − 7.0)
+derived: 1.1 = chênh lệch của nhóm 30–44 (7.3 − 6.2)
+ans:
+The bar chart compares how long people in five age groups slept [[on average]] each night during the working week and at weekends. || Biểu đồ cột so sánh thời gian ngủ trung bình mỗi đêm của người thuộc năm nhóm tuổi trong tuần làm việc và vào cuối tuần. || Mở bài paraphrase.
+{overview}Overall, every age group slept longer at weekends than on weekdays, but the [[difference]] became smaller with age, and the oldest group had the most [[consistent]] sleep pattern. || Nhìn chung, mọi nhóm tuổi đều ngủ lâu hơn vào cuối tuần so với ngày thường, nhưng chênh lệch giảm dần theo độ tuổi, và nhóm lớn tuổi nhất có thói quen ngủ đều đặn nhất. || Overview nêu ba ý, không số liệu.
+
+{topic}The largest [[gap]] was among teenagers aged 13 to 18, who slept 7 hours a night on weekdays but 9.5 hours at weekends, a difference of 2.5 hours. || Khoảng cách lớn nhất là ở thanh thiếu niên từ 13 đến 18 tuổi, những người ngủ 7 giờ mỗi đêm vào ngày thường nhưng 9.5 giờ vào cuối tuần, chênh lệch 2.5 giờ. || Đặc điểm nổi bật nhất trước.
+Young adults aged 19 to 29 showed a similar but less [[pronounced]] pattern, with figures of 6.5 and 8.4 hours [[respectively]]. || Người trẻ từ 19 đến 29 tuổi có xu hướng tương tự nhưng ít rõ rệt hơn, với số liệu lần lượt là 6.5 và 8.4 giờ. || So sánh nhóm thứ hai với nhóm đầu.
+Those aged 30 to 44 slept the least on weekdays, at only 6.2 hours, and gained just 1.1 hours at weekends. || Nhóm 30 đến 44 tuổi ngủ ít nhất vào ngày thường, chỉ 6.2 giờ, và chỉ ngủ thêm 1.1 giờ vào cuối tuần. || Điểm thấp nhất + chênh lệch đã tính.
+
+{topic}In the two oldest groups, the difference between weekdays and weekends was much smaller. || Ở hai nhóm lớn tuổi nhất, chênh lệch giữa ngày thường và cuối tuần nhỏ hơn nhiều. || Câu chủ đề nhóm hai.
+People aged 45 to 64 slept 6.6 hours on weekdays and 7 hours at weekends. || Người từ 45 đến 64 tuổi ngủ 6.6 giờ vào ngày thường và 7 giờ vào cuối tuần. || Số liệu nhóm 4.
+Those aged 65 and over had [[almost identical]] figures, at 7.4 and 7.5 hours, which meant that they slept more than any other group during the week. || Những người từ 65 tuổi trở lên có số liệu gần như giống hệt nhau, ở mức 7.4 và 7.5 giờ, có nghĩa là họ ngủ nhiều hơn bất kỳ nhóm nào khác trong tuần. || Kết đoạn bằng so sánh chéo thú vị.
+parans: Mở bài + overview: paraphrase; overview nêu xu hướng chung (cuối tuần ngủ nhiều hơn), chênh lệch giảm theo tuổi và nhóm đều đặn nhất.
+parans: Thân bài 1: ba nhóm trẻ – chênh lệch lớn, bắt đầu từ nhóm 13–18 (lớn nhất), kết thúc bằng nhóm ngủ ít nhất ngày thường.
+parans: Thân bài 2: hai nhóm lớn tuổi – chênh lệch nhỏ, nhóm 65+ gần như không đổi và ngủ nhiều nhất ngày thường.
+why: Bài viết nhóm năm nhóm tuổi thành hai khối theo mức chênh lệch thay vì mô tả lần lượt, giúp làm nổi bật xu hướng "giảm theo tuổi". Phép trừ (2.5, 1.1 giờ) được khai báo là số liệu suy ra, đảm bảo chính xác. Từ vựng so sánh đa dạng (pronounced, almost identical, the least).
+gram: a difference of + số | Cụm danh từ đồng vị nêu mức chênh lệch. | Sales rose from 40 to 55, an increase of 15.
+gram: showed a similar but less pronounced pattern | Mô tả xu hướng tương tự yếu hơn. | Country B showed a similar but weaker trend.
+gram: which meant that + mệnh đề | Mệnh đề quan hệ rút ra hệ quả từ số liệu. | Prices fell, which meant that more people could buy.
+alt: slept longer => got more sleep / slept for more hours
+alt: difference => gap
+alt: weekdays => the working week
+mis: Mô tả lần lượt năm nhóm mà không nhóm lại.
+mis: Viết "in weekends" – đúng là "at weekends" (Anh) / "on weekends" (Mỹ).
+mis: Giải thích nguyên nhân (học hành, công việc) – không có trong biểu đồ.
+prac: Tự viết (20 phút): biểu đồ cột về thời gian dùng điện thoại mỗi ngày của năm nhóm tuổi vào ngày thường và cuối tuần – nhóm theo mức chênh lệch.
+
+### T1 t1-table-coffee
+topic: economy
+qtype: table
+title: Coffee production in four countries (2015 and 2025)
+title_vi: Sản lượng cà phê của bốn quốc gia (2015 và 2025)
+q: The table below shows coffee production and the percentage of coffee exported in four countries in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Bảng dưới đây cho thấy sản lượng cà phê và tỷ lệ phần trăm cà phê được xuất khẩu ở bốn quốc gia năm 2015 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"table","title":"Coffee production (thousand tonnes) and share exported (%)","unit":"","years":[2015,2025],"columns":["Country","Production 2015","Production 2025","Exported 2015 (%)","Exported 2025 (%)"],
+ "rows":[["Country A",1500,1800,90,85],["Country B",900,1350,80,72],["Country C",600,540,95,94],["Country D",250,400,40,55]]}
+ask: Bảng có hai loại số liệu: sản lượng (nghìn tấn) và tỷ lệ xuất khẩu (%). Nên dành một thân bài cho mỗi loại. Điểm chính: A sản xuất nhiều nhất; ba nước tăng, C giảm; tỷ lệ xuất khẩu giảm ở A, B (tiêu dùng trong nước tăng – nhưng KHÔNG suy diễn), D tăng.
+feat: Country A lớn nhất cả hai năm (1500 → 1800).
+feat: Country B tăng mạnh nhất (900 → 1350, tăng một nửa).
+feat: Country C là nước duy nhất giảm (600 → 540).
+compare: Tỷ lệ xuất khẩu giảm ở A và B, gần như không đổi ở C, tăng ở D (40% → 55%).
+compare: Country D vẫn xuất khẩu tỷ lệ thấp nhất.
+overview: Overview: ba trong bốn nước tăng sản lượng, A luôn lớn nhất; phần lớn cà phê được xuất khẩu, trừ D, nhưng tỷ lệ xuất khẩu thay đổi theo các hướng khác nhau.
+omit: Không suy luận về tiêu dùng nội địa.
+plan: Mở bài | Paraphrase hai loại số liệu.
+plan: Overview | Sản lượng tăng ở ba nước; xuất khẩu chiếm phần lớn trừ D.
+plan: Thân bài 1 | Sản lượng.
+plan: Thân bài 2 | Tỷ lệ xuất khẩu.
+derived: 450 = mức tăng sản lượng của Country B (1350 − 900)
+ans:
+The table gives information about how much coffee four countries produced in 2015 and 2025, and what proportion of this coffee was sold abroad. || Bảng cung cấp thông tin về lượng cà phê bốn quốc gia sản xuất năm 2015 và 2025, và tỷ lệ cà phê đó được bán ra nước ngoài. || Mở bài paraphrase cả hai loại số liệu.
+{overview}Overall, production rose in three of the four countries, with Country A remaining the largest producer, and most of the coffee was exported, except in Country D, although export shares moved in different directions. || Nhìn chung, sản lượng tăng ở ba trong bốn quốc gia, trong đó Country A vẫn là nhà sản xuất lớn nhất, và phần lớn cà phê được xuất khẩu, ngoại trừ ở Country D, dù tỷ lệ xuất khẩu thay đổi theo các hướng khác nhau. || Overview bao quát cả hai loại số liệu.
+
+{topic}In terms of [[output]], Country A produced 1500 thousand tonnes in 2015, far more than any other country, and this figure increased to 1800 thousand tonnes in 2025. || Về sản lượng, Country A sản xuất 1500 nghìn tấn năm 2015, nhiều hơn hẳn mọi nước khác, và con số này tăng lên 1800 nghìn tấn năm 2025. || Bắt đầu với nước lớn nhất.
+The most rapid growth, however, was seen in Country B, where production rose by 450 thousand tonnes to 1350 thousand tonnes, an increase of a half. || Tuy nhiên, mức tăng trưởng nhanh nhất là ở Country B, nơi sản lượng tăng 450 nghìn tấn lên 1350 nghìn tấn, tăng một nửa. || Tăng trưởng nhanh nhất – số đã khai báo.
+Country D, the smallest producer, also [[expanded]] its output from 250 to 400 thousand tonnes. || Country D, nhà sản xuất nhỏ nhất, cũng tăng sản lượng từ 250 lên 400 nghìn tấn. || Nhà sản xuất nhỏ nhất.
+By contrast, Country C was the only country where production [[declined]], falling slightly from 600 to 540 thousand tonnes. || Ngược lại, Country C là nước duy nhất có sản lượng giảm, giảm nhẹ từ 600 xuống 540 nghìn tấn. || Ngoại lệ.
+
+{topic}[[As regards]] exports, Country C sold almost all of its coffee abroad in both years, at 95% and 94%. || Về xuất khẩu, Country C bán gần như toàn bộ cà phê ra nước ngoài trong cả hai năm, ở mức 95% và 94%. || Câu chủ đề – bắt đầu với tỷ lệ cao nhất.
+The [[proportion]] exported by Country A and Country B was also high but fell over the period, from 90% to 85% and from 80% to 72% respectively. || Tỷ lệ xuất khẩu của Country A và Country B cũng cao nhưng giảm trong giai đoạn này, lần lượt từ 90% xuống 85% và từ 80% xuống 72%. || Nhóm hai nước cùng xu hướng.
+Country D was the [[exception]]: less than half of its coffee was exported in 2015, at 40%, but this share rose to 55% in 2025. || Country D là ngoại lệ: chưa đến một nửa lượng cà phê của nước này được xuất khẩu năm 2015, ở mức 40%, nhưng tỷ lệ này tăng lên 55% năm 2025. || Ngoại lệ ngược xu hướng – kết đoạn.
+parans: Mở bài + overview: paraphrase hai loại số liệu; overview có một ý về sản lượng và một ý về xuất khẩu.
+parans: Thân bài 1: sản lượng – nước lớn nhất, tăng nhanh nhất, nhỏ nhất, và nước duy nhất giảm.
+parans: Thân bài 2: tỷ lệ xuất khẩu – nước cao nhất và ổn định, hai nước giảm, một nước tăng (ngoại lệ).
+why: Bảng có hai loại số liệu khác đơn vị nên bài viết tách thành hai thân bài – cách tổ chức rõ ràng nhất. Mỗi đoạn sắp xếp theo mức độ nổi bật và kết thúc bằng ngoại lệ. Phép trừ 450 được khai báo; tỷ lệ "một nửa" được diễn đạt bằng chữ. Không suy diễn nguyên nhân.
+gram: In terms of + N, ... / As regards + N, ... | Cụm chuyển ý theo khía cạnh dữ liệu. | As regards prices, ...
+gram: where + mệnh đề (sau danh từ chỉ nơi chốn/quốc gia) | Mệnh đề quan hệ nơi chốn. | Country B, where sales doubled, ...
+gram: the only country where + S + V | Nhấn mạnh ngoại lệ. | It was the only month when sales fell.
+alt: produced => grew / output was
+alt: exported => sold abroad / shipped overseas
+alt: proportion => share / percentage
+mis: Trộn sản lượng và tỷ lệ xuất khẩu trong cùng một câu khiến khó đọc.
+mis: Viết "Country C's production decreased 60" – thiếu đơn vị và giới từ "by 60 thousand tonnes".
+mis: Suy diễn "people in Country A drink more coffee" – không có trong bảng.
+prac: Tự viết (20 phút): bảng về sản lượng lúa gạo và tỷ lệ xuất khẩu của bốn nước – mỗi thân bài một loại số liệu.
+
+### T1 t1-line-internet
+topic: technology
+qtype: line
+title: Household internet access in three regions (2005–2025)
+title_vi: Tỷ lệ hộ gia đình có internet ở ba khu vực (2005–2025)
+q: The graph below shows the percentage of households with internet access in three regions of one country between 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ dưới đây cho thấy tỷ lệ phần trăm hộ gia đình có truy cập internet ở ba khu vực của một quốc gia từ năm 2005 đến năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"line","title":"Households with internet access (%)","unit":"%","yLabel":"% of households",
+ "x":[2005,2010,2015,2020,2025],
+ "series":[
+  {"name":"Cities","values":[30,55,78,92,97]},
+  {"name":"Towns","values":[12,30,55,80,90]},
+  {"name":"Rural areas","values":[3,10,28,60,82]}]}
+ask: Biểu đồ đường, ba khu vực, năm mốc. Điểm chính: (1) cả ba tăng mạnh; (2) thành phố luôn cao nhất, nông thôn thấp nhất; (3) khoảng cách thu hẹp đáng kể, nông thôn tăng nhanh nhất về sau. Có thể đề cập mức gần bão hòa ở thành phố.
+feat: Thành phố: 30% → 97%, gần như phổ cập.
+feat: Nông thôn: 3% → 82%, tăng nhanh nhất từ 2015.
+feat: Thị trấn ở giữa: 12% → 90%.
+compare: Năm 2005 thành phố gấp mười lần nông thôn; năm 2025 khoảng cách chỉ còn 15 điểm.
+compare: Tăng trưởng của thành phố chậm lại sau 2020.
+overview: Overview: tỷ lệ có internet tăng mạnh ở mọi khu vực; thành phố luôn dẫn đầu nhưng khoảng cách với nông thôn thu hẹp đáng kể.
+omit: Không cần nêu mọi mốc của mọi đường.
+plan: Mở bài | Paraphrase.
+plan: Overview | Tăng ở mọi nơi; khoảng cách thu hẹp.
+plan: Thân bài 1 | Thành phố và thị trấn.
+plan: Thân bài 2 | Nông thôn và khoảng cách.
+derived: 15 = khoảng cách thành phố – nông thôn năm 2025 (97 − 82)
+ans:
+The line graph illustrates the proportion of households in cities, towns and rural areas of one country that had access to the internet from 2005 to 2025. || Biểu đồ đường minh họa tỷ lệ hộ gia đình ở thành phố, thị trấn và nông thôn của một quốc gia có truy cập internet từ năm 2005 đến năm 2025. || Mở bài paraphrase.
+{overview}Overall, internet access [[expanded]] dramatically in all three regions, and although cities had the highest rates throughout, the gap between urban and rural households narrowed considerably. || Nhìn chung, việc truy cập internet mở rộng mạnh mẽ ở cả ba khu vực, và dù thành phố luôn có tỷ lệ cao nhất, khoảng cách giữa hộ gia đình thành thị và nông thôn đã thu hẹp đáng kể. || Overview: xu hướng chung + so sánh khu vực.
+
+{topic}In 2005, 30% of city households were connected, compared with 12% in towns. || Năm 2005, 30% hộ gia đình thành phố có kết nối, so với 12% ở thị trấn. || Điểm xuất phát.
+Both figures rose [[steadily]] over the next fifteen years, reaching 92% and 80% [[respectively]] by 2020. || Cả hai con số tăng đều trong mười lăm năm tiếp theo, lần lượt đạt 92% và 80% vào năm 2020. || Xu hướng – "respectively".
+After that, growth in the cities [[levelled off]], with the figure rising only slightly to 97% in 2025, while towns continued to climb to 90%. || Sau đó, mức tăng ở thành phố chững lại, với con số chỉ tăng nhẹ lên 97% năm 2025, trong khi thị trấn tiếp tục tăng lên 90%. || Thay đổi tốc độ – "levelled off".
+
+{topic}Rural areas [[started from a very low base|start from a low base]], with only 3% of households online in 2005, and the figure was still just 10% in 2010. || Khu vực nông thôn bắt đầu từ mức rất thấp, chỉ 3% hộ gia đình có internet năm 2005, và con số vẫn chỉ là 10% năm 2010. || Câu chủ đề nông thôn.
+From 2015 onwards, however, rural access grew faster than in any other region, [[surging]] from 28% to 60% in 2020 and reaching 82% by 2025. || Tuy nhiên, từ năm 2015 trở đi, truy cập ở nông thôn tăng nhanh hơn bất kỳ khu vực nào khác, tăng vọt từ 28% lên 60% năm 2020 và đạt 82% vào năm 2025. || Tăng trưởng nhanh nhất – động từ mạnh.
+As a result, the difference between cities and rural areas fell from a tenfold gap in 2005 to just 15 [[percentage points]] by the end of the period. || Kết quả là, chênh lệch giữa thành phố và nông thôn giảm từ mức gấp mười lần năm 2005 xuống chỉ còn 15 điểm phần trăm vào cuối giai đoạn. || Kết đoạn bằng so sánh tổng hợp – "tenfold" (30/3) và 15 (đã khai báo).
+parans: Mở bài + overview: paraphrase; overview nêu xu hướng tăng chung và khoảng cách thu hẹp.
+parans: Thân bài 1: thành phố và thị trấn – điểm xuất phát, tăng đều, thành phố chững lại gần mức bão hòa.
+parans: Thân bài 2: nông thôn – xuất phát rất thấp, tăng nhanh nhất từ 2015, và so sánh khoảng cách đầu – cuối giai đoạn.
+why: Bài viết nhóm thành thị (hai đường tương tự) và tách nông thôn (xu hướng khác biệt), làm nổi bật câu chuyện "thu hẹp khoảng cách". Từ vựng xu hướng phong phú (expanded, levelled off, surging) và phép so sánh tỷ lệ chính xác (tenfold, 15 percentage points).
+gram: start from a very low base | Diễn đạt điểm xuất phát thấp. | Online sales started from a very low base.
+gram: From + năm + onwards, ... | Từ thời điểm nào trở đi. | From 2010 onwards, prices rose steadily.
+gram: fell from a tenfold gap to just X percentage points | So sánh tỷ lệ và chênh lệch. | The gap fell from 20 points to just 5.
+alt: had access to the internet => were connected / were online
+alt: narrowed => shrank / closed
+alt: levelled off => stabilised / reached a plateau
+mis: Viết "increased 15%" khi là chênh lệch điểm phần trăm.
+mis: Bỏ qua sự chững lại của thành phố sau 2020.
+mis: Giải thích "because the government built networks" – không có trong biểu đồ.
+prac: Tự viết (20 phút): biểu đồ đường về tỷ lệ hộ có máy giặt ở ba khu vực (2000–2020) – nhấn mạnh khoảng cách thu hẹp.
+
+### T1 t1-process-solar-heater
+topic: energy
+qtype: process
+title: How a solar water heater works
+title_vi: Cách hoạt động của máy nước nóng năng lượng mặt trời
+q: The diagram below shows how a solar water heater provides hot water for a house. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy cách một máy nước nóng năng lượng mặt trời cung cấp nước nóng cho một ngôi nhà. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Solar water heater (cyclical)",
+ "stages":[
+  {"label":"Cold water enters","detail":"cold water from the mains flows into the bottom of the storage tank"},
+  {"label":"Flows to the panel","detail":"water moves from the tank down to the solar panel on the roof"},
+  {"label":"Heated by the sun","detail":"black tubes absorb sunlight; water reaches about 60°C"},
+  {"label":"Rises to the tank","detail":"hot water is lighter, so it rises naturally into the top of the tank"},
+  {"label":"Stored","detail":"insulated tank keeps water hot overnight"},
+  {"label":"Used in the house","detail":"hot water is drawn from the top of the tank to taps and showers"},
+  {"label":"Back-up heater","detail":"an electric element heats the water on cloudy days"}]}
+ask: Sơ đồ quy trình tự nhiên – kỹ thuật, có tính tuần hoàn (nước chảy vòng giữa bồn và tấm thu). Mô tả bằng bị động và chủ động phù hợp (water flows, is heated, rises). Overview: số bước, tuần hoàn, nguồn năng lượng chính là mặt trời, có hệ thống dự phòng.
+feat: Bảy giai đoạn; nước tuần hoàn giữa bồn và tấm thu.
+feat: Nước được làm nóng đến khoảng 60°C.
+feat: Hệ thống dự phòng bằng điện cho ngày nhiều mây.
+compare: Nước nóng nhẹ hơn nên tự đi lên – không cần bơm.
+overview: Overview: quy trình tuần hoàn gồm bảy bước, dùng năng lượng mặt trời để làm nóng nước, với bộ gia nhiệt điện dự phòng.
+omit: Không cần giải thích vật lý ngoài sơ đồ.
+plan: Mở bài | Paraphrase.
+plan: Overview | Bảy bước, tuần hoàn, dự phòng điện.
+plan: Thân bài 1 | Nước lạnh vào, lên tấm thu, được làm nóng.
+plan: Thân bài 2 | Nước nóng lên bồn, lưu trữ, sử dụng, dự phòng.
+ans:
+The diagram illustrates how a [[solar water heater]] uses energy from the sun to supply hot water to a house. || Sơ đồ minh họa cách một máy nước nóng năng lượng mặt trời sử dụng năng lượng từ mặt trời để cung cấp nước nóng cho một ngôi nhà. || Mở bài paraphrase.
+{overview}Overall, the system involves seven stages in a [[cyclical]] process in which water circulates between a storage tank and a roof panel, and an electric heater provides back-up when there is not enough sunlight. || Nhìn chung, hệ thống gồm bảy giai đoạn trong một quy trình tuần hoàn, trong đó nước lưu thông giữa bồn chứa và tấm thu trên mái, và một bộ gia nhiệt điện hỗ trợ khi không đủ ánh nắng. || Overview: số bước, tính tuần hoàn, dự phòng.
+
+{topic}To begin with, cold water from the mains [[supply]] flows into the bottom of an insulated storage tank. || Đầu tiên, nước lạnh từ nguồn cấp chính chảy vào đáy một bồn chứa cách nhiệt. || Bắt đầu quy trình.
+From there, it moves down to a solar panel on the roof, which consists of black tubes. || Từ đó, nước chảy xuống tấm thu năng lượng mặt trời trên mái, gồm các ống màu đen. || Chuyển bước + mô tả bộ phận.
+These tubes [[absorb]] sunlight, and the water inside them is heated to approximately 60°C. || Các ống này hấp thụ ánh nắng, và nước bên trong được làm nóng đến khoảng 60°C. || Bị động + số liệu trong sơ đồ.
+
+{topic}Because hot water is lighter than cold water, it then rises naturally back into the top of the tank, without the need for a pump. || Vì nước nóng nhẹ hơn nước lạnh, sau đó nó tự đi lên phần trên của bồn mà không cần bơm. || Giải thích cơ chế có trong sơ đồ.
+The insulated tank keeps the water hot, even overnight, until it is drawn off from the top of the tank to supply taps and showers in the house. || Bồn cách nhiệt giữ nước nóng, kể cả qua đêm, cho đến khi nước được lấy ra từ phía trên bồn để cấp cho vòi nước và vòi sen trong nhà. || Lưu trữ và sử dụng.
+Meanwhile, the cooler water at the bottom of the tank flows back to the panel, and the cycle [[repeats itself]]. || Trong khi đó, nước nguội hơn ở đáy bồn chảy ngược lại tấm thu, và chu trình lặp lại. || Khép vòng tuần hoàn.
+On cloudy days, an electric element inside the tank heats the water instead, ensuring a [[reliable]] supply. || Vào những ngày nhiều mây, một thanh gia nhiệt điện trong bồn làm nóng nước thay thế, đảm bảo nguồn cung ổn định. || Hệ thống dự phòng – kết thúc.
+parans: Mở bài + overview: paraphrase; overview nêu bảy bước, tính tuần hoàn và hệ thống dự phòng.
+parans: Thân bài 1: nước lạnh vào bồn, chảy lên tấm thu và được làm nóng.
+parans: Thân bài 2: nước nóng tự đi lên bồn, được lưu trữ và sử dụng, nước nguội quay lại tấm thu; dự phòng bằng điện.
+why: Bài viết kết hợp chủ động (flows, rises, moves) cho chuyển động tự nhiên và bị động (is heated, is drawn off) cho tác động lên nước – lựa chọn ngữ pháp chính xác cho dạng process tự nhiên – kỹ thuật. Từ nối trình tự đa dạng và câu "the cycle repeats itself" khẳng định tính tuần hoàn đã nêu trong overview.
+gram: a process in which + mệnh đề | Mệnh đề quan hệ với giới từ. | a system in which rainwater is reused
+gram: without the need for + N | Không cần đến. | Water rises without the need for a pump.
+gram: until it is drawn off | Bị động trong mệnh đề thời gian. | The tea is left until it is cool.
+alt: supply hot water => provide hot water
+alt: stages => steps / phases
+alt: cyclical => circular / continuous
+mis: Dùng toàn bị động kể cả cho chuyển động tự nhiên ("water is risen") – sai.
+mis: Không nêu tính tuần hoàn trong overview.
+mis: Thêm giải thích vật lý dài không có trong sơ đồ.
+prac: Tự viết (20 phút): sơ đồ hoạt động của hệ thống tưới cây tự động dùng nước mưa – kết hợp chủ động và bị động.
+
+### T1 t1-map-fishing-village
+topic: tourism
+qtype: map
+title: A fishing village before and after tourism development
+title_vi: Một làng chài trước và sau khi phát triển du lịch
+q: The maps below show a coastal fishing village in 2005 and in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các bản đồ dưới đây cho thấy một làng chài ven biển vào năm 2005 và năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"map","maps":[
+ {"title":"2005","north":true,"features":[
+  {"label":"Sea","kind":"water","x":0,"y":75,"w":100,"h":25},
+  {"label":"Beach","kind":"green","x":0,"y":62,"w":100,"h":13},
+  {"label":"Fishing boats / harbour","kind":"industry","x":70,"y":62,"w":25,"h":13},
+  {"label":"Coastal road (narrow)","kind":"road","x":0,"y":52,"w":100,"h":6},
+  {"label":"Fishermen's houses","kind":"residential","x":8,"y":20,"w":40,"h":28},
+  {"label":"Fish market","kind":"shop","x":60,"y":30,"w":18,"h":18},
+  {"label":"Forest","kind":"green","x":80,"y":5,"w":18,"h":40}]},
+ {"title":"2025","north":true,"features":[
+  {"label":"Sea","kind":"water","x":0,"y":75,"w":100,"h":25},
+  {"label":"Beach (sunbeds)","kind":"green","x":0,"y":62,"w":65,"h":13},
+  {"label":"Pier for tour boats","kind":"facility","x":70,"y":62,"w":25,"h":13},
+  {"label":"Coastal road (widened)","kind":"road","x":0,"y":50,"w":100,"h":8},
+  {"label":"Fishermen's houses","kind":"residential","x":8,"y":32,"w":20,"h":16},
+  {"label":"Restaurants and cafés","kind":"shop","x":8,"y":20,"w":20,"h":10},
+  {"label":"Hotel","kind":"building","x":32,"y":20,"w":20,"h":28},
+  {"label":"Fish market","kind":"shop","x":60,"y":30,"w":18,"h":18},
+  {"label":"Car park","kind":"parking","x":80,"y":5,"w":18,"h":40}]}]}
+ask: So sánh bản đồ hai thời điểm. Overview: làng chài chuyển thành khu du lịch; nhiều công trình mới, một số đặc điểm truyền thống vẫn còn (chợ cá) hoặc thu hẹp (nhà dân). Dùng hiện tại hoàn thành bị động và từ chỉ hướng.
+feat: Khu cảng cá ở phía đông nam thành bến tàu du lịch.
+feat: Phần lớn khu nhà dân (hơn hai phần ba diện tích) được thay bằng khách sạn và nhà hàng.
+feat: Rừng phía đông bắc bị chặt để làm bãi đỗ xe.
+compare: Chợ cá giữ nguyên vị trí.
+compare: Đường ven biển được mở rộng.
+overview: Overview: làng chài đã chuyển thành khu du lịch với khách sạn, nhà hàng, bãi đỗ xe và bến tàu du lịch, trong khi khu dân cư thu hẹp và rừng biến mất; chợ cá vẫn giữ nguyên.
+omit: Không cần tọa độ; dùng hướng.
+plan: Mở bài | Paraphrase.
+plan: Overview | Chuyển đổi thành khu du lịch; điểm không đổi.
+plan: Thân bài 1 | Ven biển: bãi biển, bến tàu, đường.
+plan: Thân bài 2 | Phía trong: nhà dân, khách sạn, rừng thành bãi đỗ xe.
+ans:
+The two maps show how a fishing village on the coast changed between 2005 and 2025. || Hai bản đồ cho thấy một làng chài ven biển đã thay đổi như thế nào từ năm 2005 đến năm 2025. || Mở bài paraphrase.
+{overview}Overall, the village has been transformed into a [[tourist resort]], with new facilities for visitors replacing much of the residential area and the forest, although the fish market has remained in its original location. || Nhìn chung, ngôi làng đã được chuyển đổi thành khu nghỉ dưỡng du lịch, với các tiện ích mới cho du khách thay thế phần lớn khu dân cư và khu rừng, dù chợ cá vẫn ở vị trí ban đầu. || Overview: chuyển đổi chính + điểm không đổi.
+
+{topic}Along the [[seafront]], the most noticeable change is that the fishing harbour in the south-east has been [[converted into]] a pier for tour boats. || Dọc bờ biển, thay đổi dễ thấy nhất là cảng cá ở phía đông nam đã được chuyển đổi thành bến tàu dành cho tàu du lịch. || Thay đổi nổi bật nhất trước.
+The beach, which was previously empty, now has rows of sunbeds. || Bãi biển, trước đây trống trải, nay có những hàng ghế nằm tắm nắng. || Mệnh đề quan hệ không xác định so sánh quá khứ – hiện tại.
+In addition, the narrow coastal road that runs from west to east has been widened. || Ngoài ra, con đường ven biển hẹp chạy từ tây sang đông đã được mở rộng. || Thay đổi hạ tầng.
+
+{topic}[[Further inland|further inland]], the fishermen's houses in the north-west have been reduced to less than a third of their former area. || Sâu hơn vào đất liền, khu nhà của ngư dân ở phía tây bắc đã bị thu hẹp còn chưa đến một phần ba diện tích trước đây. || Câu chủ đề – thay đổi khu dân cư.
+The space they used to [[occupy]] is now taken up by a row of restaurants and cafés and a large hotel in the centre of the village. || Khoảng không gian mà chúng từng chiếm nay có một dãy nhà hàng, quán cà phê và một khách sạn lớn ở trung tâm làng. || Công trình mới thay thế.
+The fish market, however, is still in the same place, to the east of the hotel. || Tuy nhiên, chợ cá vẫn ở chỗ cũ, phía đông khách sạn. || Điểm không đổi – nhắc lại overview.
+Finally, the forest in the north-east has been [[cleared]] to make room for a car park. || Cuối cùng, khu rừng ở phía đông bắc đã bị phát quang để làm bãi đỗ xe. || Thay đổi cuối – bị động hiện tại hoàn thành.
+parans: Mở bài + overview: paraphrase; overview nêu sự chuyển đổi thành khu du lịch và điểm không đổi (chợ cá).
+parans: Thân bài 1: khu vực ven biển – cảng cá thành bến tàu du lịch, bãi biển có ghế, đường được mở rộng.
+parans: Thân bài 2: khu vực trong đất liền – nhà dân thu hẹp, nhà hàng và khách sạn mới, chợ cá giữ nguyên, rừng thành bãi đỗ xe.
+why: Bài viết chia bản đồ theo khu vực (ven biển – trong đất liền), dùng nhất quán thì hiện tại hoàn thành bị động (has been converted, widened, cleared) và từ chỉ hướng chính xác. Overview nêu cả sự chuyển đổi tổng thể và điểm giữ nguyên – yêu cầu then chốt của dạng bản đồ.
+gram: has been transformed into + N | Bị động hiện tại hoàn thành mô tả chuyển đổi. | The factory has been transformed into an art centre.
+gram: The space they used to occupy is now taken up by + N | Mệnh đề quan hệ + bị động. | The land the farm used to cover is now occupied by houses.
+gram: has been cleared to make room for + N | Bị động + mục đích. | Trees have been cleared to make room for a road.
+alt: changed => was redeveloped / was transformed
+alt: converted into => turned into / replaced by
+alt: further inland => away from the coast
+mis: Dùng quá khứ đơn cho mọi thay đổi – nên dùng hiện tại hoàn thành vì mốc cuối là hiện tại/gần hiện tại.
+mis: Nhầm hướng (north-east vs north-west).
+mis: Bình luận "tourism destroyed the village" – Task 1 không đưa ý kiến.
+prac: Tự viết (20 phút): hai bản đồ một hòn đảo trước và sau khi xây dựng khu nghỉ dưỡng – mô tả theo khu vực, dùng bị động hiện tại hoàn thành.

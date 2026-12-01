@@ -14,14 +14,15 @@ class PracticeHubScreen extends StatelessWidget {
       ('Ghép từ', 'Nối từ tiếng Anh với nghĩa', Icons.extension_rounded, '/match', AppColors.teal),
       ('Gõ từ', 'Luyện chính tả & nhớ từ chủ động', Icons.keyboard_rounded, '/typing', AppColors.amber),
       ('Luyện nghe', 'Nghe và nhận diện từ', Icons.headphones_rounded, '/listening', const Color(0xFFEC4899)),
-      ('Writing', 'Từ vựng Writing Task 1 & 2', Icons.edit_note_rounded, '/writing', const Color(0xFF8B5CF6)),
-      ('Speaking', 'Gói từ vựng Part 1–2–3', Icons.record_voice_over_rounded, '/speaking', const Color(0xFF0EA5E9)),
+      ('Speaking', 'Part 1–2–3: ý tưởng, bài mẫu, luyện nói', Icons.record_voice_over_rounded, '/speaking', const Color(0xFF0EA5E9)),
+      ('Writing', 'Task 1 & 2: dàn ý, bài mẫu, luyện viết', Icons.edit_note_rounded, '/writing', const Color(0xFF8B5CF6)),
     ];
     final flash = [
       ('Flashcard ngẫu nhiên', Icons.shuffle_rounded, '/flashcards?kind=random'),
       ('Ôn từ khó', Icons.warning_amber_rounded, '/flashcards?kind=difficult'),
       ('Ôn từ yêu thích', Icons.favorite_rounded, '/flashcards?kind=favorites'),
     ];
+    // saved Speaking/Writing phrases have their own FSRS review session
     return Scaffold(
       appBar: AppBar(title: const Text('Luyện tập')),
       body: ListView(
@@ -87,6 +88,18 @@ class PracticeHubScreen extends StatelessWidget {
                 ),
               ),
             ),
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: Card(
+              child: ListTile(
+                leading: const Icon(Icons.style_rounded, color: AppColors.indigo),
+                title: const Text('Ôn cụm từ Speaking & Writing', style: TextStyle(fontWeight: FontWeight.w600)),
+                subtitle: const Text('Các cụm từ bạn đã lưu từ bài mẫu'),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => context.push('/phrases'),
+              ),
+            ),
+          ),
           const SectionHeader('Danh sách từ'),
           Card(
             child: Column(

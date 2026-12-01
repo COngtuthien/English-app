@@ -1,0 +1,287 @@
+### T1 t1-bar-banking
+topic: technology
+qtype: bar
+src: dep_w2026
+period: 2026-2027_w
+fc_title: Bar chart – online banking use across age groups, 2015 vs 2025
+fc_note: Daily English Pro (09/11/2026) dự đoán dạng biểu đồ cột về việc dùng ngân hàng trực tuyến theo nhóm tuổi. Đề, số liệu (giả định) và bài mẫu do ứng dụng tự tạo – không phải đề thi được báo cáo.
+title: Online banking by age group (2015 and 2025)
+title_vi: Sử dụng ngân hàng trực tuyến theo nhóm tuổi (2015 và 2025)
+q: The chart below shows the percentage of people in different age groups who used online banking in one country in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ dưới đây cho thấy tỷ lệ phần trăm người ở các nhóm tuổi khác nhau sử dụng ngân hàng trực tuyến tại một quốc gia vào năm 2015 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"bar","title":"People using online banking (%)","unit":"%","yLabel":"% of age group",
+ "categories":["18–24","25–34","35–49","50–64","65+"],
+ "series":[
+  {"name":"2015","values":[45,52,38,20,6]},
+  {"name":"2025","values":[88,92,85,67,41]}]}
+ask: Biểu đồ cột với 5 nhóm tuổi × 2 năm. Hai đặc điểm: (1) mọi nhóm đều tăng mạnh, (2) người trẻ luôn dùng nhiều hơn người già, nhưng nhóm lớn tuổi tăng nhanh nhất về tỷ lệ. Dùng thì quá khứ.
+feat: Tất cả nhóm tuổi đều tăng mạnh.
+feat: Nhóm 25–34 cao nhất cả hai năm (52% → 92%).
+feat: Nhóm 65+ thấp nhất nhưng tăng gần gấp bảy (6% → 41%).
+compare: Khoảng cách giữa nhóm trẻ và nhóm già thu hẹp về tỷ lệ tương đối.
+compare: Năm 2025 ba nhóm dưới 50 đều trên 85%.
+overview: Overview: (1) việc dùng ngân hàng trực tuyến tăng mạnh ở mọi nhóm; (2) người trẻ vẫn dùng nhiều nhất, người cao tuổi ít nhất.
+omit: Không cần liệt kê đủ 10 số; nhóm ba nhóm trẻ lại.
+plan: Mở bài | Paraphrase.
+plan: Overview | Tăng ở mọi nhóm; trẻ cao nhất, già thấp nhất.
+plan: Thân bài 1 | Ba nhóm dưới 50 tuổi.
+plan: Thân bài 2 | Hai nhóm lớn tuổi – tăng nhanh nhất.
+derived: 50 = ranh giới nhóm tuổi 50–64
+derived: 65 = nhóm tuổi 65+
+derived: 85 = mức của nhóm 35–49 năm 2025 (85%)
+derived: 18 = giới hạn dưới nhóm 18–24
+derived: 34 = giới hạn trên nhóm 25–34
+derived: 25 = giới hạn dưới nhóm 25–34
+derived: 64 = giới hạn trên nhóm 50–64
+derived: 24 = giới hạn trên nhóm 18–24
+derived: 35 = giới hạn dưới nhóm 35–49
+derived: 49 = giới hạn trên nhóm 35–49
+ans:
+The bar chart compares the proportion of people in five age groups who used online banking in one country in 2015 and ten years later. || Biểu đồ cột so sánh tỷ lệ người ở năm nhóm tuổi sử dụng ngân hàng trực tuyến tại một quốc gia vào năm 2015 và mười năm sau đó. || Paraphrase; "the proportion of people" thay "the percentage".
+{overview}[[Overall]], online banking became far more widespread in every age group over the decade, although younger adults remained the most frequent users and the over-65s the least. || Nhìn chung, ngân hàng trực tuyến trở nên phổ biến hơn nhiều ở mọi nhóm tuổi trong thập kỷ, dù người trẻ vẫn là nhóm sử dụng nhiều nhất và người trên 65 tuổi là ít nhất. || Overview hai ý: xu hướng chung và thứ hạng.
+
+In 2015, people aged 25 to 34 were the most likely to bank online, at 52%, followed by 18- to 24-year-olds at 45% and those aged 35 to 49 at 38%. || Năm 2015, người từ 25 đến 34 tuổi có tỷ lệ dùng ngân hàng trực tuyến cao nhất, ở mức 52%, tiếp theo là nhóm 18–24 tuổi với 45% và nhóm 35–49 tuổi với 38%. || "followed by" liệt kê thứ hạng gọn gàng.
+By 2025, these figures had [[risen dramatically]], with the 25–34 group reaching 92% and the other two groups climbing to 88% and 85% respectively. || Đến năm 2025, các con số này đã tăng mạnh, với nhóm 25–34 đạt 92% và hai nhóm còn lại tăng lên 88% và 85% lần lượt. || "had risen" (quá khứ hoàn thành với "By 2025"); "respectively" gắn số liệu.
+In other words, the [[vast majority]] of adults under fifty were using online banking by the end of the period. || Nói cách khác, đại đa số người trưởng thành dưới năm mươi tuổi đã dùng ngân hàng trực tuyến vào cuối giai đoạn. || "In other words" khái quát hóa số liệu thành nhận định.
+
+The two older age groups started from much lower levels but grew even faster in [[relative terms]]. || Hai nhóm lớn tuổi xuất phát từ mức thấp hơn nhiều nhưng tăng còn nhanh hơn xét về tỷ lệ tương đối. || Câu chủ đề nhóm hai nhóm lớn tuổi.
+The figure for people aged 50 to 64 more than tripled, from 20% to 67%. || Con số của nhóm 50–64 tuổi tăng hơn gấp ba, từ 20% lên 67%. || 67 > 3 × 20 → "more than tripled" chính xác.
+The most [[striking]] change, however, was among those aged 65 and over, whose usage rose from just 6% to 41%, almost seven times the original level. || Tuy nhiên, thay đổi nổi bật nhất là ở nhóm từ 65 tuổi trở lên, có tỷ lệ sử dụng tăng từ chỉ 6% lên 41%, gần gấp bảy lần mức ban đầu. || "The most striking change" làm nổi bật chi tiết đáng chú ý nhất; 41 ≈ 7 × 6.
+Even so, this group still [[lagged behind]] all the others in 2025. || Dù vậy, nhóm này vẫn tụt lại phía sau tất cả các nhóm khác vào năm 2025. || "Even so" nhượng bộ – thêm so sánh quan trọng.
+parans: Mở bài + overview: paraphrase biểu đồ (năm nhóm tuổi, 2015 và 2025) và nêu xu hướng tăng ở mọi nhóm cùng khoảng cách theo tuổi.
+parans: Thân bài 1: các nhóm tuổi trẻ – mức sử dụng cao nhất năm 2015 và tăng tiếp đến 2025.
+parans: Thân bài 2: hai nhóm lớn tuổi – điểm xuất phát thấp nhưng tăng nhanh nhất (hơn gấp ba).
+why: Bài viết nhóm dữ liệu theo tuổi (dưới 50 – trên 50), có overview hai ý, chọn lọc số liệu then chốt và phân biệt tăng tuyệt đối với tăng tương đối ("in relative terms", "more than tripled", "almost seven times"). Ngôn ngữ so sánh đa dạng: followed by, respectively, lagged behind, the vast majority.
+gram: By + năm, these figures had + V3 | Quá khứ hoàn thành với mốc "by". | By 2020, prices had doubled.
+gram: whose + N + V | Mệnh đề quan hệ sở hữu bổ sung số liệu. | the older group, whose usage rose sharply
+gram: In other words, ... | Diễn giải lại số liệu thành nhận định khái quát. | In other words, most households owned a car.
+mis: Viết "the number of people using online banking was 92%" – % là tỷ lệ, dùng "the proportion/percentage".
+mis: Mô tả lần lượt 10 cột mà không nhóm.
+mis: Giải thích nguyên nhân (đại dịch, điện thoại) – không có trong biểu đồ.
+prac: Viết lại đoạn thân bài 2 bằng cách bắt đầu với "Of all the age groups, ..." và dùng "nearly sevenfold".
+
+### T1 t1-map-riverside
+topic: urbanization
+qtype: map
+src: dep_w2026
+period: 2026-2027_w
+fc_title: Maps – riverside area of a town, 2005 vs today
+fc_note: Daily English Pro (09/11/2026) dự đoán dạng bản đồ khu ven sông của một thị trấn (2005 và hiện nay). Bản đồ và bài mẫu do ứng dụng tự tạo (địa danh hư cấu) – không phải đề thi được báo cáo.
+title: Riverside area of Eastbury (2005 and today)
+title_vi: Khu ven sông của Eastbury (2005 và hiện nay)
+q: The maps below show the riverside area of a town called Eastbury in 2005 and today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các bản đồ dưới đây cho thấy khu vực ven sông của một thị trấn tên Eastbury vào năm 2005 và hiện nay. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"map",
+ "maps":[
+  {"title":"2005","north":true,"features":[
+   {"label":"Warehouses","kind":"industry","x":5,"y":15,"w":40,"h":45},
+   {"label":"Factory","kind":"industry","x":52,"y":15,"w":27,"h":45},
+   {"label":"Car park","kind":"parking","x":83,"y":15,"w":14,"h":45},
+   {"label":"River Road","kind":"road","x":0,"y":63,"w":100,"h":8},
+   {"label":"River","kind":"water","x":0,"y":74,"w":100,"h":26}]},
+  {"title":"Today","north":true,"features":[
+   {"label":"Apartments","kind":"residential","x":5,"y":15,"w":25,"h":45},
+   {"label":"Cafés & restaurants","kind":"shop","x":32,"y":15,"w":13,"h":45},
+   {"label":"Riverside park","kind":"green","x":52,"y":15,"w":27,"h":45},
+   {"label":"Car park","kind":"parking","x":83,"y":15,"w":14,"h":45},
+   {"label":"Riverside walkway","kind":"road","x":0,"y":63,"w":100,"h":8},
+   {"label":"Footbridge","kind":"road","x":40,"y":71,"w":6,"h":29},
+   {"label":"River","kind":"water","x":0,"y":74,"w":100,"h":26}]}]}
+ask: Bản đồ thay đổi theo thời gian – mô tả sự chuyển đổi từ khu công nghiệp sang khu dân cư/giải trí. Dùng bị động hiện tại hoàn thành và ngôn ngữ vị trí (west, east, along the river).
+feat: Khu công nghiệp (kho, nhà máy) đã biến mất.
+feat: Phía tây: kho → căn hộ + quán cà phê/nhà hàng; nhà máy → công viên ven sông.
+feat: Đường ven sông → lối đi bộ; thêm cầu đi bộ qua sông; bãi đỗ xe giữ nguyên.
+compare: Từ chức năng công nghiệp sang dân cư và giải trí.
+overview: Overview: khu ven sông chuyển từ công nghiệp sang khu dân cư và giải trí; chỉ bãi đỗ xe phía đông giữ nguyên.
+omit: Không đoán lý do (nhà máy đóng cửa vì sao).
+plan: Mở bài | Paraphrase.
+plan: Overview | Công nghiệp → dân cư/giải trí; bãi đỗ xe giữ nguyên.
+plan: Thân bài 1 | Phía tây và trung tâm: kho, nhà máy.
+plan: Thân bài 2 | Ven sông: đường, cầu; phía đông giữ nguyên.
+ans:
+The maps illustrate how the riverside area of Eastbury has changed between 2005 and the present day. || Các bản đồ minh họa khu vực ven sông của Eastbury đã thay đổi như thế nào từ năm 2005 đến nay. || Paraphrase; "the present day" thay "today".
+{overview}[[Overall]], the area has been [[transformed]] from an industrial zone into a residential and leisure district, with only the car park in the east remaining unchanged. || Nhìn chung, khu vực đã được chuyển đổi hoàn toàn từ khu công nghiệp thành khu dân cư và giải trí, chỉ có bãi đỗ xe ở phía đông là không thay đổi. || Overview tóm tắt bản chất thay đổi và điều giữ nguyên.
+
+In 2005, a large group of warehouses [[occupied]] the western part of the site, but these have since been [[demolished]]. || Năm 2005, một cụm kho hàng lớn chiếm phần phía tây của khu đất, nhưng chúng đã bị phá bỏ kể từ đó. || "occupied" mô tả vị trí; "have since been demolished" diễn tả thay đổi.
+In their place, a block of apartments has been built, together with a row of cafés and restaurants next to it. || Thay vào đó, một khu căn hộ đã được xây dựng, cùng một dãy quán cà phê và nhà hàng bên cạnh. || "In their place" – cụm nối chuẩn cho bản đồ.
+Similarly, the factory that stood in the centre of the area has been [[replaced by]] a riverside park. || Tương tự, nhà máy từng nằm ở trung tâm khu vực đã được thay thế bằng một công viên ven sông. || "Similarly" nối hai thay đổi cùng loại.
+
+Along the river, River Road has been [[converted into]] a walkway for pedestrians. || Dọc bờ sông, đường River Road đã được chuyển thành lối đi bộ cho người đi bộ. || "converted into" chính xác cho thay đổi chức năng.
+A new footbridge has also been constructed across the river, linking the area with the opposite bank. || Một cây cầu đi bộ mới cũng đã được xây qua sông, nối khu vực với bờ bên kia. || Phân từ "linking..." chỉ chức năng của cầu.
+The only feature that has stayed the same is the car park in the eastern corner. || Đặc điểm duy nhất giữ nguyên là bãi đỗ xe ở góc phía đông. || Nêu điều không đổi – thông tin quan trọng trong bài bản đồ.
+As a result, the riverside is now clearly designed for people to live, eat and relax rather than for industry. || Kết quả là khu ven sông hiện rõ ràng được thiết kế cho con người sinh sống, ăn uống và thư giãn hơn là cho công nghiệp. || Câu tổng kết dựa trên bản đồ, không suy đoán lý do.
+parans: Mở bài + overview: so sánh hai bản đồ và nêu sự chuyển đổi tổng thể từ khu công nghiệp sang khu dân cư – giải trí.
+parans: Thân bài 1: khu vực phía tây – kho bãi được thay thế bằng căn hộ và tiện ích mới.
+parans: Thân bài 2: dọc bờ sông – đường được chuyển thành lối đi bộ, cầu bộ hành mới và các thay đổi khác.
+why: Bài viết dùng nhất quán bị động hiện tại hoàn thành (have been demolished, has been built, has been replaced by, has been converted into), tổ chức theo khu vực (đất liền – ven sông), nêu cả điều giữ nguyên và có overview khái quát bản chất thay đổi.
+gram: have since been + V3 | Thay đổi xảy ra từ thời điểm trước đến nay. | The cinema has since been closed.
+gram: In their place, ... has been built | Mô tả công trình thay thế. | In its place, a hotel has been built.
+gram: The only feature that has stayed the same is... | Nhấn mạnh điều không đổi. | The only thing that hasn't changed is the school.
+mis: Dùng quá khứ đơn cho mọi thay đổi ("The warehouses were demolished") khi so sánh với "today" – hiện tại hoàn thành tự nhiên hơn.
+mis: Mô tả từng bản đồ riêng rẽ thay vì so sánh.
+mis: Viết "the factory became to a park" – đúng là "was replaced by" hoặc "was turned into".
+prac: Viết lại thân bài 1 chỉ dùng ba cách diễn đạt thay đổi khác với bài mẫu (ví dụ: knocked down, made way for, turned into).
+
+### T1 t1-process-honeybee
+topic: science
+qtype: process
+src: dep_w2026
+period: 2026-2027_w
+fc_title: Process – honeybee life cycle
+fc_note: Daily English Pro (09/11/2026) dự đoán sơ đồ vòng đời của ong mật. Sơ đồ và bài mẫu do ứng dụng tự biên soạn (số ngày là mức gần đúng phổ biến cho ong thợ) – không phải đề thi được báo cáo.
+title: The life cycle of a worker honeybee
+title_vi: Vòng đời của ong thợ
+q: The diagram below shows the life cycle of a worker honeybee. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy vòng đời của một con ong thợ. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Life cycle of a worker honeybee","cyclic":true,
+ "stages":[
+  {"label":"Egg","detail":"laid by the queen in a wax cell; about 3 days"},
+  {"label":"Larva","detail":"fed by worker bees; about 6 days"},
+  {"label":"Cell capped","detail":"workers seal the cell with wax"},
+  {"label":"Pupa","detail":"body develops inside the cell; about 12 days"},
+  {"label":"Adult emerges","detail":"about 21 days after the egg was laid"},
+  {"label":"Hive work","detail":"young adult cleans cells and feeds larvae"},
+  {"label":"Foraging","detail":"older adult collects nectar and pollen outside"}]}
+ask: Quy trình TỰ NHIÊN (vòng đời) → thường dùng CHỦ ĐỘNG (the larva grows, the adult emerges) hơn là bị động, trừ hành động do sinh vật khác thực hiện (is laid by the queen, is fed). Có tính chu trình. Overview: số giai đoạn, ba giai đoạn phát triển trong tổ + hai giai đoạn trưởng thành.
+feat: Bảy giai đoạn; từ trứng đến ong trưởng thành mất khoảng 21 ngày.
+feat: Giai đoạn nhộng dài nhất (khoảng 12 ngày).
+feat: Ong trưởng thành làm việc trong tổ trước, ra ngoài kiếm ăn sau.
+compare: Trứng 3 ngày < ấu trùng 6 ngày < nhộng 12 ngày.
+overview: Overview: vòng đời có bảy giai đoạn, chia thành phát triển trong ô sáp (khoảng 21 ngày) và đời sống trưởng thành (làm việc trong tổ rồi kiếm ăn); có tính chu trình vì ong thợ nuôi thế hệ ấu trùng tiếp theo.
+omit: Không bàn về ong chúa, ong đực hay mật ong.
+plan: Mở bài | Paraphrase.
+plan: Overview | 7 giai đoạn, hai phần, chu trình.
+plan: Thân bài 1 | Trứng → ấu trùng → bịt ô → nhộng → trưởng thành (với số ngày).
+plan: Thân bài 2 | Làm việc trong tổ, kiếm ăn, quay lại nuôi ấu trùng.
+derived: 3 = số ngày giai đoạn trứng (khoảng 3 ngày)
+derived: 6 = số ngày giai đoạn ấu trùng (khoảng 6 ngày)
+derived: 12 = số ngày giai đoạn nhộng (khoảng 12 ngày)
+derived: 21 = tổng 3 + 6 + 12 ngày
+derived: 7 = số giai đoạn (seven)
+ans:
+The diagram illustrates the stages in the life of a worker honeybee, from the moment an egg is laid until the adult bee begins collecting food. || Sơ đồ minh họa các giai đoạn trong cuộc đời của một con ong thợ, từ lúc quả trứng được đẻ ra cho đến khi ong trưởng thành bắt đầu đi kiếm thức ăn. || Mở bài paraphrase "life cycle" thành mô tả cụ thể.
+{overview}[[Overall]], there are seven stages in this [[cyclical]] process, which can be divided into roughly three weeks of development inside a wax cell, followed by an adult life of work inside and then outside the hive. || Nhìn chung, có bảy giai đoạn trong quy trình theo chu trình này, có thể chia thành khoảng ba tuần phát triển bên trong ô sáp, tiếp theo là đời sống trưởng thành làm việc trong tổ rồi ra ngoài tổ. || Overview: số giai đoạn, tính chu trình, hai phần lớn.
+
+The cycle begins when the queen lays a single egg in a wax cell, where it remains for about 3 days. || Chu trình bắt đầu khi ong chúa đẻ một quả trứng vào một ô sáp, nơi trứng nằm khoảng 3 ngày. || Bị động/chủ động phù hợp; "where" chỉ vị trí.
+A [[larva]] then [[hatches]] and is fed by worker bees for roughly 6 days, during which time it grows rapidly. || Sau đó một ấu trùng nở ra và được ong thợ cho ăn trong khoảng 6 ngày, trong thời gian đó nó lớn rất nhanh. || "during which time" – mệnh đề quan hệ học thuật chỉ thời gian.
+Once the larva is fully grown, the workers seal the cell with wax, and inside it the insect turns into a [[pupa]]. || Khi ấu trùng đã lớn hoàn toàn, ong thợ bịt ô bằng sáp, và bên trong con vật chuyển thành nhộng. || "Once..." nối bước; "turns into" mô tả biến đổi tự nhiên.
+This is the longest stage, lasting around 12 days, after which the adult bee [[emerges]] from the cell, approximately 21 days after the egg was laid. || Đây là giai đoạn dài nhất, kéo dài khoảng 12 ngày, sau đó ong trưởng thành chui ra khỏi ô, khoảng 21 ngày sau khi trứng được đẻ. || So sánh nhất "the longest stage"; tổng thời gian là số liệu được tính (3 + 6 + 12).
+
+In the first part of its adult life, the young bee stays inside the hive, cleaning cells and feeding the next generation of larvae. || Trong phần đầu của đời sống trưởng thành, con ong non ở trong tổ, dọn dẹp các ô và cho thế hệ ấu trùng tiếp theo ăn. || Phân từ "cleaning... feeding..." mô tả hoạt động đồng thời.
+Later, as an older bee, it leaves the hive to [[forage]] for nectar and pollen. || Sau đó, khi đã lớn tuổi hơn, nó rời tổ để đi kiếm mật hoa và phấn hoa. || "Later, as an older bee" – từ nối thời gian tự nhiên.
+Because adult workers care for new larvae, the process is continuous, and the cycle begins again with each new egg. || Vì ong thợ trưởng thành chăm sóc ấu trùng mới, quá trình diễn ra liên tục, và chu trình lại bắt đầu với mỗi quả trứng mới. || Câu kết khép lại chu trình, nhất quán với overview.
+parans: Mở bài + overview: giới thiệu vòng đời ong thợ, số giai đoạn và tính chất tuần hoàn.
+parans: Thân bài 1: các giai đoạn phát triển trong tổ – trứng, ấu trùng, nhộng, với thời gian từng giai đoạn.
+parans: Thân bài 2: giai đoạn trưởng thành – công việc trong tổ rồi ra ngoài kiếm mật, khép lại vòng đời.
+why: Với quy trình tự nhiên, bài viết chủ yếu dùng chủ động (hatches, grows, turns into, emerges) và bị động chỉ khi có tác nhân khác (is fed by worker bees) – đúng văn phong. Overview chia hai phần rõ ràng, số liệu thời gian được chọn lọc và tổng hợp (21 ngày), và từ nối thời gian đa dạng (then, Once, after which, In the first part, Later).
+gram: during which time + mệnh đề | Mệnh đề quan hệ chỉ khoảng thời gian. | The course lasts six weeks, during which time students complete two projects.
+gram: after which + mệnh đề | Nối bước tiếp theo trang trọng. | The mixture is boiled for an hour, after which it is cooled.
+gram: turn into + N | Biến đổi thành (quy trình tự nhiên). | Caterpillars turn into butterflies.
+mis: Dùng bị động cho mọi bước tự nhiên ("the adult bee is emerged") – "emerge" là nội động từ.
+mis: Quên tính chu trình trong overview.
+mis: Thêm thông tin ngoài sơ đồ (ong chúa sống bao lâu, mật ong được làm thế nào).
+prac: Viết một đoạn mô tả vòng đời con bướm (trứng – sâu – nhộng – bướm) chỉ dùng chủ động và ba từ nối thời gian khác nhau.
+
+### T1 t1-line-housing-income
+topic: housing
+qtype: line
+title: House prices and incomes in a city (2000–2025)
+title_vi: Giá nhà và thu nhập ở một thành phố (2000–2025)
+q: The graph below shows changes in average house prices and average annual incomes in a city between 2000 and 2025, using an index where the 2000 level equals 100. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ dưới đây cho thấy sự thay đổi của giá nhà trung bình và thu nhập trung bình hằng năm ở một thành phố từ 2000 đến 2025, dùng chỉ số trong đó mức năm 2000 bằng 100. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"line","title":"House prices and incomes (index, 2000 = 100)","unit":"","yLabel":"index (2000 = 100)",
+ "x":[2000,2005,2010,2015,2020,2025],
+ "series":[
+  {"name":"Average house price","values":[100,140,190,230,310,360]},
+  {"name":"Average annual income","values":[100,120,135,150,165,180]}]}
+ask: Biểu đồ chỉ số (index) – không phải giá trị tiền thật. Cần hiểu: 100 = mức năm 2000; 360 nghĩa là gấp 3,6 lần. Không viết "house prices were 360 dollars". So sánh hai đường: cả hai tăng, nhưng giá nhà tăng nhanh hơn nhiều → khoảng cách mở rộng.
+feat: Cả hai đường đều tăng liên tục.
+feat: Giá nhà tăng gấp 3,6 lần (100 → 360), mạnh nhất 2015–2020.
+feat: Thu nhập gần gấp đôi (100 → 180).
+compare: Năm 2025 chỉ số giá nhà cao gấp đôi chỉ số thu nhập (360 vs 180).
+compare: Khoảng cách mở rộng qua từng giai đoạn.
+overview: Overview: cả giá nhà và thu nhập đều tăng, nhưng giá nhà tăng nhanh hơn nhiều, khiến khoảng cách ngày càng lớn.
+omit: Không bàn khả năng mua nhà hay nguyên nhân (không có trong biểu đồ); chỉ mô tả và so sánh.
+plan: Mở bài | Paraphrase, giải thích chỉ số.
+plan: Overview | Cả hai tăng; giá nhà nhanh hơn nhiều.
+plan: Thân bài 1 | Giá nhà: các giai đoạn tăng.
+plan: Thân bài 2 | Thu nhập: tăng đều, chậm; so sánh khoảng cách.
+derived: 80 = 310 − 230, mức tăng chỉ số 2015–2020
+derived: 3.6 = 360 ÷ 100, giá nhà so với năm 2000
+derived: 15 = mức tăng chỉ số thu nhập mỗi 5 năm nhỏ nhất (vd. 150 → 165)
+derived: 20 = mức tăng chỉ số thu nhập mỗi 5 năm lớn nhất (100 → 120)
+ans:
+The line graph compares how average house prices and average yearly incomes changed in a city from 2000 to 2025, with both measured as an [[index]] in which the 2000 level is 100. || Biểu đồ đường so sánh giá nhà trung bình và thu nhập trung bình hằng năm thay đổi như thế nào ở một thành phố từ 2000 đến 2025, cả hai được đo bằng chỉ số trong đó mức năm 2000 là 100. || Mở bài giải thích rõ đơn vị chỉ số – điều quan trọng để không hiểu sai.
+{overview}[[Overall]], both house prices and incomes rose throughout the period, but prices increased far more quickly, so the gap between the two [[widened]] considerably. || Nhìn chung, cả giá nhà và thu nhập đều tăng trong suốt giai đoạn, nhưng giá nhà tăng nhanh hơn nhiều, nên khoảng cách giữa hai yếu tố mở rộng đáng kể. || Overview: xu hướng chung và so sánh tốc độ.
+
+Starting from the same index of 100 in 2000, house prices climbed to 190 by 2010 and 230 by 2015. || Xuất phát từ cùng chỉ số 100 năm 2000, giá nhà tăng lên 190 vào năm 2010 và 230 vào năm 2015. || "Starting from the same index" nhấn mạnh điểm xuất phát chung.
+The [[steepest]] rise came in the following five years, when the index jumped by 80 points to 310. || Mức tăng mạnh nhất diễn ra trong năm năm sau đó, khi chỉ số tăng vọt 80 điểm lên 310. || "jumped by 80 points" – dùng "points" cho chỉ số; 310 − 230 = 80.
+Prices then continued to grow, though more slowly, reaching 360 in 2025, which means they were 3.6 times their original level. || Giá sau đó tiếp tục tăng, dù chậm hơn, đạt 360 vào năm 2025, nghĩa là gấp 3,6 lần mức ban đầu. || Giải thích ý nghĩa của chỉ số 360 – thể hiện hiểu đúng biểu đồ.
+
+Incomes, by contrast, grew at a much more modest and [[steady]] pace. || Ngược lại, thu nhập tăng với tốc độ khiêm tốn và đều đặn hơn nhiều. || Câu chủ đề đối lập với giá nhà.
+The income index rose by between 15 and 20 points every five years, from 100 in 2000 to 150 in 2015 and 180 by 2025. || Chỉ số thu nhập tăng từ 15 đến 20 điểm mỗi năm năm, từ 100 năm 2000 lên 150 năm 2015 và 180 vào năm 2025. || Mô tả nhịp tăng đều bằng khoảng (15–20 điểm), số liệu được tính từ dữ liệu.
+In other words, incomes [[almost doubled]] over the period, whereas house prices more than tripled. || Nói cách khác, thu nhập gần như tăng gấp đôi trong giai đoạn, trong khi giá nhà tăng hơn gấp ba. || So sánh trực tiếp hai mức tăng bằng ngôn ngữ gấp bội.
+By 2025, the house price index was twice as high as the income index, compared with the same level at the start of the period. || Đến năm 2025, chỉ số giá nhà cao gấp đôi chỉ số thu nhập, so với cùng mức vào đầu giai đoạn. || Câu kết so sánh điểm đầu và điểm cuối – minh họa khoảng cách mở rộng.
+parans: Mở bài + overview: giới thiệu biểu đồ chỉ số giá nhà và thu nhập, nêu xu hướng chung – cả hai tăng nhưng giá nhà tăng nhanh hơn nhiều.
+parans: Thân bài 1: giá nhà – từ cùng mốc 100, tăng mạnh, nhấn mạnh giai đoạn tăng dốc nhất.
+parans: Thân bài 2: thu nhập – tăng chậm và đều; so sánh khoảng cách ngày càng lớn với giá nhà.
+why: Bài viết hiểu đúng bản chất biểu đồ chỉ số (không gán đơn vị tiền), dùng "points" cho mức thay đổi chỉ số, chia đoạn theo từng đường và kết thúc bằng so sánh trực tiếp. Mọi con số đều khớp dữ liệu hoặc được tính từ dữ liệu (80 = 310 − 230; 15–20 điểm mỗi 5 năm; 3,6 lần).
+gram: jump by + N + points + to + N | Mô tả bước nhảy của chỉ số. | The index jumped by 40 points to 220.
+gram: twice as high as + N | So sánh gấp bội. | Rents were twice as high as in 2010.
+gram: though more slowly | Rút gọn mệnh đề nhượng bộ. | Prices kept rising, though more slowly.
+mis: Viết "house prices were 360 dollars in 2025" – sai bản chất chỉ số.
+mis: Dùng "percent" cho mức thay đổi chỉ số ("rose by 80%") khi muốn nói 80 điểm.
+mis: Kết luận "young people cannot buy houses" – suy luận ngoài biểu đồ.
+prac: Viết một đoạn chỉ so sánh hai đường tại ba mốc (2000, 2015, 2025), dùng "twice as high as" và "points".
+
+### T1 t1-table-water
+topic: water
+qtype: table
+title: Water use by sector in three countries (2024)
+title_vi: Sử dụng nước theo lĩnh vực ở ba quốc gia (2024)
+q: The table below shows the percentage of water used by agriculture, industry and households in three countries in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Bảng dưới đây cho thấy tỷ lệ phần trăm nước được sử dụng bởi nông nghiệp, công nghiệp và hộ gia đình ở ba quốc gia vào năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"table","title":"Share of total water use by sector, 2024 (%)","unit":"%","years":[2024],
+ "columns":["Country","Agriculture","Industry","Households"],
+ "rows":[["Country A",70,18,12],["Country B",35,45,20],["Country C",85,5,10]]}
+ask: Bảng tỷ lệ % (mỗi hàng cộng lại 100%), một năm duy nhất → không dùng ngôn ngữ xu hướng. So sánh giữa các quốc gia và giữa các lĩnh vực; nhận ra quốc gia khác biệt (B: công nghiệp lớn nhất).
+feat: Nông nghiệp dùng nhiều nước nhất ở A (70%) và C (85%).
+feat: Ở B, công nghiệp dùng nhiều nhất (45%).
+feat: Hộ gia đình chiếm phần nhỏ nhất ở A, C nhưng cao nhất ở B (20%).
+compare: C: nông nghiệp gấp 17 lần công nghiệp (85 vs 5).
+compare: B có cơ cấu cân bằng hơn.
+overview: Overview: nông nghiệp là ngành dùng nước lớn nhất ở hai trong ba quốc gia, trong khi B khác biệt với công nghiệp chiếm phần lớn nhất; hộ gia đình chiếm tỷ lệ nhỏ ở cả ba nước.
+omit: Không đoán trình độ phát triển của quốc gia.
+plan: Mở bài | Paraphrase.
+plan: Overview | Nông nghiệp lớn nhất ở A, C; B khác biệt.
+plan: Thân bài 1 | A và C (nông nghiệp chiếm ưu thế).
+plan: Thân bài 2 | B và so sánh hộ gia đình.
+derived: 17 = 85 ÷ 5, nông nghiệp so với công nghiệp ở Quốc gia C
+ans:
+The table [[gives a breakdown of]] how water was used by three sectors – agriculture, industry and households – in three countries in 2024. || Bảng cho thấy cơ cấu sử dụng nước theo ba lĩnh vực – nông nghiệp, công nghiệp và hộ gia đình – ở ba quốc gia vào năm 2024. || "gives a breakdown of" là cụm mở bài hay cho bảng tỷ lệ.
+{overview}[[Overall]], agriculture was the largest consumer of water in Countries A and C, whereas industry used the biggest share in Country B, and households [[accounted for]] a relatively small proportion everywhere. || Nhìn chung, nông nghiệp là ngành tiêu thụ nước lớn nhất ở Quốc gia A và C, trong khi công nghiệp sử dụng tỷ phần lớn nhất ở Quốc gia B, và hộ gia đình chiếm tỷ lệ tương đối nhỏ ở mọi nơi. || Overview ba ý gọn trong một câu, không có số liệu.
+
+Agriculture [[dominated]] water use in Country C, where it took 85% of the total, leaving just 5% for industry and 10% for households. || Nông nghiệp chiếm ưu thế tuyệt đối trong việc dùng nước ở Quốc gia C, nơi ngành này dùng 85% tổng lượng, chỉ để lại 5% cho công nghiệp và 10% cho hộ gia đình. || Phân từ "leaving..." chỉ phần còn lại – cách mô tả tỷ lệ tinh tế.
+This means that farms in Country C used 17 times as much water as industry. || Điều này có nghĩa là nông nghiệp ở Quốc gia C dùng lượng nước gấp 17 lần công nghiệp. || So sánh gấp bội được tính từ dữ liệu (85 ÷ 5).
+Country A showed [[a similar but less extreme pattern]], with 70% going to agriculture, 18% to industry and 12% to households. || Quốc gia A có xu hướng tương tự nhưng ít cực đoan hơn, với 70% cho nông nghiệp, 18% cho công nghiệp và 12% cho hộ gia đình. || "a similar but less extreme pattern" nhóm A với C một cách tinh tế.
+
+Country B, however, had a very different profile. || Tuy nhiên, Quốc gia B có cơ cấu rất khác. || Câu chủ đề nêu sự khác biệt.
+Industry was the main user there, at 45%, while agriculture accounted for only 35%, half the proportion seen in Country A. || Ở đó công nghiệp là ngành dùng chính, ở mức 45%, trong khi nông nghiệp chỉ chiếm 35%, bằng một nửa tỷ lệ ở Quốc gia A. || So sánh chéo giữa các quốc gia (35 = ½ × 70).
+Country B also had the highest [[proportion]] of domestic use, with households consuming 20% of its water, compared with 12% in Country A and 10% in Country C. || Quốc gia B cũng có tỷ lệ sử dụng sinh hoạt cao nhất, với hộ gia đình tiêu thụ 20% lượng nước, so với 12% ở Quốc gia A và 10% ở Quốc gia C. || So sánh hộ gia đình giữa ba nước trong một câu.
+As a result, water use in Country B was [[spread more evenly]] across the three sectors than in the other two countries. || Kết quả là việc sử dụng nước ở Quốc gia B được phân bổ đều hơn giữa ba lĩnh vực so với hai quốc gia còn lại. || Nhận xét tổng hợp dựa trên số liệu.
+parans: Mở bài + overview: paraphrase bảng (ba ngành, ba quốc gia) và nêu ngành dùng nhiều nước nhất cùng ngoại lệ.
+parans: Thân bài 1: quốc gia nông nghiệp chiếm ưu thế – tỷ lệ nông nghiệp rất cao, so sánh bằng 'times as much'.
+parans: Thân bài 2: quốc gia có cơ cấu khác – công nghiệp dẫn đầu; so sánh với hai nước còn lại.
+why: Bài viết dùng ngôn ngữ so sánh thay vì ngôn ngữ xu hướng (bảng chỉ có một năm), nhóm A và C vì có cùng mô hình rồi dành một đoạn cho B khác biệt. Diễn đạt tỷ lệ đa dạng: gives a breakdown of, took 85% of the total, leaving, accounted for, the highest proportion of domestic use.
+gram: X, leaving just Y for Z | Phân từ chỉ phần còn lại. | Rent took half of his salary, leaving little for food.
+gram: N times as much + N + as + N | So sánh gấp bội với danh từ không đếm được. | Country C used five times as much water as Country B.
+gram: a similar but less extreme pattern | Nhóm dữ liệu tương tự có sắc thái. | City B followed a similar but less dramatic trend.
+mis: Dùng "increased/decreased" khi bảng chỉ có năm 2024.
+mis: Viết "Country C used 85 water" – thiếu đơn vị/%.
+mis: Đoán "Country B is a developed country" – không có trong bảng.
+prac: Viết overview khác tổ chức theo lĩnh vực (nông nghiệp – công nghiệp – hộ gia đình) thay vì theo quốc gia.
