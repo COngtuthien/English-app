@@ -72,10 +72,10 @@ built-in offline text-to-speech voices.
 - **Writing**: 141 vocabulary exercises for Task 1 (describing charts) and Task 2 (opinion essays).
 - **Speaking**: 24 phrase packs for Parts 1, 2 and 3.
 
-### Speaking & Writing lessons (1.1.0, testing build)
+### Speaking & Writing lessons (1.1.0, testing build – RC2)
 - **Speaking Part 1 / 2 / 3** and **Academic Writing Task 1 / 2** lessons: question with Vietnamese translation, task
   analysis, ideas, outline, an original Band 7–8-style model answer with full Vietnamese translation, grammar, why it
-  works, alternatives, common mistakes and a practice task. Current content: 204 / 27 / 29 Speaking and 16 / 13
+  works, alternatives, common mistakes and a practice task. Current content: 250 / 56 / 150 Speaking and 42 / 67
   Writing lessons (written by AI, not yet reviewed by a teacher).
 - Task 1 charts are drawn from data (line, bar, pie, table, process, map, mixed); model answers are checked so that
   every number matches the chart.

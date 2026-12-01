@@ -1,14 +1,14 @@
 # Content generation progress
 
-_Generated 2026-12-01T10:37:03. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
+_Generated 2026-12-01T15:12:12. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
 
 | Kind | Complete | Target | Remaining |
 |---|---:|---:|---:|
 | Speaking Part 1 | 250 | 250 | 0 |
-| Speaking Part 2 | 51 | 100 | 49 |
-| Speaking Part 3 | 125 | 150 | 25 |
-| Writing Task 1 | 31 | 60 | 29 |
-| Writing Task 2 | 61 | 120 | 59 |
+| Speaking Part 2 | 56 | 100 | 44 |
+| Speaking Part 3 | 150 | 150 | 0 |
+| Writing Task 1 | 42 | 60 | 18 |
+| Writing Task 2 | 67 | 120 | 53 |
 
 ## Batches (files)
 
@@ -38,6 +38,7 @@ _Generated 2026-12-01T10:37:03. Each `.lsn` file is one authored batch; this tab
 | content/speaking/p2_b07_core.lsn | 0 | 6 | 0 | 0 | 0 | 6 |
 | content/speaking/p2_b08_core.lsn | 0 | 6 | 0 | 0 | 0 | 6 |
 | content/speaking/p2_b09_core.lsn | 0 | 6 | 0 | 0 | 0 | 6 |
+| content/speaking/p2_b10_core.lsn | 0 | 5 | 0 | 0 | 0 | 5 |
 | content/speaking/p2_people.lsn | 0 | 1 | 0 | 0 | 0 | 1 |
 | content/speaking/p3_b01.lsn | 0 | 0 | 10 | 0 | 0 | 10 |
 | content/speaking/p3_b02.lsn | 0 | 0 | 8 | 0 | 0 | 8 |
@@ -50,6 +51,8 @@ _Generated 2026-12-01T10:37:03. Each `.lsn` file is one authored batch; this tab
 | content/speaking/p3_b09_energy_housing_tourism_sport_migration.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
 | content/speaking/p3_b10_children_family_work_community_env.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
 | content/speaking/p3_b11_ai_economy_health_gov_climate.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
+| content/speaking/p3_b12_happiness_art_reading_shopping_travel.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
+| content/speaking/p3_b13_music_film_food_photo_nature_lang.lsn | 0 | 0 | 13 | 0 | 0 | 13 |
 | content/speaking/p3_education.lsn | 0 | 0 | 1 | 0 | 0 | 1 |
 | content/writing/t1_b01.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
 | content/writing/t1_b02.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
@@ -57,6 +60,8 @@ _Generated 2026-12-01T10:37:03. Each `.lsn` file is one authored batch; this tab
 | content/writing/t1_b04.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
 | content/writing/t1_b05.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
 | content/writing/t1_b06.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
+| content/writing/t1_b07.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
+| content/writing/t1_b08.lsn | 0 | 0 | 0 | 6 | 0 | 6 |
 | content/writing/t1_line.lsn | 0 | 0 | 0 | 1 | 0 | 1 |
 | content/writing/t2_b02.lsn | 0 | 0 | 0 | 0 | 3 | 3 |
 | content/writing/t2_b03.lsn | 0 | 0 | 0 | 0 | 3 | 3 |
@@ -66,6 +71,7 @@ _Generated 2026-12-01T10:37:03. Each `.lsn` file is one authored batch; this tab
 | content/writing/t2_b07.lsn | 0 | 0 | 0 | 0 | 8 | 8 |
 | content/writing/t2_b08.lsn | 0 | 0 | 0 | 0 | 8 | 8 |
 | content/writing/t2_b09.lsn | 0 | 0 | 0 | 0 | 8 | 8 |
+| content/writing/t2_b10.lsn | 0 | 0 | 0 | 0 | 6 | 6 |
 | content/writing/t2_education.lsn | 0 | 0 | 0 | 0 | 1 | 1 |
 
 ## How to resume

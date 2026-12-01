@@ -63,9 +63,10 @@ final savedPhrasesProvider = FutureProvider.autoDispose.family<List<SavedPhrase>
   return ref.watch(lessonRepoProvider).savedPhrases(area: area);
 });
 
-final duePhrasesProvider = FutureProvider.autoDispose<int>((ref) {
+/// Due saved-phrase cards; pass an area to count only phrases saved from Speaking or Writing lessons, or null for all.
+final duePhrasesProvider = FutureProvider.autoDispose.family<int, String?>((ref, area) {
   ref.watch(lessonDataVersionProvider);
-  return ref.watch(lessonRepoProvider).duePhraseCount();
+  return ref.watch(lessonRepoProvider).duePhraseCount(area: area);
 });
 
 final draftsProvider = FutureProvider.autoDispose<List<WritingDraft>>((ref) {

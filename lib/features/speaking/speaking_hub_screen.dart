@@ -16,7 +16,8 @@ class SpeakingHubScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(areaProgressProvider('speaking')).valueOrNull;
-    final due = ref.watch(duePhrasesProvider).valueOrNull ?? 0;
+    // Same scope as the tile's badge (phrases saved from Speaking lessons).
+    final due = ref.watch(duePhrasesProvider('speaking')).valueOrNull ?? 0;
     String badge(LessonKind k) => progress == null ? '' : '${progress.completed[k] ?? 0}/${progress.total[k] ?? 0}';
     final total = progress == null ? 0 : LessonKind.values.where((k) => k.isSpeaking).fold<int>(0, (a, k) => a + (progress.total[k] ?? 0));
     final done = progress == null

@@ -127,31 +127,6 @@ vi: nghèo nàn hơn (kém phong phú)
 en: (figurative) less rich in variety or quality
 ex: The city would be poorer without its old markets. || Thành phố sẽ nghèo nàn hơn nếu thiếu những khu chợ cũ.
 
-@ tutoring
-type: word
-vi: việc dạy kèm, gia sư
-en: teaching one student or a small group privately
-ex: She earns extra money from tutoring. || Cô ấy kiếm thêm tiền từ việc dạy kèm.
-
-@ value
-type: word
-vi: trân trọng, coi trọng
-en: to think that something is important or precious
-ex: I value my friends more than money. || Tôi coi trọng bạn bè hơn tiền bạc.
-forms: valued
-
-@ delayed gratification
-type: collocation
-vi: sự trì hoãn thỏa mãn (chờ đợi để nhận phần thưởng lớn hơn)
-en: choosing to wait for a bigger reward instead of taking a smaller one now
-ex: Saving money is a form of delayed gratification. || Tiết kiệm tiền là một hình thức trì hoãn sự thỏa mãn.
-
-@ rewarding
-type: word
-vi: đáng giá, mang lại sự hài lòng
-en: giving satisfaction
-ex: Teaching is a rewarding job. || Dạy học là một công việc mang lại nhiều hài lòng.
-
 @ small talk
 type: collocation
 vi: chuyện xã giao

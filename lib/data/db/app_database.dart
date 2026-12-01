@@ -29,11 +29,33 @@ class AppDatabase {
   static Future<AppDatabase> openForApp() async {
     final dir = await getDatabasesPath();
     await Directory(dir).create(recursive: true);
-    final contentPath = await _ensureContentDb(dir);
     final userPath = p.join(dir, 'user.db');
+    await _releaseStaleConnection(userPath);
+    final contentPath = await _ensureContentDb(dir);
     await _snapshotBeforeMigration(userPath);
     return open(contentPath: contentPath, userPath: userPath, lessonsPath: p.join(dir, 'lessons.db'), factory: databaseFactory);
   }
+
+  /// Android can destroy the Flutter engine while keeping the process alive (e.g. Back pressed on the
+  /// splash during the first-launch lesson import). sqflite keeps its native connection per process, so
+  /// the next engine would get the old connection back – possibly still inside a transaction whose owner
+  /// is gone, which makes every later query wait forever (and in release builds sqflite does not roll it
+  /// back by default). Re-opening with [rollbackActiveTransactionOnOpen] undoes that unfinished
+  /// transaction (an interrupted pack import is simply redone), and closing it drops the stale
+  /// connection with its locks and attachments, so this engine starts from a clean connection.
+  static Future<void> _releaseStaleConnection(String userPath) async {
+    if (!await File(userPath).exists()) return;
+    try {
+      final d = await databaseFactory.openDatabase(userPath, options: OpenDatabaseOptions(rollbackActiveTransactionOnOpen: true));
+      await d.close();
+    } catch (_) {
+      // Nothing to release; the regular open below reports real problems.
+    }
+  }
+
+  /// A private read-only connection for quick checks: never shares (or closes) the app's connection.
+  static Future<Database> _openProbe(String path) =>
+      databaseFactory.openDatabase(path, options: OpenDatabaseOptions(readOnly: true, singleInstance: false));
 
   /// Copies user.db to `user_backup_v<old>.db` before a schema upgrade, so a failed migration can be
   /// recovered by hand (rollback strategy). Only done once per old version.
@@ -43,7 +65,7 @@ class AppDatabase {
     Database? d;
     int version;
     try {
-      d = await openReadOnlyDatabase(userPath);
+      d = await _openProbe(userPath);
       version = await d.getVersion();
     } catch (_) {
       return;
@@ -66,6 +88,8 @@ class AppDatabase {
       userPath,
       options: OpenDatabaseOptions(
         version: kUserSchemaVersion,
+        // see _releaseStaleConnection: never continue inside a transaction left behind by a dead engine
+        rollbackActiveTransactionOnOpen: true,
         onConfigure: (db) async {
           await db.execute('PRAGMA foreign_keys = ON');
         },
@@ -126,7 +150,7 @@ class AppDatabase {
   static Future<bool> _contentVersionOk(String path) async {
     Database? d;
     try {
-      d = await openReadOnlyDatabase(path);
+      d = await _openProbe(path);
       final r = await d.rawQuery("SELECT value FROM meta WHERE key='content_version'");
       return r.isNotEmpty && int.tryParse(r.first['value'] as String) == kContentVersion;
     } catch (_) {

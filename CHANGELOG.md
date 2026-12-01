@@ -4,7 +4,27 @@ All Android APKs are signed with the same release key
 (certificate SHA-256 `e7f0e58a4854d365fecf97fff7d82bfaee4739a0b8d6a6ac466e440ebccdc2b2`),
 so every version installs as an update over the previous one and keeps learning progress.
 
-## [Unreleased] – 1.1.0 testing build · versionCode 7 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+## [Unreleased] – 1.1.0 RC2 · versionCode 8 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+### Added
+- Content: Speaking Part 1 **250** (+46), Part 2 **56** (+29), Part 3 **150** (+121); Writing Task 1 **42** (+26),
+  Task 2 **67** (+54) – 565 lessons in total (289 in the testing build). Lexicon 1,983 entries (676 linked to the
+  vocabulary database). Targets for Part 2 (100), Task 1 (60) and Task 2 (120) are not reached yet.
+- Content quality audit (`tools/content/quality_audit.py`): near-duplicate questions, Task 2 type vs wording,
+  numbers preserved in translations, unsupported statistic claims, reused sentences, repeated openers; Task 1
+  paragraph analysis and Task 2 paraphrasing alternatives are now required. Generates
+  `docs/CONTENT_QUALITY_AUDIT.md`, `docs/LESSON_COVERAGE_MATRIX.md`, `docs/CONTENT_GENERATION_PROGRESS.md`.
+### Fixed
+- The app could stay on "Đang chuẩn bị dữ liệu…" forever when the first launch after an update was interrupted
+  (Back pressed / screen destroyed during the lesson import): an unfinished SQLite transaction stayed open in the
+  living process. The user database is now re-opened with rollback of such a transaction and closed before start-up;
+  start-up probes use private connections.
+- Speaking hub "Cụm từ đã lưu": the due count included phrases saved from Writing lessons.
+### Changed
+- Lesson import uses one batch for lessons and keyword links: first launch after an update about 2× faster
+  (emulator: ~32 s → 13–15 s).
+- Pack versions: speaking-core 7, writing-core 6, forecast-2026-q4 6 (re-imported on upgrade; progress untouched).
+
+## 1.1.0 testing build · versionCode 7 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
 ### Added
 - **IELTS Speaking learning system** (Part 1, Part 2 cue cards, Part 3): question + Vietnamese translation, task
   analysis, brainstorming, answer directions, outline, original Band 7–8-style model answer with full Vietnamese

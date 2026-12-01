@@ -390,8 +390,17 @@ class LessonRepository {
     return rows.map(SavedPhrase.fromRow).toList();
   }
 
-  Future<int> duePhraseCount() async =>
-      Sqflite.firstIntValue(await db.rawQuery('SELECT COUNT(*) FROM phrase_cards WHERE due <= ?', [_now])) ?? 0;
+  /// Number of saved-phrase cards due for review; [area] ('speaking' / 'writing') limits it to phrases saved there.
+  Future<int> duePhraseCount({String? area}) async =>
+      Sqflite.firstIntValue(
+        await db.rawQuery(
+          area == null
+              ? 'SELECT COUNT(*) FROM phrase_cards WHERE due <= ?'
+              : 'SELECT COUNT(*) FROM phrase_cards c JOIN saved_phrases s ON s.phrase_key = c.phrase_key WHERE c.due <= ? AND s.area = ?',
+          [_now, ?area],
+        ),
+      ) ??
+      0;
 
   /// Due phrase cards first, then the rest (most recently saved) up to [limit].
   Future<List<SavedPhrase>> phrasesForReview({int limit = 20, bool dueOnly = false}) async {

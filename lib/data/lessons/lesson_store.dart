@@ -250,6 +250,9 @@ class LessonStore {
         for (final r in await txn.rawQuery('SELECT fingerprint, id FROM l.lessons')) r['fingerprint'] as String: r['id'] as String,
       };
       final existingIds = existingFp.values.toSet();
+      // One batch for all lessons and their keyword links: thousands of rows, so per-row platform calls
+      // made the first launch after an update noticeably slow.
+      final lessonBatch = txn.batch();
       var sort = 0;
       for (final raw in pack['lessons'] as List) {
         final m = raw as Map<String, dynamic>;
@@ -266,7 +269,7 @@ class LessonStore {
         final src = ((m['src'] as List?) ?? const ['orig']).cast<String>();
         final periods = ((m['period'] as List?) ?? const []).cast<String>();
         final cls = _strongestClass(src.map((s) => classes[s] ?? 'original'));
-        await txn.insert('l.lessons', {
+        lessonBatch.insert('l.lessons', {
           'id': lid,
           'pack_id': id,
           'kind': kind,
@@ -293,10 +296,11 @@ class LessonStore {
           }
         }
         for (final k in keys) {
-          await txn.insert('l.lesson_keywords', {'lesson_id': lid, 'key': k}, conflictAlgorithm: ConflictAlgorithm.ignore);
+          lessonBatch.insert('l.lesson_keywords', {'lesson_id': lid, 'key': k}, conflictAlgorithm: ConflictAlgorithm.ignore);
         }
         added++;
       }
+      await lessonBatch.commit(noResult: true);
       await txn.update('l.packs', {'lessons': added, 'duplicates': dups}, where: 'id=?', whereArgs: [id]);
     });
     return ImportResult(id, version, added, dups, kws);

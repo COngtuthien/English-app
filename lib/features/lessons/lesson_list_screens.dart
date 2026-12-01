@@ -376,7 +376,8 @@ class SavedPhrasesScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final list = ref.watch(savedPhrasesProvider(area));
-    final due = ref.watch(duePhrasesProvider).valueOrNull ?? 0;
+    // The review session covers every saved phrase, so the due count here is global too.
+    final due = ref.watch(duePhrasesProvider(null)).valueOrNull ?? 0;
     final color = area == null ? AppColors.indigo : areaColor(area!);
     return Scaffold(
       appBar: AppBar(title: const Text('Cụm từ đã lưu')),

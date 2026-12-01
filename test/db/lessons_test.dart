@@ -167,6 +167,10 @@ void main() {
       expect(q, isNotEmpty, reason: 'phrases that exist in the dictionary join the existing flashcard queue');
     }
     expect(await repo.duePhraseCount(), kws.length);
+    // Area-scoped counts match where the phrases were saved (hub tiles show only their own area).
+    final other = lesson.kind.area == 'speaking' ? 'writing' : 'speaking';
+    expect(await repo.duePhraseCount(area: lesson.kind.area), kws.length);
+    expect(await repo.duePhraseCount(area: other), 0);
     final interval = await repo.reviewPhrase(kws.first.key, Grade.good);
     expect(interval.inMinutes, greaterThan(0));
     expect(await repo.duePhraseCount(), kws.length - 1);

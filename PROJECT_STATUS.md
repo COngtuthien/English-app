@@ -12,7 +12,19 @@ _Last updated: 2026-12-01_
 | Release APK | **Built & verified**: release/IELTS_Vocabulary_Master.apk, 78,397,944 bytes, SHA-256 89f49bc4…e414, signed (v2) with local release key |
 | Device verification | Release APK installed & used offline (airplane mode) on Android 16 emulator; no physical phone available |
 
-## v1.1.0 testing build – Advanced Speaking & Writing (branch `feature/advanced-speaking-writing`, NOT merged)
+## v1.1.0 RC2 – Advanced Speaking & Writing (branch `feature/advanced-speaking-writing`, NOT merged)
+* APK `release/1.1.0/candidate-2/IELTS_Vocabulary_Master_1.1.0_RC2.apk` – versionCode 8, 85,987,593 bytes, SHA-256
+  `8e8200ac…e609`, same certificate as 1.0.x and the testing build, no INTERNET permission.
+* Tests (2026-12-01): `flutter analyze` clean; `flutter test` 115 passed / 1 pre-existing skip; integration test
+  passed on the emulator; upgrades 1.0.5 → RC2 and testing build → RC2 keep progress, goals and bookmarks; an
+  interrupted first-launch import now recovers (bug found and fixed in this round). See candidate-2/TEST_REPORT.md.
+* Content (validated, 0 blocked): Part 1 250, Part 2 56, Part 3 150, Task 1 42, Task 2 67 = 565 (targets
+  250/100/150/60/120 – **gaps: P2 44, T1 18, T2 53**); 52 forecast lessons unchanged; lexicon 1,983 entries.
+  Written by AI, no human review yet. Details: candidate-2/CONTENT_REPORT.md, docs/CONTENT_QUALITY_AUDIT.md.
+* Not verified: physical phone, recordings checked by ear, iOS build of this branch.
+* Waiting for the owner's testing and approval before push / merge / tag / GitHub Release.
+
+### Earlier: v1.1.0 testing build
 * APK `release/1.1.0/IELTS_Vocabulary_Master_1.1.0_testing.apk` – versionCode 7, 85,411,005 bytes, SHA-256
   `c0d51c4b…85ed`, same certificate as 1.0.x, no INTERNET permission, new RECORD_AUDIO.
 * Tests: `flutter analyze` clean; `flutter test` 115 passed / 1 pre-existing skip; integration test passed on the
