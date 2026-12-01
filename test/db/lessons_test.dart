@@ -44,6 +44,17 @@ void main() {
     expect(packs.every((p) => p.origin == 'bundled' && p.duplicates == 0), isTrue);
   });
 
+  test('lessons.db holds at least the 1.1.0 content targets for every module', () async {
+    // Targets of the 1.1.0 content plan (P1 250, P2 100, P3 150, T1 60, T2 120 = 680 unique lessons).
+    const targets = {LessonKind.p1: 250, LessonKind.p2: 100, LessonKind.p3: 150, LessonKind.t1: 60, LessonKind.t2: 120};
+    final counts = await repo.kindCounts();
+    for (final e in targets.entries) {
+      expect(counts[e.key] ?? 0, greaterThanOrEqualTo(e.value), reason: e.key.code);
+    }
+    final ids = (await repo.lessons(const LessonFilter(), limit: 100000)).map((s) => s.id).toList();
+    expect(ids.toSet().length, ids.length, reason: 'lesson ids are unique');
+  });
+
   test('a second sync is a no-op; a newer bundled version re-imports', () async {
     final again = await sync.syncBundled();
     expect(again.imported, isEmpty);
