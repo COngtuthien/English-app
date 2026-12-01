@@ -103,26 +103,29 @@ alt: master => become fluent in
 mis: Nói "learn a new language is easy" – chủ ngữ cần "Learning".
 prac: Trả lời "Do you think it is easy to learn to play an instrument?" với cấu trúc "easy to start, hard to master".
 
-### P1 p1-clothes-comfort-01
+### P1 p1-clothes-weekdays-01
 topic: clothes
-q: Do you prefer comfortable clothes or fashionable clothes?
-vi: Bạn thích quần áo thoải mái hay hợp thời trang hơn?
-ask: Lựa chọn + tình huống + ví dụ.
-idea: Thoải mái hằng ngày; thời trang cho dịp đặc biệt.
-idea: Khí hậu nóng nên chọn vải mát.
-dir: Thoải mái | Comfort every time.
-dir: Cả hai | It depends on the occasion.
-plan: Lựa chọn | Thoải mái.
-plan: Ngoại lệ | Dịp đặc biệt.
+q: Do you wear different clothes on weekdays and at weekends?
+vi: Bạn có mặc quần áo khác nhau vào ngày thường và cuối tuần không?
+ask: Có/không + so sánh hai bối cảnh + lý do.
+idea: Ngày thường: trang phục công sở; cuối tuần: đồ thoải mái.
+idea: Quần áo như "tín hiệu" chuyển từ làm việc sang nghỉ ngơi.
+dir: Có, khác hẳn | Work clothes vs relaxed clothes.
+dir: Không nhiều | Same simple style every day.
+plan: Trả lời | Có, khác khá nhiều.
+plan: Đối lập | Sơ mi, giày da – áo phông, dép.
+plan: Ý thú vị | Thay đồ tối thứ Sáu như một nghi thức.
 ans:
-Comfort wins for me nearly every time. || Với tôi, sự thoải mái hầu như luôn thắng.
-In Vietnam's hot weather, I'd much rather wear a loose cotton shirt than something stylish that makes me sweat. || Trong thời tiết nóng ở Việt Nam, tôi thà mặc một chiếc áo cotton rộng rãi còn hơn thứ gì đó sành điệu mà khiến tôi đổ mồ hôi.
-That said, I do make an effort for weddings and job interviews, because looking [[smart]] shows [[respect]] for the occasion. || Dù vậy, tôi vẫn chăm chút cho đám cưới và phỏng vấn xin việc, vì trông chỉn chu thể hiện sự tôn trọng với dịp đó.
-why: Lựa chọn rõ, lý do gắn khí hậu, và ngoại lệ có giải thích văn hóa.
-gram: I'd much rather + V + than + N | Thà... còn hơn (nhấn mạnh). | I'd much rather walk than wait for a bus.
-alt: smart => well-dressed / neat
-mis: Nói "I prefer comfortable" – thiếu danh từ; "comfortable clothes".
-prac: Trả lời "Do you prefer cheap clothes or expensive ones?" với lựa chọn và một ngoại lệ.
+Yes, quite a lot. || Có, khác khá nhiều.
+On weekdays I have to look [[smart]] for work, so I usually wear a shirt, dark trousers and leather shoes. || Ngày thường tôi phải trông chỉn chu khi đi làm, nên tôi thường mặc áo sơ mi, quần tối màu và giày da.
+At weekends, though, I practically live in T-shirts, shorts and sandals. || Nhưng cuối tuần thì tôi gần như chỉ mặc áo phông, quần short và dép xăng-đan.
+Changing my clothes on Friday evening is almost a [[ritual]] – it tells my brain that the working week is over. || Thay quần áo vào tối thứ Sáu gần như là một nghi thức – nó báo cho não tôi biết tuần làm việc đã kết thúc.
+why: Trả lời trực tiếp, đối lập rõ hai bối cảnh bằng trang phục cụ thể, và kết thúc bằng một ý thú vị (quần áo như tín hiệu tâm lý) thay vì lặp lại lựa chọn "thoải mái hay thời trang".
+gram: live in + quần áo | (thân mật) gần như lúc nào cũng mặc. | In summer I live in sandals.
+gram: it tells my brain that + mệnh đề | Ẩn dụ gợi hình. | Coffee tells my brain it's time to work.
+alt: smart => well-dressed / formal
+mis: Nói "in weekend" – đúng là "at weekends" (Anh) hoặc "on weekends" (Mỹ).
+prac: Trả lời "Do you dress differently when you go out with friends and when you visit relatives?" với đối lập hai bối cảnh.
 
 ### P1 p1-animal-documentary-01
 topic: animals
