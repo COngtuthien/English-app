@@ -4,7 +4,26 @@ All Android APKs are signed with the same release key
 (certificate SHA-256 `e7f0e58a4854d365fecf97fff7d82bfaee4739a0b8d6a6ac466e440ebccdc2b2`),
 so every version installs as an update over the previous one and keeps learning progress.
 
-## [Unreleased] – 1.1.0 RC3 · versionCode 9 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+## [Unreleased] – 1.1.0 RC4 · versionCode 10 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+### Added
+- Task 2 **128** (+8): water scarcity, water pricing, public vs private water supply, household energy use, fossil
+  fuel transition, social media and mental health / relationships / oversharing – 688 lessons in total.
+- 147 more keywords with collocations (713 entries), matched by headword and sense.
+- Speaking history lists every recording (play / delete), including recordings of lessons removed in a content update.
+- `content/retired.json` + build guards: a shipped lesson id or keyword can no longer disappear silently.
+- `docs/RELEASE_READINESS.md`; redesigned README with new Speaking & Writing screenshots.
+### Fixed
+- Recordings and practice history of the Part 1 question replaced in RC3 showed a raw id and a blank practice screen
+  (recordings could not be played or deleted). They now show the original question; nothing is reassigned or deleted.
+- An unreadable lessons.db, or a bundled pack failing validation, could block start-up; lesson content is now
+  rebuilt or skipped and the app always starts (user data untouched).
+- Hub tiles and the home goal row clipped or overflowed with large system font sizes.
+- Content QA: 10 formulaic Part 2 openings, essay-style "Firstly/Secondly" in 5 Speaking answers, a Part 2 story that
+  duplicated another card, an incorrect area claim in a Task 1 map answer.
+### Changed
+- Pack versions: speaking-core 10, writing-core 8, forecast-2026-q4 8.
+
+## 1.1.0 RC3 · versionCode 9 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
 ### Added
 - Content targets reached: Speaking Part 1 **250**, Part 2 **100** (+44), Part 3 **150**; Writing Task 1 **60**
   (+18), Task 2 **120** (+53) – **680** lessons (RC2: 565). New lessons focus on the topics that were thin in RC2:

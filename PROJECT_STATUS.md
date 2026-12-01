@@ -12,7 +12,19 @@ _Last updated: 2026-12-01_
 | Release APK | **Built & verified**: release/IELTS_Vocabulary_Master.apk, 78,397,944 bytes, SHA-256 89f49bc4…e414, signed (v2) with local release key |
 | Device verification | Release APK installed & used offline (airplane mode) on Android 16 emulator; no physical phone available |
 
-## v1.1.0 RC3 – Advanced Speaking & Writing (branch `feature/advanced-speaking-writing`, NOT merged)
+## v1.1.0 RC4 – Advanced Speaking & Writing (branch `feature/advanced-speaking-writing`, NOT merged)
+* APK `release/1.1.0/candidate-4/IELTS_Vocabulary_Master_1.1.0_RC4.apk` – versionCode 10, 86,392,873 bytes, SHA-256
+  `5cf4fecb…3100`, same certificate as all earlier versions, no INTERNET permission. Source commit `96e8176`.
+* Tests (2026-12-01): `flutter analyze` clean; `flutter test` 127 passed / 1 pre-existing skip; integration test
+  passed; emulator upgrades from 1.0.5, 1.1.0+7, RC2 and RC3 keep goals, words, bookmarks, phrases, drafts and
+  recordings; Back / process kill during the import recovers; recordings of the question removed in RC3 show the
+  original question and can be played and deleted. See candidate-4/TEST_REPORT.md.
+* Content (0 blocked): P1 250, P2 100, P3 150, T1 60, T2 128 = 688; 52 forecast lessons; 2,481 keyword entries
+  (713 with collocations). AI-assisted, automated validation + targeted QA, no human expert review yet.
+* Readiness: docs/RELEASE_READINESS.md – pending physical-phone test (incl. listening to recordings), human content
+  review, LICENSE decision, owner approval before push / merge / tag / GitHub Release.
+
+## v1.1.0 RC3 (superseded by RC4)
 * APK `release/1.1.0/candidate-3/IELTS_Vocabulary_Master_1.1.0_RC3.apk` – versionCode 9, 86,328,029 bytes, SHA-256
   `247ffe62…c494`, same certificate as 1.0.x, the testing build and RC2, no INTERNET permission. Source commit `a353de3`.
 * Tests (2026-12-01): `flutter analyze` clean; `flutter test` 116 passed / 1 pre-existing skip; integration test
