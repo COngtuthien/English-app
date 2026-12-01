@@ -161,9 +161,14 @@ class _DailyCard extends StatelessWidget {
                   style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 16),
                 ),
               ),
-              Text(
-                '${stats.newToday}/$dailyGoal từ mới',
-                style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
+              Flexible(
+                child: Text(
+                  '${stats.newToday}/$dailyGoal từ mới',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  textAlign: TextAlign.right,
+                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
+                ),
               ),
             ],
           ),

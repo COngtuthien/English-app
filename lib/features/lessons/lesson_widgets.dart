@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -651,12 +653,18 @@ class HubTile extends StatelessWidget {
                     decoration: BoxDecoration(color: color.withValues(alpha: 0.13), borderRadius: BorderRadius.circular(12)),
                     child: Icon(icon, color: color, size: 22),
                   ),
-                  const Spacer(),
-                  if (badge != null)
-                    Text(
-                      badge!,
-                      style: TextStyle(color: color, fontWeight: FontWeight.w800),
-                    ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: badge == null
+                        ? const SizedBox.shrink()
+                        : Text(
+                            badge!,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            textAlign: TextAlign.right,
+                            style: TextStyle(color: color, fontWeight: FontWeight.w800),
+                          ),
+                  ),
                 ],
               ),
               const Spacer(),
@@ -685,14 +693,26 @@ class HubGrid extends StatelessWidget {
   final List<Widget> children;
   const HubGrid({super.key, required this.children});
   @override
-  Widget build(BuildContext context) => GridView.count(
-    crossAxisCount: MediaQuery.sizeOf(context).width > 600 ? 3 : 2,
-    shrinkWrap: true,
-    physics: const NeverScrollableScrollPhysics(),
-    mainAxisSpacing: 10,
-    crossAxisSpacing: 10,
-    childAspectRatio: 1.25,
-    children: children,
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) {
+      final columns = MediaQuery.sizeOf(context).width > 600 ? 3 : 2;
+      final tileWidth = (box.maxWidth - 10 * (columns - 1)) / columns;
+      // Tiles keep their 1.25 aspect ratio, but grow when large system font sizes need more room for the
+      // two-line title and subtitle (otherwise the text is clipped at the bottom of the tile).
+      final scale = MediaQuery.textScalerOf(context).scale(1);
+      final height = math.max(tileWidth / 1.25, 72 + 76 * scale);
+      return GridView(
+        shrinkWrap: true,
+        physics: const NeverScrollableScrollPhysics(),
+        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+          crossAxisCount: columns,
+          mainAxisSpacing: 10,
+          crossAxisSpacing: 10,
+          mainAxisExtent: height,
+        ),
+        children: children,
+      );
+    },
   );
 }
 

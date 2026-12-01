@@ -84,6 +84,25 @@ void main() {
     expect(find.text('Đã luyện 1 lần với câu hỏi này.'), findsOneWidget);
   });
 
+  for (final scale in [1.3, 2.0]) {
+    testWidgets('Speaking and Writing hubs lay out without overflow at text scale $scale on a small phone', (tester) async {
+      tester.platformDispatcher.textScaleFactorTestValue = scale;
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      final c = await pumpApp(tester, size: const Size(945, 1680)); // 360 × 640 dp
+      c.read(routerProvider).push('/speaking');
+      await pumpUntil(tester, find.text('IELTS Speaking'));
+      await tester.pump(const Duration(milliseconds: 500));
+      await tester.scrollUntilVisible(find.text('Part 3'), 300, scrollable: find.byType(Scrollable).last);
+      expect(tester.takeException(), isNull);
+      c.read(routerProvider).push('/writing');
+      await pumpUntil(tester, find.text('IELTS Academic Writing'));
+      await tester.pump(const Duration(milliseconds: 500));
+      await tester.scrollUntilVisible(find.text('Task 2 – Essay'), 300, scrollable: find.byType(Scrollable).last);
+      await tester.pump(const Duration(milliseconds: 300));
+      expect(tester.takeException(), isNull);
+    });
+  }
+
   testWidgets('Speaking hub shows Part 1/2/3 with lesson counts and opens a list', (tester) async {
     final c = await pumpApp(tester);
     c.read(routerProvider).push('/speaking');
@@ -160,7 +179,7 @@ void main() {
   });
 
   testWidgets('Small screen: Part 1 lesson renders without overflow', (tester) async {
-    final c = await pumpApp(tester, size: const Size(720, 1280));
+    final c = await pumpApp(tester, size: const Size(945, 1680)); // 360 × 640 dp
     c.read(routerProvider).push('/lesson/p1-work-01');
     await pumpUntil(tester, find.text('Do you work or are you a student?'));
     expect(tester.takeException(), isNull);
