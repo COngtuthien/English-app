@@ -1,0 +1,395 @@
+### P3 p3-energy-renewable-01
+topic: energy
+qtype: evaluate
+q: Can renewable energy completely replace fossil fuels?
+vi: Năng lượng tái tạo có thể thay thế hoàn toàn nhiên liệu hóa thạch không?
+ask: Câu hỏi đánh giá khả năng. Phân tích điểm mạnh (giá giảm, sạch) và thách thức (không ổn định, lưu trữ, công nghiệp nặng), đưa dự đoán có điều kiện.
+idea: Giá điện mặt trời, gió đã giảm mạnh.
+idea: Vấn đề: không có nắng/gió liên tục; cần pin lưu trữ, lưới điện.
+idea: Ngành thép, xi măng, máy bay khó điện hóa.
+persp: Nước đang phát triển cần năng lượng rẻ để tăng trưởng.
+persp: Công nghệ mới (pin, hydro) đang tiến bộ nhanh.
+frame: Potential → Obstacle → Prediction
+plan: Tiềm năng | Rẻ, sạch, phổ biến.
+plan: Trở ngại | Không liên tục, lưu trữ.
+plan: Ngành khó | Công nghiệp nặng, hàng không.
+plan: Dự đoán | Phần lớn, không hoàn toàn trong thời gian gần.
+counter: Có người cho rằng không bao giờ thay thế được; nhưng tốc độ giảm giá cho thấy điều ngược lại.
+ans:
+In the long run, I think it could replace most fossil fuels, but probably not all of them in the near future. || Về lâu dài, tôi nghĩ nó có thể thay thế phần lớn nhiên liệu hóa thạch, nhưng có lẽ không phải toàn bộ trong tương lai gần.
+Solar and wind power have become much cheaper over the past decade, and in sunny countries like Vietnam, rooftop solar panels are already common. || Điện mặt trời và điện gió đã rẻ hơn nhiều trong thập kỷ qua, và ở những nước nhiều nắng như Việt Nam, tấm pin mặt trời áp mái đã phổ biến.
+The main problem is that they're [[intermittent]] – the sun doesn't shine at night and the wind doesn't always blow – so we need better [[energy storage]], such as large batteries, to keep the [[power grid]] stable. || Vấn đề chính là chúng không liên tục – mặt trời không chiếu sáng ban đêm và gió không phải lúc nào cũng thổi – nên chúng ta cần khả năng lưu trữ năng lượng tốt hơn, như pin cỡ lớn, để giữ lưới điện ổn định.
+Some industries, like steel-making and aviation, are also very hard to run on electricity. || Một số ngành, như luyện thép và hàng không, cũng rất khó vận hành bằng điện.
+So my guess is that renewables will [[dominate]] electricity generation within a few decades, while fossil fuels remain for a smaller number of difficult uses. || Vì vậy dự đoán của tôi là năng lượng tái tạo sẽ chiếm ưu thế trong sản xuất điện trong vài thập kỷ tới, trong khi nhiên liệu hóa thạch còn lại cho một số ít mục đích khó thay thế.
+why: Câu trả lời có mức độ rõ ràng (phần lớn, không hoàn toàn), nêu tiềm năng với ví dụ Việt Nam, hai trở ngại cụ thể (không liên tục, ngành khó điện hóa), và dự đoán có thời gian – thể hiện hiểu biết cân bằng.
+gram: could replace most X, but probably not all of them | Dự đoán có giới hạn. | Robots could do most tasks, but probably not all of them.
+gram: My guess is that + S + will + V | Đưa dự đoán tự nhiên. | My guess is that prices will fall.
+alt: intermittent => not constant / irregular
+alt: dominate => make up most of
+mis: Trả lời "Yes, completely, very soon" – thiếu cân nhắc.
+mis: Nói "renewable energies" – thường dùng "renewable energy" (không đếm được) hoặc "renewables".
+prac: Trả lời "Can electric cars completely replace petrol cars?" theo khung tiềm năng – trở ngại – dự đoán.
+
+### P3 p3-energy-saving-home-01
+topic: energy
+qtype: solution
+q: How can people be encouraged to use less energy at home?
+vi: Làm thế nào để khuyến khích mọi người sử dụng ít năng lượng hơn ở nhà?
+ask: Câu hỏi giải pháp. Đề xuất biện pháp giá (giá điện bậc thang), thông tin (hóa đơn so sánh với hàng xóm), công nghệ (thiết bị tiết kiệm), và giáo dục.
+idea: Giá điện bậc thang – dùng nhiều trả giá cao hơn.
+idea: Hóa đơn so sánh với hộ tương tự tạo động lực.
+idea: Nhãn năng lượng, trợ giá thiết bị tiết kiệm điện.
+persp: Người nghèo không nên bị phạt vì nhu cầu cơ bản.
+persp: Thay đổi thói quen khó hơn thay đổi thiết bị.
+frame: Price → Information → Technology
+plan: Giá | Bậc thang.
+plan: Thông tin | So sánh với hàng xóm.
+plan: Công nghệ | Nhãn năng lượng, trợ giá.
+plan: Lưu ý | Bảo vệ hộ nghèo.
+counter: Có người cho rằng chỉ cần tăng giá điện; nhưng điều đó bất công với người thu nhập thấp.
+ans:
+Price is probably the most powerful tool. || Giá có lẽ là công cụ hiệu quả nhất.
+A [[tiered pricing]] system, where the first units of electricity are cheap but heavy use costs more, encourages people to think twice about leaving the air conditioner on all day, while protecting poorer families' basic needs. || Hệ thống giá bậc thang, trong đó những số điện đầu tiên rẻ nhưng dùng nhiều thì đắt hơn, khuyến khích mọi người cân nhắc trước khi để điều hòa chạy cả ngày, đồng thời bảo vệ nhu cầu cơ bản của các gia đình nghèo hơn.
+Information also makes a surprising difference. || Thông tin cũng tạo ra khác biệt đáng ngạc nhiên.
+If your bill shows how your usage compares with similar households nearby, you naturally want to [[catch up]] with your more careful neighbours. || Nếu hóa đơn cho thấy mức sử dụng của bạn so với các hộ tương tự gần đó, bạn tự nhiên muốn bắt kịp những người hàng xóm tiết kiệm hơn.
+Finally, governments can make efficient choices easier, for example by requiring clear [[energy labels]] on appliances and offering [[discounts]] on efficient air conditioners and fridges. || Cuối cùng, chính phủ có thể làm cho lựa chọn tiết kiệm dễ dàng hơn, ví dụ yêu cầu dán nhãn năng lượng rõ ràng trên thiết bị và giảm giá cho điều hòa, tủ lạnh tiết kiệm điện.
+Replacing an old fridge saves energy every single day without anyone having to remember to change their [[behaviour]]. || Thay một chiếc tủ lạnh cũ giúp tiết kiệm năng lượng mỗi ngày mà không ai phải nhớ thay đổi hành vi của mình.
+why: Câu trả lời tổ chức theo ba công cụ (giá – thông tin – công nghệ), mỗi công cụ có cơ chế tác động rõ ràng, có lưu ý công bằng với hộ nghèo, và câu kết sâu sắc về việc thay đổi thiết bị dễ hơn thay đổi thói quen.
+gram: where + mệnh đề (giải thích hệ thống) | Mệnh đề quan hệ mô tả cơ chế. | a system where students choose their own projects
+gram: without anyone having to + V | Mà không ai phải làm gì. | The lights switch off without anyone having to press a button.
+alt: think twice => consider carefully
+alt: makes a surprising difference => has an unexpectedly large effect
+mis: Chỉ nói "people should turn off lights" – không trả lời câu hỏi "how can people be encouraged".
+mis: Nói "use less energies" – "energy" không đếm được.
+prac: Trả lời "How can people be encouraged to use less water?" theo khung giá – thông tin – công nghệ.
+
+### P3 p3-housing-rent-buy-01
+topic: housing
+qtype: compare
+q: Is it better to rent a home or to buy one?
+vi: Thuê nhà hay mua nhà thì tốt hơn?
+ask: Câu hỏi so sánh. Phân tích theo giai đoạn cuộc đời và hoàn cảnh tài chính; nêu quan niệm văn hóa Việt Nam ("an cư lạc nghiệp").
+idea: Mua: tài sản, ổn định, tự do sửa sang; nhưng khoản vay lớn.
+idea: Thuê: linh hoạt, phù hợp người trẻ, chuyển việc.
+idea: Văn hóa Việt Nam coi trọng sở hữu nhà.
+persp: Giá nhà quá cao so với thu nhập ở thành phố lớn.
+persp: Thuê nhà dài hạn phổ biến ở một số nước châu Âu.
+frame: Compare → Life stage → Culture → Conclusion
+plan: Mua | Ổn định, tài sản.
+plan: Thuê | Linh hoạt.
+plan: Văn hóa | An cư lạc nghiệp.
+plan: Kết luận | Tùy giai đoạn.
+counter: Có người cho rằng thuê nhà là "ném tiền qua cửa sổ"; nhưng khoản lãi vay cũng là chi phí lớn.
+ans:
+It really depends on your stage of life. || Điều đó thực sự phụ thuộc vào giai đoạn cuộc đời của bạn.
+For young people who might change jobs or cities, renting makes more sense because it's [[flexible]] and doesn't tie you to a huge loan. || Với người trẻ có thể đổi việc hay đổi thành phố, thuê nhà hợp lý hơn vì nó linh hoạt và không ràng buộc bạn vào một khoản vay khổng lồ.
+Once people settle down and have children, buying becomes more attractive, since it gives [[stability]] and you can decorate however you like without asking a landlord. || Khi người ta ổn định cuộc sống và có con, mua nhà trở nên hấp dẫn hơn, vì nó mang lại sự ổn định và bạn có thể trang trí theo ý thích mà không cần hỏi chủ nhà.
+In Vietnam there's also a strong cultural belief that you should own your home before anything else – we have a saying that means "settle your home, then build your career". || Ở Việt Nam còn có niềm tin văn hóa mạnh mẽ rằng bạn nên sở hữu nhà trước mọi thứ khác – chúng tôi có câu "an cư lạc nghiệp".
+The problem is that [[property prices]] in big cities are now so high that many young couples would need decades to save for a [[deposit]]. || Vấn đề là giá bất động sản ở các thành phố lớn giờ cao đến mức nhiều cặp vợ chồng trẻ sẽ cần hàng chục năm để tiết kiệm đủ tiền đặt cọc.
+So I think renting shouldn't be seen as a failure, just as a different choice. || Vì vậy tôi nghĩ thuê nhà không nên bị coi là thất bại, mà chỉ là một lựa chọn khác.
+why: Câu trả lời so sánh theo giai đoạn cuộc đời, nêu lợi ích của mỗi lựa chọn, liên hệ văn hóa Việt Nam (an cư lạc nghiệp) được giải thích bằng tiếng Anh, và kết luận thay đổi quan niệm xã hội – vừa cá nhân vừa xã hội.
+gram: tie someone to + N | Ràng buộc ai vào điều gì. | A long contract ties you to one company.
+gram: so high that + S + would need + N | Mức độ dẫn đến hệ quả giả định. | Rents are so high that students would need two jobs.
+alt: makes more sense => is more sensible
+alt: settle down => start a family
+mis: Trả lời "buy is better" – sai từ loại; "buying is better".
+mis: Nói "rent a house for living" – thừa, tự nhiên hơn: "rent a home".
+prac: Trả lời "Is it better to buy a new car or a second-hand one?" so sánh theo hoàn cảnh và kết luận.
+
+### P3 p3-housing-young-afford-01
+topic: housing
+qtype: solution
+q: What can be done to help young people afford a home?
+vi: Có thể làm gì để giúp người trẻ có khả năng sở hữu/thuê nhà?
+ask: Câu hỏi giải pháp. Đề xuất từ phía cung (xây nhà giá rẻ, nhà ở xã hội), tài chính (vay ưu đãi), quy hoạch (giao thông kết nối ngoại ô).
+idea: Xây thêm nhà ở xã hội, căn hộ nhỏ giá rẻ.
+idea: Vay ưu đãi lãi suất thấp cho người mua lần đầu.
+idea: Metro kết nối ngoại ô – nhà rẻ hơn mà vẫn đi làm được.
+persp: Trợ giá có thể đẩy giá nhà lên nếu nguồn cung không tăng.
+persp: Đầu cơ nhà đất làm giá tăng.
+frame: Supply → Finance → Transport
+plan: Cung | Nhà ở xã hội.
+plan: Tài chính | Vay ưu đãi.
+plan: Giao thông | Metro ra ngoại ô.
+plan: Lưu ý | Hạn chế đầu cơ.
+counter: Có người chỉ đề xuất vay ưu đãi; nhưng nếu nguồn cung không tăng, giá sẽ còn tăng.
+ans:
+The most important thing is to increase the [[supply]] of affordable homes, because when there aren't enough homes, prices keep rising whatever else you do. || Điều quan trọng nhất là tăng nguồn cung nhà ở giá phải chăng, vì khi không có đủ nhà, giá sẽ tiếp tục tăng dù bạn làm gì đi nữa.
+Governments could build more [[social housing]] – small, decent flats sold or rented at below-market prices to people on modest incomes. || Chính phủ có thể xây thêm nhà ở xã hội – những căn hộ nhỏ, đàng hoàng được bán hoặc cho thuê với giá thấp hơn thị trường cho người có thu nhập khiêm tốn.
+Low-interest loans for [[first-time buyers]] can also help, but only if supply increases at the same time; otherwise they just [[push up]] prices. || Các khoản vay lãi suất thấp cho người mua nhà lần đầu cũng có thể giúp ích, nhưng chỉ khi nguồn cung tăng cùng lúc; nếu không chúng chỉ đẩy giá lên.
+Transport is part of the answer too. || Giao thông cũng là một phần của lời giải.
+If there were fast metro lines to the suburbs, young people could live where homes are cheaper and still reach the city centre in half an hour. || Nếu có các tuyến metro nhanh ra ngoại ô, người trẻ có thể sống ở nơi nhà rẻ hơn mà vẫn đến trung tâm thành phố trong nửa giờ.
+Finally, I think taxing empty homes owned purely for [[speculation]] would discourage people from treating housing as just an investment. || Cuối cùng, tôi nghĩ đánh thuế những căn nhà bỏ trống chỉ để đầu cơ sẽ khiến người ta không còn coi nhà ở chỉ là một khoản đầu tư.
+why: Câu trả lời đặt nguyên lý cung – cầu làm nền tảng, đề xuất giải pháp có điều kiện (vay ưu đãi chỉ hiệu quả khi cung tăng), mở rộng sang giao thông và thuế đầu cơ – tư duy chính sách nhiều chiều.
+gram: whatever else you do | Dù làm gì khác đi nữa. | Prices will rise whatever else the government does.
+gram: If there were + N, S + could + V | Điều kiện loại 2 cho giải pháp giả định. | If there were more buses, fewer people would drive.
+alt: below-market prices => cheaper than usual / subsidised prices
+alt: push up => drive up / increase
+mis: Chỉ đề xuất "government should give money" mà không phân tích tác động.
+mis: Nói "afford to buy a house" khi thực tế nói chung "afford a home" – cả hai đúng, nhưng chú ý "afford" không đi với "for".
+prac: Trả lời "What can be done to help students afford university?" theo nhiều chiều và một điều kiện.
+
+### P3 p3-housing-old-buildings-01
+topic: housing
+qtype: evaluate
+q: Should old buildings be preserved or replaced with modern ones?
+vi: Các tòa nhà cũ nên được bảo tồn hay thay thế bằng công trình hiện đại?
+ask: Câu hỏi đánh giá. Phân biệt công trình có giá trị lịch sử/kiến trúc và nhà cũ xuống cấp không an toàn; đề xuất cải tạo kết hợp.
+idea: Bảo tồn: bản sắc, du lịch, lịch sử (phố cổ, biệt thự Pháp).
+idea: Thay thế: an toàn, thiếu tiện nghi, cần thêm nhà ở.
+idea: Giải pháp: giữ mặt tiền, cải tạo bên trong.
+persp: Chủ nhà muốn bán đất giá cao.
+persp: Thành phố mất ký ức khi phá bỏ công trình cũ.
+frame: Distinguish → Value → Safety → Compromise
+plan: Phân biệt | Có giá trị vs xuống cấp.
+plan: Bảo tồn | Bản sắc, du lịch.
+plan: Thay thế | An toàn.
+plan: Dung hòa | Cải tạo, giữ mặt tiền.
+counter: Có người cho rằng giữ nhà cũ cản trở phát triển; nhưng nhiều thành phố giàu bản sắc vẫn phát triển tốt.
+ans:
+It depends on the building. || Điều đó phụ thuộc vào từng tòa nhà.
+Buildings with real historical or [[architectural value]], like the French colonial villas or the old shophouses in Hanoi's Old Quarter, should definitely be preserved, because once they're gone, they're gone forever. || Những công trình có giá trị lịch sử hay kiến trúc thực sự, như các biệt thự thời Pháp hay nhà ống cổ ở phố cổ Hà Nội, chắc chắn nên được bảo tồn, vì một khi đã mất thì mất vĩnh viễn.
+They give a city its [[identity]], and they're a big reason why tourists visit. || Chúng tạo nên bản sắc cho thành phố, và là một lý do lớn khiến du khách đến thăm.
+On the other hand, many old apartment blocks are simply unsafe, with [[crumbling]] walls and poor fire exits, and the people living there deserve better. || Mặt khác, nhiều khu tập thể cũ đơn giản là không an toàn, với tường nứt vỡ và lối thoát hiểm kém, và người dân sống ở đó xứng đáng có điều kiện tốt hơn.
+Often the best solution is a compromise: keeping the [[facade]] and character of an old building while modernising the inside, so it's comfortable to live or work in. || Thường thì giải pháp tốt nhất là dung hòa: giữ lại mặt tiền và nét đặc trưng của tòa nhà cũ trong khi hiện đại hóa bên trong, để nó tiện nghi cho việc ở hay làm việc.
+That way a city can [[develop]] without losing its memory. || Bằng cách đó, một thành phố có thể phát triển mà không đánh mất ký ức của mình.
+why: Câu trả lời phân loại công trình (có giá trị vs xuống cấp) với ví dụ Hà Nội cụ thể, lý do cho mỗi lựa chọn, và giải pháp dung hòa sáng tạo; câu kết "without losing its memory" giàu hình ảnh.
+gram: once they're gone, they're gone forever | Nhấn mạnh tính không thể đảo ngược. | Once trust is lost, it's lost forever.
+gram: deserve better | Xứng đáng được tốt hơn. | Patients deserve better care.
+alt: crumbling => falling apart / in poor condition
+alt: without losing its memory => while keeping its history
+mis: Trả lời một chiều "old buildings should be destroyed for development".
+mis: Nói "old buildings are history" – nên nói "have historical value".
+prac: Trả lời "Should old trees in cities be cut down to build roads?" phân loại, nêu lý do và giải pháp dung hòa.
+
+### P3 p3-tourism-local-benefit-01
+topic: tourism
+qtype: explain
+q: Why do local people sometimes not benefit from tourism?
+vi: Tại sao người dân địa phương đôi khi không được hưởng lợi từ du lịch?
+ask: Câu hỏi giải thích. Nêu cơ chế: lợi nhuận về công ty lớn/nước ngoài, việc làm lương thấp, giá cả tăng; đề xuất cách giữ lợi ích ở lại địa phương.
+idea: Khách sạn, tour do công ty ngoài địa phương sở hữu.
+idea: Người dân làm việc lương thấp, theo mùa.
+idea: Giá đất, giá thực phẩm tăng.
+persp: Du lịch cộng đồng (homestay) giúp người dân hưởng lợi trực tiếp.
+persp: Chính quyền cần quy định ưu tiên lao động địa phương.
+frame: Cause → Cause → Cause → Remedy
+plan: Nguyên nhân 1 | Lợi nhuận chảy ra ngoài.
+plan: Nguyên nhân 2 | Việc làm thấp, theo mùa.
+plan: Nguyên nhân 3 | Chi phí sinh hoạt tăng.
+plan: Giải pháp | Du lịch cộng đồng.
+counter: Có người cho rằng du lịch luôn có lợi cho địa phương; nhưng lợi ích thường không phân bổ đều.
+ans:
+The main reason is that much of the money doesn't stay in the area. || Lý do chính là phần lớn tiền không ở lại khu vực đó.
+Large hotels and tour companies are often owned by businesses from big cities or abroad, so the profits [[flow out]] of the community. || Các khách sạn lớn và công ty lữ hành thường thuộc sở hữu của doanh nghiệp từ thành phố lớn hoặc nước ngoài, nên lợi nhuận chảy ra khỏi cộng đồng.
+The jobs that local people do get are often low-paid and [[seasonal]] – cleaning rooms or carrying luggage – with little chance of promotion. || Những công việc mà người dân địa phương có được thường lương thấp và theo mùa – dọn phòng hay khuân hành lý – với rất ít cơ hội thăng tiến.
+At the same time, tourism can push up the price of land, rent and even food, so life actually becomes more expensive for residents. || Đồng thời, du lịch có thể đẩy giá đất, tiền thuê nhà và thậm chí thực phẩm lên, nên cuộc sống thực sự trở nên đắt đỏ hơn với người dân.
+I think [[community-based tourism]], like family-run homestays in the mountains, is a good way to change this, because visitors pay local people directly. || Tôi nghĩ du lịch dựa vào cộng đồng, như những homestay do gia đình điều hành ở vùng núi, là cách tốt để thay đổi điều này, vì du khách trả tiền trực tiếp cho người dân địa phương.
+Training local people for [[management]] jobs would also help them get a fairer [[share]] of the benefits. || Đào tạo người dân địa phương cho các vị trí quản lý cũng sẽ giúp họ nhận được phần lợi ích công bằng hơn.
+why: Câu trả lời giải thích ba cơ chế kinh tế rõ ràng (lợi nhuận chảy ra ngoài, việc làm kém, chi phí tăng), có ví dụ cụ thể, và đề xuất hai giải pháp đối ứng – vượt mức nêu nguyên nhân chung chung.
+gram: The jobs that local people do get | "do" nhấn mạnh trong mệnh đề quan hệ. | The money we do save goes to rent.
+gram: so + S + actually + V | Nhấn mạnh kết quả trái với mong đợi. | So tourism actually makes life harder.
+alt: flow out of => leave
+alt: seasonal => only available at certain times of year
+mis: Nói "local people don't benefit because they are lazy" – định kiến, sai.
+mis: Dùng "profit" và "benefit" lẫn lộn – "profit" là lợi nhuận tiền bạc.
+prac: Trả lời "Why don't farmers always benefit from high food prices?" giải thích cơ chế và đề xuất giải pháp.
+
+### P3 p3-tourism-space-future-01
+topic: tourism
+qtype: predict
+q: How do you think tourism will change in the future?
+vi: Bạn nghĩ du lịch sẽ thay đổi như thế nào trong tương lai?
+ask: Câu hỏi dự đoán. Nêu 2–3 xu hướng (du lịch bền vững, công nghệ, điểm đến mới, du lịch gần nhà), có lý do.
+idea: Du khách quan tâm môi trường hơn, chọn tàu thay máy bay.
+idea: Công nghệ: thực tế ảo, ứng dụng dịch, đặt phòng tức thì.
+idea: Giới hạn khách ở điểm đến đông đúc; du lịch trải nghiệm.
+persp: Du lịch vũ trụ cho người giàu.
+persp: Chi phí bay có thể tăng do thuế carbon.
+frame: Trend 1 → Trend 2 → Trend 3
+plan: Xu hướng 1 | Bền vững, chậm.
+plan: Xu hướng 2 | Trải nghiệm thay tham quan.
+plan: Xu hướng 3 | Quản lý lượng khách.
+plan: Nhận xét | Công nghệ hỗ trợ, không thay thế.
+counter: Có người cho rằng thực tế ảo sẽ thay thế du lịch; nhưng con người vẫn muốn trải nghiệm thật.
+ans:
+I can see a few trends developing. || Tôi thấy một vài xu hướng đang hình thành.
+First, I think tourism will become slower and more [[sustainable]]. || Thứ nhất, tôi nghĩ du lịch sẽ trở nên chậm hơn và bền vững hơn.
+As people worry more about the climate, and if flights become more expensive because of carbon taxes, more travellers may choose trains and spend longer in one place instead of visiting five countries in a week. || Khi mọi người lo lắng nhiều hơn về khí hậu, và nếu vé máy bay đắt hơn do thuế carbon, nhiều du khách có thể chọn tàu hỏa và ở lâu hơn tại một nơi thay vì đi năm nước trong một tuần.
+Second, I expect a shift from sightseeing to experiences – people want to cook with local families or learn a craft, not just take photos of famous buildings. || Thứ hai, tôi dự đoán sự chuyển dịch từ tham quan sang trải nghiệm – mọi người muốn nấu ăn cùng gia đình địa phương hay học một nghề thủ công, chứ không chỉ chụp ảnh những công trình nổi tiếng.
+Third, popular destinations will probably [[manage]] visitor numbers more strictly, with [[advance booking]] and daily limits. || Thứ ba, các điểm đến nổi tiếng có lẽ sẽ quản lý lượng khách chặt chẽ hơn, với việc đặt chỗ trước và giới hạn hằng ngày.
+Some people say [[virtual reality]] will replace travel, but I doubt it – seeing a beach through a headset isn't the same as feeling the sand under your feet. || Một số người nói thực tế ảo sẽ thay thế du lịch, nhưng tôi nghi ngờ điều đó – nhìn bãi biển qua kính thực tế ảo không giống như cảm nhận cát dưới chân.
+why: Câu trả lời đưa ba xu hướng được đánh số, mỗi xu hướng có nguyên nhân (khí hậu, thuế carbon) hoặc ví dụ cụ thể, và phản biện dự đoán phổ biến về thực tế ảo bằng hình ảnh giác quan – thuyết phục và sinh động.
+gram: I expect a shift from X to Y | Dự đoán sự chuyển dịch. | I expect a shift from cars to public transport.
+gram: X isn't the same as Y | So sánh để phản bác. | Chatting online isn't the same as meeting in person.
+alt: sightseeing => visiting famous places
+alt: I doubt it => I'm not convinced
+mis: Dự đoán không có lý do ("tourism will be more modern").
+mis: Nói "travel" như danh từ đếm được – dùng "a trip" / "travelling".
+prac: Trả lời "How will shopping change in the future?" với ba xu hướng có lý do và một phản biện.
+
+### P3 p3-sport-professional-young-01
+topic: sports
+qtype: evaluate
+q: Is it good for children to train to become professional athletes from a young age?
+vi: Việc trẻ em tập luyện để trở thành vận động viên chuyên nghiệp từ nhỏ có tốt không?
+ask: Câu hỏi đánh giá. Cân nhắc lợi ích (kỷ luật, kỹ năng, cơ hội) và rủi ro (chấn thương, mất tuổi thơ, học vấn, ít người thành công); nêu điều kiện.
+idea: Lợi: kỷ luật, sức khỏe, cơ hội học bổng.
+idea: Rủi ro: chấn thương do tập quá sớm, áp lực, bỏ học.
+idea: Chỉ một số rất ít thành chuyên nghiệp.
+persp: Cha mẹ đôi khi đẩy con theo giấc mơ của mình.
+persp: Một số môn (thể dục dụng cụ) cần bắt đầu sớm.
+frame: Benefit → Risk → Condition
+plan: Lợi ích | Kỷ luật, kỹ năng.
+plan: Rủi ro | Chấn thương, học vấn.
+plan: Thực tế | Rất ít người thành công.
+plan: Điều kiện | Trẻ thích, vẫn học văn hóa.
+counter: Có người cho rằng phải bắt đầu sớm mới thành công; điều đó đúng với vài môn, nhưng sức khỏe và giáo dục vẫn phải ưu tiên.
+ans:
+It can be, but only if the child genuinely loves the sport and their education isn't sacrificed. || Có thể tốt, nhưng chỉ khi đứa trẻ thực sự yêu môn thể thao đó và việc học không bị hy sinh.
+Serious training teaches children [[discipline]], [[time management]] and how to cope with losing, which are useful in any career. || Tập luyện nghiêm túc dạy trẻ tính kỷ luật, quản lý thời gian và cách đối mặt với thất bại, những điều hữu ích trong bất kỳ nghề nghiệp nào.
+In some sports, like gymnastics, you really do need to start early to reach the top. || Ở một số môn, như thể dục dụng cụ, bạn thực sự cần bắt đầu sớm để lên đến đỉnh cao.
+However, the risks are serious. || Tuy nhiên, rủi ro là nghiêm trọng.
+Young bodies can be damaged by too much training, and the pressure to win can take away the fun of childhood. || Cơ thể còn non nớt có thể bị tổn thương do tập luyện quá nhiều, và áp lực chiến thắng có thể lấy đi niềm vui tuổi thơ.
+Realistically, only a tiny [[fraction]] of talented children become professionals, so those who don't need a good education to [[fall back on]]. || Thực tế mà nói, chỉ một phần rất nhỏ trẻ có năng khiếu trở thành vận động viên chuyên nghiệp, nên những em không thành công cần một nền tảng học vấn tốt để dựa vào.
+I also think parents should be careful not to push children because of their own unfulfilled [[ambitions]]. || Tôi cũng nghĩ cha mẹ nên cẩn trọng để không ép con vì những tham vọng chưa thành của chính mình.
+why: Câu trả lời đặt hai điều kiện ngay đầu, cân nhắc lợi ích và ngoại lệ (thể dục dụng cụ), rủi ro thể chất và tinh thần, lập luận thực tế về tỷ lệ thành công, và một cảnh báo với cha mẹ – lập luận toàn diện.
+gram: only if + mệnh đề | Chỉ khi (điều kiện chặt). | You can go only if you finish your homework.
+gram: need + N + to fall back on | Cần chỗ dựa phòng khi thất bại. | Everyone needs some savings to fall back on.
+alt: sacrificed => neglected / given up
+alt: a tiny fraction => a very small percentage
+mis: Trả lời một chiều "Yes, they can become famous".
+mis: Nói "professional athlete is good job" – thiếu "a".
+prac: Trả lời "Is it good for children to become child actors?" với điều kiện, lợi ích, rủi ro và một cảnh báo.
+
+### P3 p3-sport-esports-01
+topic: sports
+qtype: opinion
+q: Should competitive video gaming be considered a real sport?
+vi: Thi đấu trò chơi điện tử (thể thao điện tử) có nên được coi là một môn thể thao thực sự không?
+ask: Câu hỏi quan điểm có tranh luận. Định nghĩa "thể thao" (vận động thể chất? kỹ năng, cạnh tranh, tập luyện?), nêu lập luận hai bên, kết luận có lý do.
+idea: Ủng hộ: kỹ năng, chiến thuật, phản xạ, tập luyện nghiêm túc, giải đấu chuyên nghiệp.
+idea: Phản đối: thiếu vận động thể chất – yếu tố cốt lõi của thể thao.
+idea: Cờ vua cũng được coi là "môn thể thao trí tuệ".
+persp: Esports đã có mặt ở một số đại hội thể thao châu Á.
+persp: Lo ngại khuyến khích trẻ chơi game quá nhiều.
+frame: Definition → For → Against → Conclusion
+plan: Định nghĩa | Thể thao là gì.
+plan: Ủng hộ | Kỹ năng, tập luyện.
+plan: Phản đối | Thiếu vận động.
+plan: Kết luận | Một loại hình thi đấu riêng.
+counter: Có người cho rằng esports không phải thể thao vì ngồi một chỗ; nhưng cờ vua cũng vậy mà vẫn được công nhận.
+ans:
+I suppose it depends on how you define a sport. || Tôi cho rằng điều đó phụ thuộc vào cách bạn định nghĩa thể thao.
+Professional gamers train for hours every day, need lightning-fast [[reflexes]] and complex teamwork, and compete in [[tournaments]] watched by millions, so in many ways they're like athletes. || Game thủ chuyên nghiệp tập luyện hàng giờ mỗi ngày, cần phản xạ nhanh như chớp và khả năng phối hợp đồng đội phức tạp, và thi đấu ở các giải được hàng triệu người theo dõi, nên ở nhiều mặt họ giống vận động viên.
+Chess is often called a "mind sport", and esports seem similar. || Cờ vua thường được gọi là "môn thể thao trí tuệ", và thể thao điện tử có vẻ tương tự.
+However, for me, physical effort is central to the idea of sport – running, jumping, using your whole body – and gaming mostly involves sitting still. || Tuy nhiên, với tôi, nỗ lực thể chất là cốt lõi của khái niệm thể thao – chạy, nhảy, vận dụng toàn bộ cơ thể – còn chơi game chủ yếu là ngồi yên một chỗ.
+So I'd say esports are a legitimate form of [[competition]] that deserves respect, but I'd put them in their own [[category]] rather than calling them a sport in the traditional sense. || Vì vậy tôi cho rằng thể thao điện tử là một hình thức thi đấu chính đáng xứng đáng được tôn trọng, nhưng tôi sẽ xếp chúng vào một hạng mục riêng thay vì gọi là thể thao theo nghĩa truyền thống.
+I'd also worry about schools promoting them, since many teenagers already spend too much time in front of screens. || Tôi cũng lo ngại nếu trường học khuyến khích chúng, vì nhiều thanh thiếu niên đã dành quá nhiều thời gian trước màn hình.
+why: Câu trả lời bắt đầu bằng định nghĩa – cách lập luận rất mạnh cho câu hỏi tranh cãi về khái niệm, nêu công bằng điểm giống thể thao (có so sánh cờ vua), đưa tiêu chí cá nhân và kết luận tinh tế (công nhận nhưng xếp hạng mục riêng).
+gram: it depends on how you define + N | Mở đầu bằng định nghĩa. | It depends on how you define success.
+gram: put X in their own category | Xếp vào hạng mục riêng. | I'd put this film in its own category.
+alt: lightning-fast => extremely quick
+alt: legitimate => genuine / valid
+mis: Trả lời cảm tính "games are bad".
+mis: Nói "e-sport is" – thường dùng "esports are" (số nhiều).
+prac: Trả lời "Should cooking be considered an art?" bắt đầu bằng định nghĩa và kết luận tinh tế.
+
+### P3 p3-sport-national-pride-01
+topic: sports
+qtype: explain
+q: Why do international sporting events create such strong national pride?
+vi: Tại sao các sự kiện thể thao quốc tế tạo ra niềm tự hào dân tộc mạnh mẽ đến vậy?
+ask: Câu hỏi giải thích tâm lý xã hội. Nêu lý do: biểu tượng quốc gia, cảm giác đoàn kết, câu chuyện "kẻ yếu thắng", trải nghiệm chung; có thể nêu mặt trái.
+idea: Đội tuyển đại diện cả quốc gia – đồ đỏ sao vàng.
+idea: Cả nước cùng xem, cùng ăn mừng – "đi bão".
+idea: Chiến thắng đội mạnh hơn mang lại tự tin.
+persp: Có thể dẫn đến bạo lực, chủ nghĩa dân tộc cực đoan.
+persp: Thể thao là "ngôn ngữ chung", vượt qua khác biệt.
+frame: Reason → Reason → Example → Downside
+plan: Lý do 1 | Biểu tượng quốc gia.
+plan: Lý do 2 | Trải nghiệm chung.
+plan: Ví dụ | Đi bão sau trận thắng.
+plan: Mặt trái | Cực đoan.
+counter: Có người cho rằng chỉ là trò chơi; nhưng với nhiều người, đó là khoảnh khắc đoàn kết hiếm hoi.
+ans:
+I think it's because a national team becomes a [[symbol]] of the whole country. || Tôi nghĩ đó là vì đội tuyển quốc gia trở thành biểu tượng của cả đất nước.
+When players wear the national colours and the anthem is played, people feel that the team is fighting on their behalf. || Khi cầu thủ mặc màu áo quốc gia và quốc ca vang lên, mọi người cảm thấy đội tuyển đang chiến đấu thay cho họ.
+It's also one of the few experiences that a whole nation shares at the same moment. || Đó cũng là một trong số ít trải nghiệm mà cả một quốc gia cùng chia sẻ trong cùng một khoảnh khắc.
+When Vietnam wins an important football match, millions of people [[pour onto]] the streets, waving flags and honking horns – complete strangers hug each other. || Khi Việt Nam thắng một trận bóng đá quan trọng, hàng triệu người đổ ra đường, vẫy cờ và bấm còi – những người hoàn toàn xa lạ ôm nhau.
+For a smaller country, beating a stronger team also gives a huge [[sense of achievement]], as if the whole nation has proved something. || Với một quốc gia nhỏ hơn, đánh bại một đội mạnh hơn cũng mang lại cảm giác thành tựu to lớn, như thể cả dân tộc đã chứng minh được điều gì đó.
+The downside is that this pride can occasionally turn into [[hostility]] towards rival fans, so it's important to remember that it is, in the end, a game. || Mặt trái là niềm tự hào này đôi khi có thể biến thành thái độ thù địch với cổ động viên đối thủ, nên điều quan trọng là phải nhớ rằng rốt cuộc nó chỉ là một trò chơi.
+why: Câu trả lời giải thích ba cơ chế tâm lý (biểu tượng, trải nghiệm chung, cảm giác thành tựu), có ví dụ sống động của Việt Nam ("đi bão"), và nêu mặt trái để cân bằng – sâu sắc và giàu hình ảnh.
+gram: on their behalf | Thay mặt ai. | The lawyer spoke on my behalf.
+gram: one of the few + N + that + S + V | Một trong số ít. | It's one of the few places that still sells film.
+alt: pour onto the streets => crowd into the streets
+alt: hostility => aggression / unfriendliness
+mis: Chỉ nói "because people love football".
+mis: Nói "national proud" – danh từ là "national pride".
+prac: Trả lời "Why do people enjoy watching live concerts together?" với ba cơ chế và một mặt trái.
+
+### P3 p3-migration-abroad-work-01
+topic: migration
+qtype: evaluate
+q: What are the effects on a country when many of its young people go abroad to work?
+vi: Việc nhiều người trẻ ra nước ngoài làm việc tác động thế nào đến một quốc gia?
+ask: Câu hỏi đánh giá tác động. Tích cực (kiều hối, kỹ năng, quan hệ quốc tế khi trở về) và tiêu cực (chảy máu chất xám, gia đình xa cách, thiếu lao động); liên hệ Việt Nam.
+idea: Kiều hối gửi về giúp gia đình, nền kinh tế.
+idea: Học kỹ năng, ngoại ngữ, kinh nghiệm khi trở về.
+idea: Chảy máu chất xám; con cái xa cha mẹ.
+persp: Người lao động có thể bị bóc lột nếu qua môi giới không uy tín.
+persp: Chính sách khuyến khích nhân tài trở về.
+frame: Positive → Negative → Condition
+plan: Tích cực 1 | Kiều hối.
+plan: Tích cực 2 | Kỹ năng mang về.
+plan: Tiêu cực | Chảy máu chất xám, gia đình.
+plan: Điều kiện | Khuyến khích trở về.
+counter: Có người cho rằng di cư lao động chỉ có lợi; nhưng tác động xã hội lên gia đình là đáng kể.
+ans:
+There are both benefits and costs. || Có cả lợi ích lẫn cái giá phải trả.
+On the positive side, workers abroad send money home, and these [[remittances]] help many families build houses or pay for their children's education. || Về mặt tích cực, người lao động ở nước ngoài gửi tiền về nhà, và những khoản kiều hối này giúp nhiều gia đình xây nhà hay chi trả học phí cho con.
+Some workers also return with new skills, savings and foreign languages, and use them to start businesses. || Một số người lao động cũng trở về với kỹ năng mới, tiền tiết kiệm và ngoại ngữ, và dùng chúng để khởi nghiệp.
+On the negative side, when highly qualified people such as doctors and engineers leave, the country suffers a [[brain drain]]. || Về mặt tiêu cực, khi những người có trình độ cao như bác sĩ và kỹ sư ra đi, đất nước chịu cảnh chảy máu chất xám.
+There's also a social cost: in some villages, many children grow up while one or both parents are working overseas, which can be emotionally difficult. || Còn có cái giá về mặt xã hội: ở một số làng quê, nhiều trẻ em lớn lên trong khi bố hoặc mẹ, hoặc cả hai, làm việc ở nước ngoài, điều có thể gây khó khăn về mặt tình cảm.
+I think the key is to make it attractive for people to [[return]], for example through good jobs and support for [[returnees]] who want to invest their savings. || Tôi nghĩ điều then chốt là làm cho việc trở về trở nên hấp dẫn, ví dụ thông qua việc làm tốt và hỗ trợ những người trở về muốn đầu tư tiền tiết kiệm.
+why: Câu trả lời cân bằng hai lợi ích (kiều hối, kỹ năng) và hai cái giá (chảy máu chất xám, gia đình xa cách), có thuật ngữ chính xác, liên hệ thực tế Việt Nam, và kết luận bằng giải pháp chính sách.
+gram: There are both X and Y | Mở đầu cân bằng. | There are both advantages and risks.
+gram: grow up while + mệnh đề | Lớn lên trong hoàn cảnh nào. | She grew up while her father worked abroad.
+alt: overseas => abroad / in other countries
+alt: make it attractive to return => encourage people to come back
+mis: Nói "brain drain" như động từ – đó là danh từ: "the country suffers a brain drain".
+mis: Trả lời chỉ một mặt.
+prac: Trả lời "What are the effects on a village when many young people move to the city?" theo khung tích cực – tiêu cực – điều kiện.
+
+### P3 p3-migration-adapt-01
+topic: migration
+qtype: explain
+q: Why do some people find it difficult to adapt to life in a new country?
+vi: Tại sao một số người thấy khó thích nghi với cuộc sống ở một đất nước mới?
+ask: Câu hỏi giải thích. Nêu khó khăn: ngôn ngữ, văn hóa, cô đơn, công việc không tương xứng trình độ; có thể đề xuất cách thích nghi.
+idea: Rào cản ngôn ngữ trong việc hằng ngày.
+idea: Khác biệt văn hóa: cách giao tiếp, đồ ăn, thời tiết.
+idea: Mất mạng lưới xã hội, bằng cấp không được công nhận.
+persp: Người trẻ thích nghi nhanh hơn người lớn tuổi.
+persp: Cộng đồng người cùng quê giúp đỡ nhưng có thể khiến ít hòa nhập.
+frame: Language → Culture → Social → Advice
+plan: Ngôn ngữ | Việc hằng ngày khó khăn.
+plan: Văn hóa | Cách giao tiếp, ẩm thực.
+plan: Xã hội | Mất bạn bè, bằng cấp.
+plan: Lời khuyên | Học ngôn ngữ, tham gia cộng đồng.
+counter: Có người cho rằng chỉ cần cố gắng là thích nghi được; nhưng nhiều rào cản nằm ngoài khả năng cá nhân.
+ans:
+The most obvious barrier is language. || Rào cản rõ ràng nhất là ngôn ngữ.
+Even people who studied English for years can struggle with fast speech, [[local accents]] and slang, so simple tasks like seeing a doctor or opening a bank account become stressful. || Ngay cả những người học tiếng Anh nhiều năm cũng có thể chật vật với lối nói nhanh, giọng địa phương và tiếng lóng, nên những việc đơn giản như đi khám bệnh hay mở tài khoản ngân hàng trở nên căng thẳng.
+Then there are cultural differences, which are often more subtle. || Rồi còn có những khác biệt văn hóa, thường tinh tế hơn.
+For example, Vietnamese people might find Western colleagues very direct, or feel lonely because people don't drop in on each other the way neighbours do at home. || Ví dụ, người Việt có thể thấy đồng nghiệp phương Tây rất thẳng thắn, hoặc cảm thấy cô đơn vì mọi người không ghé thăm nhau như hàng xóm vẫn làm ở quê nhà.
+On top of that, newcomers lose their [[support network]] of family and friends, and professionals sometimes find their qualifications aren't [[recognised]], so a trained nurse might end up working in a restaurant. || Thêm vào đó, người mới đến mất đi mạng lưới hỗ trợ từ gia đình và bạn bè, và người có chuyên môn đôi khi thấy bằng cấp của mình không được công nhận, nên một y tá được đào tạo có thể rốt cuộc làm việc trong nhà hàng.
+I think the people who [[adapt]] best are those who keep learning the language, join local clubs or volunteer, and stay curious rather than comparing everything with home. || Tôi nghĩ những người thích nghi tốt nhất là những người không ngừng học ngôn ngữ, tham gia câu lạc bộ địa phương hoặc làm tình nguyện, và giữ sự tò mò thay vì so sánh mọi thứ với quê nhà.
+why: Câu trả lời đi từ rào cản hiển nhiên (ngôn ngữ) đến tinh tế (văn hóa) đến cấu trúc (mạng lưới, bằng cấp), ví dụ gắn với người Việt cụ thể, và kết thúc bằng đặc điểm của người thích nghi tốt – trả lời "why" đầy đủ và mang tính xây dựng.
+gram: Then there are + N, which are + adj | Chuyển ý tự nhiên trong văn nói. | Then there are the costs, which are often hidden.
+gram: the people who + V + best are those who + V | Cấu trúc so sánh đặc điểm. | The students who improve fastest are those who practise daily.
+alt: subtle => less obvious / harder to notice
+alt: drop in on => visit without planning
+mis: Chỉ nói "because of language" mà không phát triển.
+mis: Nói "adapt with" – đúng là "adapt to".
+prac: Trả lời "Why do some students find it difficult to adapt to university life?" theo ba tầng khó khăn và một lời khuyên.
