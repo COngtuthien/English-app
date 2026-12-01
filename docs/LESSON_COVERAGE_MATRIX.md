@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T16:19:38 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T16:23:50 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -60,7 +60,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Government | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Public spending | writing | 0 | 0 | 3 | 0 | 2 | 5 | mixed |
 | Crime | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
-| Advertising | both | 0 | 1 | 2 | 1 | 3 | 7 | broad |
+| Advertising | both | 0 | 1 | 2 | 1 | 6 | 10 | broad |
 | Tourism | writing | 0 | 1 | 4 | 3 | 3 | 11 | broad |
 | Culture | writing | 0 | 1 | 5 | 2 | 2 | 10 | broad |
 | Globalization | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
@@ -73,7 +73,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Social development | writing | 0 | 2 | 0 | 1 | 0 | 3 | mixed |
 | Consumerism | writing | 0 | 1 | 4 | 1 | 2 | 8 | broad |
 | Migration | writing | 0 | 1 | 2 | 2 | 5 | 10 | broad |
-| Public policy | writing | 0 | 1 | 0 | 1 | 2 | 4 | mixed |
+| Public policy | writing | 0 | 1 | 0 | 1 | 5 | 7 | broad |
 | Agriculture & food production | writing | 0 | 1 | 1 | 5 | 5 | 12 | broad |
 | Water & resources | writing | 0 | 1 | 1 | 3 | 0 | 5 | mixed |
 | Generations & social change | both | 0 | 0 | 4 | 1 | 0 | 5 | mixed |
@@ -91,13 +91,13 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 
 ## Task 2 essay types
 
-* advdis: 10
-* cause: 9
-* discuss: 16
+* advdis: 11
+* cause: 10
+* discuss: 17
 * mixed: 2
-* opinion: 18
-* posneg: 9
-* problem: 8
+* opinion: 19
+* posneg: 10
+* problem: 9
 * twopart: 7
 
 ## Part 3 question types
