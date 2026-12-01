@@ -1,0 +1,315 @@
+### T2 t2-disability-employment
+topic: equality
+qtype: problem
+title: Employment for people with disabilities
+title_vi: Việc làm cho người khuyết tật
+q: In many countries, people with disabilities find it much harder to get a job than other people. What problems does this cause, and what measures could be taken to improve the situation?
+vi: Ở nhiều quốc gia, người khuyết tật gặp khó khăn hơn nhiều so với người khác trong việc tìm việc làm. Điều này gây ra những vấn đề gì, và có thể áp dụng biện pháp nào để cải thiện tình hình?
+ask: Dạng Problem – Solution. Vấn đề: nghèo đói và phụ thuộc, cô lập xã hội và mất tự tin, xã hội lãng phí nhân tài. Giải pháp: điều chỉnh nơi làm việc và giao thông tiếp cận, ưu đãi cho doanh nghiệp, đào tạo nghề và luật chống phân biệt đối xử, thay đổi định kiến.
+idea: Vấn đề: thu nhập thấp, phụ thuộc gia đình và trợ cấp.
+idea: Vấn đề: thiếu tiếp xúc xã hội, mất tự tin.
+idea: Vấn đề: xã hội mất kỹ năng và tài năng.
+idea: Giải pháp: lối đi xe lăn, phần mềm đọc màn hình, giờ làm linh hoạt.
+idea: Giải pháp: hỗ trợ chi phí điều chỉnh, luật chống phân biệt, đào tạo nhà tuyển dụng.
+thesis: "This situation pushes many disabled people into poverty and isolation and wastes their talents, but it can be improved through accessible workplaces, support for employers and stronger anti-discrimination laws."
+plan: Mở bài | Paraphrase + thesis.
+plan: Thân bài 1 | Vấn đề.
+plan: Thân bài 2 | Giải pháp.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The most obvious consequence is financial hardship. | Vấn đề. | Nghèo, phụ thuộc; cô lập và mất tự tin; lãng phí tài năng. | Lập trình viên khiếm thị giỏi bị từ chối. | Phân tích hệ quả cá nhân và xã hội.
+para: Thân bài 2 | Several measures could make a real difference. | Giải pháp. | Nơi làm việc và giao thông tiếp cận; hỗ trợ chi phí cho doanh nghiệp; luật chống phân biệt và đào tạo nhà tuyển dụng. | Phần mềm đọc màn hình cho người khiếm thị. | Giải pháp đa tầng.
+ans:
+Although many people with disabilities are fully capable of working, they often face closed doors when they apply for jobs. || Mặc dù nhiều người khuyết tật hoàn toàn có khả năng làm việc, họ thường gặp phải những cánh cửa đóng khi nộp đơn xin việc. || Mở bài nêu nghịch lý.
+{thesis}This situation pushes many [[disabled]] people into poverty and isolation and wastes their talents, but I believe it can be improved through accessible workplaces, support for employers and stronger [[anti-discrimination laws]]. || Tình trạng này đẩy nhiều người khuyết tật vào cảnh nghèo đói và cô lập, đồng thời lãng phí tài năng của họ, nhưng tôi tin rằng nó có thể được cải thiện thông qua nơi làm việc dễ tiếp cận, hỗ trợ cho nhà tuyển dụng và luật chống phân biệt đối xử mạnh hơn. || Thesis: vấn đề + giải pháp.
+
+{topic}The most obvious consequence is financial hardship. || Hậu quả rõ ràng nhất là khó khăn tài chính. || Câu chủ đề vấn đề.
+Without a regular income, many disabled adults depend on their families or on small government benefits, which can leave them in poverty and limit their [[independence]]. || Không có thu nhập đều đặn, nhiều người khuyết tật trưởng thành phụ thuộc vào gia đình hoặc những khoản trợ cấp nhỏ của nhà nước, điều có thể khiến họ rơi vào nghèo đói và hạn chế sự tự chủ. || Vấn đề 1: tài chính.
+Work also provides friendships, routine and a sense of purpose, so long-term unemployment can lead to [[isolation]] and a loss of self-confidence. || Công việc còn mang lại tình bạn, nếp sinh hoạt và cảm giác có mục đích, nên thất nghiệp kéo dài có thể dẫn đến cô lập và mất tự tin. || Vấn đề 2: xã hội, tinh thần.
+Society loses out as well, because skilled people are prevented from contributing; a talented [[visually impaired]] programmer, for instance, may be rejected simply because an employer cannot imagine how she would work. || Xã hội cũng chịu thiệt, vì những người có kỹ năng bị ngăn cản đóng góp; chẳng hạn, một lập trình viên khiếm thị tài năng có thể bị từ chối chỉ vì nhà tuyển dụng không hình dung được cô ấy sẽ làm việc như thế nào. || Vấn đề 3: xã hội mất nhân tài.
+
+{topic}Several measures could make a real difference. || Một số biện pháp có thể tạo ra khác biệt thực sự. || Câu chủ đề giải pháp.
+Firstly, workplaces and public transport should be made [[accessible]], with ramps, lifts and technology such as screen-reading software, so that physical barriers do not prevent people from getting to work or doing their jobs. || Thứ nhất, nơi làm việc và phương tiện công cộng nên được thiết kế dễ tiếp cận, với dốc lên xuống, thang máy và công nghệ như phần mềm đọc màn hình, để rào cản vật lý không ngăn người khuyết tật đến nơi làm việc hay thực hiện công việc. || Giải pháp 1: tiếp cận.
+Secondly, governments could help employers cover the cost of these [[adjustments|adjustment]] and offer [[tax incentives]] to companies that hire disabled staff. || Thứ hai, chính phủ có thể giúp doanh nghiệp chi trả chi phí cho những điều chỉnh này và đưa ra ưu đãi thuế cho các công ty tuyển dụng nhân viên khuyết tật. || Giải pháp 2: hỗ trợ doanh nghiệp.
+Finally, laws against [[discrimination]] must be properly enforced, and training for managers can challenge the [[stereotypes]] that make them reluctant to hire disabled applicants. || Cuối cùng, luật chống phân biệt đối xử phải được thực thi nghiêm túc, và việc đào tạo cho các nhà quản lý có thể thách thức những định kiến khiến họ ngần ngại tuyển dụng ứng viên khuyết tật. || Giải pháp 3: luật và nhận thức.
+
+{conclusion}[[In conclusion]], when disabled people are excluded from work, they face poverty and isolation, and society wastes valuable skills. || Tóm lại, khi người khuyết tật bị loại khỏi thị trường lao động, họ đối mặt với nghèo đói và cô lập, còn xã hội lãng phí những kỹ năng quý giá. || Tóm tắt vấn đề.
+By removing physical barriers, supporting employers and tackling prejudice, governments can create a more [[inclusive]] labour market that benefits everyone. || Bằng cách xóa bỏ rào cản vật lý, hỗ trợ doanh nghiệp và chống lại định kiến, chính phủ có thể tạo ra một thị trường lao động hòa nhập hơn, mang lại lợi ích cho tất cả mọi người. || Tóm tắt giải pháp.
+parans: Mở bài: nghịch lý có khả năng nhưng bị từ chối; thesis nêu vấn đề và ba giải pháp.
+parans: Thân bài 1: ba vấn đề – tài chính, xã hội và tinh thần, xã hội mất nhân tài (ví dụ lập trình viên khiếm thị).
+parans: Thân bài 2: ba giải pháp – tiếp cận vật lý và công nghệ, hỗ trợ doanh nghiệp, luật và đào tạo chống định kiến.
+parans: Kết bài: tóm tắt vấn đề và giải pháp.
+why: Bài viết dùng ngôn ngữ tôn trọng ("people with disabilities", "disabled people"), phân tích vấn đề ở ba cấp độ (cá nhân – xã hội – kinh tế) và giải pháp cụ thể, khả thi. Ví dụ mang tính minh họa; không có số liệu bịa.
+gram: face closed doors | Gặp cánh cửa đóng (bị từ chối). | Many graduates face closed doors.
+gram: may be rejected simply because + mệnh đề | Bị từ chối chỉ vì. | She was rejected simply because of her age.
+gram: reluctant to + V | Ngần ngại làm gì. | Banks are reluctant to lend to small firms.
+alt: people with disabilities => disabled people
+alt: get a job => find employment
+alt: improve the situation => tackle the problem
+mis: Dùng từ ngữ thiếu tôn trọng như "handicapped" hay "the disabled" một cách lạnh lùng.
+mis: Chỉ đề xuất "give them money" mà không có giải pháp việc làm.
+mis: Viết "disable people" – đúng là "disabled people".
+prac: Tự viết (40 phút): "In many countries, older workers find it hard to get a job. What problems does this cause, and what measures could be taken to improve the situation?"
+
+### T2 t2-volunteering-decline
+topic: social_development
+qtype: twopart
+title: Fewer people doing volunteer work
+title_vi: Ngày càng ít người làm tình nguyện
+q: In some countries, fewer people are doing unpaid volunteer work in their communities. Why might this be happening? What can be done to encourage more people to volunteer?
+vi: Ở một số quốc gia, ngày càng ít người làm công việc tình nguyện không lương trong cộng đồng. Tại sao điều này có thể xảy ra? Có thể làm gì để khuyến khích nhiều người tình nguyện hơn?
+ask: Dạng hai câu hỏi (nguyên nhân + giải pháp). Nguyên nhân: thiếu thời gian (làm việc lâu, đi lại xa), cộng đồng gắn kết kém, áp lực tài chính, cảm giác tình nguyện phức tạp. Giải pháp: cơ hội linh hoạt, ngắn hạn, trực tuyến; doanh nghiệp cho ngày nghỉ tình nguyện; trường học; ghi nhận.
+idea: Nguyên nhân: giờ làm dài, đi lại xa, chăm sóc gia đình.
+idea: Nguyên nhân: chuyển nhà thường xuyên, ít quen biết hàng xóm.
+idea: Nguyên nhân: chi phí sinh hoạt cao, làm thêm.
+idea: Giải pháp: tình nguyện ngắn, linh hoạt, trên mạng.
+idea: Giải pháp: doanh nghiệp cho ngày tình nguyện có lương; giới thiệu ở trường; chứng nhận kỹ năng.
+thesis: "This decline is mainly due to busy working lives and weaker local connections, but more people would volunteer if opportunities were more flexible and if employers and schools actively supported them."
+plan: Mở bài | Paraphrase + thesis hai phần.
+plan: Thân bài 1 | Nguyên nhân.
+plan: Thân bài 2 | Giải pháp.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | The most likely reason is a lack of time. | Nguyên nhân. | Giờ làm dài, đi lại; áp lực tài chính; cộng đồng lỏng lẻo vì chuyển nhà thường xuyên. | Người trẻ thuê nhà, chuyển chỗ mỗi năm. | Giải thích nguyên nhân.
+para: Thân bài 2 | Several steps could encourage more people to give their time. | Giải pháp. | Cơ hội linh hoạt, ngắn, trực tuyến; ngày tình nguyện có lương; trường học; ghi nhận kỹ năng. | Dạy kèm trực tuyến một giờ mỗi tuần. | Giải pháp đối ứng.
+ans:
+Volunteers have traditionally played an important role in supporting elderly neighbours, cleaning public spaces and running local events, but in some places their numbers appear to be falling. || Tình nguyện viên từ lâu đã đóng vai trò quan trọng trong việc hỗ trợ hàng xóm cao tuổi, dọn dẹp không gian công cộng và tổ chức sự kiện địa phương, nhưng ở một số nơi số lượng của họ dường như đang giảm. || Mở bài nêu bối cảnh.
+{thesis}This decline is mainly due to busy working lives and weaker local connections, but I believe more people would volunteer if opportunities were more [[flexible]] and if employers and schools actively supported them. || Sự sụt giảm này chủ yếu do cuộc sống công việc bận rộn và sự gắn kết địa phương yếu hơn, nhưng tôi tin rằng nhiều người sẽ tình nguyện hơn nếu cơ hội linh hoạt hơn và nếu doanh nghiệp, nhà trường tích cực hỗ trợ họ. || Thesis trả lời hai câu hỏi.
+
+{topic}The most likely reason is a lack of time. || Lý do có khả năng nhất là thiếu thời gian. || Câu chủ đề nguyên nhân.
+Many adults now work long hours, spend a long time [[commuting]] and look after children or elderly parents in the evenings, so they have little energy left for unpaid work. || Nhiều người trưởng thành hiện làm việc nhiều giờ, mất nhiều thời gian đi lại và chăm sóc con cái hay cha mẹ già vào buổi tối, nên còn rất ít sức lực cho công việc không lương. || Nguyên nhân 1: thời gian.
+The rising [[cost of living]] also means that some people take on extra paid work instead. || Chi phí sinh hoạt tăng cũng khiến một số người nhận thêm việc có lương thay vào đó. || Nguyên nhân 2: tài chính.
+In addition, people move house more often than in the past, especially young renters, so they may not feel connected to their neighbourhood or even know which local organisations need help. || Ngoài ra, mọi người chuyển nhà thường xuyên hơn trước, đặc biệt là người trẻ đi thuê, nên họ có thể không cảm thấy gắn bó với khu phố hay thậm chí không biết tổ chức địa phương nào cần giúp đỡ. || Nguyên nhân 3: gắn kết cộng đồng.
+
+{topic}Several steps could encourage more people to give their time. || Một số bước có thể khuyến khích nhiều người dành thời gian hơn. || Câu chủ đề giải pháp.
+Charities could offer short, flexible tasks instead of long-term commitments, including [[remote|remote (online)]] options such as tutoring a student online for one hour a week. || Các tổ chức từ thiện có thể đưa ra những nhiệm vụ ngắn, linh hoạt thay vì cam kết dài hạn, kể cả các lựa chọn từ xa như dạy kèm một học sinh trực tuyến một giờ mỗi tuần. || Giải pháp 1 – đối ứng thiếu thời gian.
+Employers could give staff one or two paid [[volunteering days]] each year, which would remove the financial barrier and also build team spirit. || Doanh nghiệp có thể cho nhân viên một hoặc hai ngày tình nguyện có lương mỗi năm, điều sẽ xóa bỏ rào cản tài chính và còn xây dựng tinh thần đồng đội. || Giải pháp 2 – đối ứng tài chính.
+Schools and universities could introduce students to local projects, and volunteers could receive certificates that [[recognise]] the skills they develop, which would be useful for their careers. || Trường học và đại học có thể giới thiệu cho học sinh, sinh viên các dự án địa phương, và tình nguyện viên có thể nhận giấy chứng nhận ghi nhận những kỹ năng họ phát triển, điều hữu ích cho sự nghiệp. || Giải pháp 3 – đối ứng thiếu kết nối.
+
+{conclusion}[[In conclusion]], fewer people volunteer mainly because they are busy, under financial pressure and less connected to their local communities. || Tóm lại, ít người tình nguyện hơn chủ yếu vì họ bận rộn, chịu áp lực tài chính và ít gắn bó với cộng đồng địa phương. || Tóm tắt nguyên nhân.
+Making volunteering more flexible, supported by employers and linked to education could help to rebuild the [[community spirit]] that many neighbourhoods depend on. || Làm cho công việc tình nguyện linh hoạt hơn, được doanh nghiệp hỗ trợ và gắn với giáo dục có thể giúp xây dựng lại tinh thần cộng đồng mà nhiều khu phố cần đến. || Tóm tắt giải pháp.
+parans: Mở bài: vai trò của tình nguyện viên; thesis trả lời nguyên nhân và giải pháp.
+parans: Thân bài 1: ba nguyên nhân – thiếu thời gian, chi phí sinh hoạt, gắn kết cộng đồng yếu.
+parans: Thân bài 2: ba giải pháp, mỗi giải pháp đối ứng một nguyên nhân – nhiệm vụ linh hoạt, ngày tình nguyện có lương, kết nối qua trường học và ghi nhận kỹ năng.
+parans: Kết bài: tóm tắt nguyên nhân và giải pháp.
+why: Bài viết dùng ngôn ngữ phỏng đoán phù hợp với đề "Why might this be happening" ("most likely", "may"), và mỗi giải pháp đối ứng một nguyên nhân. Ví dụ dạy kèm trực tuyến cụ thể, khả thi; không có số liệu bịa.
+gram: have little energy left for + N | Còn ít sức lực cho. | After work I have little energy left for cooking.
+gram: take on + N | Nhận thêm (việc). | She took on a second job.
+gram: would remove the financial barrier | Điều kiện ẩn (sẽ xóa bỏ). | Free tickets would remove the cost barrier.
+alt: unpaid volunteer work => voluntary work / giving time for free
+alt: encourage => motivate / persuade
+alt: communities => neighbourhoods
+mis: Chỉ trả lời một câu hỏi.
+mis: Viết "volunteer works" – "work" ở đây không đếm được.
+mis: Khẳng định chắc chắn nguyên nhân khi đề hỏi "might".
+prac: Tự viết (40 phút): "In some countries, fewer people are joining sports clubs. Why might this be happening? What can be done to encourage more people to join?"
+
+### T2 t2-wealthy-charity-duty
+topic: social_development
+qtype: opinion
+title: Should rich people give to charity?
+title_vi: Người giàu có trách nhiệm làm từ thiện?
+q: Some people believe that wealthy individuals have a moral responsibility to give a large part of their money to charity. To what extent do you agree or disagree?
+vi: Một số người tin rằng những cá nhân giàu có có trách nhiệm đạo đức phải dành một phần lớn tiền của mình cho từ thiện. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion. Đồng ý một phần: người giàu có khả năng tạo khác biệt lớn và hưởng lợi từ xã hội → có trách nhiệm đóng góp; nhưng "phần lớn" là quá mức, từ thiện là tự nguyện, và đóng thuế công bằng quan trọng hơn. Phân biệt trách nhiệm đạo đức và bắt buộc.
+idea: Ủng hộ: tiền với người giàu có giá trị biên thấp; với người nghèo là sống còn.
+idea: Ủng hộ: thành công dựa vào hạ tầng, lao động, giáo dục của xã hội.
+idea: Phản đối: tài sản kiếm hợp pháp; từ thiện bắt buộc không còn là từ thiện.
+idea: Phản đối: thuế công bằng hiệu quả hơn từ thiện tùy hứng.
+idea: Kết hợp: có trách nhiệm đạo đức đóng góp, nhưng mức độ là lựa chọn cá nhân; trước hết phải nộp thuế đầy đủ.
+thesis: "I partly agree: wealthy people do have a moral duty to help others, but this duty is best met by paying taxes fairly and giving generously, rather than by being expected to give away a large part of their wealth."
+plan: Mở bài | Paraphrase + đồng ý một phần.
+plan: Thân bài 1 | Lý do đồng ý.
+plan: Thân bài 2 | Giới hạn.
+plan: Kết bài | Nhắc lại.
+para: Thân bài 1 | There are strong reasons to believe that the rich should help those in need. | Lý do đồng ý. | Tác động lớn của khoản đóng góp; thành công dựa vào xã hội; tấm gương. | Một khoản quyên góp xây trường cho cả làng. | Phần đồng ý.
+para: Thân bài 2 | However, I do not think wealthy people should be expected to give away a large part of their fortune. | Giới hạn. | Tài sản hợp pháp, tự nguyện; từ thiện không thay thế thuế; tránh né thuế rồi làm từ thiện là đạo đức giả. | Doanh nghiệp làm từ thiện để quảng bá hình ảnh. | Phần không đồng ý.
+ans:
+In a world where some people own more than they could spend in many lifetimes while others lack clean water, the question of what the rich owe to society is increasingly debated. || Trong một thế giới mà có người sở hữu nhiều hơn số họ có thể tiêu trong nhiều kiếp người trong khi người khác thiếu nước sạch, câu hỏi người giàu nợ xã hội điều gì ngày càng được tranh luận. || Mở bài nêu nghịch lý.
+{thesis}I partly agree: wealthy people do have a [[moral duty]] to help others, but this duty is best met by paying taxes fairly and giving generously, rather than by being expected to give away a large part of their wealth. || Tôi đồng ý một phần: người giàu quả thực có bổn phận đạo đức giúp đỡ người khác, nhưng bổn phận này được thực hiện tốt nhất bằng cách nộp thuế công bằng và quyên góp rộng rãi, thay vì bị kỳ vọng phải cho đi một phần lớn tài sản. || Thesis đồng ý một phần có tiêu chí.
+
+{topic}There are strong reasons to believe that the rich should help those in need. || Có những lý do mạnh mẽ để tin rằng người giàu nên giúp đỡ những người khó khăn. || Câu chủ đề phần đồng ý.
+For a [[billionaire]], giving away a small fraction of their money makes no difference to their lifestyle, but the same amount could build schools, fund hospitals or provide clean water for thousands of people. || Với một tỷ phú, cho đi một phần nhỏ tài sản không làm thay đổi lối sống của họ, nhưng cùng số tiền đó có thể xây trường học, tài trợ bệnh viện hay cung cấp nước sạch cho hàng nghìn người. || Lý do 1: tác động lớn.
+Moreover, no one becomes rich entirely alone: successful businesses rely on public roads, an educated workforce and a stable legal system, all of which are paid for by society. || Hơn nữa, không ai giàu lên hoàn toàn một mình: các doanh nghiệp thành công dựa vào đường sá công cộng, lực lượng lao động có học vấn và hệ thống pháp luật ổn định, tất cả đều do xã hội chi trả. || Lý do 2: thành công dựa vào xã hội.
+Wealthy donors can also set an example and encourage others to be [[generous]]. || Những nhà hảo tâm giàu có cũng có thể làm gương và khuyến khích người khác rộng lượng. || Lý do 3: tấm gương.
+
+{topic}However, I do not think wealthy people should be expected to give away a large part of their fortune. || Tuy nhiên, tôi không nghĩ người giàu nên bị kỳ vọng phải cho đi một phần lớn tài sản. || Câu chủ đề giới hạn.
+If their money was earned legally, how much they donate should remain a personal choice, because charity that is forced on people is no longer really charity. || Nếu tiền của họ được kiếm một cách hợp pháp, việc họ quyên góp bao nhiêu nên là lựa chọn cá nhân, vì từ thiện bị ép buộc thì không còn thực sự là từ thiện. || Giới hạn 1: tự nguyện.
+More importantly, [[philanthropy]] cannot replace a fair tax system. || Quan trọng hơn, hoạt động từ thiện không thể thay thế một hệ thống thuế công bằng. || Giới hạn 2.
+Donations depend on the interests of individual donors, whereas taxes fund essential services in a planned and [[democratic]] way. || Các khoản quyên góp phụ thuộc vào sở thích của từng nhà hảo tâm, trong khi thuế tài trợ cho dịch vụ thiết yếu một cách có kế hoạch và dân chủ. || Giải thích.
+It would be [[hypocritical]] for a rich person to avoid paying tax through clever schemes and then expect praise for donating to charity. || Sẽ là đạo đức giả nếu một người giàu né thuế bằng những thủ đoạn khôn khéo rồi lại mong được khen ngợi vì làm từ thiện. || Ví dụ nguyên tắc.
+
+{conclusion}[[In conclusion]], I agree that wealthy individuals have a moral responsibility to support society, given the huge difference their money can make. || Tóm lại, tôi đồng ý rằng những cá nhân giàu có có trách nhiệm đạo đức hỗ trợ xã hội, xét đến khác biệt lớn mà tiền của họ có thể tạo ra. || Nhắc lại phần đồng ý.
+However, this responsibility is best fulfilled by paying their [[fair share]] of tax and giving voluntarily, not by being pressured to hand over most of their wealth. || Tuy nhiên, trách nhiệm này được thực hiện tốt nhất bằng cách đóng phần thuế công bằng và tự nguyện quyên góp, chứ không phải bị áp lực phải trao đi phần lớn tài sản. || Lập trường cuối.
+parans: Mở bài: nghịch lý giàu – nghèo; thesis đồng ý một phần với tiêu chí rõ (thuế công bằng + quyên góp tự nguyện).
+parans: Thân bài 1: ba lý do đồng ý – tác động lớn, thành công nhờ xã hội, tấm gương.
+parans: Thân bài 2: ba giới hạn – từ thiện phải tự nguyện, không thay thế thuế, đạo đức giả khi né thuế.
+parans: Kết bài: nhắc lại phần đồng ý và cách thực hiện trách nhiệm.
+why: Bài viết tách đề thành "có trách nhiệm đạo đức" (đồng ý) và "phần lớn tài sản" (không đồng ý), tạo lập trường "đồng ý một phần" chặt chẽ. Lập luận về thuế và đạo đức giả cho thấy tư duy sâu; không có số liệu bịa.
+gram: more than they could spend in many lifetimes | So sánh phóng đại hợp lý. | He owns more books than he could read in a lifetime.
+gram: all of which are paid for by + N | Đại từ quan hệ với lượng từ. | roads, schools and hospitals, all of which are paid for by taxes
+gram: It would be hypocritical for + O + to + V | Sẽ là đạo đức giả nếu. | It would be unfair for students to pay more.
+alt: wealthy individuals => the rich / billionaires
+alt: moral responsibility => ethical duty / obligation
+alt: give to charity => donate / make donations
+mis: Đồng ý tuyệt đối mà không xét tính tự nguyện.
+mis: Nhầm "charity" (từ thiện) và "chairity" (sai chính tả).
+mis: Viết "the rich has" – "the rich" đi với động từ số nhiều.
+prac: Tự viết (40 phút): "Some people believe that large companies have a responsibility to support local communities. To what extent do you agree or disagree?"
+
+### T2 t2-financial-education
+topic: education
+qtype: opinion
+title: Teaching money management at school
+title_vi: Dạy quản lý tài chính ở trường
+q: Some people think that schools should teach children how to manage money, such as saving, budgeting and avoiding debt. To what extent do you agree or disagree?
+vi: Một số người cho rằng trường học nên dạy trẻ em cách quản lý tiền bạc, như tiết kiệm, lập ngân sách và tránh nợ nần. Bạn đồng ý hay không đồng ý ở mức độ nào?
+ask: Dạng Opinion. Đồng ý mạnh. Lý do: kỹ năng sống thiết yếu; không phải gia đình nào cũng dạy được; mua sắm trực tuyến, ví điện tử, vay dễ dàng; lừa đảo tài chính. Phản biện: chương trình học đã quá tải → đáp lại: lồng ghép vào môn toán, giáo dục công dân.
+idea: Ai cũng phải quản lý tiền khi trưởng thành.
+idea: Nhiều phụ huynh không tự tin về tài chính; bất bình đẳng.
+idea: Thanh toán một chạm, "mua trước trả sau", vay tiêu dùng dễ dàng.
+idea: Nhận biết lừa đảo, lãi suất.
+idea: Phản biện chương trình quá tải → lồng ghép, dự án thực tế.
+thesis: "I strongly agree, because managing money is an essential life skill that many families cannot teach, and modern payment methods make debt easier than ever."
+plan: Mở bài | Paraphrase + đồng ý mạnh.
+plan: Thân bài 1 | Lý do.
+plan: Thân bài 2 | Phản biện + đáp lại.
+plan: Kết bài | Nhắc lại.
+para: Thân bài 1 | The main reason is that financial skills are essential for adult life. | Lý do đồng ý. | Ai cũng cần quản lý tiền; nhiều gia đình không dạy được; thanh toán số và vay dễ dàng; lừa đảo. | Ứng dụng "mua trước trả sau". | Chứng minh lập trường.
+para: Thân bài 2 | Some argue that the school curriculum is already too crowded. | Phản biện + đáp lại. | Chương trình quá tải, cha mẹ nên dạy; đáp lại: lồng ghép vào toán, dự án ngân sách; lợi ích lớn so với thời gian ít. | Bài toán về lãi suất thẻ tín dụng. | Củng cố lập trường.
+ans:
+Every adult has to pay rent, manage a salary and make decisions about borrowing, yet many young people leave school without ever having learned how to do these things. || Mọi người trưởng thành đều phải trả tiền thuê nhà, quản lý tiền lương và đưa ra quyết định về vay mượn, vậy mà nhiều người trẻ rời ghế nhà trường mà chưa từng học cách làm những việc này. || Mở bài nêu nghịch lý.
+{thesis}I strongly agree that schools should teach these skills, because managing money is an essential [[life skill]] that many families cannot teach, and modern payment methods make debt easier than ever. || Tôi hoàn toàn đồng ý rằng trường học nên dạy những kỹ năng này, vì quản lý tiền bạc là một kỹ năng sống thiết yếu mà nhiều gia đình không dạy được, và các phương thức thanh toán hiện đại khiến việc mắc nợ dễ dàng hơn bao giờ hết. || Thesis đồng ý mạnh + hai lý do.
+
+{topic}The main reason is that financial skills are essential for adult life. || Lý do chính là kỹ năng tài chính rất cần thiết cho cuộc sống trưởng thành. || Câu chủ đề.
+Knowing how to create a [[budget]], save regularly and compare prices can make the difference between financial security and constant stress. || Biết cách lập ngân sách, tiết kiệm đều đặn và so sánh giá có thể tạo nên khác biệt giữa sự an toàn tài chính và căng thẳng triền miên. || Lý do 1.
+Although some parents teach their children about money, many do not feel confident themselves, so leaving this to families means that children from less [[financially literate]] homes start adult life at a disadvantage. || Dù một số phụ huynh dạy con về tiền bạc, nhiều người bản thân cũng không tự tin, nên để việc này cho gia đình nghĩa là trẻ từ những gia đình ít hiểu biết tài chính sẽ bắt đầu cuộc sống trưởng thành trong thế bất lợi. || Lý do 2: công bằng.
+Moreover, money has become less visible: young people now pay with a tap on their phones and can use "[[buy now, pay later]]" apps with a single click, which makes it easy to overspend without noticing. || Hơn nữa, tiền đã trở nên "vô hình" hơn: người trẻ giờ thanh toán chỉ bằng một chạm trên điện thoại và có thể dùng ứng dụng "mua trước, trả sau" chỉ với một cú nhấp, khiến việc chi tiêu quá mức mà không nhận ra trở nên dễ dàng. || Lý do 3: bối cảnh hiện đại.
+Lessons on [[interest rates]] and common [[scams]] could protect students from serious financial mistakes. || Các bài học về lãi suất và các chiêu lừa đảo phổ biến có thể bảo vệ học sinh khỏi những sai lầm tài chính nghiêm trọng. || Lợi ích cụ thể.
+
+{topic}Some argue that the school [[curriculum]] is already too crowded and that money matters should be taught at home. || Một số người cho rằng chương trình học đã quá tải và các vấn đề tiền bạc nên được dạy ở nhà. || Câu chủ đề phản biện.
+However, financial education does not need to be a separate subject. || Tuy nhiên, giáo dục tài chính không nhất thiết phải là một môn học riêng. || Đáp lại.
+It can be included in mathematics, for example by calculating the real cost of a loan, or taught through practical projects in which students plan a monthly budget for an imaginary family. || Nó có thể được lồng ghép vào môn toán, chẳng hạn tính chi phí thực của một khoản vay, hoặc được dạy qua các dự án thực tế trong đó học sinh lập ngân sách hằng tháng cho một gia đình giả định. || Cách thực hiện.
+A small amount of class time could therefore bring benefits that last a lifetime. || Do đó, một lượng nhỏ thời gian trên lớp có thể mang lại lợi ích kéo dài cả đời. || Kết luận lập luận.
+
+{conclusion}[[In conclusion]], I firmly believe that schools should teach children how to save, budget and avoid debt. || Tóm lại, tôi tin chắc rằng trường học nên dạy trẻ em cách tiết kiệm, lập ngân sách và tránh nợ nần. || Nhắc lại lập trường.
+These skills are essential, not all families can provide them, and today's digital payments make good habits more important than ever, so including them in existing subjects is a [[practical]] and worthwhile solution. || Những kỹ năng này là thiết yếu, không phải gia đình nào cũng trang bị được, và thanh toán số ngày nay khiến thói quen tốt quan trọng hơn bao giờ hết, nên lồng ghép chúng vào các môn học hiện có là giải pháp thiết thực và đáng giá. || Tóm tắt lý do + giải pháp.
+parans: Mở bài: nghịch lý; thesis đồng ý mạnh với hai lý do.
+parans: Thân bài 1: ba lý do – kỹ năng thiết yếu, công bằng giữa các gia đình, tiền "vô hình" trong thanh toán số; lợi ích cụ thể về lãi suất và lừa đảo.
+parans: Thân bài 2: phản biện chương trình quá tải và đáp lại bằng cách lồng ghép vào toán và dự án thực tế.
+parans: Kết bài: nhắc lại lập trường và tóm tắt.
+why: Bài viết có lập trường mạnh và nhất quán, lý do gắn với bối cảnh hiện đại (thanh toán chạm, "mua trước trả sau"), và phản biện được đáp lại bằng giải pháp cụ thể, khả thi (lồng ghép vào toán). Không có số liệu bịa.
+gram: make the difference between X and Y | Tạo nên khác biệt giữa X và Y. | Good teachers can make the difference between passing and failing.
+gram: start adult life at a disadvantage | Bắt đầu trong thế bất lợi. | Children without books start school at a disadvantage.
+gram: does not need to be + N | Không nhất thiết phải là. | Exercise does not need to be expensive.
+alt: manage money => handle their finances
+alt: avoiding debt => staying out of debt
+alt: schools should teach => financial education should be part of the curriculum
+mis: Chỉ nói "money is important" mà không giải thích vì sao trường học nên dạy.
+mis: Viết "teach children manage money" – thiếu "how to".
+mis: Không trả lời phản biện về chương trình quá tải.
+prac: Tự viết (40 phút): "Some people think that schools should teach children how to cook healthy meals. To what extent do you agree or disagree?"
+
+### T2 t2-exams-vs-coursework
+topic: education
+qtype: discuss
+title: Final exams or continuous assessment?
+title_vi: Thi cuối kỳ hay đánh giá liên tục?
+q: Some people believe that final exams are the best way to assess students, while others think that students should be assessed continuously through coursework and projects. Discuss both views and give your own opinion.
+vi: Một số người tin rằng thi cuối kỳ là cách tốt nhất để đánh giá học sinh, trong khi những người khác cho rằng học sinh nên được đánh giá liên tục qua bài tập và dự án. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của bạn.
+ask: Dạng Discuss both views. Thi cuối kỳ: công bằng, khách quan, khó gian lận, đánh giá khả năng làm việc dưới áp lực. Đánh giá liên tục: phản ánh quá trình, giảm căng thẳng, đánh giá kỹ năng thực tế (nghiên cứu, làm nhóm). Ý kiến: kết hợp cả hai.
+idea: Thi: cùng đề, cùng điều kiện, chấm khách quan.
+idea: Thi: khó gian lận; có kỹ năng chịu áp lực.
+idea: Liên tục: một ngày tồi tệ không quyết định tất cả; giảm học tủ.
+idea: Liên tục: kỹ năng nghiên cứu, thuyết trình, làm nhóm.
+idea: Hạn chế liên tục: dễ nhờ người khác làm, AI.
+thesis: "In my view, neither method is sufficient on its own, and a combination of exams and continuous assessment gives the fairest picture of a student's ability."
+plan: Mở bài | Paraphrase + ý kiến kết hợp.
+plan: Thân bài 1 | Quan điểm thi cuối kỳ.
+plan: Thân bài 2 | Quan điểm đánh giá liên tục + ý kiến.
+plan: Kết bài | Tóm tắt.
+para: Thân bài 1 | Supporters of final exams argue that they are the most objective form of assessment. | Quan điểm 1. | Cùng điều kiện, khách quan; khó gian lận; kỹ năng chịu áp lực. | Bài làm ở nhà có thể do người khác hoặc AI viết. | Trình bày công bằng.
+para: Thân bài 2 | On the other hand, many educators prefer continuous assessment. | Quan điểm 2 + ý kiến. | Một ngày tồi tệ; khuyến khích học đều; kỹ năng thực tế; ý kiến kết hợp. | Học sinh giỏi bị ốm vào ngày thi. | Ý kiến có lý lẽ.
+ans:
+How students should be assessed is one of the most debated questions in education, since grades can affect university places and future careers. || Học sinh nên được đánh giá như thế nào là một trong những câu hỏi gây tranh luận nhất trong giáo dục, vì điểm số có thể ảnh hưởng đến cơ hội vào đại học và sự nghiệp tương lai. || Mở bài nêu tầm quan trọng.
+{thesis}In my view, neither method is sufficient on its own, and a combination of exams and [[continuous assessment]] gives the fairest picture of a student's ability. || Theo tôi, không phương pháp nào là đủ nếu đứng riêng, và sự kết hợp giữa thi cử và đánh giá liên tục mang lại bức tranh công bằng nhất về năng lực của học sinh. || Thesis kết hợp.
+
+{topic}Supporters of final exams argue that they are the most [[objective]] form of assessment. || Những người ủng hộ thi cuối kỳ cho rằng đó là hình thức đánh giá khách quan nhất. || Câu chủ đề quan điểm 1.
+All students answer the same questions under the same conditions and within the same time limit, and their papers can be marked anonymously, which reduces the risk of [[bias]]. || Mọi học sinh trả lời cùng một đề, trong cùng điều kiện và cùng giới hạn thời gian, và bài làm có thể được chấm ẩn danh, điều giảm nguy cơ thiên vị. || Lý do 1: công bằng.
+Exams are also harder to cheat in, whereas coursework done at home may be completed with help from parents, tutors or even AI tools. || Thi cử cũng khó gian lận hơn, trong khi bài tập làm ở nhà có thể được hoàn thành với sự giúp đỡ của cha mẹ, gia sư hay thậm chí các công cụ AI. || Lý do 2: chống gian lận.
+In addition, working under [[time pressure]] is a skill that many jobs require. || Ngoài ra, làm việc dưới áp lực thời gian là một kỹ năng mà nhiều công việc đòi hỏi. || Lý do 3.
+
+{topic}On the other hand, many educators prefer continuous assessment through projects and coursework. || Mặt khác, nhiều nhà giáo dục ưa chuộng đánh giá liên tục thông qua dự án và bài tập. || Câu chủ đề quan điểm 2.
+They point out that a single exam can be unfair, because a capable student who is ill or anxious on the day may perform far below their true level. || Họ chỉ ra rằng một kỳ thi duy nhất có thể bất công, vì một học sinh giỏi bị ốm hoặc lo lắng vào ngày thi có thể làm bài kém xa trình độ thực sự. || Lý do 1.
+Regular assessment also encourages students to study steadily throughout the year instead of [[cramming]] at the last minute and forgetting everything soon afterwards. || Đánh giá thường xuyên cũng khuyến khích học sinh học đều đặn suốt năm thay vì "nhồi nhét" vào phút chót rồi nhanh chóng quên hết. || Lý do 2.
+Furthermore, projects can measure skills that exams cannot, such as research, teamwork and [[presentation skills]]. || Hơn nữa, dự án có thể đo lường những kỹ năng mà thi cử không làm được, như nghiên cứu, làm việc nhóm và kỹ năng thuyết trình. || Lý do 3.
+I believe the best system uses both: exams to check individual knowledge in fair conditions, and supervised projects to assess practical skills and effort over time. || Tôi tin rằng hệ thống tốt nhất sử dụng cả hai: thi cử để kiểm tra kiến thức cá nhân trong điều kiện công bằng, và dự án có giám sát để đánh giá kỹ năng thực tế và nỗ lực theo thời gian. || Ý kiến cá nhân.
+
+{conclusion}[[In conclusion]], final exams offer objectivity and are difficult to cheat in, while continuous assessment reduces the impact of a single bad day and rewards a wider range of skills. || Tóm lại, thi cuối kỳ mang lại tính khách quan và khó gian lận, trong khi đánh giá liên tục giảm tác động của một ngày tồi tệ và ghi nhận nhiều loại kỹ năng hơn. || Tóm tắt hai quan điểm.
+A balanced combination of the two is therefore the fairest and most [[reliable]] way to judge what students can really do. || Vì vậy sự kết hợp cân bằng giữa hai phương pháp là cách công bằng và đáng tin cậy nhất để đánh giá học sinh thực sự có thể làm gì. || Ý kiến cuối.
+parans: Mở bài: tầm quan trọng của đánh giá; thesis kết hợp.
+parans: Thân bài 1: quan điểm thi cuối kỳ – công bằng và chấm ẩn danh, khó gian lận, kỹ năng làm việc dưới áp lực.
+parans: Thân bài 2: quan điểm đánh giá liên tục – tránh bất công của một ngày thi, học đều, kỹ năng thực tế; ý kiến kết hợp với phân vai rõ.
+parans: Kết bài: tóm tắt và khẳng định sự kết hợp.
+why: Bài viết trình bày công bằng cả hai quan điểm với ba lý do mỗi bên, nhắc đến bối cảnh hiện đại (AI trong bài tập ở nhà), và ý kiến kết hợp có phân vai cụ thể – không chỉ "cả hai đều tốt". Không có số liệu bịa.
+gram: neither method is sufficient on its own | Không phương pháp nào đủ khi đứng riêng. | Neither diet nor exercise is enough on its own.
+gram: are harder to cheat in | Tính từ + to V + giới từ. | The test is harder to prepare for.
+gram: perform far below their true level | Làm kém xa trình độ thật. | Nervous players often perform below their true level.
+alt: assess => evaluate / test
+alt: final exams => end-of-year examinations
+alt: coursework and projects => assignments
+mis: Chỉ trình bày một quan điểm.
+mis: Viết "continuous assessments" khi nói về phương pháp chung – thường dùng số ít không đếm được.
+mis: Không nêu ý kiến cá nhân.
+prac: Tự viết (40 phút): "Some people believe that job interviews are the best way to choose employees, while others think practical tests are better. Discuss both views and give your own opinion."
+
+### T2 t2-ai-homework
+topic: ai
+qtype: advdis
+title: Students using AI chatbots for homework
+title_vi: Học sinh dùng chatbot AI để làm bài tập
+q: More and more students are using artificial intelligence chatbots to help them with their homework. Do the advantages of this development outweigh the disadvantages?
+vi: Ngày càng nhiều học sinh sử dụng chatbot trí tuệ nhân tạo để hỗ trợ làm bài tập về nhà. Ưu điểm của xu hướng này có lớn hơn nhược điểm không?
+ask: Dạng Advantages/Disadvantages. Ưu: giải thích cá nhân hóa, sẵn có 24/7, hỗ trợ học sinh không có gia sư, phản hồi tức thì. Nhược: gian lận, phụ thuộc, không phát triển tư duy, thông tin sai. Lập trường: có thể lớn hơn ưu điểm NẾU dùng như gia sư, không phải để làm hộ; cần trường học hướng dẫn.
+idea: Ưu: giải thích từng bước, theo tốc độ của học sinh.
+idea: Ưu: công bằng hơn cho học sinh không thể thuê gia sư.
+idea: Nhược: chép câu trả lời, không học được gì.
+idea: Nhược: AI đôi khi đưa thông tin sai nhưng nghe rất thuyết phục.
+idea: Nhược: kém kỹ năng viết, tư duy phản biện.
+thesis: "I believe the advantages can outweigh the disadvantages, but only if students use AI as a tutor that explains rather than as a tool that does the work for them."
+plan: Mở bài | Paraphrase + lập trường có điều kiện.
+plan: Thân bài 1 | Ưu điểm.
+plan: Thân bài 2 | Nhược điểm + điều kiện.
+plan: Kết bài | Khẳng định.
+para: Thân bài 1 | Used well, AI chatbots can be powerful learning tools. | Ưu điểm. | Giải thích cá nhân hóa, theo tốc độ; sẵn có mọi lúc; công bằng cho học sinh không có gia sư. | Học sinh hỏi lại một khái niệm toán nhiều lần không ngại. | Thừa nhận lợi ích.
+para: Thân bài 2 | However, the same tools can easily undermine learning. | Nhược điểm + điều kiện. | Chép bài, không tư duy; thông tin sai; mất kỹ năng viết; trường học cần dạy cách dùng và thay đổi cách ra bài. | Bài luận do AI viết nộp như bài của mình. | Đánh giá có điều kiện.
+ans:
+Within a few years, AI chatbots that can explain concepts, solve problems and write essays in seconds have become a familiar part of many students' evenings. || Chỉ trong vài năm, những chatbot AI có thể giải thích khái niệm, giải bài tập và viết bài luận trong vài giây đã trở thành một phần quen thuộc trong buổi tối của nhiều học sinh. || Mở bài nêu bối cảnh.
+{thesis}I believe the advantages can outweigh the disadvantages, but only if students use AI as a tutor that explains rather than as a tool that does the work for them. || Tôi tin rằng ưu điểm có thể lớn hơn nhược điểm, nhưng chỉ khi học sinh dùng AI như một gia sư giải thích thay vì một công cụ làm bài hộ. || Thesis: lập trường có điều kiện.
+
+{topic}Used well, AI chatbots can be powerful learning tools. || Nếu được dùng đúng cách, chatbot AI có thể là công cụ học tập mạnh mẽ. || Câu chủ đề ưu điểm.
+A student who does not understand a maths concept can ask for a step-by-step explanation, then ask again in simpler words as many times as necessary, without feeling embarrassed in front of classmates. || Một học sinh không hiểu một khái niệm toán có thể yêu cầu giải thích từng bước, rồi hỏi lại bằng lời đơn giản hơn bao nhiêu lần tùy ý mà không ngại ngùng trước bạn bè. || Ưu điểm 1: cá nhân hóa.
+This kind of [[personalised]] support is available at any time of day, which is especially valuable for students whose families cannot afford private tutors. || Kiểu hỗ trợ cá nhân hóa này có sẵn vào bất kỳ thời điểm nào trong ngày, điều đặc biệt quý giá với những học sinh có gia đình không đủ khả năng thuê gia sư riêng. || Ưu điểm 2: công bằng.
+Chatbots can also give [[instant feedback]] on a draft essay, helping students to spot weaknesses before they submit their work. || Chatbot cũng có thể đưa ra phản hồi tức thì cho một bản nháp bài luận, giúp học sinh phát hiện điểm yếu trước khi nộp bài. || Ưu điểm 3: phản hồi.
+
+{topic}However, the same tools can easily [[undermine]] learning. || Tuy nhiên, chính những công cụ này có thể dễ dàng làm suy yếu việc học. || Câu chủ đề nhược điểm.
+If a student simply copies an AI-generated answer, the homework is done but nothing has been learned, and submitting it as one's own work is a form of [[academic dishonesty]]. || Nếu học sinh chỉ chép một câu trả lời do AI tạo ra, bài tập thì xong nhưng chẳng học được gì, và nộp nó như bài của mình là một hình thức gian lận học thuật. || Nhược điểm 1: gian lận.
+Over time, relying on AI to write essays may weaken students' writing and [[critical thinking]] skills, which are developed precisely through the struggle of organising one's own ideas. || Theo thời gian, việc dựa vào AI để viết bài luận có thể làm suy yếu kỹ năng viết và tư duy phản biện của học sinh, vốn được phát triển chính nhờ quá trình vật lộn sắp xếp ý tưởng của bản thân. || Nhược điểm 2: kỹ năng.
+Chatbots can also produce answers that sound convincing but are [[factually]] wrong, and young users may not notice. || Chatbot cũng có thể đưa ra câu trả lời nghe rất thuyết phục nhưng sai về mặt thông tin, và người dùng trẻ có thể không nhận ra. || Nhược điểm 3: thông tin sai.
+For these reasons, schools need to teach students how to use AI responsibly and design tasks, such as in-class writing and oral presentations, that cannot simply be completed by a machine. || Vì những lý do này, nhà trường cần dạy học sinh cách dùng AI có trách nhiệm và thiết kế các nhiệm vụ, như viết bài trên lớp và thuyết trình, mà máy móc không thể đơn giản làm thay. || Điều kiện.
+
+{conclusion}[[In conclusion]], AI chatbots can provide personalised explanations and feedback that make learning more accessible, but they also make cheating easy and may weaken essential skills. || Tóm lại, chatbot AI có thể mang lại sự giải thích và phản hồi cá nhân hóa giúp việc học dễ tiếp cận hơn, nhưng chúng cũng khiến gian lận trở nên dễ dàng và có thể làm suy yếu các kỹ năng thiết yếu. || Tóm tắt hai mặt.
+The benefits will only outweigh the drawbacks if schools actively guide students to use AI as a learning partner rather than a [[shortcut]]. || Lợi ích sẽ chỉ lớn hơn tác hại nếu nhà trường tích cực hướng dẫn học sinh dùng AI như một người bạn học chứ không phải một lối tắt. || Khẳng định điều kiện.
+parans: Mở bài: bối cảnh AI trong việc học; thesis nêu ưu điểm có thể lớn hơn với điều kiện rõ ràng.
+parans: Thân bài 1: ba ưu điểm – giải thích cá nhân hóa, công bằng cho học sinh không có gia sư, phản hồi tức thì.
+parans: Thân bài 2: ba nhược điểm – gian lận học thuật, suy giảm kỹ năng viết và tư duy, thông tin sai; điều kiện nhà trường cần làm.
+parans: Kết bài: tóm tắt và khẳng định điều kiện.
+why: Bài viết đưa ra lập trường có điều kiện rõ ràng (gia sư vs làm hộ) – phù hợp với một chủ đề mới, đa chiều. Lập luận về kỹ năng ("developed precisely through the struggle") có chiều sâu. Không có số liệu bịa; nhận định về AI dùng "can", "may".
+gram: Used well, S + can + V | Mệnh đề phân từ quá khứ chỉ điều kiện. | Used carefully, social media can be helpful.
+gram: as many times as necessary | Bao nhiêu lần tùy cần. | You can retake the quiz as many times as necessary.
+gram: tasks that cannot simply be completed by + N | Mệnh đề quan hệ bị động. | questions that cannot simply be answered by searching online
+alt: artificial intelligence chatbots => AI assistants
+alt: help them with their homework => support their studies
+alt: outweigh => are greater than
+mis: Lập trường không rõ ràng ("there are both advantages and disadvantages").
+mis: Khẳng định "AI is always wrong" hoặc "AI is always right".
+mis: Viết "a homework" – "homework" không đếm được.
+prac: Tự viết (40 phút): "More and more people are using AI apps to learn foreign languages instead of attending classes. Do the advantages of this development outweigh the disadvantages?"

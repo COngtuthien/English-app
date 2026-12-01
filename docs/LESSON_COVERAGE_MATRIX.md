@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T16:27:32 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T16:31:10 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -51,8 +51,8 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Objects & possessions | speaking | 4 | 4 | 0 | 0 | 0 | 8 | speaking |
 | Experiences & events | speaking | 0 | 12 | 0 | 0 | 0 | 12 | speaking |
 | Media & news | both | 0 | 2 | 3 | 1 | 4 | 10 | broad |
-| Education | writing | 0 | 1 | 7 | 4 | 5 | 17 | broad |
-| Artificial intelligence | writing | 0 | 0 | 5 | 0 | 4 | 9 | broad |
+| Education | writing | 0 | 1 | 7 | 4 | 7 | 19 | broad |
+| Artificial intelligence | writing | 0 | 0 | 5 | 0 | 5 | 10 | broad |
 | Climate change | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Health | both | 0 | 1 | 7 | 2 | 6 | 16 | broad |
 | Employment | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
@@ -69,8 +69,8 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Children | writing | 0 | 1 | 4 | 1 | 2 | 8 | broad |
 | Science | both | 0 | 0 | 3 | 1 | 2 | 6 | broad |
 | Energy | writing | 0 | 0 | 2 | 3 | 0 | 5 | mixed |
-| Equality | writing | 0 | 0 | 4 | 1 | 2 | 7 | broad |
-| Social development | writing | 0 | 2 | 0 | 1 | 2 | 5 | mixed |
+| Equality | writing | 0 | 0 | 4 | 1 | 3 | 8 | broad |
+| Social development | writing | 0 | 2 | 0 | 1 | 4 | 7 | broad |
 | Consumerism | writing | 0 | 1 | 4 | 1 | 2 | 8 | broad |
 | Migration | writing | 0 | 1 | 2 | 2 | 5 | 10 | broad |
 | Public policy | writing | 0 | 1 | 0 | 1 | 7 | 9 | broad |
@@ -91,14 +91,14 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 
 ## Task 2 essay types
 
-* advdis: 12
+* advdis: 13
 * cause: 11
-* discuss: 18
+* discuss: 19
 * mixed: 2
-* opinion: 19
+* opinion: 21
 * posneg: 11
-* problem: 9
-* twopart: 9
+* problem: 10
+* twopart: 10
 
 ## Part 3 question types
 
