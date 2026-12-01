@@ -51,7 +51,7 @@ class _BootstrapAppState extends State<BootstrapApp> {
       // Speaking & Writing lessons: import bundled content packs into lessons.db when they are new
       // or updated (first launch after install/upgrade). User progress is not touched.
       final packsDir = Directory(p.join((await getApplicationSupportDirectory()).path, 'content_packs'));
-      await ContentSync(db.db, importedDir: packsDir).syncBundled();
+      await _syncLessons(db, packsDir);
       // keep the splash visible briefly so it does not flash
       final elapsed = DateTime.now().difference(started);
       if (elapsed < const Duration(milliseconds: 700)) {
@@ -64,6 +64,23 @@ class _BootstrapAppState extends State<BootstrapApp> {
       });
     } catch (e) {
       setState(() => _error = e);
+    }
+  }
+
+  /// Imports bundled lesson packs. Lesson content is rebuildable, so it must never keep the app (and the
+  /// vocabulary features) from starting: if lessons.db is unusable it is rebuilt once, and if that fails too the
+  /// app starts anyway and the import is retried on the next launch.
+  Future<void> _syncLessons(AppDatabase db, Directory packsDir) async {
+    try {
+      await ContentSync(db.db, importedDir: packsDir).syncBundled();
+    } catch (e) {
+      debugPrint('lesson import failed, rebuilding lessons.db: $e');
+      try {
+        await db.resetLessons();
+        await ContentSync(db.db, importedDir: packsDir).syncBundled();
+      } catch (e2) {
+        debugPrint('lesson import failed again: $e2');
+      }
     }
   }
 

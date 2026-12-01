@@ -55,6 +55,55 @@ void main() {
     expect(ids.toSet().length, ids.length, reason: 'lesson ids are unique');
   });
 
+  group('start-up recovery of lesson content', () {
+    test('an unreadable lessons.db is replaced and re-imported; user data is untouched', () async {
+      final lessonsPath = t.db.lessonsPath!;
+      final userPath = t.db.userPath;
+      final contentPath = t.db.contentPath;
+      final l = (await repo.lessons(const LessonFilter(), limit: 1)).single;
+      await repo.toggleBookmark(l.id);
+      await t.db.close();
+      await File(lessonsPath).writeAsBytes(List<int>.generate(8192, (i) => (i * 37) % 251)); // garbage
+      final db2 = await AppDatabase.open(
+        contentPath: contentPath,
+        userPath: userPath,
+        lessonsPath: lessonsPath,
+        factory: databaseFactoryFfiNoIsolate,
+      );
+      try {
+        final rep = await ContentSync(db2.db, loadAsset: _asset).syncBundled();
+        expect(rep.rebuilt, isTrue);
+        expect(rep.failed, isEmpty);
+        final repo2 = LessonRepository(db2.db, SrsScheduler(enableFuzzing: false));
+        final total = (await repo2.kindCounts()).values.fold<int>(0, (a, b) => a + b);
+        final expected = (_manifest()['packs'] as List).fold<int>(0, (a, e) => a + (e['lessons'] as int));
+        expect(total, expected);
+        expect((await repo2.lessons(const LessonFilter(bookmarkedOnly: true))).single.id, l.id, reason: 'bookmark kept');
+      } finally {
+        await db2.close();
+      }
+      t = await TestDb.open(withLessons: true); // for tearDown
+    });
+
+    test('a bundled pack that fails validation does not stop the other packs', () async {
+      final m = _manifest();
+      final packs = (m['packs'] as List).cast<Map<String, dynamic>>();
+      final broken = packs.first['file'] as String;
+      await t.db.resetLessons();
+      final rep = await ContentSync(
+        t.db.db,
+        loadAsset: (path) async {
+          final s = await _asset(path);
+          return path == broken ? s.replaceFirst('"lessons":[', '"lessons":[{"id":"x"},') : s; // checksum mismatch
+        },
+      ).syncBundled();
+      expect(rep.failed.keys, [packs.first['id']]);
+      expect(rep.imported.length, packs.length - 1);
+      final again = await ContentSync(t.db.db, loadAsset: _asset).syncBundled();
+      expect(again.imported.single.packId, packs.first['id'], reason: 'retried on the next launch');
+    });
+  });
+
   group('history of lessons removed in a content update', () {
     const retiredId = 'p1-clothes-comfort-01'; // shipped in RC2, replaced in RC3
     const unknownId = 'p1-never-known-99'; // removed id with no registry entry

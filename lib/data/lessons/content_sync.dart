@@ -13,7 +13,11 @@ Map<String, dynamic> _decode(String s) => jsonDecode(s) as Map<String, dynamic>;
 class SyncReport {
   final bool rebuilt;
   final List<ImportResult> imported;
-  const SyncReport(this.rebuilt, this.imported);
+
+  /// Bundled packs that could not be imported (id → reason). The app still starts; a failed pack is retried on
+  /// the next launch because its version was not recorded.
+  final Map<String, String> failed;
+  const SyncReport(this.rebuilt, this.imported, [this.failed = const {}]);
 }
 
 /// Keeps lessons.db in step with the packs bundled in the APK and the packs the user imported.
@@ -33,13 +37,20 @@ class ContentSync {
     final manifest = _decode(await loadAsset('assets/content/manifest.json'));
     final installed = await store.installedVersions();
     final results = <ImportResult>[];
+    final failed = <String, String>{};
     for (final m in (manifest['packs'] as List).cast<Map<String, dynamic>>()) {
       final id = m['id'] as String;
       final version = m['version'] as int;
       if (!rebuilt && installed[id] != null && installed[id]! >= version) continue;
-      final text = await loadAsset(m['file'] as String);
-      final pack = text.length > 200000 ? await compute(_decode, text) : _decode(text);
-      results.add(await store.importPack(pack, origin: 'bundled', force: true));
+      // One broken pack must not stop the others (or the app) from loading; each import is atomic, so a failed
+      // pack leaves its previous version in place.
+      try {
+        final text = await loadAsset(m['file'] as String);
+        final pack = text.length > 200000 ? await compute(_decode, text) : _decode(text);
+        results.add(await store.importPack(pack, origin: 'bundled', force: true));
+      } catch (e) {
+        failed[id] = '$e';
+      }
     }
     if (rebuilt && importedDir != null && importedDir!.existsSync()) {
       for (final f in importedDir!.listSync().whereType<File>().where((f) => f.path.endsWith('.json'))) {
@@ -50,7 +61,7 @@ class ContentSync {
         }
       }
     }
-    return SyncReport(rebuilt, results);
+    return SyncReport(rebuilt, results, failed);
   }
 
   /// Imports a pack file chosen by the user. The file is validated first; the import is atomic.

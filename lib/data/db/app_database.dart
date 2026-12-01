@@ -23,8 +23,9 @@ class AppDatabase {
   final String userPath;
 
   final bool hasLessons;
+  final String? lessonsPath;
 
-  AppDatabase._(this.db, this.contentPath, this.userPath, {this.hasLessons = false});
+  AppDatabase._(this.db, this.contentPath, this.userPath, {this.lessonsPath}) : hasLessons = lessonsPath != null;
 
   static Future<AppDatabase> openForApp() async {
     final dir = await getDatabasesPath();
@@ -117,9 +118,50 @@ class AppDatabase {
     }
     // Lesson content (Speaking & Writing) – a separate, rebuildable database (see LessonStore).
     if (lessonsPath != null && !names.contains('l')) {
-      await db.execute('ATTACH DATABASE ? AS l', [lessonsPath]);
+      if (!await _attachLessons(db, lessonsPath)) {
+        // lessons.db only holds bundled/imported content (user progress lives in user.db), so an unreadable
+        // file is replaced by an empty one and ContentSync re-imports the packs. Never blocks start-up.
+        await deleteLessonFiles(lessonsPath);
+        await db.execute('ATTACH DATABASE ? AS l', [lessonsPath]);
+      }
     }
-    return AppDatabase._(db, contentPath, userPath, hasLessons: lessonsPath != null);
+    return AppDatabase._(db, contentPath, userPath, lessonsPath: lessonsPath);
+  }
+
+  /// Attaches lessons.db as `l` and checks that it can be read. Returns false (and leaves nothing attached)
+  /// when the file is not a usable SQLite database.
+  static Future<bool> _attachLessons(Database db, String lessonsPath) async {
+    try {
+      await db.execute('ATTACH DATABASE ? AS l', [lessonsPath]);
+    } catch (_) {
+      return false;
+    }
+    try {
+      await db.rawQuery('SELECT COUNT(*) FROM l.sqlite_master');
+      return true;
+    } catch (_) {
+      try {
+        await db.execute('DETACH DATABASE l');
+      } catch (_) {}
+      return false;
+    }
+  }
+
+  /// Replaces lessons.db with an empty file (content only; user progress is in user.db). Callers re-import packs.
+  Future<void> resetLessons() async {
+    final path = lessonsPath;
+    if (path == null) return;
+    await db.execute('DETACH DATABASE l');
+    await deleteLessonFiles(path);
+    await db.execute('ATTACH DATABASE ? AS l', [path]);
+  }
+
+  /// Deletes lessons.db and its journal files (rebuildable content only).
+  static Future<void> deleteLessonFiles(String lessonsPath) async {
+    for (final suffix in ['', '-journal', '-wal', '-shm']) {
+      final f = File('$lessonsPath$suffix');
+      if (await f.exists()) await f.delete();
+    }
   }
 
   Future<void> close() => db.close();
