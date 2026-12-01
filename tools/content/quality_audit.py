@@ -62,7 +62,10 @@ def audit(lessons, lex, strip_marks, words):
     # 1. near-duplicate questions within a kind
     by_kind = defaultdict(list)
     for L in lessons:
-        by_kind[L["kind"]].append((L["id"], content_tokens(L.get("q", "")), L.get("topic")))
+        q = L.get("q", "")
+        if L["kind"] == "T1":  # ignore the standard IELTS instruction shared by every Task 1 prompt
+            q = re.split(r"Summari[sz]e the information", q)[0]
+        by_kind[L["kind"]].append((L["id"], content_tokens(q), L.get("topic")))
     for kind, items in by_kind.items():
         for i in range(len(items)):
             for j in range(i + 1, len(items)):
