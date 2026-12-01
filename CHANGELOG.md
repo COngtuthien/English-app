@@ -4,7 +4,23 @@ All Android APKs are signed with the same release key
 (certificate SHA-256 `e7f0e58a4854d365fecf97fff7d82bfaee4739a0b8d6a6ac466e440ebccdc2b2`),
 so every version installs as an update over the previous one and keeps learning progress.
 
-## [Unreleased] – 1.1.0 RC2 · versionCode 8 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+## [Unreleased] – 1.1.0 RC3 · versionCode 9 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+### Added
+- Content targets reached: Speaking Part 1 **250**, Part 2 **100** (+44), Part 3 **150**; Writing Task 1 **60**
+  (+18), Task 2 **120** (+53) – **680** lessons (RC2: 565). New lessons focus on the topics that were thin in RC2:
+  social development, migration, public policy, agriculture, advertising; plus employment, health, crime, culture,
+  family and reading essays. Lexicon 2,448 entries (812 linked to the vocabulary database); collocations on 539
+  entries (RC2: 358).
+- `build_content.py --missing` also lists review warnings and unused lexicon entries.
+- Test: lessons.db built from the bundled packs must reach the per-module targets with unique lesson ids.
+### Changed
+- Nine Part 2 model answers no longer open with "I'd like to …" (4 of them forecast cards; questions and sources
+  unchanged). Part 1 `p1-clothes-comfort-01` (same idea as the comfortable-shoes question) replaced by
+  `p1-clothes-weekdays-01`.
+- Pack versions: speaking-core 8, writing-core 7, forecast-2026-q4 7 (re-imported on upgrade; progress untouched).
+- No app code changes since RC2.
+
+## 1.1.0 RC2 · versionCode 8 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
 ### Added
 - Content: Speaking Part 1 **250** (+46), Part 2 **56** (+29), Part 3 **150** (+121); Writing Task 1 **42** (+26),
   Task 2 **67** (+54) – 565 lessons in total (289 in the testing build). Lexicon 1,983 entries (676 linked to the
