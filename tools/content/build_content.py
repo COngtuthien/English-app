@@ -616,6 +616,14 @@ def main():
     lex = load_lexicon(errors)
     lessons = load_lessons(errors)
     complete, problems, used = validate(lessons, lex, topics, sources, periods)
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import quality_audit
+
+    blocking, warnings, qstats = quality_audit.audit(lessons, lex, strip_marks, words)
+    for lid, msgs in blocking.items():
+        problems.setdefault(lid, []).extend(msgs)
+    complete = [L for L in complete if L["id"] not in blocking]
+    used = Counter(k for L in complete for k in set(L["kw"]))
     linked = link_vocab(lex)
     if args.missing:
         for k, ids in sorted(MISSING.items()):
@@ -667,6 +675,12 @@ def main():
     (ROOT / "release" / "content").mkdir(parents=True, exist_ok=True)
     (ROOT / "release" / "content" / "content_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     write_markdown_report(report, targets, sources, periods, forecast)
+    report["quality_warnings"] = len(warnings)
+    report["quality_stats"] = dict(qstats)
+    (ROOT / "release" / "content" / "content_report.json").write_text(json.dumps(dict(report, warnings=warnings), ensure_ascii=False, indent=1), encoding="utf-8")
+    quality_audit.write_docs(ROOT, report, complete, lessons, warnings, qstats, targets, problems, topics)
+    if not args.quiet:
+        print(f"Quality warnings: {len(warnings)} {dict(qstats)}")
 
     fatal = bool(errors) or (problems and not args.allow_incomplete)
     if args.check:
