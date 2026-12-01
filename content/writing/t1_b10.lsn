@@ -1,0 +1,326 @@
+### T1 t1-bar-unpaid-housework
+topic: equality
+qtype: bar
+title: Unpaid housework by men and women in five countries
+title_vi: Thời gian làm việc nhà không lương của nam và nữ ở năm quốc gia
+q: The bar chart below shows the average number of hours per week that men and women spend on unpaid housework in five countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ cột dưới đây cho thấy số giờ trung bình mỗi tuần mà nam giới và nữ giới dành cho việc nhà không lương ở năm quốc gia. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"bar","title":"Unpaid housework (hours per week)","unit":" hours","yLabel":"hours per week",
+ "categories":["Country A","Country B","Country C","Country D","Country E"],
+ "series":[
+  {"name":"Women","values":[28,24,20,16,12]},
+  {"name":"Men","values":[8,10,12,10,9]}]}
+ask: Biểu đồ cột nhóm: năm nước × hai giới. Đặc điểm: (1) phụ nữ luôn làm nhiều hơn nam ở mọi nước; (2) số giờ của phụ nữ giảm dần từ A đến E, của nam khá đồng đều; (3) khoảng cách lớn nhất ở A, nhỏ nhất ở E.
+feat: Phụ nữ: 28 giờ (A) giảm dần đến 12 giờ (E).
+feat: Nam: 8–12 giờ, cao nhất ở C.
+compare: Khoảng cách: 20 giờ ở A, chỉ 3 giờ ở E.
+compare: Ở A, phụ nữ làm gấp ba lần rưỡi nam.
+overview: Overview: phụ nữ làm việc nhà nhiều hơn nam ở mọi nước; số giờ của phụ nữ khác nhau nhiều giữa các nước, của nam thì tương đối giống nhau; khoảng cách lớn nhất ở A, nhỏ nhất ở E.
+omit: Không giải thích nguyên nhân văn hóa.
+plan: Mở bài + Overview | Paraphrase; phụ nữ luôn nhiều hơn; khoảng cách thu hẹp từ A đến E.
+plan: Thân bài 1 | Số giờ của phụ nữ và nam giới.
+plan: Thân bài 2 | Khoảng cách giữa hai giới.
+derived: 20 = khoảng cách ở Country A (28 − 8)
+derived: 3 = khoảng cách ở Country E (12 − 9)
+ans:
+The bar chart compares the average number of hours that men and women spend on unpaid housework each week in five countries. || Biểu đồ cột so sánh số giờ trung bình mỗi tuần mà nam và nữ dành cho việc nhà không lương ở năm quốc gia. || Mở bài paraphrase.
+{overview}Overall, women did more housework than men in every country, but while the figures for women varied widely, those for men were [[fairly similar]], so the [[gender gap]] was largest in Country A and smallest in Country E. || Nhìn chung, phụ nữ làm việc nhà nhiều hơn nam giới ở mọi quốc gia, nhưng trong khi số liệu của phụ nữ chênh lệch nhiều thì số liệu của nam giới khá tương đồng, nên khoảng cách giới lớn nhất ở Country A và nhỏ nhất ở Country E. || Overview ba ý.
+
+{topic}Women in Country A spent the most time on housework, at 28 hours per week, and the figure [[declined]] steadily across the other countries to 24, 20 and 16 hours, reaching a low of 12 hours in Country E. || Phụ nữ ở Country A dành nhiều thời gian nhất cho việc nhà, 28 giờ mỗi tuần, và con số giảm dần ở các nước còn lại xuống 24, 20 và 16 giờ, đạt mức thấp nhất 12 giờ ở Country E. || Số liệu của phụ nữ.
+Men's contribution, [[by contrast]], ranged only from 8 to 12 hours, with men in Country C doing the most and those in Country A doing the least. || Ngược lại, đóng góp của nam giới chỉ dao động từ 8 đến 12 giờ, trong đó nam giới ở Country C làm nhiều nhất và ở Country A làm ít nhất. || Số liệu của nam giới.
+
+{topic}As a result, the difference between the sexes varied considerably. || Do đó, chênh lệch giữa hai giới khác nhau đáng kể. || Câu chủ đề – khoảng cách.
+In Country A, women did 20 hours more than men, or three and a half times as much. || Ở Country A, phụ nữ làm nhiều hơn nam giới 20 giờ, tức gấp ba lần rưỡi. || Khoảng cách lớn nhất – số đã khai báo.
+[[At the other end of the scale]], the gap in Country E was only 3 hours, since men there spent 9 hours on housework compared with 12 hours for women. || Ở thái cực kia, khoảng cách ở Country E chỉ 3 giờ, vì nam giới ở đó dành 9 giờ cho việc nhà so với 12 giờ của phụ nữ. || Khoảng cách nhỏ nhất – số đã khai báo.
+In Country C, the [[distribution]] of housework was also relatively balanced, with women doing 20 hours and men 12. || Ở Country C, sự phân chia việc nhà cũng tương đối cân bằng, với phụ nữ làm 20 giờ và nam giới 12 giờ. || Chi tiết bổ sung.
+parans: Mở bài + overview: paraphrase; overview nêu phụ nữ luôn làm nhiều hơn, số liệu của nam đồng đều và nơi khoảng cách lớn nhất/nhỏ nhất.
+parans: Thân bài 1: so sánh theo giới – phụ nữ (giảm dần từ A đến E) và nam giới (dao động hẹp).
+parans: Thân bài 2: phân tích khoảng cách – lớn nhất ở A, nhỏ nhất ở E, C tương đối cân bằng.
+why: Bài viết không mô tả từng nước mà tách thành hai lớp phân tích: theo giới và theo khoảng cách – cách tổ chức thông minh cho biểu đồ cột nhóm. Các khoảng cách (20 và 3 giờ) được khai báo là số suy ra; không giải thích nguyên nhân.
+gram: reaching a low of + số | Đạt mức thấp nhất. | Sales fell, reaching a low of 20 in May.
+gram: three and a half times as much | So sánh bội số. | She earns twice as much as her brother.
+gram: At the other end of the scale, ... | Ở thái cực kia. | At the other end of the scale, only 5% used trains.
+alt: unpaid housework => domestic work / household chores
+alt: varied widely => differed considerably
+alt: gap => difference
+mis: Viết "women spend more 20 hours" – đúng là "20 hours more".
+mis: Mô tả lần lượt từng nước.
+mis: Giải thích "because of traditional culture" – không có trong biểu đồ.
+prac: Tự viết (20 phút): biểu đồ cột về thời gian chăm sóc con cái của cha và mẹ ở năm quốc gia – phân tích theo hai lớp.
+
+### T1 t1-line-ageing-population
+topic: generations
+qtype: line
+title: Population aged 65 and over in three countries (1990–2050)
+title_vi: Tỷ lệ dân số từ 65 tuổi trở lên ở ba quốc gia (1990–2050)
+q: The line graph below shows the percentage of the population aged 65 and over in three countries from 1990 to 2020, with projections to 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ đường dưới đây cho thấy tỷ lệ phần trăm dân số từ 65 tuổi trở lên ở ba quốc gia từ năm 1990 đến 2020, kèm dự báo đến năm 2050. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"line","title":"Population aged 65 and over (%) – 2030 to 2050 projected","unit":"%","yLabel":"% of population",
+ "x":[1990,2000,2010,2020,2030,2040,2050],
+ "series":[
+  {"name":"Country A","values":[12,14,17,21,25,28,30]},
+  {"name":"Country B","values":[5,6,7,9,13,18,24]},
+  {"name":"Country C","values":[8,9,10,11,12,13,14]}]}
+ask: Biểu đồ đường có cả số liệu thực tế (1990–2020) và dự báo (2030–2050). Phải dùng ngôn ngữ dự báo (is expected to, is projected to, is predicted to) cho phần tương lai. Đặc điểm: A luôn cao nhất; B tăng nhanh nhất, đặc biệt sau 2020; C tăng chậm và đều.
+feat: A: 12% → 21% (2020) → dự báo 30%.
+feat: B: 5% → 9% (2020) → dự báo 24%.
+feat: C: 8% → 11% (2020) → dự báo 14%.
+compare: B vượt C trong khoảng 2020–2030 (9 → 13 so với 11 → 12).
+compare: B dự kiến tăng hơn gấp đôi từ 2020 đến 2050.
+overview: Overview: tỷ lệ người cao tuổi tăng ở cả ba nước và dự kiến tiếp tục tăng; A luôn cao nhất; B được dự báo tăng nhanh nhất.
+omit: Không suy đoán lý do (tuổi thọ, tỷ lệ sinh).
+plan: Mở bài + Overview | Paraphrase (có dự báo); xu hướng chung, cao nhất, nhanh nhất.
+plan: Thân bài 1 | Giai đoạn thực tế 1990–2020.
+plan: Thân bài 2 | Giai đoạn dự báo 2020–2050.
+derived: 65 = ngưỡng tuổi trong tiêu đề biểu đồ (aged 65 and over)
+ans:
+The line graph illustrates the proportion of people aged 65 and over in three countries between 1990 and 2020, together with projections up to 2050. || Biểu đồ đường minh họa tỷ lệ người từ 65 tuổi trở lên ở ba quốc gia từ năm 1990 đến 2020, cùng với dự báo đến năm 2050. || Mở bài paraphrase – nêu rõ có dự báo.
+{overview}Overall, the [[elderly]] share of the population rose in all three countries and is expected to continue rising, with Country A having the oldest population throughout, while Country B is [[projected]] to see the most rapid [[ageing]]. || Nhìn chung, tỷ lệ người cao tuổi trong dân số tăng ở cả ba quốc gia và được dự kiến tiếp tục tăng, trong đó Country A có dân số già nhất trong suốt giai đoạn, còn Country B được dự báo già hóa nhanh nhất. || Overview ba ý.
+
+{topic}In 1990, people aged 65 and over made up 12% of the population in Country A, compared with 8% in Country C and only 5% in Country B. || Năm 1990, người từ 65 tuổi trở lên chiếm 12% dân số ở Country A, so với 8% ở Country C và chỉ 5% ở Country B. || Điểm xuất phát.
+Over the next three decades, the figure for Country A [[climbed steadily]] to 21%, while those for the other two countries increased much more slowly, reaching 11% in Country C and 9% in Country B by 2020. || Trong ba thập kỷ tiếp theo, con số của Country A tăng đều lên 21%, trong khi con số của hai nước còn lại tăng chậm hơn nhiều, đạt 11% ở Country C và 9% ở Country B vào năm 2020. || Giai đoạn thực tế.
+
+{topic}The projections suggest a different pattern after 2020. || Các dự báo cho thấy một xu hướng khác sau năm 2020. || Câu chủ đề – dự báo.
+Country B's elderly population is predicted to grow rapidly, [[overtaking|overtake]] Country C by 2030, when it is expected to reach 13%, and then rising to 24% by 2050, more than double its 2020 level. || Dân số cao tuổi của Country B được dự báo sẽ tăng nhanh, vượt Country C vào năm 2030, khi dự kiến đạt 13%, rồi tăng lên 24% vào năm 2050, hơn gấp đôi mức năm 2020. || Nước tăng nhanh nhất – ngôn ngữ dự báo.
+Country A is expected to remain the oldest society, with the figure rising to 30%, although its growth is predicted to slow down. || Country A được dự kiến vẫn là xã hội già nhất, với con số tăng lên 30%, dù tốc độ tăng được dự báo sẽ chậm lại. || Nước cao nhất.
+[[Meanwhile]], Country C is likely to see only a modest increase, to 14%. || Trong khi đó, Country C có khả năng chỉ tăng nhẹ, lên 14%. || Nước tăng chậm nhất.
+parans: Mở bài + overview: paraphrase có nhắc dự báo; overview nêu xu hướng chung, nước cao nhất và nước được dự báo tăng nhanh nhất.
+parans: Thân bài 1: giai đoạn thực tế 1990–2020 – điểm xuất phát và mức tăng.
+parans: Thân bài 2: giai đoạn dự báo 2020–2050 – dùng "is predicted to / is expected to / is likely to"; Country B vượt C, A vẫn cao nhất, C tăng nhẹ.
+why: Bài viết chia biểu đồ theo ranh giới thực tế – dự báo và dùng ngôn ngữ dự báo đa dạng cho tương lai, tránh viết như thể số liệu 2050 đã xảy ra. Mọi số liệu khớp biểu đồ.
+gram: is expected to + V | Được dự kiến sẽ. | Prices are expected to rise next year.
+gram: is predicted to + V | Được dự báo sẽ. | The population is predicted to fall.
+gram: is likely to + V | Có khả năng. | The trend is likely to continue.
+alt: aged 65 and over => elderly / older
+alt: projections => forecasts / predicted figures
+alt: continue rising => keep increasing
+mis: Dùng thì quá khứ cho số liệu dự báo ("rose to 30% in 2050").
+mis: Không nhắc trong mở bài rằng biểu đồ có số liệu dự báo.
+mis: Viết "the old people" – nên viết "older people" hoặc "people aged 65 and over".
+prac: Tự viết (20 phút): biểu đồ đường về tỷ lệ dân số đô thị ở ba nước 1990–2020 kèm dự báo đến 2050 – dùng ít nhất ba cấu trúc dự báo.
+
+### T1 t1-table-visas
+topic: migration
+qtype: table
+title: Visas granted by type (2015, 2020 and 2025)
+title_vi: Số thị thực được cấp theo loại (2015, 2020 và 2025)
+q: The table below shows the number of long-term visas granted by one country, by type of visa, in 2015, 2020 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Bảng dưới đây cho thấy số thị thực dài hạn được một quốc gia cấp, theo loại thị thực, vào năm 2015, 2020 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"table","title":"Long-term visas granted (thousands)","unit":" thousand","years":[2015,2020,2025],
+ "columns":["Visa type","2015","2020","2025"],
+ "rows":[["Study",42,35,68],["Work",30,22,55],["Family",25,28,31],["Humanitarian",5,8,6]]}
+ask: Bảng bốn loại thị thực × ba năm. Đặc điểm: (1) thị thực học tập luôn nhiều nhất; (2) học tập và làm việc giảm năm 2020 rồi tăng vọt năm 2025; (3) gia đình tăng đều; (4) nhân đạo ít nhất, dao động. Tổng: 102 → 93 → 160 nghìn.
+feat: Học tập: 42 → 35 → 68 nghìn.
+feat: Làm việc: 30 → 22 → 55 nghìn.
+feat: Gia đình: 25 → 28 → 31 nghìn (tăng đều).
+feat: Nhân đạo: 5 → 8 → 6 nghìn.
+compare: Tổng: 102 → 93 → 160 nghìn.
+compare: Thị thực làm việc năm 2025 cao gấp đôi năm 2020.
+overview: Overview: tổng số giảm nhẹ năm 2020 rồi tăng mạnh năm 2025, chủ yếu nhờ học tập và làm việc; thị thực học tập luôn nhiều nhất, nhân đạo ít nhất.
+omit: Không giải thích vì sao năm 2020 giảm.
+plan: Mở bài + Overview | Paraphrase; xu hướng tổng; loại lớn nhất, nhỏ nhất.
+plan: Thân bài 1 | Học tập và làm việc (giảm rồi tăng vọt).
+plan: Thân bài 2 | Gia đình và nhân đạo; tổng số.
+derived: 102 = tổng năm 2015 (42 + 30 + 25 + 5)
+derived: 93 = tổng năm 2020 (35 + 22 + 28 + 8)
+derived: 160 = tổng năm 2025 (68 + 55 + 31 + 6)
+ans:
+The table gives information about the number of long-term visas that one country granted in four categories in 2015, 2020 and 2025. || Bảng cung cấp thông tin về số thị thực dài hạn mà một quốc gia cấp cho bốn loại vào năm 2015, 2020 và 2025. || Mở bài paraphrase.
+{overview}Overall, the total number of visas fell slightly in 2020 before rising sharply in 2025, mainly because of study and work visas, and study visas were the most common type in every year, while humanitarian visas were the least common. || Nhìn chung, tổng số thị thực giảm nhẹ năm 2020 trước khi tăng mạnh năm 2025, chủ yếu nhờ thị thực học tập và làm việc, và thị thực học tập là loại phổ biến nhất trong mọi năm, còn thị thực nhân đạo ít nhất. || Overview: xu hướng tổng + cực trị.
+
+{topic}Study and work visas followed a very similar pattern. || Thị thực học tập và làm việc có xu hướng rất giống nhau. || Câu chủ đề nhóm 1.
+The number of study visas [[dipped]] from 42 thousand in 2015 to 35 thousand in 2020, but then [[almost doubled|almost double]] to 68 thousand in 2025. || Số thị thực học tập giảm nhẹ từ 42 nghìn năm 2015 xuống 35 nghìn năm 2020, nhưng sau đó gần gấp đôi lên 68 nghìn năm 2025. || Thị thực học tập.
+Work visas fell from 30 thousand to 22 thousand over the first period, before [[more than doubling|more than doubled]] to 55 thousand by 2025. || Thị thực làm việc giảm từ 30 nghìn xuống 22 nghìn trong giai đoạn đầu, trước khi tăng hơn gấp đôi lên 55 nghìn vào năm 2025. || Thị thực làm việc.
+
+{topic}[[By contrast]], family visas rose steadily throughout the period, from 25 thousand to 28 thousand and then 31 thousand. || Ngược lại, thị thực gia đình tăng đều trong suốt giai đoạn, từ 25 nghìn lên 28 nghìn rồi 31 nghìn. || Nhóm 2 – tăng đều.
+Humanitarian visas remained by far the smallest category, [[fluctuating|fluctuate]] between 5 thousand and 8 thousand. || Thị thực nhân đạo vẫn là loại nhỏ nhất, vượt xa các loại khác về độ ít, dao động trong khoảng 5 nghìn đến 8 nghìn. || Loại nhỏ nhất.
+[[Taken together]], the total fell from 102 thousand in 2015 to 93 thousand in 2020, before [[surging]] to 160 thousand in 2025. || Tính chung, tổng số giảm từ 102 nghìn năm 2015 xuống 93 nghìn năm 2020, trước khi tăng vọt lên 160 nghìn năm 2025. || Tổng – số đã khai báo.
+parans: Mở bài + overview: paraphrase; overview nêu xu hướng tổng (giảm nhẹ rồi tăng mạnh), loại phổ biến nhất và ít nhất.
+parans: Thân bài 1: hai loại có cùng xu hướng – học tập và làm việc (giảm năm 2020, tăng vọt năm 2025).
+parans: Thân bài 2: hai loại còn lại – gia đình tăng đều, nhân đạo nhỏ nhất và dao động; tổng số ba năm.
+why: Bài viết nhóm các hàng của bảng theo xu hướng giống nhau (học tập + làm việc; gia đình + nhân đạo) thay vì mô tả lần lượt, và dùng từ vựng xu hướng đa dạng (dipped, almost doubled, surged, fluctuated). Tổng số được khai báo là số suy ra.
+gram: followed a very similar pattern | Có xu hướng rất giống nhau. | Exports and imports followed a similar pattern.
+gram: before + V-ing + to + số | Trước khi (diễn biến tiếp theo). | Sales fell to 20 before recovering to 35.
+gram: fluctuating between X and Y | Dao động trong khoảng. | Temperatures fluctuated between 20 and 25 degrees.
+alt: granted => issued / approved
+alt: rose steadily => increased gradually
+alt: surging => rising sharply
+mis: Mô tả từng ô của bảng theo thứ tự.
+mis: Viết "visas were increased" – "increase" ở đây là nội động từ: "the number of visas increased".
+mis: Suy đoán "because of the pandemic" – không có trong bảng.
+prac: Tự viết (20 phút): bảng số du khách quốc tế đến một nước theo mục đích chuyến đi trong ba năm – nhóm hàng theo xu hướng.
+
+### T1 t1-multi-small-businesses
+topic: economy
+qtype: mixed
+title: New small businesses and their sectors (2019–2025)
+title_vi: Số doanh nghiệp nhỏ mới và lĩnh vực hoạt động (2019–2025)
+q: The bar chart below shows the number of new small businesses registered in a country each year from 2019 to 2025, and the pie chart shows the sectors of the new businesses registered in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ cột dưới đây cho thấy số doanh nghiệp nhỏ mới được đăng ký mỗi năm ở một quốc gia từ năm 2019 đến 2025, và biểu đồ tròn cho thấy lĩnh vực của các doanh nghiệp mới đăng ký năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"multi","charts":[
+ {"type":"bar","title":"New small businesses registered (thousands)","unit":" thousand","yLabel":"businesses (thousands)",
+  "categories":["2019","2020","2021","2022","2023","2024","2025"],
+  "series":[{"name":"New businesses","values":[42,30,36,45,51,58,64]}]},
+ {"type":"pie","title":"Sectors of new businesses, 2025","unit":"%",
+  "charts":[{"title":"2025","slices":[{"label":"Food and drink","value":30},{"label":"Online retail","value":25},{"label":"Personal services","value":18},{"label":"Technology","value":15},{"label":"Other","value":12}]}]}]}
+ask: Cột (theo năm) + tròn (cơ cấu năm cuối). Overview một ý cho mỗi biểu đồ. Cột: giảm mạnh năm 2020 rồi phục hồi liên tục, vượt mức 2019 từ năm 2022. Tròn: ăn uống lớn nhất; ăn uống + bán lẻ trực tuyến = 55%.
+feat: 42 → 30 nghìn (2020), rồi tăng đều đến 64 nghìn (2025).
+feat: Vượt mức trước khi giảm vào năm 2022 (45 nghìn).
+feat: Ăn uống 30%, bán lẻ trực tuyến 25%, công nghệ 15%.
+compare: Ăn uống + bán lẻ trực tuyến = 55%.
+compare: 2025 cao hơn 2019 là 22 nghìn.
+overview: Overview: số doanh nghiệp mới giảm mạnh năm 2020 rồi tăng liên tục đến mức cao nhất năm 2025; năm 2025, ăn uống và bán lẻ trực tuyến chiếm hơn một nửa.
+omit: Không giải thích vì sao năm 2020 giảm.
+plan: Mở bài + Overview | Paraphrase hai biểu đồ; một ý cho mỗi biểu đồ.
+plan: Thân bài 1 | Biểu đồ cột.
+plan: Thân bài 2 | Biểu đồ tròn.
+derived: 55 = ăn uống + bán lẻ trực tuyến (30 + 25)
+derived: 22 = chênh lệch 2025 so với 2019 (64 − 42)
+ans:
+The bar chart shows how many new small businesses were registered in a country each year between 2019 and 2025, while the pie chart [[breaks down]] the businesses registered in 2025 by sector. || Biểu đồ cột cho thấy số doanh nghiệp nhỏ mới được đăng ký mỗi năm ở một quốc gia từ năm 2019 đến 2025, trong khi biểu đồ tròn phân chia các doanh nghiệp đăng ký năm 2025 theo lĩnh vực. || Mở bài paraphrase hai biểu đồ.
+{overview}Overall, the number of new businesses fell sharply in 2020 but then grew every year to reach its highest level in 2025, and in that year food and drink and online retail together accounted for more than half of all new businesses. || Nhìn chung, số doanh nghiệp mới giảm mạnh năm 2020 nhưng sau đó tăng mỗi năm và đạt mức cao nhất năm 2025, và trong năm đó ăn uống cùng bán lẻ trực tuyến chiếm hơn một nửa tổng số doanh nghiệp mới. || Overview – một ý cho mỗi biểu đồ.
+
+{topic}In 2019, around 42 thousand new small businesses were registered, but this figure [[plunged]] to 30 thousand the following year. || Năm 2019, khoảng 42 nghìn doanh nghiệp nhỏ mới được đăng ký, nhưng con số này lao dốc xuống 30 nghìn vào năm sau. || Điểm đầu và sụt giảm.
+After that, there was a steady [[recovery]], with the number rising to 36 thousand in 2021 and [[exceeding]] its 2019 level in 2022, at 45 thousand. || Sau đó là sự phục hồi đều đặn, với con số tăng lên 36 nghìn năm 2021 và vượt mức năm 2019 vào năm 2022, ở mức 45 nghìn. || Phục hồi.
+Growth continued for the rest of the period, reaching a peak of 64 thousand in 2025, which was 22 thousand higher than in 2019. || Đà tăng tiếp tục trong phần còn lại của giai đoạn, đạt đỉnh 64 nghìn vào năm 2025, cao hơn năm 2019 là 22 nghìn. || Đỉnh – số đã khai báo.
+
+{topic}[[Turning to]] the pie chart, food and drink was the most popular sector for new businesses in 2025, at 30%, followed by online retail at 25%. || Chuyển sang biểu đồ tròn, ăn uống là lĩnh vực phổ biến nhất của doanh nghiệp mới năm 2025, ở mức 30%, tiếp theo là bán lẻ trực tuyến với 25%. || Hai lĩnh vực lớn nhất.
+These two sectors therefore made up 55% of the total. || Do đó hai lĩnh vực này chiếm 55% tổng số. || Tổng hợp – số đã khai báo.
+Personal services, such as hairdressing and fitness, represented 18%, while technology businesses [[accounted for]] 15%. || Dịch vụ cá nhân, như làm tóc và thể hình, chiếm 18%, trong khi doanh nghiệp công nghệ chiếm 15%. || Các lĩnh vực tiếp theo.
+The remaining 12% were in other sectors. || 12% còn lại thuộc các lĩnh vực khác. || Hoàn tất.
+parans: Mở bài + overview: paraphrase cả hai biểu đồ; overview nêu xu hướng của cột và đặc điểm chính của tròn.
+parans: Thân bài 1: biểu đồ cột theo ba giai đoạn – sụt giảm, phục hồi vượt mức cũ, đạt đỉnh.
+parans: Thân bài 2: biểu đồ tròn từ lớn đến nhỏ, tổng hợp hai lĩnh vực lớn nhất.
+why: Bài viết dành mỗi đoạn cho một biểu đồ, chia biểu đồ cột theo giai đoạn (sụt giảm – phục hồi – đỉnh) và dùng từ vựng mạnh (plunged, exceeding, peak). Ví dụ "such as hairdressing and fitness" chỉ giải thích tên nhóm, không thêm số liệu.
+gram: the following year | Năm sau đó. | Profits fell the following year.
+gram: exceeding its + năm + level | Vượt mức của năm nào. | Exports exceeded their 2019 level in 2022.
+gram: reaching a peak of + số | Đạt đỉnh. | Visitors increased, reaching a peak of 5 million.
+alt: registered => set up / started
+alt: plunged => fell sharply
+alt: sector => industry / area of business
+mis: Overview chỉ nói về một biểu đồ.
+mis: Viết "the number of businesses were" – chủ ngữ "the number" đi với "was".
+mis: Giải thích "because of the pandemic" – không có trong biểu đồ.
+prac: Tự viết (20 phút): biểu đồ cột về số người đăng ký học trực tuyến 2019–2025 và biểu đồ tròn về các môn học phổ biến năm 2025.
+
+### T1 t1-process-law-making
+topic: public_policy
+qtype: process
+title: How a new law is made
+title_vi: Quy trình xây dựng một đạo luật mới
+q: The diagram below shows the process by which a new law is made in one country. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy quy trình xây dựng một đạo luật mới ở một quốc gia. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Making a new law (linear)",
+ "stages":[
+  {"label":"Proposal","detail":"a minister or a group of members of parliament proposes a new law"},
+  {"label":"Drafting","detail":"legal experts write a draft bill"},
+  {"label":"Public consultation","detail":"citizens and organisations send comments for 60 days"},
+  {"label":"Revision","detail":"the draft is changed in response to the comments"},
+  {"label":"Debate","detail":"members of parliament discuss the bill in two sessions"},
+  {"label":"Vote","detail":"the bill must be supported by more than half of members to pass"},
+  {"label":"Approval and publication","detail":"the law is signed, published and takes effect after 45 days"}]}
+ask: Quy trình xã hội (không phải sản xuất) bảy bước. Dùng bị động, từ nối trình tự, và có thể chia hai pha: chuẩn bị (đề xuất – soạn thảo – lấy ý kiến – chỉnh sửa) và quyết định (thảo luận – biểu quyết – ban hành). Nêu các con số có trên sơ đồ (60 ngày, 45 ngày).
+feat: Bảy bước, từ đề xuất đến ban hành.
+feat: Lấy ý kiến người dân trong 60 ngày.
+feat: Cần hơn một nửa số đại biểu ủng hộ.
+feat: Luật có hiệu lực sau 45 ngày kể từ khi công bố.
+compare: Pha chuẩn bị (4 bước) – pha quyết định (3 bước).
+overview: Overview: bảy bước, chia hai pha – chuẩn bị dự thảo có sự tham gia của công chúng, và thảo luận, biểu quyết, ban hành tại quốc hội.
+omit: Không nêu tên quốc gia hay ví dụ luật cụ thể.
+plan: Mở bài + Overview | Paraphrase; bảy bước, hai pha.
+plan: Thân bài 1 | Pha chuẩn bị (đề xuất → chỉnh sửa).
+plan: Thân bài 2 | Pha quyết định (thảo luận → có hiệu lực).
+ans:
+The diagram illustrates the procedure through which a new law is created in one country. || Sơ đồ minh họa thủ tục qua đó một đạo luật mới được ban hành ở một quốc gia. || Mở bài paraphrase.
+{overview}Overall, there are seven stages, which fall into two main phases: preparing the draft, which includes a period of [[public consultation]], and the debate, vote and approval that take place in parliament. || Nhìn chung, có bảy bước, chia thành hai pha chính: chuẩn bị dự thảo, bao gồm một giai đoạn lấy ý kiến công chúng, và việc thảo luận, biểu quyết, phê duyệt diễn ra tại quốc hội. || Overview: số bước + hai pha.
+
+{topic}The process begins when a minister or a group of members of parliament [[proposes]] a new law. || Quy trình bắt đầu khi một bộ trưởng hoặc một nhóm đại biểu quốc hội đề xuất một đạo luật mới. || Bước 1.
+Legal experts then write a draft [[bill]], which is published so that citizens and organisations can send their comments over a period of 60 days. || Sau đó các chuyên gia pháp lý soạn thảo dự luật, được công bố để người dân và các tổ chức có thể gửi ý kiến trong thời hạn 60 ngày. || Bước 2–3 – có số liệu.
+Once the consultation has ended, the draft is [[revised]] in response to the comments received. || Khi việc lấy ý kiến kết thúc, dự thảo được chỉnh sửa dựa trên các ý kiến nhận được. || Bước 4 – kết thúc pha 1.
+
+{topic}In the second phase, the bill is debated by members of parliament in two separate sessions. || Ở pha thứ hai, dự luật được các đại biểu quốc hội thảo luận trong hai phiên họp riêng biệt. || Bước 5.
+It is then put to a [[vote]], and it can only pass if it is supported by more than half of the members. || Sau đó dự luật được đưa ra biểu quyết, và chỉ được thông qua nếu được hơn một nửa số đại biểu ủng hộ. || Bước 6 – điều kiện.
+Finally, the law is signed and published, and it [[takes effect]] 45 days after publication. || Cuối cùng, đạo luật được ký và công bố, và có hiệu lực 45 ngày sau khi công bố. || Bước 7 – có số liệu.
+parans: Mở bài + overview: paraphrase; overview nêu bảy bước và hai pha (chuẩn bị có lấy ý kiến – quyết định tại quốc hội).
+parans: Thân bài 1: pha chuẩn bị – đề xuất, soạn thảo, lấy ý kiến 60 ngày, chỉnh sửa.
+parans: Thân bài 2: pha quyết định – thảo luận hai phiên, biểu quyết (hơn một nửa), ký, công bố, hiệu lực sau 45 ngày.
+why: Bài viết xử lý một quy trình xã hội bằng bị động và từ nối trình tự giống như quy trình sản xuất, giữ đúng mọi con số trên sơ đồ (60 ngày, 45 ngày) và điều kiện thông qua. Không thêm ví dụ luật hay tên quốc gia.
+gram: which fall into two main phases | Chia thành. | The tasks fall into three groups.
+gram: Once + S + has + V3, ... | Khi đã xong. | Once the form has been checked, it is sent.
+gram: can only pass if + mệnh đề | Chỉ thông qua nếu. | The plan can only succeed if everyone agrees.
+alt: procedure => process / steps
+alt: proposes => suggests / puts forward
+alt: takes effect => comes into force
+mis: Dùng chủ động "people send comments, then MPs discuss..." xuyên suốt – nên dùng bị động.
+mis: Viết "the law is effected after 45 days" – đúng là "takes effect" / "comes into force".
+mis: Thêm bước không có trên sơ đồ (ví dụ tòa án xem xét).
+prac: Tự viết (20 phút): sơ đồ quy trình xin cấp hộ chiếu – chia hai pha và giữ mọi con số trên sơ đồ.
+
+### T1 t1-map-shopping-street
+topic: urbanization
+qtype: map
+title: A shopping street before and after pedestrianisation
+title_vi: Một phố mua sắm trước và sau khi thành phố đi bộ
+q: The maps below show a shopping street in a city centre in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các bản đồ dưới đây cho thấy một con phố mua sắm ở trung tâm thành phố vào năm 2015 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"map","maps":[
+ {"title":"2015","north":true,"features":[
+  {"label":"Shops (north side)","kind":"shop","x":5,"y":15,"w":90,"h":18},
+  {"label":"Roadside parking","kind":"parking","x":10,"y":34,"w":80,"h":6},
+  {"label":"Two-way main street","kind":"road","x":0,"y":40,"w":100,"h":12},
+  {"label":"Bus stop","kind":"facility","x":45,"y":53,"w":8,"h":4},
+  {"label":"Shops (south side)","kind":"shop","x":5,"y":58,"w":90,"h":14},
+  {"label":"Houses","kind":"residential","x":5,"y":76,"w":50,"h":20},
+  {"label":"Petrol station","kind":"facility","x":78,"y":76,"w":17,"h":18}]},
+ {"title":"2025","north":true,"features":[
+  {"label":"Shops (north side)","kind":"shop","x":5,"y":15,"w":90,"h":18},
+  {"label":"Outdoor café seating","kind":"shop","x":10,"y":34,"w":80,"h":6},
+  {"label":"Pedestrian street with trees and benches","kind":"green","x":0,"y":40,"w":100,"h":12},
+  {"label":"Bicycle hire station","kind":"facility","x":45,"y":53,"w":8,"h":4},
+  {"label":"Shops (south side)","kind":"shop","x":5,"y":58,"w":90,"h":14},
+  {"label":"Houses","kind":"residential","x":5,"y":76,"w":50,"h":20},
+  {"label":"Children's playground","kind":"sport","x":58,"y":76,"w":17,"h":18},
+  {"label":"Multi-storey car park","kind":"parking","x":78,"y":76,"w":17,"h":18},
+  {"label":"Bus stop (moved)","kind":"facility","x":0,"y":30,"w":6,"h":6}]}]}
+ask: Bản đồ thay đổi đô thị. Đặc điểm: đường hai chiều thành phố đi bộ có cây và ghế; chỗ đỗ xe ven đường thành chỗ ngồi cà phê ngoài trời; trạm xăng thành bãi đỗ xe nhiều tầng; thêm sân chơi và trạm thuê xe đạp; bến xe buýt dời ra đầu phố; dãy cửa hàng và nhà ở giữ nguyên.
+feat: Phố chính hai chiều → phố đi bộ có cây và ghế.
+feat: Chỗ đỗ xe ven đường → chỗ ngồi cà phê ngoài trời.
+feat: Trạm xăng → bãi đỗ xe nhiều tầng; thêm sân chơi trẻ em.
+feat: Bến xe buýt → trạm thuê xe đạp; bến xe buýt dời ra đầu phía tây.
+compare: Hai dãy cửa hàng và khu nhà ở không đổi.
+overview: Overview: con phố chuyển từ phục vụ ô tô sang phục vụ người đi bộ; các công trình liên quan đến xe hơi được dời ra rìa; cửa hàng và nhà ở giữ nguyên.
+omit: Không đoán ảnh hưởng tới doanh thu cửa hàng.
+plan: Mở bài + Overview | Paraphrase; từ ô tô sang người đi bộ; điều giữ nguyên.
+plan: Thân bài 1 | Con phố chính và hai bên.
+plan: Thân bài 2 | Khu vực phía nam và giao thông công cộng.
+ans:
+The maps show how a shopping street in a city centre changed between 2015 and 2025. || Các bản đồ cho thấy một con phố mua sắm ở trung tâm thành phố đã thay đổi như thế nào từ năm 2015 đến 2025. || Mở bài paraphrase.
+{overview}Overall, the street was transformed from an area designed for cars into one designed for pedestrians, with facilities for vehicles moved to the edges, while the shops on both sides and the houses remained the same. || Nhìn chung, con phố được biến đổi từ một khu vực dành cho ô tô thành khu vực dành cho người đi bộ, với các tiện ích cho phương tiện được dời ra rìa, trong khi các cửa hàng hai bên và khu nhà ở vẫn giữ nguyên. || Overview: thay đổi chính + điều giữ nguyên.
+
+{topic}The most striking change was to the main street itself. || Thay đổi nổi bật nhất là ở chính con phố chính. || Câu chủ đề.
+In 2015, it was a two-way road with roadside parking along its northern side, but by 2025 it had been [[pedestrianised]] and planted with trees and benches. || Năm 2015, đó là một con đường hai chiều có chỗ đỗ xe ven đường dọc phía bắc, nhưng đến năm 2025 nó đã được chuyển thành phố đi bộ và trồng cây, đặt ghế. || Phố chính.
+The parking spaces were replaced by outdoor seating for cafés, while the rows of shops to the north and south of the street were [[unchanged|remained unchanged]]. || Các chỗ đỗ xe được thay bằng chỗ ngồi ngoài trời cho các quán cà phê, trong khi các dãy cửa hàng ở phía bắc và phía nam con phố không thay đổi. || Hai bên phố.
+
+{topic}Further south, the petrol station in the south-east corner was [[demolished]] and replaced by a [[multi-storey car park]], and a children's playground was built next to it. || Xa hơn về phía nam, trạm xăng ở góc đông nam bị phá bỏ và thay bằng một bãi đỗ xe nhiều tầng, và một sân chơi trẻ em được xây cạnh đó. || Khu phía nam.
+The houses in the south-west remained as they were. || Khu nhà ở phía tây nam vẫn giữ nguyên. || Điều giữ nguyên.
+In terms of transport, the bus stop that had been in the middle of the street was [[relocated]] to its western end, and a bicycle hire station now [[occupies]] its former position. || Về giao thông, bến xe buýt từng nằm ở giữa phố được dời ra đầu phía tây, và một trạm cho thuê xe đạp nay nằm ở vị trí cũ của nó. || Giao thông công cộng.
+parans: Mở bài + overview: paraphrase; overview nêu sự chuyển đổi từ ô tô sang người đi bộ và những gì giữ nguyên.
+parans: Thân bài 1: phố chính (phố đi bộ, cây, ghế), chỗ đỗ xe thành chỗ ngồi cà phê, dãy cửa hàng không đổi.
+parans: Thân bài 2: phía nam (trạm xăng → bãi đỗ xe nhiều tầng, sân chơi mới, nhà ở giữ nguyên) và giao thông công cộng (bến xe buýt dời đi, trạm xe đạp).
+why: Bài viết có overview khái quát hóa được "logic" của thay đổi (từ ô tô sang người đi bộ, phương tiện dời ra rìa) thay vì chỉ liệt kê. Dùng bị động đa dạng (had been pedestrianised, was demolished, was relocated) và từ chỉ vị trí chính xác.
+gram: was transformed from X into Y | Được biến đổi từ X thành Y. | The factory was transformed from a ruin into a museum.
+gram: by + năm + it had been + V3 | Bị động quá khứ hoàn thành. | By 2020, the bridge had been rebuilt.
+gram: now occupies its former position | Nay nằm ở vị trí cũ. | A café now occupies the site of the old bank.
+alt: pedestrianised => closed to traffic
+alt: demolished => knocked down / pulled down
+alt: relocated => moved
+mis: Viết "the street was changed to walking street" – nên dùng "pedestrianised" hoặc "turned into a pedestrian street".
+mis: Không nhắc những gì giữ nguyên.
+mis: Đánh giá "this was a good change" – không phù hợp với Task 1.
+prac: Tự viết (20 phút): hai bản đồ một khu chợ trước và sau cải tạo – overview khái quát logic của thay đổi.

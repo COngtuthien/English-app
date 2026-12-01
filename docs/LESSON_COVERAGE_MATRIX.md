@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T16:03:10 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T16:06:21 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -56,7 +56,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Climate change | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Health | both | 0 | 1 | 7 | 2 | 6 | 16 | broad |
 | Employment | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
-| Economy | writing | 0 | 0 | 5 | 2 | 2 | 9 | broad |
+| Economy | writing | 0 | 0 | 5 | 3 | 2 | 10 | broad |
 | Government | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Public spending | writing | 0 | 0 | 3 | 0 | 2 | 5 | mixed |
 | Crime | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
@@ -64,30 +64,30 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Tourism | writing | 0 | 1 | 4 | 3 | 3 | 11 | broad |
 | Culture | writing | 0 | 1 | 5 | 1 | 2 | 9 | broad |
 | Globalization | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
-| Urbanization | writing | 0 | 1 | 3 | 3 | 2 | 9 | broad |
+| Urbanization | writing | 0 | 1 | 3 | 4 | 2 | 10 | broad |
 | Housing | writing | 0 | 0 | 3 | 1 | 3 | 7 | broad |
 | Children | writing | 0 | 1 | 4 | 1 | 2 | 8 | broad |
 | Science | both | 0 | 0 | 3 | 1 | 2 | 6 | broad |
 | Energy | writing | 0 | 0 | 2 | 3 | 0 | 5 | mixed |
-| Equality | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
+| Equality | writing | 0 | 0 | 4 | 1 | 2 | 7 | broad |
 | Social development | writing | 0 | 2 | 0 | 1 | 0 | 3 | mixed |
 | Consumerism | writing | 0 | 1 | 4 | 0 | 2 | 7 | broad |
-| Migration | writing | 0 | 1 | 2 | 1 | 0 | 4 | mixed |
-| Public policy | writing | 0 | 1 | 0 | 0 | 2 | 3 | mixed |
+| Migration | writing | 0 | 1 | 2 | 2 | 0 | 5 | mixed |
+| Public policy | writing | 0 | 1 | 0 | 1 | 2 | 4 | mixed |
 | Agriculture & food production | writing | 0 | 1 | 1 | 4 | 0 | 6 | broad |
 | Water & resources | writing | 0 | 1 | 1 | 3 | 0 | 5 | mixed |
-| Generations & social change | both | 0 | 0 | 4 | 0 | 0 | 4 | speaking |
+| Generations & social change | both | 0 | 0 | 4 | 1 | 0 | 5 | mixed |
 
 ## Task 1 visual types
 
-* bar: 6
-* line: 8
-* map: 7
-* mixed: 3
+* bar: 7
+* line: 9
+* map: 8
+* mixed: 4
 * multi: 2
 * pie: 6
-* process: 8
-* table: 8
+* process: 9
+* table: 9
 
 ## Task 2 essay types
 

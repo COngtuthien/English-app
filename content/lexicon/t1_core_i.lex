@@ -131,3 +131,87 @@ vi: được mở rộng, nới rộng
 en: made bigger
 ex: The car park was enlarged. || Bãi đỗ xe được mở rộng.
 forms: enlarge
+
+@ fairly similar
+type: collocation
+vi: khá tương đồng
+en: quite like each other, with only small differences
+ex: The figures for the two cities were fairly similar. || Số liệu của hai thành phố khá tương đồng.
+
+@ gender gap
+type: collocation
+vi: khoảng cách giới
+en: the difference between men and women in something such as pay or work
+ex: The gender gap in housework is widest in Country A. || Khoảng cách giới trong việc nhà lớn nhất ở Country A.
+col: narrow the gender gap; the gender pay gap
+
+@ elderly
+type: word
+vi: cao tuổi
+en: old (a polite word)
+ex: The elderly share of the population is rising. || Tỷ lệ người cao tuổi trong dân số đang tăng.
+col: elderly people; elderly relatives
+
+@ projected
+type: word
+vi: được dự báo
+en: expected to happen in the future, based on current data
+ex: The population is projected to reach 100 million. || Dân số được dự báo đạt 100 triệu.
+pat: be projected to + V
+forms: projection; projections
+
+@ recovery
+type: word
+vi: sự phục hồi
+en: a return to a normal or better level after a fall
+ex: There was a steady recovery after 2020. || Có sự phục hồi đều đặn sau năm 2020.
+col: steady recovery; economic recovery
+
+@ public consultation
+type: collocation
+vi: việc lấy ý kiến công chúng
+en: a process in which the public can give opinions on a plan or law
+ex: The draft law is open for public consultation. || Dự thảo luật được đưa ra lấy ý kiến công chúng.
+
+@ proposes
+type: word
+vi: đề xuất
+en: suggests a plan or idea for others to consider
+ex: The minister proposes a new tax. || Bộ trưởng đề xuất một loại thuế mới.
+forms: propose; proposed; proposal
+
+@ bill
+type: word
+vi: dự luật
+en: a written proposal for a new law
+ex: The bill was debated in parliament. || Dự luật được thảo luận tại quốc hội.
+use: Nghĩa khác: hóa đơn.
+
+@ revised
+type: word
+vi: được chỉnh sửa
+en: changed to correct or improve it
+ex: The plan was revised after the meeting. || Kế hoạch được chỉnh sửa sau cuộc họp.
+forms: revise; revision
+
+@ vote
+type: word
+vi: cuộc biểu quyết, bỏ phiếu
+en: a formal way of making a decision by counting people's choices
+ex: The bill was put to a vote. || Dự luật được đưa ra biểu quyết.
+col: put to a vote; win a vote
+
+@ takes effect
+type: collocation
+vi: có hiệu lực
+en: (of a law or rule) starts to apply
+ex: The new law takes effect next month. || Luật mới có hiệu lực vào tháng sau.
+syn: comes into force
+forms: take effect; took effect
+
+@ multi-storey car park
+type: collocation
+vi: bãi đỗ xe nhiều tầng
+en: a building with several floors for parking cars
+ex: A multi-storey car park was built near the market. || Một bãi đỗ xe nhiều tầng được xây gần chợ.
+use: Anh–Mỹ: parking garage.
