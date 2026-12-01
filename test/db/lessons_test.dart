@@ -266,6 +266,21 @@ void main() {
     expect((await t.db.db.query('phrase_cards', where: 'phrase_key=?', whereArgs: [kws.first.key])), isEmpty);
   });
 
+  test('saving the same keyword from several lessons creates one phrase, one card and one queue entry', () async {
+    final rows = await t.db.db.rawQuery(
+      'SELECT lk.key, MIN(lk.lesson_id) AS a, MAX(lk.lesson_id) AS b FROM l.lesson_keywords lk JOIN l.keywords k ON k.key = lk.key '
+      'WHERE k.entry_id IS NOT NULL GROUP BY lk.key HAVING COUNT(*) > 1 LIMIT 1',
+    );
+    expect(rows, isNotEmpty, reason: 'some linked keywords are used in several lessons');
+    final key = rows.first['key'] as String;
+    final k = (await repo.keyword(key))!;
+    await repo.savePhrase(k, area: 'speaking', lessonId: rows.first['a'] as String);
+    await repo.savePhrase(k, area: 'writing', lessonId: rows.first['b'] as String);
+    expect((await repo.savedPhrases()).where((p) => p.key == key).length, 1);
+    expect((await t.db.db.query('phrase_cards', where: 'phrase_key=?', whereArgs: [key])).length, 1);
+    expect((await t.db.db.query('study_queue', where: 'entry_id=?', whereArgs: [k.entryId])).length, 1);
+  });
+
   test('writing drafts and speaking sessions persist', () async {
     final id = await repo.createDraft(lessonId: 't2-x', task: 2, prompt: 'Prompt');
     await repo.saveDraft(id, body: 'One two three four.\n\nFive six.', elapsedSeconds: 65);
