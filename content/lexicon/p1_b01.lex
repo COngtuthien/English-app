@@ -45,7 +45,7 @@ vi: tích lũy kinh nghiệm quý giá
 en: to learn useful skills and knowledge by doing something
 ex: Internships help students gain valuable experience before they graduate. || Thực tập giúp sinh viên tích lũy kinh nghiệm quý giá trước khi tốt nghiệp.
 forms: gaining valuable experience; gained valuable experience
-col: an unforgettable experience; a memorable experience; a once-in-a-lifetime experience
+col: gain experience; hands-on experience; work experience
 syn: build up experience; learn a lot
 
 @ set up your own business
