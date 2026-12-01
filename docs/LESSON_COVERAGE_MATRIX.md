@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T15:12:12 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T15:39:38 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -11,7 +11,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Hometown | speaking | 7 | 0 | 0 | 0 | 0 | 7 | speaking |
 | Accommodation | speaking | 8 | 0 | 0 | 0 | 0 | 8 | speaking |
 | Family | both | 6 | 2 | 3 | 0 | 2 | 13 | broad |
-| Friends | speaking | 7 | 0 | 1 | 0 | 0 | 8 | speaking |
+| Friends | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
 | Daily routine | speaking | 9 | 0 | 0 | 0 | 0 | 9 | speaking |
 | Hobbies | speaking | 8 | 1 | 0 | 0 | 0 | 9 | speaking |
 | Reading | speaking | 7 | 2 | 3 | 1 | 0 | 13 | broad |
@@ -19,7 +19,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Movies | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
 | Food | speaking | 8 | 1 | 0 | 1 | 0 | 10 | broad |
 | Cooking | speaking | 6 | 0 | 1 | 0 | 0 | 7 | speaking |
-| Shopping | both | 7 | 3 | 2 | 1 | 0 | 13 | broad |
+| Shopping | both | 7 | 4 | 2 | 1 | 0 | 14 | broad |
 | Technology | both | 6 | 2 | 6 | 2 | 2 | 18 | broad |
 | Mobile phones | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
 | Social media | both | 7 | 0 | 2 | 0 | 0 | 9 | speaking |
@@ -27,7 +27,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Sports | both | 7 | 1 | 3 | 0 | 3 | 14 | broad |
 | Exercise | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
 | Transport | both | 7 | 1 | 3 | 5 | 2 | 18 | broad |
-| Public places | speaking | 6 | 0 | 0 | 1 | 0 | 7 | broad |
+| Public places | speaking | 6 | 1 | 0 | 1 | 0 | 8 | broad |
 | Holidays | speaking | 7 | 0 | 0 | 0 | 0 | 7 | speaking |
 | Travel | both | 6 | 0 | 2 | 0 | 0 | 8 | speaking |
 | Clothes | speaking | 9 | 1 | 0 | 0 | 0 | 10 | speaking |
@@ -40,14 +40,14 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Memories | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
 | Happiness | speaking | 2 | 0 | 4 | 0 | 0 | 6 | speaking |
 | Time management | speaking | 5 | 2 | 0 | 0 | 0 | 7 | speaking |
-| Neighbours | speaking | 2 | 0 | 1 | 0 | 0 | 3 | speaking |
+| Neighbours | speaking | 2 | 1 | 1 | 0 | 0 | 4 | speaking |
 | Festivals | speaking | 3 | 1 | 2 | 0 | 0 | 6 | speaking |
 | Gifts | speaking | 3 | 1 | 0 | 0 | 0 | 4 | speaking |
 | Personal preferences | speaking | 3 | 0 | 0 | 0 | 0 | 3 | speaking |
 | Environment | both | 3 | 1 | 6 | 3 | 2 | 15 | broad |
 | Community | both | 2 | 0 | 4 | 0 | 0 | 6 | speaking |
-| People & personalities | speaking | 0 | 10 | 0 | 0 | 0 | 10 | speaking |
-| Places & buildings | speaking | 0 | 4 | 0 | 0 | 0 | 4 | speaking |
+| People & personalities | speaking | 0 | 11 | 0 | 0 | 0 | 11 | speaking |
+| Places & buildings | speaking | 0 | 5 | 0 | 0 | 0 | 5 | speaking |
 | Objects & possessions | speaking | 4 | 3 | 0 | 0 | 0 | 7 | speaking |
 | Experiences & events | speaking | 0 | 12 | 0 | 0 | 0 | 12 | speaking |
 | Media & news | both | 0 | 1 | 3 | 1 | 4 | 9 | broad |
@@ -60,21 +60,21 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Government | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Public spending | writing | 0 | 0 | 3 | 0 | 2 | 5 | mixed |
 | Crime | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
-| Advertising | both | 0 | 0 | 2 | 0 | 1 | 3 | mixed |
+| Advertising | both | 0 | 1 | 2 | 0 | 1 | 4 | mixed |
 | Tourism | writing | 0 | 0 | 4 | 3 | 3 | 10 | broad |
 | Culture | writing | 0 | 1 | 5 | 1 | 2 | 9 | broad |
 | Globalization | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
-| Urbanization | writing | 0 | 0 | 3 | 3 | 2 | 8 | broad |
+| Urbanization | writing | 0 | 1 | 3 | 3 | 2 | 9 | broad |
 | Housing | writing | 0 | 0 | 3 | 1 | 3 | 7 | broad |
 | Children | writing | 0 | 0 | 4 | 1 | 2 | 7 | broad |
 | Science | both | 0 | 0 | 3 | 1 | 2 | 6 | broad |
 | Energy | writing | 0 | 0 | 2 | 3 | 0 | 5 | mixed |
 | Equality | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
-| Social development | writing | 0 | 0 | 0 | 0 | 0 | 0 | none |
+| Social development | writing | 0 | 1 | 0 | 0 | 0 | 1 | thin |
 | Consumerism | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
-| Migration | writing | 0 | 0 | 2 | 0 | 0 | 2 | thin |
-| Public policy | writing | 0 | 0 | 0 | 0 | 2 | 2 | thin |
-| Agriculture & food production | writing | 0 | 0 | 1 | 1 | 0 | 2 | thin |
+| Migration | writing | 0 | 1 | 2 | 0 | 0 | 3 | speaking |
+| Public policy | writing | 0 | 1 | 0 | 0 | 2 | 3 | mixed |
+| Agriculture & food production | writing | 0 | 1 | 1 | 1 | 0 | 3 | mixed |
 | Water & resources | writing | 0 | 0 | 1 | 3 | 0 | 4 | mixed |
 | Generations & social change | both | 0 | 0 | 4 | 0 | 0 | 4 | speaking |
 
