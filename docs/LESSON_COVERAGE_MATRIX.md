@@ -1,12 +1,12 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T15:55:29 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T15:59:10 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
 | Topic | Area | P1 | P2 | P3 | T1 | T2 | Total | Status |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| Work | both | 7 | 2 | 3 | 0 | 0 | 12 | speaking |
+| Work | both | 7 | 3 | 3 | 0 | 0 | 13 | speaking |
 | Studies | both | 8 | 3 | 0 | 1 | 0 | 12 | broad |
 | Hometown | speaking | 7 | 0 | 0 | 0 | 0 | 7 | speaking |
 | Accommodation | speaking | 8 | 1 | 0 | 0 | 0 | 9 | speaking |
@@ -20,7 +20,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Food | speaking | 8 | 2 | 0 | 1 | 0 | 11 | broad |
 | Cooking | speaking | 6 | 1 | 1 | 0 | 0 | 8 | speaking |
 | Shopping | both | 7 | 4 | 2 | 1 | 0 | 14 | broad |
-| Technology | both | 6 | 2 | 6 | 2 | 2 | 18 | broad |
+| Technology | both | 6 | 3 | 6 | 2 | 2 | 19 | broad |
 | Mobile phones | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
 | Social media | both | 7 | 0 | 2 | 0 | 0 | 9 | speaking |
 | Weather | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
@@ -41,20 +41,20 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Happiness | speaking | 2 | 0 | 4 | 0 | 0 | 6 | speaking |
 | Time management | speaking | 5 | 3 | 0 | 0 | 0 | 8 | speaking |
 | Neighbours | speaking | 2 | 1 | 1 | 0 | 0 | 4 | speaking |
-| Festivals | speaking | 3 | 1 | 2 | 0 | 0 | 6 | speaking |
+| Festivals | speaking | 3 | 2 | 2 | 0 | 0 | 7 | speaking |
 | Gifts | speaking | 3 | 2 | 0 | 0 | 0 | 5 | speaking |
 | Personal preferences | speaking | 3 | 0 | 0 | 0 | 0 | 3 | speaking |
 | Environment | both | 3 | 1 | 6 | 3 | 2 | 15 | broad |
 | Community | both | 2 | 1 | 4 | 0 | 0 | 7 | speaking |
 | People & personalities | speaking | 0 | 11 | 0 | 0 | 0 | 11 | speaking |
 | Places & buildings | speaking | 0 | 5 | 0 | 0 | 0 | 5 | speaking |
-| Objects & possessions | speaking | 4 | 3 | 0 | 0 | 0 | 7 | speaking |
+| Objects & possessions | speaking | 4 | 4 | 0 | 0 | 0 | 8 | speaking |
 | Experiences & events | speaking | 0 | 12 | 0 | 0 | 0 | 12 | speaking |
 | Media & news | both | 0 | 2 | 3 | 1 | 4 | 10 | broad |
 | Education | writing | 0 | 1 | 7 | 3 | 5 | 16 | broad |
 | Artificial intelligence | writing | 0 | 0 | 5 | 0 | 4 | 9 | broad |
 | Climate change | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
-| Health | both | 0 | 0 | 7 | 2 | 6 | 15 | broad |
+| Health | both | 0 | 1 | 7 | 2 | 6 | 16 | broad |
 | Employment | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
 | Economy | writing | 0 | 0 | 5 | 2 | 2 | 9 | broad |
 | Government | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
@@ -66,7 +66,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Globalization | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
 | Urbanization | writing | 0 | 1 | 3 | 3 | 2 | 9 | broad |
 | Housing | writing | 0 | 0 | 3 | 1 | 3 | 7 | broad |
-| Children | writing | 0 | 0 | 4 | 1 | 2 | 7 | broad |
+| Children | writing | 0 | 1 | 4 | 1 | 2 | 8 | broad |
 | Science | both | 0 | 0 | 3 | 1 | 2 | 6 | broad |
 | Energy | writing | 0 | 0 | 2 | 3 | 0 | 5 | mixed |
 | Equality | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
