@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T16:31:10 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T16:35:15 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -20,9 +20,9 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Food | speaking | 8 | 2 | 0 | 1 | 0 | 11 | broad |
 | Cooking | speaking | 6 | 1 | 1 | 0 | 0 | 8 | speaking |
 | Shopping | both | 7 | 4 | 2 | 1 | 0 | 14 | broad |
-| Technology | both | 6 | 3 | 6 | 2 | 2 | 19 | broad |
+| Technology | both | 6 | 3 | 6 | 2 | 4 | 21 | broad |
 | Mobile phones | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
-| Social media | both | 7 | 0 | 2 | 0 | 0 | 9 | speaking |
+| Social media | both | 7 | 0 | 2 | 0 | 1 | 10 | broad |
 | Weather | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
 | Sports | both | 7 | 2 | 3 | 0 | 3 | 15 | broad |
 | Exercise | speaking | 6 | 1 | 0 | 0 | 0 | 7 | speaking |
@@ -44,18 +44,18 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Festivals | speaking | 3 | 2 | 2 | 0 | 0 | 7 | speaking |
 | Gifts | speaking | 3 | 2 | 0 | 0 | 0 | 5 | speaking |
 | Personal preferences | speaking | 3 | 0 | 0 | 0 | 0 | 3 | speaking |
-| Environment | both | 3 | 1 | 6 | 4 | 2 | 16 | broad |
+| Environment | both | 3 | 1 | 6 | 4 | 3 | 17 | broad |
 | Community | both | 2 | 1 | 4 | 0 | 0 | 7 | speaking |
 | People & personalities | speaking | 0 | 11 | 0 | 0 | 0 | 11 | speaking |
 | Places & buildings | speaking | 0 | 5 | 0 | 0 | 0 | 5 | speaking |
 | Objects & possessions | speaking | 4 | 4 | 0 | 0 | 0 | 8 | speaking |
 | Experiences & events | speaking | 0 | 12 | 0 | 0 | 0 | 12 | speaking |
 | Media & news | both | 0 | 2 | 3 | 1 | 4 | 10 | broad |
-| Education | writing | 0 | 1 | 7 | 4 | 7 | 19 | broad |
+| Education | writing | 0 | 1 | 7 | 4 | 8 | 20 | broad |
 | Artificial intelligence | writing | 0 | 0 | 5 | 0 | 5 | 10 | broad |
 | Climate change | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Health | both | 0 | 1 | 7 | 2 | 6 | 16 | broad |
-| Employment | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
+| Employment | writing | 0 | 0 | 4 | 0 | 4 | 8 | broad |
 | Economy | writing | 0 | 0 | 5 | 3 | 2 | 10 | broad |
 | Government | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Public spending | writing | 0 | 0 | 3 | 0 | 2 | 5 | mixed |
@@ -91,13 +91,13 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 
 ## Task 2 essay types
 
-* advdis: 13
+* advdis: 14
 * cause: 11
-* discuss: 19
+* discuss: 20
 * mixed: 2
-* opinion: 21
-* posneg: 11
-* problem: 10
+* opinion: 23
+* posneg: 12
+* problem: 11
 * twopart: 10
 
 ## Part 3 question types
