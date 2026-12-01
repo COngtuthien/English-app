@@ -1,0 +1,384 @@
+### P3 p3-ai-jobs-01
+topic: ai
+qtype: predict
+q: Do you think artificial intelligence will replace many jobs in the future?
+vi: Bạn có nghĩ trí tuệ nhân tạo sẽ thay thế nhiều công việc trong tương lai không?
+ask: Câu hỏi dự đoán. Đừng chỉ nói "có" – phân biệt loại công việc dễ bị thay thế và loại khó bị thay thế, rồi nói về cách thị trường lao động thích nghi.
+idea: Công việc lặp lại, dựa trên quy tắc (nhập liệu, chăm sóc khách hàng cơ bản) dễ bị tự động hóa.
+idea: Công việc cần sự đồng cảm, phán đoán, khéo tay (y tá, thợ sửa chữa) khó thay thế hơn.
+idea: AI cũng tạo ra công việc mới và thay đổi nội dung công việc hiện có.
+persp: Người lạc quan: lịch sử cho thấy công nghệ tạo ra nhiều việc làm hơn là phá hủy.
+persp: Người bi quan: tốc độ thay đổi lần này nhanh hơn, người lao động lớn tuổi khó đào tạo lại.
+frame: Claim → Explanation → Illustration → Qualification
+plan: Nhận định | Một phần công việc sẽ bị thay thế, nhưng không phải toàn bộ nghề.
+plan: Giải thích | Công việc lặp lại vs công việc cần con người.
+plan: Ví dụ | Kế toán dùng AI cho phần nhập liệu, dành thời gian tư vấn.
+plan: Điều kiện | Cần đào tạo lại người lao động.
+counter: Có người cho rằng AI sẽ không thay thế ai cả; nhưng thực tế một số vị trí như tổng đài viên đã giảm rõ rệt.
+ans:
+I think AI will replace certain tasks rather than whole professions, at least in the next ten or twenty years. || Tôi nghĩ AI sẽ thay thế một số nhiệm vụ nhất định thay vì toàn bộ nghề nghiệp, ít nhất là trong mười hay hai mươi năm tới.
+Jobs that are [[repetitive]] and [[rule-based]], like data entry or answering basic customer questions, are clearly at risk, because software can already do them faster and more cheaply. || Những công việc lặp lại và dựa trên quy tắc, như nhập liệu hay trả lời các câu hỏi cơ bản của khách hàng, rõ ràng đang gặp rủi ro, vì phần mềm đã có thể làm chúng nhanh hơn và rẻ hơn.
+On the other hand, work that relies on [[empathy]] or physical skill – nursing, plumbing, teaching young children – is much harder to [[automate]]. || Mặt khác, những công việc dựa vào sự đồng cảm hoặc kỹ năng thể chất – điều dưỡng, sửa ống nước, dạy trẻ nhỏ – khó tự động hóa hơn nhiều.
+What's more likely is that many jobs will change shape. || Điều có khả năng xảy ra hơn là nhiều công việc sẽ thay đổi hình thức.
+An accountant, for example, might let AI handle the routine calculations and spend more time advising clients. || Ví dụ, một kế toán có thể để AI xử lý các phép tính thường ngày và dành nhiều thời gian hơn để tư vấn cho khách hàng.
+The real challenge is making sure that people whose roles disappear get the chance to [[retrain]]. || Thách thức thực sự là đảm bảo những người có vị trí bị mất đi được tạo cơ hội đào tạo lại.
+why: Câu trả lời tránh khẳng định tuyệt đối: phân biệt "nhiệm vụ" và "nghề", chia hai nhóm công việc với ví dụ, rồi chuyển sang dự đoán tinh tế hơn ("change shape") và kết thúc bằng thách thức xã hội. Mạch lập luận: nhận định → phân loại → ví dụ → hệ quả.
+gram: replace X rather than Y | Đối lập hai đối tượng một cách học thuật. | Robots will support workers rather than replace them.
+gram: What's more likely is that + mệnh đề | Câu chẻ đưa ra dự đoán thay thế. | What's more likely is that prices will stabilise.
+alt: at risk => vulnerable / under threat
+alt: change shape => evolve / be redesigned
+mis: Nói "AI will replace all jobs" – khẳng định quá mức, thiếu phân tích.
+mis: Dùng "jobs is" – "jobs" là số nhiều.
+prac: Trả lời "Will robots replace teachers in the future?" theo khung: nhận định – phân loại nhiệm vụ – ví dụ – điều kiện.
+
+### P3 p3-ai-students-01
+topic: ai
+qtype: evaluate
+q: Should students be allowed to use AI tools to help with their homework?
+vi: Học sinh có nên được phép dùng công cụ AI để hỗ trợ làm bài tập về nhà không?
+ask: Câu hỏi đánh giá. Nên đưa ra quan điểm có điều kiện: cho phép nhưng với cách dùng nào; phân biệt "học cùng AI" và "để AI làm thay".
+idea: Lợi ích: giải thích khái niệm, gợi ý, phản hồi tức thì như gia sư.
+idea: Rủi ro: chép nguyên câu trả lời, không phát triển tư duy, thông tin sai.
+idea: Giải pháp: thiết kế bài tập yêu cầu quá trình, thuyết trình, viết tại lớp.
+persp: Giáo viên lo ngại gian lận; phụ huynh lo con phụ thuộc.
+persp: Học sinh sẽ phải dùng AI khi đi làm, nên cần học cách dùng có trách nhiệm.
+frame: Position → Condition → Example → Implication
+plan: Quan điểm | Cho phép, có hướng dẫn.
+plan: Cách dùng tốt | Giải thích, gợi ý, kiểm tra bài.
+plan: Cách dùng xấu | Để AI viết thay.
+plan: Hệ quả | Giáo viên phải đổi cách ra bài.
+counter: Có người muốn cấm hoàn toàn; nhưng lệnh cấm khó thực thi và học sinh vẫn dùng lén.
+ans:
+I'd say yes, but with clear [[guidelines]]. || Tôi cho là có, nhưng với hướng dẫn rõ ràng.
+Used well, an AI tool can act like a patient tutor: it can explain a maths concept in three different ways or point out the weaknesses in an essay draft. || Nếu dùng đúng cách, công cụ AI có thể như một gia sư kiên nhẫn: nó có thể giải thích một khái niệm toán theo ba cách khác nhau hoặc chỉ ra điểm yếu trong bản nháp bài luận.
+The problem starts when students simply copy the output, because then they skip the [[thinking process]] that homework is meant to develop. || Vấn đề bắt đầu khi học sinh chỉ đơn giản chép lại kết quả, vì khi đó các em bỏ qua quá trình tư duy mà bài tập về nhà nhằm rèn luyện.
+Banning these tools completely seems [[unrealistic]], though, since students will need them at work anyway. || Tuy nhiên, cấm hoàn toàn những công cụ này có vẻ không thực tế, vì đằng nào học sinh cũng sẽ cần chúng khi đi làm.
+So I think teachers need to [[rethink]] how they set homework – for instance, asking students to explain their reasoning in class, or to submit their notes along with the final answer. || Vì vậy tôi nghĩ giáo viên cần suy nghĩ lại cách ra bài tập về nhà – chẳng hạn yêu cầu học sinh giải thích lập luận của mình trên lớp, hoặc nộp ghi chép cùng với đáp án cuối cùng.
+why: Câu trả lời nêu quan điểm có điều kiện ngay đầu, so sánh "dùng tốt" và "dùng sai" với ví dụ cụ thể, phản bác lựa chọn cấm hoàn toàn, rồi đề xuất giải pháp thực tế. Từ nối "though", "So" giúp mạch lập luận rõ ràng.
+gram: Used well, S + V | Mệnh đề phân từ rút gọn diễn tả điều kiện. | Used carefully, social media can be helpful.
+gram: be meant to + V | Mục đích vốn có của sự việc. | Exams are meant to test understanding, not memory.
+alt: act like a patient tutor => work like a personal teacher
+alt: unrealistic => impractical / hard to enforce
+mis: Trả lời "AI is bad for students" mà không phân biệt cách dùng.
+mis: Nói "allow students using AI" – đúng là "allow students to use".
+prac: Trả lời "Should calculators be allowed in maths exams?" với quan điểm có điều kiện và một giải pháp.
+
+### P3 p3-ai-trust-01
+topic: ai
+qtype: explain
+q: Why do some people distrust artificial intelligence?
+vi: Vì sao một số người không tin tưởng trí tuệ nhân tạo?
+ask: Câu hỏi giải thích nguyên nhân. Đưa ra 2–3 lý do khác nhau (minh bạch, sai sót, quyền riêng tư, việc làm) và đánh giá lý do nào hợp lý.
+idea: AI là "hộp đen" – không giải thích được vì sao đưa ra quyết định.
+idea: AI có thể tự tin đưa ra thông tin sai.
+idea: Lo ngại về dữ liệu cá nhân và mất việc.
+persp: Một phần nghi ngờ đến từ phim khoa học viễn tưởng, không phải thực tế.
+persp: Sự hoài nghi có mức độ là lành mạnh.
+frame: Cause 1 → Cause 2 → Cause 3 → Evaluation
+plan: Lý do 1 | Không minh bạch.
+plan: Lý do 2 | Sai sót tự tin.
+plan: Lý do 3 | Dữ liệu cá nhân.
+plan: Đánh giá | Hoài nghi vừa phải là tốt.
+counter: Có người cho rằng sự lo sợ là phi lý; nhưng nhiều lo ngại có cơ sở thực tế.
+ans:
+I think there are a few reasons. || Tôi nghĩ có một vài lý do.
+The first is that AI often works like a [[black box]]: it gives you an answer, but it can't always explain how it got there, and people naturally find that uncomfortable, especially when the decision affects them, like a loan application. || Thứ nhất là AI thường hoạt động như một hộp đen: nó cho bạn câu trả lời nhưng không phải lúc nào cũng giải thích được cách nó đi đến đó, và con người tự nhiên cảm thấy không thoải mái, nhất là khi quyết định ảnh hưởng đến họ, như một hồ sơ vay tiền.
+Secondly, chatbots sometimes state wrong information very confidently, so once someone has been [[misled]], it's hard to win back their trust. || Thứ hai, các chatbot đôi khi khẳng định thông tin sai một cách rất tự tin, nên một khi ai đó đã bị đánh lừa, rất khó lấy lại lòng tin của họ.
+There are also [[privacy concerns]], because these systems are trained on huge amounts of data, and people aren't sure what happens to their own. || Ngoài ra còn những lo ngại về quyền riêng tư, vì các hệ thống này được huấn luyện trên lượng dữ liệu khổng lồ, và mọi người không chắc chuyện gì xảy ra với dữ liệu của chính mình.
+Personally, I think a certain amount of [[scepticism]] is healthy – it encourages us to double-check important information rather than accepting it blindly. || Cá nhân tôi nghĩ một mức độ hoài nghi nhất định là lành mạnh – nó khuyến khích chúng ta kiểm tra lại thông tin quan trọng thay vì chấp nhận một cách mù quáng.
+why: Ba nguyên nhân được đánh dấu rõ (The first is…, Secondly, There are also…), mỗi nguyên nhân có ví dụ hoặc giải thích, cuối cùng là đánh giá cá nhân – thể hiện khả năng phân tích chứ không chỉ liệt kê.
+gram: once + S + has been + V3, ... | Một khi điều gì đã xảy ra (bị động). | Once trust has been lost, it's hard to rebuild.
+gram: rather than + V-ing | Thay vì làm gì. | We should ask questions rather than accepting everything.
+alt: win back their trust => regain their confidence
+alt: accepting it blindly => taking it at face value
+mis: Chỉ nêu một lý do chung chung "because AI is dangerous".
+mis: Viết "people don't trust on AI" – "trust" không cần giới từ.
+prac: Trả lời "Why do some people distrust online shopping?" với ba lý do có đánh dấu và một đánh giá.
+
+### P3 p3-economy-small-business-01
+topic: economy
+qtype: evaluate
+q: How important are small businesses to a country's economy?
+vi: Doanh nghiệp nhỏ quan trọng như thế nào đối với nền kinh tế của một quốc gia?
+ask: Câu hỏi đánh giá mức độ quan trọng. Nêu vai trò kinh tế (việc làm, đổi mới) và xã hội (bản sắc địa phương), có thể thừa nhận điểm yếu.
+idea: Tạo nhiều việc làm, đặc biệt ở địa phương.
+idea: Linh hoạt, thử nghiệm ý tưởng mới.
+idea: Giữ bản sắc khu phố (quán cà phê gia đình, tiệm may).
+persp: Doanh nghiệp nhỏ dễ phá sản, năng suất thấp hơn công ty lớn.
+persp: Nhiều tập đoàn lớn khởi đầu từ doanh nghiệp nhỏ.
+frame: Claim → Reason 1 → Reason 2 → Limitation
+plan: Nhận định | Rất quan trọng.
+plan: Kinh tế | Việc làm, đổi mới.
+plan: Xã hội | Bản sắc địa phương.
+plan: Hạn chế | Dễ tổn thương, cần hỗ trợ.
+counter: Có người cho rằng tập đoàn lớn mới là động lực tăng trưởng; nhưng hai loại hình bổ sung cho nhau.
+ans:
+I'd say they're absolutely vital. || Tôi cho rằng chúng cực kỳ quan trọng.
+In Vietnam, for example, a huge share of people work for family-run shops, workshops and restaurants, so small firms are the [[backbone]] of employment in many towns. || Ví dụ ở Việt Nam, rất nhiều người làm việc cho các cửa hàng, xưởng và nhà hàng do gia đình điều hành, nên doanh nghiệp nhỏ là xương sống của việc làm ở nhiều thị trấn.
+They're also more [[flexible]] than large corporations, so they can try out new ideas quickly – lots of today's big tech companies started in someone's garage or bedroom. || Chúng cũng linh hoạt hơn các tập đoàn lớn, nên có thể thử nghiệm ý tưởng mới nhanh chóng – rất nhiều công ty công nghệ lớn ngày nay bắt đầu trong ga-ra hay phòng ngủ của ai đó.
+Beyond the numbers, small businesses give a neighbourhood its [[character]]; a street full of independent cafés feels very different from one full of chain stores. || Ngoài những con số, doanh nghiệp nhỏ tạo nên nét riêng cho một khu phố; một con phố đầy quán cà phê độc lập mang cảm giác rất khác so với một con phố toàn cửa hàng chuỗi.
+The downside is that they're [[vulnerable]] to sudden shocks, as we saw during the pandemic, so they often need government support to survive difficult periods. || Mặt trái là chúng dễ tổn thương trước những cú sốc bất ngờ, như chúng ta đã thấy trong đại dịch, nên thường cần sự hỗ trợ của chính phủ để vượt qua giai đoạn khó khăn.
+why: Câu trả lời có ba lớp lập luận (việc làm – đổi mới – bản sắc xã hội), mỗi lớp có ví dụ, sau đó thừa nhận điểm yếu với dẫn chứng chung (đại dịch). Tránh đưa số liệu cụ thể không kiểm chứng – dùng "a huge share" thay vì phần trăm.
+gram: Beyond + N, ... | Mở rộng sang khía cạnh khác. | Beyond the cost, there is also the environmental impact.
+gram: as we saw during + N | Dẫn chứng từ sự kiện chung. | As we saw during the floods, preparation matters.
+alt: absolutely vital => essential / crucial
+alt: the backbone of => the foundation of
+mis: Bịa số liệu chính xác ("90% of people...") khi không chắc chắn.
+mis: Nói "small business is important" – nên dùng số nhiều "small businesses are".
+prac: Trả lời "How important is tourism to your country's economy?" với hai lý do và một hạn chế.
+
+### P3 p3-economy-saving-01
+topic: economy
+qtype: compare
+q: Do young people today save money less than previous generations did?
+vi: Người trẻ ngày nay có tiết kiệm tiền ít hơn các thế hệ trước không?
+ask: Câu hỏi so sánh giữa các thế hệ. Tránh định kiến: phân tích nguyên nhân (giá nhà, chi phí, mua sắm online) và nêu cả xu hướng ngược lại.
+idea: Chi phí nhà ở và sinh hoạt tăng nhanh hơn thu nhập.
+idea: Mua sắm trực tuyến, "mua trước trả sau" khuyến khích chi tiêu.
+idea: Nhưng người trẻ có công cụ đầu tư dễ hơn và hiểu biết tài chính qua mạng.
+persp: Thế hệ trước tiết kiệm vì thiếu thốn, không hẳn vì kỷ luật hơn.
+persp: Người trẻ ưu tiên trải nghiệm (du lịch) hơn tài sản.
+frame: Compare → Cause → Counter-trend → Conclusion
+plan: Nhận định | Nhìn chung đúng, nhưng có lý do.
+plan: Nguyên nhân | Chi phí, mua sắm dễ dàng.
+plan: Xu hướng ngược | Đầu tư qua ứng dụng.
+plan: Kết luận | Khác cách, không hẳn kém hơn.
+counter: Có người nói người trẻ hoang phí; nhưng hoàn cảnh kinh tế đã thay đổi.
+ans:
+On the whole, I think they probably save less, but it's not simply because they're less [[disciplined]]. || Nhìn chung, tôi nghĩ họ có lẽ tiết kiệm ít hơn, nhưng không đơn giản vì họ kém kỷ luật.
+Rent and [[living costs]] in big cities have risen much faster than starting salaries, so there's often very little left at the end of the month. || Tiền thuê nhà và chi phí sinh hoạt ở các thành phố lớn tăng nhanh hơn nhiều so với lương khởi điểm, nên cuối tháng thường chẳng còn lại bao nhiêu.
+On top of that, spending has become almost [[effortless]] – one tap on a phone and something arrives the next day. || Thêm vào đó, việc chi tiêu đã trở nên gần như không tốn chút công sức nào – chạm một lần vào điện thoại và món hàng đến vào ngày hôm sau.
+That said, I've noticed a counter-trend: many of my friends use investment apps and follow [[personal finance]] channels, which my parents' generation never had access to. || Dù vậy, tôi nhận thấy một xu hướng ngược lại: nhiều bạn bè tôi dùng ứng dụng đầu tư và theo dõi các kênh tài chính cá nhân, những thứ mà thế hệ bố mẹ tôi chưa bao giờ có.
+So I'd say young people [[manage money]] differently rather than worse. || Vì vậy tôi cho rằng người trẻ quản lý tiền theo cách khác chứ không phải tệ hơn.
+why: Câu trả lời đồng ý một phần nhưng ngay lập tức giải thích nguyên nhân khách quan, đưa ra "xu hướng ngược" từ quan sát cá nhân, và kết luận tinh tế (khác chứ không kém). Discourse markers: On the whole, On top of that, That said, So.
+gram: not simply because + mệnh đề | Phủ nhận một lý do đơn giản hóa. | He failed not simply because he was lazy.
+gram: differently rather than worse | So sánh trạng từ với "rather than". | They work differently rather than less.
+alt: counter-trend => opposite tendency
+alt: effortless => incredibly easy
+mis: Khái quát hóa tiêu cực "Young people waste money".
+mis: Nói "save money lesser" – đúng là "save less money" / "save less".
+prac: Trả lời "Do young people today work harder than their parents did?" theo khung: đồng ý một phần – nguyên nhân – xu hướng ngược – kết luận.
+
+### P3 p3-economy-cashless-01
+topic: economy
+qtype: evaluate
+q: What are the advantages and disadvantages of a cashless society?
+vi: Xã hội không dùng tiền mặt có những ưu điểm và nhược điểm gì?
+ask: Câu hỏi đánh giá hai mặt. Nêu 2 ưu điểm và 2 nhược điểm, ưu tiên nhóm người bị ảnh hưởng (người già, nông thôn).
+idea: Ưu: tiện lợi, nhanh, minh bạch, khó trốn thuế, giảm trộm cướp.
+idea: Nhược: người già, người không có tài khoản bị bỏ lại; mất điện/mạng; theo dõi dữ liệu.
+idea: Chi tiêu dễ hơn khi không thấy tiền.
+persp: Ngân hàng và chính phủ có lợi từ dữ liệu giao dịch.
+persp: Tiền mặt vẫn cần như phương án dự phòng.
+frame: Advantages → Disadvantages → Balanced view
+plan: Ưu điểm | Tiện lợi, minh bạch.
+plan: Nhược điểm 1 | Loại trừ một số nhóm.
+plan: Nhược điểm 2 | Phụ thuộc hệ thống, dữ liệu.
+plan: Kết luận | Giảm tiền mặt nhưng không xóa bỏ.
+counter: Có người cho rằng ai cũng sẽ quen; nhưng luôn có những người không thể dùng điện thoại thông minh.
+ans:
+The main advantage is convenience: paying by QR code is quick, you don't need to carry a wallet, and every [[transaction]] leaves a record, which makes tax evasion and theft harder. || Ưu điểm chính là sự tiện lợi: thanh toán bằng mã QR rất nhanh, bạn không cần mang ví, và mọi giao dịch đều để lại dấu vết, điều khiến việc trốn thuế và trộm cắp khó hơn.
+However, a fully cashless system could [[leave behind]] people who aren't comfortable with technology, such as many elderly people or farmers in remote areas without stable internet. || Tuy nhiên, một hệ thống hoàn toàn không dùng tiền mặt có thể bỏ lại phía sau những người không quen với công nghệ, như nhiều người cao tuổi hoặc nông dân ở vùng sâu không có mạng ổn định.
+It also makes everyone [[dependent on]] the system working perfectly; during a power cut or a bank outage, you simply can't buy anything. || Nó cũng khiến mọi người phụ thuộc vào việc hệ thống hoạt động hoàn hảo; khi mất điện hay ngân hàng gặp sự cố, bạn đơn giản là không thể mua gì.
+And some people worry that when every purchase is recorded, banks and companies know far too much about our [[spending habits]]. || Và một số người lo ngại rằng khi mọi giao dịch đều được ghi lại, ngân hàng và các công ty biết quá nhiều về thói quen chi tiêu của chúng ta.
+So I think we'll keep moving towards digital payments, but cash should remain available as a [[safety net]]. || Vì vậy tôi nghĩ chúng ta sẽ tiếp tục chuyển sang thanh toán số, nhưng tiền mặt nên được giữ lại như một tấm lưới an toàn.
+why: Câu trả lời cân bằng: một ưu điểm được phát triển với ba chi tiết, ba nhược điểm theo ba khía cạnh khác nhau (xã hội, kỹ thuật, quyền riêng tư), và kết luận dung hòa rõ ràng. Ví dụ gắn với Việt Nam (mã QR, nông dân vùng sâu).
+gram: leave behind + N | Bỏ lại phía sau (nghĩa xã hội). | Rapid change can leave older workers behind.
+gram: when every + N + is + V3, ... | Mệnh đề thời gian với bị động. | When every call is recorded, people speak carefully.
+alt: safety net => backup / fallback option
+alt: tax evasion => avoiding tax illegally
+mis: Chỉ nói ưu điểm, bỏ qua câu hỏi về nhược điểm.
+mis: Nói "cashless society have" – chủ ngữ số ít: "has".
+prac: Trả lời "What are the advantages and disadvantages of working from home?" với một ưu điểm phát triển sâu và hai nhược điểm khác khía cạnh.
+
+### P3 p3-gov-arts-funding-01
+topic: government
+qtype: opinion
+q: Should governments spend money on the arts when there are more urgent needs?
+vi: Chính phủ có nên chi tiền cho nghệ thuật khi còn những nhu cầu cấp bách hơn không?
+ask: Câu hỏi quan điểm có "bẫy" ưu tiên. Thừa nhận y tế, giáo dục quan trọng hơn, nhưng lập luận rằng nghệ thuật vẫn cần một phần nhỏ ngân sách.
+idea: Nghệ thuật giữ gìn bản sắc, thu hút du lịch.
+idea: Ngân sách nghệ thuật rất nhỏ so với tổng chi.
+idea: Không có hỗ trợ, nghệ thuật truyền thống có thể biến mất.
+persp: Người nộp thuế nghèo có thể không hưởng lợi từ nhà hát.
+persp: Tư nhân có thể tài trợ thay.
+frame: Concession → Position → Reasons → Condition
+plan: Nhượng bộ | Y tế, giáo dục ưu tiên.
+plan: Quan điểm | Vẫn nên chi một phần nhỏ.
+plan: Lý do | Bản sắc, du lịch, nghệ thuật truyền thống.
+plan: Điều kiện | Tiếp cận rộng rãi, giá vé thấp.
+counter: Có người nói nghệ thuật là xa xỉ; nhưng chi phí nhỏ mà lợi ích lâu dài.
+ans:
+Obviously, healthcare and education should come first. || Hiển nhiên, y tế và giáo dục phải được ưu tiên trước.
+But I don't think it has to be an [[either-or]] choice, because arts funding is usually a tiny fraction of a national budget. || Nhưng tôi không nghĩ đó phải là lựa chọn một mất một còn, vì ngân sách cho nghệ thuật thường chỉ là một phần rất nhỏ trong ngân sách quốc gia.
+Without public support, some [[art forms]] simply wouldn't survive – in Vietnam, water puppetry and ca trù singing would struggle to attract enough paying audiences on their own. || Nếu không có hỗ trợ công, một số loại hình nghệ thuật đơn giản là sẽ không tồn tại – ở Việt Nam, múa rối nước và ca trù sẽ khó tự thu hút đủ khán giả trả tiền.
+The arts also bring [[indirect benefits]], like tourism and a stronger sense of national identity. || Nghệ thuật cũng mang lại lợi ích gián tiếp, như du lịch và ý thức mạnh mẽ hơn về bản sắc dân tộc.
+The key condition, though, is that funded events should be [[accessible]] to ordinary people, for example through cheap tickets or free outdoor performances, so that the money benefits everyone, not just a wealthy few. || Tuy nhiên, điều kiện then chốt là các sự kiện được tài trợ phải dễ tiếp cận với người bình thường, ví dụ qua vé giá rẻ hoặc biểu diễn ngoài trời miễn phí, để tiền đó mang lại lợi ích cho mọi người chứ không chỉ một số ít người giàu.
+why: Câu trả lời bắt đầu bằng nhượng bộ (thừa nhận ưu tiên), phá vỡ giả định "chỉ chọn một", đưa ví dụ văn hóa Việt Nam cụ thể, lợi ích gián tiếp, và kết thúc bằng điều kiện công bằng – lập luận đa chiều và thuyết phục.
+gram: it doesn't have to be + N | Phủ nhận sự bắt buộc. | Learning doesn't have to be boring.
+gram: so that + S + V, not just + N | Mục đích nhấn mạnh tính bao trùm. | Parks should be free so that everyone, not just tourists, can enjoy them.
+alt: come first => be the priority
+alt: a tiny fraction of => a very small part of
+mis: Trả lời một chiều "No, art is not important".
+mis: Nói "the government should spend money to the arts" – đúng là "spend money on".
+prac: Trả lời "Should governments fund space exploration?" bắt đầu bằng nhượng bộ và kết thúc bằng một điều kiện.
+
+### P3 p3-gov-healthy-eating-01
+topic: government
+qtype: opinion
+q: Should governments try to control what people eat, for example by taxing unhealthy food?
+vi: Chính phủ có nên kiểm soát những gì người dân ăn, chẳng hạn bằng cách đánh thuế đồ ăn không lành mạnh?
+ask: Câu hỏi quan điểm về vai trò nhà nước và tự do cá nhân. Cân nhắc hiệu quả, công bằng (người nghèo) và các biện pháp thay thế.
+idea: Thuế đồ uống có đường có thể giảm tiêu thụ.
+idea: Chi phí y tế do béo phì do xã hội gánh chịu.
+idea: Nhưng thuế ảnh hưởng nặng người thu nhập thấp; có thể dùng giáo dục, nhãn dinh dưỡng.
+persp: Tự do lựa chọn là quyền cá nhân.
+persp: Trẻ em cần được bảo vệ khỏi quảng cáo đồ ăn vặt.
+frame: Position → Reason → Concern → Better alternative
+plan: Quan điểm | Can thiệp ở mức độ nhất định.
+plan: Lý do | Chi phí y tế chung.
+plan: Lo ngại | Ảnh hưởng người nghèo.
+plan: Đề xuất | Kết hợp thuế với trợ giá rau quả, nhãn rõ ràng.
+counter: Có người cho rằng ăn gì là quyền cá nhân; nhưng chi phí điều trị lại do ngân sách chung trả.
+ans:
+I think some [[intervention]] is justified, but it has to be done carefully. || Tôi nghĩ một mức độ can thiệp là hợp lý, nhưng phải được thực hiện cẩn thận.
+When people develop diseases linked to poor diet, the cost of treatment is shared by everyone through the public health system, so the government does have a legitimate interest. || Khi người dân mắc các bệnh liên quan đến chế độ ăn kém, chi phí điều trị được mọi người cùng gánh qua hệ thống y tế công, nên chính phủ thực sự có lợi ích chính đáng ở đây.
+A tax on [[sugary drinks]] seems reasonable, since there's no real nutritional need for them. || Đánh thuế đồ uống có đường có vẻ hợp lý, vì về mặt dinh dưỡng chúng không thực sự cần thiết.
+My worry is that such taxes hit [[low-income families]] hardest, because cheap processed food is often what they can afford. || Điều tôi lo là những khoản thuế như vậy ảnh hưởng nặng nhất tới các gia đình thu nhập thấp, vì đồ ăn chế biến rẻ thường là thứ họ có thể mua được.
+So I'd combine it with positive measures – using the tax money to make fresh fruit and vegetables cheaper, and requiring clear [[nutrition labels]] – rather than just punishing people's choices. || Vì vậy tôi sẽ kết hợp nó với các biện pháp tích cực – dùng tiền thuế để làm rau quả tươi rẻ hơn và yêu cầu nhãn dinh dưỡng rõ ràng – thay vì chỉ trừng phạt lựa chọn của người dân.
+why: Câu trả lời lập luận về "lợi ích chính đáng" của nhà nước, ủng hộ một biện pháp cụ thể có lý do, chỉ ra tác động không công bằng, rồi đề xuất gói giải pháp cân bằng. Từ "does have" nhấn mạnh quan điểm.
+gram: does + V (nhấn mạnh) | Khẳng định mạnh một ý. | The government does have a role to play.
+gram: hit + N + hardest | Ảnh hưởng nặng nề nhất đến ai. | Price rises hit students hardest.
+alt: legitimate interest => valid reason to be involved
+alt: punishing people's choices => penalising consumers
+mis: Nói "government should control what people eat" mà không nêu cách thức hay giới hạn.
+mis: Viết "unhealthy foods tax" – tự nhiên hơn: "a tax on unhealthy food".
+prac: Trả lời "Should the government ban smoking in all public places?" theo khung: quan điểm – lý do – lo ngại – đề xuất.
+
+### P3 p3-gov-young-voters-01
+topic: government
+qtype: explain
+q: Why do many young people show little interest in politics?
+vi: Tại sao nhiều người trẻ ít quan tâm đến chính trị?
+ask: Câu hỏi giải thích. Đưa ra nguyên nhân (cảm thấy không ảnh hưởng được, ngôn ngữ chính trị khó hiểu, ưu tiên cuộc sống), và lưu ý người trẻ vẫn quan tâm vấn đề cụ thể. Nói trung lập, tránh bình luận về hệ thống chính trị cụ thể.
+idea: Cảm thấy tiếng nói của mình không thay đổi được gì.
+idea: Thuật ngữ, thủ tục phức tạp, xa rời đời sống.
+idea: Bận học, việc làm, tìm nhà.
+persp: Người trẻ quan tâm vấn đề cụ thể (môi trường, việc làm) hơn chính trị nói chung.
+persp: Giáo dục công dân ở trường thường khô khan.
+frame: Cause → Cause → Qualification
+plan: Nguyên nhân 1 | Cảm giác bất lực.
+plan: Nguyên nhân 2 | Ngôn ngữ xa lạ.
+plan: Điều chỉnh | Họ quan tâm vấn đề cụ thể.
+counter: Có người nói người trẻ thờ ơ; nhưng họ rất tích cực với các vấn đề như môi trường.
+ans:
+I think it's partly because many young people feel their voice won't [[make a difference]]. || Tôi nghĩ một phần là vì nhiều người trẻ cảm thấy tiếng nói của họ sẽ không tạo ra sự khác biệt.
+Political decisions can seem distant from their daily lives, and the language used in official debates is often full of [[jargon]] that's hard to follow. || Các quyết định chính trị có thể có vẻ xa vời với đời sống hằng ngày của họ, và ngôn ngữ dùng trong các cuộc thảo luận chính thức thường đầy thuật ngữ khó theo dõi.
+Young adults are also busy with [[pressing]] concerns like finishing their studies, finding a job and paying rent, so politics tends to slip down their list of priorities. || Người trẻ cũng bận rộn với những mối lo cấp bách như hoàn thành việc học, tìm việc và trả tiền thuê nhà, nên chính trị thường bị đẩy xuống cuối danh sách ưu tiên.
+Having said that, I don't think they're [[apathetic]]. || Dù vậy, tôi không nghĩ họ thờ ơ.
+They often care deeply about specific issues, like climate change or the cost of housing; they just engage with them through social media campaigns or volunteering rather than traditional channels. || Họ thường quan tâm sâu sắc đến những vấn đề cụ thể, như biến đổi khí hậu hay giá nhà; họ chỉ tham gia thông qua các chiến dịch trên mạng xã hội hay hoạt động tình nguyện thay vì các kênh truyền thống.
+why: Câu trả lời đưa ba nguyên nhân thuộc ba nhóm khác nhau (tâm lý, ngôn ngữ, hoàn cảnh), sau đó "Having said that" chuyển sang điều chỉnh quan trọng, tránh định kiến về người trẻ. Giọng trung lập, không bình luận hệ thống chính trị cụ thể.
+gram: tend to + V | Diễn tả xu hướng chung một cách thận trọng. | Prices tend to rise before holidays.
+gram: engage with + N + through + N | Tham gia vào vấn đề qua kênh nào. | Students engage with the news through short videos.
+alt: slip down their list of priorities => become less important to them
+alt: apathetic => indifferent / uninterested
+mis: Đổ lỗi một chiều "young people are lazy".
+mis: Nói "young people are not interested about politics" – đúng là "interested in".
+prac: Trả lời "Why do some people not vote in local elections?" với ba nguyên nhân khác nhóm và một điều chỉnh.
+
+### P3 p3-health-prevention-01
+topic: health
+qtype: compare
+q: Is it better to spend money on preventing illness or on treating it?
+vi: Chi tiền cho phòng bệnh hay chữa bệnh thì tốt hơn?
+ask: Câu hỏi so sánh. Lập luận phòng bệnh hiệu quả về chi phí về lâu dài, nhưng không thể bỏ chữa bệnh; giải thích vì sao chính phủ thường đầu tư chữa bệnh nhiều hơn.
+idea: Phòng bệnh rẻ hơn: tiêm chủng, khám sàng lọc, nước sạch.
+idea: Chữa bệnh vẫn cần thiết cho tai nạn, bệnh di truyền.
+idea: Kết quả phòng bệnh khó thấy, nên ít được chính trị gia ưu tiên.
+persp: Người bệnh hiện tại cần được chữa ngay.
+persp: Phòng bệnh cần thay đổi hành vi – khó.
+frame: Compare → Reason → Example → Explanation of the gap
+plan: Nhận định | Phòng bệnh nên được ưu tiên nhiều hơn.
+plan: Lý do | Rẻ hơn về lâu dài.
+plan: Ví dụ | Tiêm chủng, khám định kỳ.
+plan: Giải thích | Kết quả vô hình nên bị xem nhẹ.
+counter: Có người nói tiền phải dành cho người đang bệnh; đúng, nhưng phòng bệnh làm giảm số người bệnh trong tương lai.
+ans:
+In the long run, prevention is almost always better value. || Về lâu dài, phòng bệnh gần như luôn đáng đồng tiền hơn.
+A vaccination programme or regular [[health check-ups]] cost far less than treating a disease once it has become serious. || Một chương trình tiêm chủng hay khám sức khỏe định kỳ tốn ít hơn nhiều so với điều trị một căn bệnh khi nó đã trở nên nghiêm trọng.
+Catching high blood pressure early, for instance, can prevent a stroke, which is devastating for the patient and extremely expensive for the health system. || Ví dụ, phát hiện sớm huyết áp cao có thể ngăn ngừa đột quỵ, điều vô cùng tàn khốc với bệnh nhân và cực kỳ tốn kém cho hệ thống y tế.
+Of course, we can't [[neglect]] treatment, because accidents and many illnesses can't be prevented. || Tất nhiên, chúng ta không thể xem nhẹ việc điều trị, vì tai nạn và nhiều bệnh tật không thể phòng ngừa.
+The reason prevention is often [[underfunded]] is that its successes are [[invisible]]: nobody notices the illness that never happened, whereas a new hospital is something politicians can proudly point to. || Lý do phòng bệnh thường bị thiếu kinh phí là vì thành công của nó vô hình: không ai để ý đến căn bệnh chưa từng xảy ra, trong khi một bệnh viện mới là thứ mà các chính trị gia có thể tự hào chỉ vào.
+why: Câu trả lời đưa ra nhận định rõ, minh họa bằng ví dụ y khoa cụ thể (huyết áp – đột quỵ), thừa nhận vai trò chữa bệnh, rồi giải thích sâu vì sao thực tế ngược lại – thể hiện tư duy phân tích ở mức cao.
+gram: The reason (why) X is that Y | Cấu trúc giải thích nguyên nhân rõ ràng. | The reason prices rose is that demand increased.
+gram: whereas + mệnh đề | Đối lập hai vế. | Prevention is cheap, whereas treatment is costly.
+alt: better value => more cost-effective
+alt: point to => use as evidence of success
+mis: Nói "prevent is better than cure" – đúng là thành ngữ "prevention is better than cure".
+mis: Bỏ qua hoàn toàn vai trò của việc chữa bệnh.
+prac: Trả lời "Is it better to repair old roads or build new ones?" theo khung so sánh – ví dụ – giải thích vì sao thực tế khác.
+
+### P3 p3-health-elderly-care-01
+topic: health
+qtype: compare
+q: Who should be mainly responsible for looking after elderly people – their families or the state?
+vi: Ai nên chịu trách nhiệm chính trong việc chăm sóc người cao tuổi – gia đình hay nhà nước?
+ask: Câu hỏi so sánh trách nhiệm. Kết hợp góc nhìn văn hóa Việt Nam (con cái chăm cha mẹ) với thay đổi xã hội (gia đình nhỏ, di cư) để đưa ra mô hình chia sẻ trách nhiệm.
+idea: Văn hóa: con cái báo hiếu, sống chung nhiều thế hệ.
+idea: Thay đổi: gia đình ít con, con đi làm xa, dân số già.
+idea: Nhà nước: lương hưu, bảo hiểm y tế, điều dưỡng tại nhà.
+persp: Viện dưỡng lão bị coi là "bỏ rơi" cha mẹ ở một số nền văn hóa.
+persp: Người chăm sóc trong gia đình (thường là phụ nữ) bị quá tải.
+frame: Context → Change → Shared model
+plan: Bối cảnh | Truyền thống gia đình.
+plan: Thay đổi | Gia đình nhỏ, dân số già.
+plan: Đề xuất | Chia sẻ: gia đình chăm sóc tình cảm, nhà nước hỗ trợ chuyên môn.
+counter: Có người cho rằng nhà nước nên lo hết; nhưng chi phí rất lớn và người già cần tình cảm gia đình.
+ans:
+In Vietnam, the traditional answer is clearly the family – children are expected to look after their parents, and many [[households]] still include three generations. || Ở Việt Nam, câu trả lời truyền thống rõ ràng là gia đình – con cái được kỳ vọng chăm sóc cha mẹ, và nhiều hộ gia đình vẫn có ba thế hệ sống chung.
+But that model is under pressure. || Nhưng mô hình đó đang chịu áp lực.
+Families are smaller, many young people move to cities for work, and the population is [[ageing]] quickly, so there are fewer children to care for each older person. || Gia đình nhỏ hơn, nhiều người trẻ chuyển lên thành phố làm việc, và dân số đang già đi nhanh chóng, nên có ít con cái hơn để chăm sóc mỗi người cao tuổi.
+I think responsibility should be shared. || Tôi nghĩ trách nhiệm nên được chia sẻ.
+Families are best placed to provide [[emotional support]] and company, while the state should guarantee a decent pension, affordable healthcare and trained [[home-care]] workers for people with serious conditions. || Gia đình là người phù hợp nhất để mang lại sự hỗ trợ tinh thần và sự bầu bạn, trong khi nhà nước nên đảm bảo lương hưu đủ sống, dịch vụ y tế giá phải chăng và nhân viên chăm sóc tại nhà được đào tạo cho những người bệnh nặng.
+Otherwise, the burden falls on one family member – usually a daughter – who may have to give up her career. || Nếu không, gánh nặng sẽ đổ lên một thành viên trong gia đình – thường là con gái – người có thể phải từ bỏ sự nghiệp.
+why: Câu trả lời đặt vấn đề trong bối cảnh văn hóa cụ thể, chỉ ra ba thay đổi xã hội, đề xuất mô hình chia sẻ với vai trò rõ ràng cho mỗi bên, và kết thúc bằng hệ quả nếu không chia sẻ – lập luận đầy đủ và thực tế.
+gram: be best placed to + V | Ở vị trí phù hợp nhất để làm gì. | Local councils are best placed to manage parks.
+gram: be under pressure | Đang chịu áp lực. | Public hospitals are under pressure.
+alt: falls on => is carried by
+alt: decent pension => a pension people can live on
+mis: Trả lời chỉ dựa vào cảm xúc "children must take care of parents" mà không phân tích thay đổi xã hội.
+mis: Nói "old people" nhiều lần – lịch sự hơn: "elderly people", "older people".
+prac: Trả lời "Who should pay for university education – students or the government?" với mô hình chia sẻ trách nhiệm.
+
+### P3 p3-health-mental-01
+topic: health
+qtype: cause
+q: Why are people more willing to talk about mental health today than in the past?
+vi: Tại sao ngày nay mọi người sẵn sàng nói về sức khỏe tinh thần hơn so với trước đây?
+ask: Câu hỏi nguyên nhân về thay đổi xã hội. Nêu 2–3 nguyên nhân (truyền thông, người nổi tiếng chia sẻ, giáo dục), có thể nói khoảng cách thế hệ vẫn còn.
+idea: Người nổi tiếng công khai chia sẻ về trầm cảm, lo âu.
+idea: Mạng xã hội tạo cộng đồng hỗ trợ.
+idea: Trường học, công ty có chương trình tư vấn.
+persp: Người lớn tuổi vẫn coi đó là yếu đuối.
+persp: Thông tin trên mạng đôi khi khiến người ta tự chẩn đoán sai.
+frame: Cause → Cause → Remaining gap
+plan: Nguyên nhân 1 | Người nổi tiếng chia sẻ – giảm kỳ thị.
+plan: Nguyên nhân 2 | Thông tin và cộng đồng trực tuyến.
+plan: Nguyên nhân 3 | Trường học, nơi làm việc.
+plan: Khoảng cách | Thế hệ lớn tuổi, nông thôn.
+counter: Có người cho rằng thế hệ trẻ "yếu đuối hơn"; nhưng việc nói ra giúp phát hiện sớm vấn đề.
+ans:
+One big reason is that the [[stigma]] has started to fade. || Một lý do lớn là sự kỳ thị đã bắt đầu giảm dần.
+When famous athletes and singers talk openly about anxiety or depression, it sends a message that these problems can affect anyone, even successful people. || Khi các vận động viên và ca sĩ nổi tiếng nói công khai về lo âu hay trầm cảm, điều đó truyền đi thông điệp rằng những vấn đề này có thể ảnh hưởng tới bất kỳ ai, kể cả người thành công.
+The internet has also made information far more [[accessible]], so people can recognise symptoms and find online communities where they feel understood. || Internet cũng khiến thông tin dễ tiếp cận hơn nhiều, nên mọi người có thể nhận ra triệu chứng và tìm thấy cộng đồng trực tuyến nơi họ cảm thấy được thấu hiểu.
+On top of that, some schools and companies now offer [[counselling services]], which makes asking for help feel more normal. || Thêm vào đó, một số trường học và công ty hiện có dịch vụ tư vấn tâm lý, điều khiến việc tìm kiếm sự giúp đỡ trở nên bình thường hơn.
+That said, there's still a big [[generation gap]]. || Dù vậy, vẫn còn khoảng cách thế hệ lớn.
+Many older people in my country still see mental illness as a sign of weakness, so young people sometimes find it easier to [[open up]] to friends than to their parents. || Nhiều người lớn tuổi ở nước tôi vẫn coi bệnh tâm lý là dấu hiệu của sự yếu đuối, nên người trẻ đôi khi thấy dễ mở lòng với bạn bè hơn là với cha mẹ.
+why: Câu trả lời có ba nguyên nhân thuộc ba nhóm (người nổi tiếng – internet – thể chế), mỗi nguyên nhân giải thích cơ chế tác động ("sends a message", "makes asking for help feel normal"), rồi "That said" chỉ ra hạn chế còn tồn tại.
+gram: send a message that + mệnh đề | Truyền đi thông điệp. | The campaign sends a message that recycling matters.
+gram: make + V-ing + feel + adj | Khiến việc gì trở nên thế nào. | Good design makes using the app feel easy.
+alt: started to fade => is gradually disappearing
+alt: open up to => confide in
+mis: Nói "mental health is a sensitive problem" mà không giải thích vì sao thái độ thay đổi.
+mis: Dùng "depress" thay cho danh từ "depression".
+prac: Trả lời "Why are people more interested in healthy eating today?" với ba nguyên nhân khác nhóm và một hạn chế.

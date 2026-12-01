@@ -69,3 +69,4 @@ migration | Migration | Di cư | writing | public
 public_policy | Public policy | Chính sách công | writing | policy
 agriculture | Agriculture & food production | Nông nghiệp & sản xuất lương thực | writing | eco
 water | Water & resources | Nước & tài nguyên | writing | water
+generations | Generations & social change | Thế hệ & thay đổi xã hội | both | groups
