@@ -681,6 +681,15 @@ def main():
 
     unused = sorted(k for k in lex if k not in used)
     retired = load_retired(errors, complete)
+    shipped_keys = set()
+    for path in sorted(OUT_PACKS.glob("*.json")):
+        try:
+            shipped_keys |= {e["key"] for e in json.loads(path.read_text(encoding="utf-8")).get("lexicon", [])}
+        except ValueError:
+            pass
+    for k in sorted(shipped_keys - set(lex)):
+        errors.append(f"keyword '{k}' is in the bundled packs (users may have saved it) but missing from content/lexicon")
+    kept_unused = [k for k in unused if k in shipped_keys]
     kinds = Counter(L["kind"] for L in complete)
     kinds_all = Counter(L["kind"] for L in lessons)
     forecast = [L for L in complete if any(sources[s]["cls"] in ("reported", "prediction") for s in L["src"])]
@@ -736,6 +745,8 @@ def main():
                 print("WARN", lid, kind, msg)
             if unused:
                 print("UNUSED lexicon entries:", "; ".join(unused))
+            if kept_unused:
+                print("  (still shipped, no lesson uses them, kept for saved phrases):", "; ".join(kept_unused))
 
     fatal = bool(errors) or (problems and not args.allow_incomplete)
     if args.check:
@@ -755,10 +766,21 @@ def main():
     by_pack = defaultdict(list)
     for L in complete:
         by_pack[pack_for(L, sources)].append(L)
+    # Keywords a user may have saved must keep their definition: every key shipped in the currently bundled packs
+    # stays in the same pack's lexicon even when no lesson uses it any more.
+    prev_keys = {}
+    for pid in PACK_VERSIONS:
+        old = OUT_PACKS / f"{pid}.json"
+        if old.exists():
+            prev_keys[pid] = {e["key"] for e in json.loads(old.read_text(encoding="utf-8")).get("lexicon", [])}
+    lost = sorted({k for ks in prev_keys.values() for k in ks if k not in lex})
+    if lost:
+        print("ERROR previously shipped keywords missing from the lexicon:", "; ".join(lost))
+        return 1
     manifest = {"format": "ielts-lesson-manifest", "packs": []}
     for pid in PACK_VERSIONS:
         ls = by_pack.get(pid, [])
-        keys = sorted({k for L in ls for k in L["kw"]})
+        keys = sorted({k for L in ls for k in L["kw"]} | prev_keys.get(pid, set()))
         lex_out = []
         for k in keys:
             e = {kk: vv for kk, vv in lex[k].items() if not kk.startswith("_") and kk != "forms" and vv not in (None, "", [])}
