@@ -1,0 +1,323 @@
+### T1 t1-bar-rural-urban-migration
+topic: migration
+qtype: bar
+title: Rural-to-urban migration in four regions (2010 and 2025)
+title_vi: Di cư từ nông thôn ra thành thị ở bốn vùng (2010 và 2025)
+q: The bar chart below shows the number of people who moved from rural areas to cities in four regions of a country in 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ cột dưới đây cho thấy số người chuyển từ nông thôn ra thành phố ở bốn vùng của một quốc gia vào năm 2010 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"bar","title":"People moving from rural areas to cities (thousands)","unit":" thousand","yLabel":"people (thousands)",
+ "categories":["North","Central","South","Highlands"],
+ "series":[
+  {"name":"2010","values":[120,80,210,40]},
+  {"name":"2025","values":[150,65,340,75]}]}
+ask: Biểu đồ cột nhóm: bốn vùng × hai năm. Đặc điểm: (1) miền Nam cao nhất cả hai năm và tăng nhiều nhất; (2) Tây Nguyên gần gấp đôi; (3) miền Trung là vùng duy nhất giảm. Nhóm theo năm hoặc theo xu hướng tăng/giảm.
+feat: Miền Nam: 210 → 340 nghìn (+130).
+feat: Tây Nguyên: 40 → 75 nghìn, gần gấp đôi.
+feat: Miền Trung: 80 → 65 nghìn, duy nhất giảm.
+compare: Tổng: 450 → 630 nghìn.
+compare: Năm 2010, miền Nam cao hơn gấp đôi miền Trung.
+overview: Overview: di cư tăng ở ba trên bốn vùng; miền Nam luôn cao nhất; miền Trung là vùng duy nhất giảm.
+omit: Không giải thích nguyên nhân di cư.
+plan: Mở bài + Overview | Paraphrase; xu hướng chung, cao nhất, ngoại lệ.
+plan: Thân bài 1 | Năm 2010.
+plan: Thân bài 2 | Thay đổi đến năm 2025.
+derived: 450 = tổng năm 2010 (120 + 80 + 210 + 40)
+derived: 630 = tổng năm 2025 (150 + 65 + 340 + 75)
+derived: 130 = mức tăng của miền Nam (340 − 210)
+ans:
+The bar chart compares the number of people who moved from the countryside to cities in four regions of a country in 2010 and 2025. || Biểu đồ cột so sánh số người chuyển từ nông thôn ra thành phố ở bốn vùng của một quốc gia vào năm 2010 và 2025. || Mở bài paraphrase.
+{overview}Overall, [[rural-to-urban migration]] increased in three of the four regions, with the South recording [[by far]] the highest figures in both years, while the Central region was the only one to see a [[decline]]. || Nhìn chung, di cư từ nông thôn ra thành thị tăng ở ba trên bốn vùng, trong đó miền Nam có số liệu cao nhất, vượt xa các vùng khác ở cả hai năm, còn miền Trung là vùng duy nhất giảm. || Overview ba ý.
+
+{topic}In 2010, around 210 thousand people moved to cities in the South, which was [[well over]] double the figure for the Central region, at 80 thousand. || Năm 2010, khoảng 210 nghìn người ở miền Nam chuyển ra thành phố, cao hơn nhiều so với gấp đôi con số của miền Trung, ở mức 80 nghìn. || So sánh cao nhất với một vùng thấp.
+The North came second with 120 thousand, while the Highlands recorded the lowest number, at just 40 thousand. || Miền Bắc đứng thứ hai với 120 nghìn, trong khi Tây Nguyên có con số thấp nhất, chỉ 40 nghìn. || Hoàn tất năm 2010.
+In total, approximately 450 thousand people migrated to urban areas that year. || Tổng cộng, khoảng 450 nghìn người di cư ra khu vực thành thị trong năm đó. || Tổng – số đã khai báo.
+
+{topic}By 2025, the number of migrants in the South had [[risen sharply|rise sharply]] to 340 thousand, an increase of 130 thousand. || Đến năm 2025, số người di cư ở miền Nam đã tăng mạnh lên 340 nghìn, tăng 130 nghìn. || Thay đổi lớn nhất – quá khứ hoàn thành.
+The Highlands saw the fastest [[relative growth]], with the figure [[almost doubling|almost double]] to 75 thousand, and the North also rose, to 150 thousand. || Tây Nguyên có mức tăng tương đối nhanh nhất, với con số gần gấp đôi lên 75 nghìn, và miền Bắc cũng tăng, lên 150 nghìn. || Hai vùng tăng khác.
+[[By contrast]], migration from the Central region fell slightly to 65 thousand. || Ngược lại, số người di cư từ miền Trung giảm nhẹ còn 65 nghìn. || Ngoại lệ.
+As a result, the total climbed to around 630 thousand. || Kết quả là tổng số tăng lên khoảng 630 nghìn. || Tổng năm 2025 – số đã khai báo.
+parans: Mở bài + overview: paraphrase; overview nêu xu hướng chung, vùng cao nhất và vùng ngoại lệ.
+parans: Thân bài 1: năm 2010 – so sánh vùng cao nhất với vùng thấp, rồi các vùng còn lại và tổng số.
+parans: Thân bài 2: đến năm 2025 – mức tăng tuyệt đối lớn nhất (miền Nam), tăng tương đối nhanh nhất (Tây Nguyên), ngoại lệ giảm (miền Trung) và tổng số.
+why: Bài viết phân biệt mức tăng tuyệt đối (miền Nam +130 nghìn) và mức tăng tương đối (Tây Nguyên gần gấp đôi) – kỹ năng phân tích số liệu ở Band 7+. Tổng số được khai báo rõ là số suy ra. Không giải thích nguyên nhân di cư vì biểu đồ không cung cấp.
+gram: which was well over double the figure for + N | So sánh bội số bằng mệnh đề quan hệ. | Sales were 90, which was well over double the figure for May.
+gram: the only one to + V | Cái duy nhất làm gì. | It was the only city to see a fall.
+gram: had risen sharply to + số | Quá khứ hoàn thành với mốc thời gian. | By 2020, prices had risen sharply to $50.
+alt: moved from rural areas to cities => migrated to urban areas
+alt: the highest figures => the largest numbers
+alt: fell slightly => dipped / decreased marginally
+mis: Viết "the South increased 130" – thiếu đơn vị và giới từ: "rose by 130 thousand".
+mis: Chỉ dùng "increase" cho mọi thay đổi – thiếu đa dạng từ vựng.
+mis: Giải thích "because of jobs in factories" – không có trong biểu đồ.
+prac: Tự viết (20 phút): biểu đồ cột về số sinh viên nhập học đại học ở bốn vùng năm 2010 và 2025 – phân biệt tăng tuyệt đối và tương đối.
+
+### T1 t1-line-rice-yields
+topic: agriculture
+qtype: line
+title: Rice yields in three countries (1995–2025)
+title_vi: Năng suất lúa ở ba quốc gia (1995–2025)
+q: The line graph below shows the average rice yield in three countries between 1995 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ đường dưới đây cho thấy năng suất lúa trung bình ở ba quốc gia từ năm 1995 đến 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"line","title":"Average rice yield (tonnes per hectare)","unit":" t/ha","yLabel":"tonnes per hectare",
+ "x":[1995,2000,2005,2010,2015,2020,2025],
+ "series":[
+  {"name":"Country A","values":[3.7,4.2,4.9,5.3,5.6,5.8,5.9]},
+  {"name":"Country B","values":[2.9,3.1,3.4,3.9,4.5,5.0,5.4]},
+  {"name":"Country C","values":[4.5,4.6,4.6,4.7,4.6,4.8,4.8]}]}
+ask: Biểu đồ đường ba đường, có hai lần "vượt" (A vượt C năm 2005; B vượt C trước 2020). Đặc điểm: A tăng nhanh rồi chững; B khởi đầu thấp, tăng tốc sau 2010; C gần như đi ngang. Thứ hạng đảo ngược: C cao nhất lúc đầu, thấp nhất lúc cuối.
+feat: A: 3.7 → 4.9 (2005) → 5.9; chững lại cuối kỳ.
+feat: B: 2.9 → 3.9 (2010) → 5.0 (2020) → 5.4.
+feat: C: 4.5 → 4.8, gần như không đổi.
+compare: A vượt C năm 2005; B vượt C trước năm 2020.
+compare: Đầu kỳ C cao nhất, cuối kỳ C thấp nhất.
+overview: Overview: năng suất A và B tăng đáng kể, C gần như không đổi; C từ cao nhất thành thấp nhất.
+omit: Không suy đoán lý do (giống lúa, thủy lợi).
+plan: Mở bài + Overview | Paraphrase; hai nước tăng, một nước đi ngang, đảo thứ hạng.
+plan: Thân bài 1 | Điểm đầu và Country C.
+plan: Thân bài 2 | Country A và Country B, các lần vượt.
+ans:
+The line graph shows changes in the average rice yield, measured in tonnes per hectare, in three countries between 1995 and 2025. || Biểu đồ đường cho thấy sự thay đổi năng suất lúa trung bình, tính bằng tấn trên héc-ta, ở ba quốc gia từ năm 1995 đến 2025. || Mở bài paraphrase, nêu đơn vị.
+{overview}Overall, yields rose significantly in Countries A and B, whereas the figure for Country C remained almost unchanged, so Country C, which had the highest yield at the start, had the lowest by the end of the period. || Nhìn chung, năng suất tăng đáng kể ở Country A và B, trong khi con số của Country C gần như không đổi, nên Country C, nước có năng suất cao nhất lúc đầu, lại thấp nhất vào cuối giai đoạn. || Overview: xu hướng + đảo thứ hạng.
+
+{topic}In 1995, Country C had the most [[productive]] rice farms, at 4.5 tonnes per hectare, compared with 3.7 tonnes in Country A and just 2.9 in Country B. || Năm 1995, Country C có những cánh đồng lúa năng suất nhất, ở mức 4,5 tấn mỗi héc-ta, so với 3,7 tấn ở Country A và chỉ 2,9 tấn ở Country B. || Điểm xuất phát.
+Over the following thirty years, Country C's yield [[fluctuated]] only slightly, ending at 4.8 tonnes in 2025. || Trong ba mươi năm sau đó, năng suất của Country C chỉ dao động nhẹ, kết thúc ở mức 4,8 tấn vào năm 2025. || Đường đi ngang.
+
+{topic}Country A, [[meanwhile]], saw rapid growth in the first decade, [[overtaking|overtake]] Country C in 2005 when its yield reached 4.9 tonnes. || Trong khi đó, Country A tăng trưởng nhanh trong thập kỷ đầu, vượt Country C vào năm 2005 khi năng suất đạt 4,9 tấn. || Lần vượt thứ nhất.
+Its growth then slowed, and the figure [[levelled off]] at around 5.9 tonnes by 2025. || Sau đó tốc độ tăng chậm lại, và con số chững lại ở mức khoảng 5,9 tấn vào năm 2025. || Chững lại.
+Country B started from the lowest base and improved only gradually until 2010, when it stood at 3.9 tonnes. || Country B khởi đầu từ mức thấp nhất và chỉ cải thiện dần dần cho đến năm 2010, khi đạt 3,9 tấn. || Giai đoạn chậm.
+After that, however, its yield [[accelerated|accelerate]], reaching 5.0 tonnes in 2020 and 5.4 tonnes in 2025, which meant that it had overtaken Country C. || Tuy nhiên sau đó, năng suất của nước này tăng tốc, đạt 5,0 tấn năm 2020 và 5,4 tấn năm 2025, nghĩa là đã vượt Country C. || Tăng tốc và lần vượt thứ hai.
+parans: Mở bài + overview: paraphrase có đơn vị; overview nêu hai nước tăng, một nước đi ngang và sự đảo thứ hạng.
+parans: Thân bài 1: điểm xuất phát năm 1995 và đường đi ngang của Country C.
+parans: Thân bài 2: Country A (tăng nhanh, vượt C, chững lại) và Country B (chậm rồi tăng tốc, vượt C).
+why: Bài viết tận dụng các "điểm giao" của đường (overtaking) để tạo so sánh có ý nghĩa thay vì liệt kê từng năm. Nhóm C riêng một đoạn vì nó là đường ổn định; A và B chung một đoạn vì đều tăng. Mọi số liệu khớp biểu đồ.
+gram: compared with + số | So với. | Sales were 50, compared with 30 last year.
+gram: overtaking + N + in + năm | Mệnh đề phân từ chỉ kết quả. | Exports grew quickly, overtaking imports in 2010.
+gram: which meant that + mệnh đề | Điều đó có nghĩa là. | Prices fell, which meant that more people could buy.
+alt: yield => output per hectare
+alt: remained almost unchanged => stayed relatively stable
+alt: accelerated => grew more quickly
+mis: Viết "Country C was stable" cho cả giai đoạn mà bỏ qua dao động nhỏ.
+mis: Liệt kê mọi năm của mọi nước.
+mis: Viết "4.5 tonnes per hectares" – đúng là "per hectare".
+prac: Tự viết (20 phút): biểu đồ đường về năng suất cà phê ở ba vùng – tìm các điểm giao và sự đảo thứ hạng.
+
+### T1 t1-pie-advertising-media
+topic: advertising
+qtype: pie
+title: Advertising spending by medium (2010 and 2025)
+title_vi: Chi tiêu quảng cáo theo loại phương tiện (2010 và 2025)
+q: The pie charts below show how advertising spending in one country was divided among different types of media in 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các biểu đồ tròn dưới đây cho thấy chi tiêu quảng cáo ở một quốc gia được phân chia giữa các loại phương tiện truyền thông như thế nào vào năm 2010 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"pie","unit":"%",
+ "charts":[
+  {"title":"2010","slices":[{"label":"Television","value":45},{"label":"Newspapers and magazines","value":25},{"label":"Outdoor (billboards)","value":12},{"label":"Online","value":10},{"label":"Radio","value":8}]},
+  {"title":"2025","slices":[{"label":"Television","value":28},{"label":"Newspapers and magazines","value":6},{"label":"Outdoor (billboards)","value":10},{"label":"Online","value":52},{"label":"Radio","value":4}]}]}
+ask: Hai biểu đồ tròn ở hai thời điểm. Đặc điểm: (1) quảng cáo trực tuyến tăng vọt thành khoản lớn nhất; (2) ti vi giảm nhưng vẫn thứ hai; (3) báo in giảm mạnh nhất; (4) ngoài trời gần như ổn định.
+feat: Online: 10% → 52%.
+feat: Television: 45% → 28%.
+feat: Print: 25% → 6%; radio 8% → 4%.
+compare: Năm 2010, truyền thông truyền thống chiếm 90%.
+compare: Outdoor chỉ giảm nhẹ 12% → 10%.
+overview: Overview: quảng cáo trực tuyến tăng mạnh thành kênh chủ đạo; ti vi và đặc biệt là báo in giảm đáng kể.
+omit: Không giải thích nguyên nhân (điện thoại thông minh).
+plan: Mở bài + Overview | Paraphrase; online thành chủ đạo; ti vi và báo in giảm.
+plan: Thân bài 1 | Cơ cấu năm 2010.
+plan: Thân bài 2 | Thay đổi đến năm 2025.
+derived: 90 = tổng truyền thông truyền thống năm 2010 (45 + 25 + 12 + 8)
+ans:
+The pie charts compare how total advertising spending in one country was divided among five types of media in 2010 and 2025. || Các biểu đồ tròn so sánh tổng chi tiêu quảng cáo ở một quốc gia được phân chia giữa năm loại phương tiện truyền thông như thế nào vào năm 2010 và 2025. || Mở bài paraphrase.
+{overview}Overall, online advertising grew dramatically to become the [[dominant]] medium, while spending on television and especially print fell considerably. || Nhìn chung, quảng cáo trực tuyến tăng vọt để trở thành kênh chủ đạo, trong khi chi tiêu cho ti vi và đặc biệt là báo in giảm đáng kể. || Overview hai ý.
+
+{topic}In 2010, television [[accounted for]] the largest share of advertising budgets, at 45%, followed by newspapers and magazines at 25%. || Năm 2010, ti vi chiếm tỷ trọng lớn nhất trong ngân sách quảng cáo, ở mức 45%, tiếp theo là báo và tạp chí với 25%. || Hai kênh lớn nhất.
+Outdoor advertising, such as [[billboards]], [[made up]] 12%, while online and radio advertising represented only 10% and 8% [[respectively]]. || Quảng cáo ngoài trời, như biển quảng cáo, chiếm 12%, trong khi quảng cáo trực tuyến và radio chỉ chiếm lần lượt 10% và 8%. || Các kênh nhỏ.
+[[Traditional media]] therefore took 90% of the total. || Do đó, truyền thông truyền thống chiếm 90% tổng số. || Tổng hợp – số đã khai báo.
+
+{topic}By 2025, the picture had been completely transformed. || Đến năm 2025, bức tranh đã thay đổi hoàn toàn. || Câu chủ đề.
+The share of online advertising had more than quintupled to 52%, meaning that more than half of all spending went to digital channels. || Tỷ trọng quảng cáo trực tuyến đã tăng hơn gấp năm lần lên 52%, nghĩa là hơn một nửa tổng chi tiêu dành cho các kênh kỹ thuật số. || Thay đổi lớn nhất.
+Television fell to 28%, although it remained the second most important medium, while print [[shrank]] dramatically to just 6%. || Ti vi giảm xuống 28%, dù vẫn là kênh quan trọng thứ hai, trong khi báo in thu hẹp mạnh chỉ còn 6%. || Các kênh giảm mạnh.
+Outdoor advertising declined only slightly, to 10%, and radio [[halved]] to 4%. || Quảng cáo ngoài trời chỉ giảm nhẹ xuống 10%, còn radio giảm một nửa xuống 4%. || Các kênh còn lại.
+parans: Mở bài + overview: paraphrase; overview nêu kênh trực tuyến trở thành chủ đạo và các kênh truyền thống giảm.
+parans: Thân bài 1: cơ cấu năm 2010 từ lớn đến nhỏ, tổng hợp truyền thông truyền thống.
+parans: Thân bài 2: thay đổi đến năm 2025 – trực tuyến tăng hơn năm lần, ti vi và báo in giảm, ngoài trời gần ổn định, radio giảm một nửa.
+why: Bài viết dùng ngôn ngữ bội số chính xác (more than quintupled, halved) và nhóm các kênh theo mức thay đổi. Số tổng 90% được khai báo là số suy ra. Không suy đoán nguyên nhân dù có thể đoán được.
+gram: followed by + N + at + số | Tiếp theo là. | Rice was first at 40%, followed by maize at 20%.
+gram: had more than quintupled to + số | Tăng hơn gấp năm lần. | The number of users had more than quintupled to 5 million.
+gram: although it remained + N | Nhượng bộ trong cùng câu. | TV fell, although it remained popular.
+alt: advertising spending => advertising budgets / expenditure on advertising
+alt: dominant medium => main channel
+alt: fell considerably => dropped significantly
+mis: Viết "online increased 42%" – đúng là "by 42 percentage points" hoặc dùng bội số.
+mis: Viết "a media" – "medium" là số ít, "media" là số nhiều.
+mis: Giải thích "because everyone uses smartphones" – không có trong biểu đồ.
+prac: Tự viết (20 phút): hai biểu đồ tròn về cách người dân xem phim (rạp, ti vi, trực tuyến, DVD) năm 2010 và 2025.
+
+### T1 t1-table-household-services
+topic: social_development
+qtype: table
+title: Household access to basic services in five provinces (2025)
+title_vi: Tỷ lệ hộ gia đình tiếp cận dịch vụ cơ bản ở năm tỉnh (2025)
+q: The table below shows the percentage of households in five provinces that had access to four basic services in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Bảng dưới đây cho thấy tỷ lệ phần trăm hộ gia đình ở năm tỉnh được tiếp cận bốn dịch vụ cơ bản vào năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"table","title":"Households with access to basic services, 2025 (%)","unit":"%","years":[2025],
+ "columns":["Province","Clean water","Electricity","Internet","Health insurance"],
+ "rows":[["Province A",98,100,85,92],["Province B",95,100,70,88],["Province C",80,99,48,75],["Province D",72,97,35,70],["Province E",90,100,62,95]]}
+ask: Bảng năm tỉnh × bốn dịch vụ. Tìm quy luật theo cột: điện gần như phổ cập; internet chênh lệch lớn nhất; tỉnh A tốt nhất, tỉnh D yếu nhất; tỉnh E là ngoại lệ ở bảo hiểm y tế. Nhóm theo dịch vụ, không mô tả từng tỉnh.
+feat: Điện: 97–100%, ba tỉnh đạt 100%.
+feat: Nước sạch: 98% (A) đến 72% (D).
+feat: Internet: 85% (A) đến 35% (D).
+feat: Bảo hiểm y tế: E cao nhất 95%.
+compare: Internet ở D chưa bằng một nửa A.
+overview: Overview: điện gần như phổ cập, internet chênh lệch nhiều nhất; tỉnh A nhìn chung tốt nhất, tỉnh D yếu nhất.
+omit: Không giải thích vì sao các tỉnh khác nhau.
+plan: Mở bài + Overview | Paraphrase; điện phổ cập, internet chênh lệch, A tốt nhất, D yếu nhất.
+plan: Thân bài 1 | Điện và nước sạch.
+plan: Thân bài 2 | Internet và bảo hiểm y tế.
+ans:
+The table shows the proportion of households in five provinces that had access to clean water, electricity, the internet and health insurance in 2025. || Bảng cho thấy tỷ lệ hộ gia đình ở năm tỉnh được tiếp cận nước sạch, điện, internet và bảo hiểm y tế vào năm 2025. || Mở bài paraphrase.
+{overview}Overall, electricity was almost [[universally|universal]] available, whereas access to the internet varied the most, and Province A generally had the best [[coverage]] while Province D had the weakest. || Nhìn chung, điện gần như được phổ cập, trong khi khả năng tiếp cận internet chênh lệch nhiều nhất, và tỉnh A nhìn chung có độ bao phủ tốt nhất còn tỉnh D yếu nhất. || Overview: theo dịch vụ + theo tỉnh.
+
+{topic}Electricity reached at least 97% of households in every province, and three provinces had complete coverage. || Điện đến được ít nhất 97% hộ gia đình ở mọi tỉnh, và ba tỉnh có độ bao phủ hoàn toàn. || Dịch vụ phổ cập.
+Clean water was also widely available, [[ranging from]] 98% in Province A to 72% in Province D. || Nước sạch cũng phổ biến rộng rãi, dao động từ 98% ở tỉnh A đến 72% ở tỉnh D. || Dịch vụ thứ hai.
+
+{topic}The greatest differences were in internet access. || Chênh lệch lớn nhất nằm ở khả năng tiếp cận internet. || Câu chủ đề.
+In Province A, 85% of households were connected, but the figure was less than half that in Province D, at 35%. || Ở tỉnh A, 85% hộ gia đình có kết nối, nhưng con số ở tỉnh D chưa bằng một nửa, chỉ 35%. || So sánh cực trị.
+Provinces B and E [[fell in between]], at 70% and 62% respectively, while only 48% of households in Province C had internet access. || Tỉnh B và E nằm ở giữa, lần lượt 70% và 62%, trong khi chỉ 48% hộ gia đình ở tỉnh C có internet. || Các tỉnh còn lại.
+As for health insurance, Province E [[stood out]] with 95% coverage, even higher than Province A at 92%, whereas Provinces C and D [[trailed]] at 75% and 70%. || Về bảo hiểm y tế, tỉnh E nổi bật với độ bao phủ 95%, thậm chí cao hơn tỉnh A ở mức 92%, trong khi tỉnh C và D tụt lại với 75% và 70%. || Ngoại lệ đáng chú ý.
+parans: Mở bài + overview: paraphrase; overview nêu quy luật theo dịch vụ (điện phổ cập, internet chênh lệch) và theo tỉnh (A tốt nhất, D yếu nhất).
+parans: Thân bài 1: hai dịch vụ phổ biến – điện và nước sạch.
+parans: Thân bài 2: hai dịch vụ chênh lệch – internet (so sánh cực trị, nhóm giữa) và bảo hiểm y tế (ngoại lệ tỉnh E).
+why: Bài viết nhóm dữ liệu theo dịch vụ (cột) thay vì theo tỉnh (hàng), giúp so sánh hiệu quả và tránh liệt kê. Ngoại lệ (tỉnh E cao hơn A về bảo hiểm) cho thấy người viết đọc kỹ dữ liệu.
+gram: reached at least + số + of + N | Đạt ít nhất. | The service reached at least 90% of users.
+gram: less than half that in + N | Chưa bằng một nửa con số ở. | Rainfall in May was less than half that in June.
+gram: As for + N, ... | Về phần. | As for prices, they remained stable.
+alt: had access to => could use / were connected to
+alt: varied the most => showed the greatest variation
+alt: stood out => was notable
+mis: Mô tả lần lượt từng tỉnh theo hàng.
+mis: Viết "100% households" – thiếu "of": "100% of households".
+mis: Kết luận "Province D is poor" – bảng không nói về thu nhập.
+prac: Tự viết (20 phút): bảng tỷ lệ trẻ em đi học mẫu giáo, tiểu học, trung học ở năm tỉnh – nhóm theo cột.
+
+### T1 t1-process-coffee
+topic: agriculture
+qtype: process
+title: How coffee is produced
+title_vi: Quy trình sản xuất cà phê
+q: The diagram below shows the stages in the production of coffee. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy các giai đoạn trong quá trình sản xuất cà phê. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Coffee production (linear)",
+ "stages":[
+  {"label":"Harvesting","detail":"ripe red coffee cherries are picked by hand"},
+  {"label":"Sorting","detail":"unripe and damaged cherries are removed"},
+  {"label":"Drying","detail":"cherries are spread out in the sun for two to three weeks"},
+  {"label":"Hulling","detail":"the dry outer skin is removed to reveal green beans"},
+  {"label":"Grading and packing","detail":"beans are sorted by size and packed into sacks"},
+  {"label":"Roasting","detail":"green beans are roasted at around 200°C until brown"},
+  {"label":"Grinding and brewing","detail":"roasted beans are ground and hot water is passed through them"}]}
+ask: Quy trình tuyến tính bảy bước. Dùng bị động xuyên suốt và từ nối trình tự đa dạng. Overview: số bước + hai pha (ở nông trại – chế biến thành đồ uống).
+feat: Bảy bước, bắt đầu bằng thu hái, kết thúc bằng pha.
+feat: Hai pha: tạo hạt xanh ở nông trại; rang – xay – pha.
+feat: Phơi nắng hai đến ba tuần; rang ở khoảng 200°C.
+compare: Hạt xanh (sau khi xát vỏ) khác hạt nâu (sau khi rang).
+overview: Overview: bảy bước, chia hai pha chính.
+omit: Không thêm bước không có trong sơ đồ (lên men, vận chuyển).
+plan: Mở bài + Overview | Paraphrase; bảy bước, hai pha.
+plan: Thân bài 1 | Pha 1: thu hái → đóng bao.
+plan: Thân bài 2 | Pha 2: rang → xay → pha.
+ans:
+The diagram illustrates the stages involved in producing coffee, from harvesting the fruit to brewing the drink. || Sơ đồ minh họa các giai đoạn trong quá trình sản xuất cà phê, từ thu hái quả đến pha thành đồ uống. || Mở bài paraphrase.
+{overview}Overall, the process [[consists of]] seven stages, which can be divided into two main [[phases]]: preparing the green beans on the farm, and turning them into a drink through roasting, grinding and brewing. || Nhìn chung, quy trình gồm bảy bước, có thể chia thành hai pha chính: chuẩn bị hạt xanh ở nông trại, và biến chúng thành đồ uống qua rang, xay và pha. || Overview: số bước + hai pha.
+
+{topic}The process begins when [[ripe]] red coffee cherries are picked by hand. || Quy trình bắt đầu khi những quả cà phê chín đỏ được hái bằng tay. || Bước 1 – bị động.
+They are then sorted so that unripe or damaged fruit can be removed, after which the cherries are spread out to dry in the sun for two to three weeks. || Sau đó chúng được phân loại để loại bỏ quả xanh hoặc hỏng, rồi quả được trải ra phơi nắng trong hai đến ba tuần. || Bước 2–3.
+Once they are completely dry, their outer skin is removed in a process called [[hulling]], [[revealing]] the green coffee beans inside. || Khi đã khô hoàn toàn, lớp vỏ ngoài được bóc đi trong một công đoạn gọi là xát vỏ, để lộ ra hạt cà phê xanh bên trong. || Bước 4.
+These beans are [[graded]] according to size and packed into sacks. || Những hạt này được phân loại theo kích cỡ và đóng vào bao. || Bước 5 – kết thúc pha 1.
+
+{topic}In the second phase, the green beans are [[roasted]] at a temperature of around 200°C until they turn brown and develop their flavour. || Ở pha thứ hai, hạt xanh được rang ở nhiệt độ khoảng 200°C cho đến khi chuyển màu nâu và dậy hương vị. || Bước 6 – nêu số liệu.
+The roasted beans are then ground into a fine powder. || Hạt đã rang sau đó được xay thành bột mịn. || Bước 7a.
+Finally, hot water is passed through the ground coffee to [[brew]] the drink, which is then ready to be served. || Cuối cùng, nước nóng được cho chảy qua cà phê xay để pha thành đồ uống, sẵn sàng để phục vụ. || Bước 7b – kết thúc.
+parans: Mở bài + overview: paraphrase; overview nêu bảy bước và hai pha.
+parans: Thân bài 1: pha ở nông trại – thu hái, phân loại, phơi, xát vỏ, phân cỡ và đóng bao.
+parans: Thân bài 2: pha chế biến – rang (có nhiệt độ), xay, pha.
+why: Bài viết chia quy trình thành hai pha có ý nghĩa, dùng bị động nhất quán và từ nối trình tự đa dạng (then, after which, once, finally) cùng mệnh đề phân từ (revealing). Chỉ dùng thông tin có trên sơ đồ.
+gram: after which + mệnh đề bị động | Sau đó thì. | The fruit is washed, after which it is dried.
+gram: Once + S + be + adj, ... | Khi đã. | Once the paint is dry, the box is packed.
+gram: V-ing (mệnh đề phân từ kết quả) | Diễn tả kết quả của hành động. | The shell is removed, revealing the nut inside.
+alt: consists of => is made up of / involves
+alt: picked by hand => hand-picked
+alt: ground into a fine powder => turned into powder
+mis: Dùng chủ động "farmers pick the cherries" xuyên suốt – kém trang trọng.
+mis: Viết "the beans are grinded" – quá khứ phân từ đúng là "ground".
+mis: Thêm bước "fermenting" không có trên sơ đồ.
+prac: Tự viết (20 phút): sơ đồ quy trình làm nước mắm từ cá đến chai – chia thành hai pha.
+
+### T1 t1-map-farming-village
+topic: agriculture
+qtype: map
+title: A farming village in 2000 and 2025
+title_vi: Một làng nông nghiệp năm 2000 và 2025
+q: The maps below show a farming village in 2000 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các bản đồ dưới đây cho thấy một làng nông nghiệp vào năm 2000 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"map","maps":[
+ {"title":"2000","north":true,"features":[
+  {"label":"River","kind":"water","x":0,"y":0,"w":100,"h":12},
+  {"label":"Rice fields","kind":"farm","x":5,"y":15,"w":55,"h":50},
+  {"label":"Forest","kind":"green","x":5,"y":70,"w":55,"h":28},
+  {"label":"Dirt track","kind":"road","x":60,"y":12,"w":4,"h":88},
+  {"label":"Village houses","kind":"residential","x":66,"y":15,"w":30,"h":25},
+  {"label":"Fruit orchards","kind":"farm","x":66,"y":45,"w":30,"h":20},
+  {"label":"Primary school","kind":"school","x":70,"y":72,"w":15,"h":12}]},
+ {"title":"2025","north":true,"features":[
+  {"label":"River","kind":"water","x":0,"y":0,"w":100,"h":12},
+  {"label":"Rice fields (smaller)","kind":"farm","x":5,"y":15,"w":30,"h":50},
+  {"label":"Vegetable greenhouses","kind":"farm","x":37,"y":15,"w":21,"h":25},
+  {"label":"Solar irrigation pumps","kind":"facility","x":37,"y":42,"w":10,"h":8},
+  {"label":"Rice processing factory","kind":"industry","x":37,"y":53,"w":20,"h":14},
+  {"label":"Forest (smaller)","kind":"green","x":5,"y":75,"w":40,"h":23},
+  {"label":"Paved road","kind":"road","x":60,"y":12,"w":4,"h":88},
+  {"label":"Village houses (expanded)","kind":"residential","x":66,"y":15,"w":30,"h":30},
+  {"label":"Shops and market","kind":"shop","x":66,"y":48,"w":30,"h":10},
+  {"label":"Primary school (enlarged)","kind":"school","x":70,"y":70,"w":20,"h":15}]}]}
+ask: So sánh hai bản đồ. Chia theo khu vực: phía tây con đường (ruộng lúa → nhà kính, máy bơm, nhà máy; rừng thu hẹp) và phía đông (nhà ở mở rộng, chợ thay vườn cây; đường được trải nhựa; trường mở rộng). Overview: hiện đại hóa và đa dạng hóa, bố cục cơ bản và dòng sông giữ nguyên.
+feat: Ruộng lúa thu hẹp khoảng một nửa; phần phía đông thành nhà kính rau.
+feat: Thêm máy bơm tưới năng lượng mặt trời và nhà máy xay xát lúa.
+feat: Rừng phía tây nam thu hẹp.
+feat: Nhà ở mở rộng về phía nam; chợ và cửa hàng thay vườn cây ăn quả.
+compare: Đường đất thành đường trải nhựa; trường được mở rộng; sông không đổi.
+overview: Overview: làng hiện đại và đa dạng hơn; ruộng và rừng bị thay một phần; sông và bố cục cơ bản giữ nguyên.
+omit: Không đoán lý do (dân số tăng, chính sách).
+plan: Mở bài + Overview | Paraphrase; hiện đại hóa, đa dạng hóa; điều giữ nguyên.
+plan: Thân bài 1 | Phía tây con đường.
+plan: Thân bài 2 | Phía đông con đường và hạ tầng.
+ans:
+The maps illustrate how a farming village changed between 2000 and 2025. || Các bản đồ minh họa sự thay đổi của một làng nông nghiệp từ năm 2000 đến 2025. || Mở bài paraphrase.
+{overview}Overall, the village became more modern and [[diversified]], with some of its rice fields and forest replaced by greenhouses, a factory and new buildings, while the river and the basic layout of the village remained the same. || Nhìn chung, ngôi làng trở nên hiện đại và đa dạng hơn, với một phần ruộng lúa và rừng được thay bằng nhà kính, nhà máy và các công trình mới, trong khi dòng sông và bố cục cơ bản của làng vẫn giữ nguyên. || Overview: thay đổi + điều giữ nguyên.
+
+{topic}The most significant changes took place to the west of the road. || Những thay đổi lớn nhất diễn ra ở phía tây con đường. || Câu chủ đề theo khu vực.
+In 2000, rice fields covered most of the northern half of this area, but by 2025 they had shrunk to roughly half their original size, and the eastern part had been [[converted into]] greenhouses for growing vegetables. || Năm 2000, ruộng lúa bao phủ phần lớn nửa phía bắc của khu vực này, nhưng đến năm 2025 chúng đã thu hẹp còn khoảng một nửa diện tích ban đầu, và phần phía đông đã được chuyển đổi thành nhà kính trồng rau. || Thay đổi chính.
+Solar-powered [[irrigation]] pumps were installed next to the greenhouses, and a rice processing factory was built just south of them. || Máy bơm tưới tiêu chạy bằng năng lượng mặt trời được lắp đặt cạnh nhà kính, và một nhà máy xay xát lúa được xây ngay phía nam chúng. || Công trình mới – bị động.
+The forest in the south-west was also reduced to [[make room for]] these developments. || Khu rừng ở phía tây nam cũng bị thu hẹp để nhường chỗ cho những công trình này. || Thay đổi phụ.
+
+{topic}To the east of the road, the residential area [[expanded]] southwards, and a row of shops and a market replaced the fruit orchards. || Ở phía đông con đường, khu dân cư mở rộng về phía nam, và một dãy cửa hàng cùng một khu chợ thay thế các vườn cây ăn quả. || Khu vực thứ hai.
+The dirt track running from north to south was upgraded to a paved road, and the primary school was [[enlarged]]. || Con đường đất chạy theo hướng bắc – nam được nâng cấp thành đường trải nhựa, và trường tiểu học được mở rộng. || Hạ tầng.
+Throughout the period, the river along the northern edge of the village remained unchanged. || Trong suốt giai đoạn, dòng sông dọc rìa phía bắc của làng vẫn không thay đổi. || Điều giữ nguyên.
+parans: Mở bài + overview: paraphrase; overview nêu xu hướng hiện đại hóa, đa dạng hóa và những gì giữ nguyên.
+parans: Thân bài 1: phía tây con đường – ruộng lúa thu hẹp, nhà kính, máy bơm, nhà máy, rừng giảm.
+parans: Thân bài 2: phía đông – nhà ở mở rộng, chợ thay vườn cây; đường trải nhựa, trường mở rộng; sông không đổi.
+why: Bài viết tổ chức theo khu vực (tây – đông con đường) dùng con đường làm mốc định hướng, dùng từ chỉ phương hướng chính xác (to the west of, southwards, south-west) và bị động cho thay đổi. Không có số liệu ngoài năm trên bản đồ.
+gram: by + năm + S + had + V3 | Quá khứ hoàn thành với mốc thời gian. | By 2020, the forest had been cleared.
+gram: had been converted into + N | Bị động quá khứ hoàn thành. | The warehouse had been converted into flats.
+gram: to make room for + N | Để nhường chỗ cho. | Trees were cut down to make room for a car park.
+alt: changed => was transformed / developed
+alt: replaced => took the place of
+alt: remained unchanged => stayed the same
+mis: Mô tả từng bản đồ riêng rẽ thay vì so sánh.
+mis: Viết "the school was enlarge" – thiếu "-d": "was enlarged".
+mis: Đưa số liệu diện tích không có trên bản đồ.
+prac: Tự viết (20 phút): hai bản đồ một làng chài năm 2000 và 2025 – tổ chức theo khu vực quanh một con đường hoặc dòng sông.

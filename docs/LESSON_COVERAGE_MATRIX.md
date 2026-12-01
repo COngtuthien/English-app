@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T15:59:10 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T16:03:10 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -60,7 +60,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Government | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Public spending | writing | 0 | 0 | 3 | 0 | 2 | 5 | mixed |
 | Crime | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
-| Advertising | both | 0 | 1 | 2 | 0 | 1 | 4 | mixed |
+| Advertising | both | 0 | 1 | 2 | 1 | 1 | 5 | mixed |
 | Tourism | writing | 0 | 1 | 4 | 3 | 3 | 11 | broad |
 | Culture | writing | 0 | 1 | 5 | 1 | 2 | 9 | broad |
 | Globalization | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
@@ -70,24 +70,24 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Science | both | 0 | 0 | 3 | 1 | 2 | 6 | broad |
 | Energy | writing | 0 | 0 | 2 | 3 | 0 | 5 | mixed |
 | Equality | writing | 0 | 0 | 4 | 0 | 2 | 6 | broad |
-| Social development | writing | 0 | 2 | 0 | 0 | 0 | 2 | thin |
+| Social development | writing | 0 | 2 | 0 | 1 | 0 | 3 | mixed |
 | Consumerism | writing | 0 | 1 | 4 | 0 | 2 | 7 | broad |
-| Migration | writing | 0 | 1 | 2 | 0 | 0 | 3 | speaking |
+| Migration | writing | 0 | 1 | 2 | 1 | 0 | 4 | mixed |
 | Public policy | writing | 0 | 1 | 0 | 0 | 2 | 3 | mixed |
-| Agriculture & food production | writing | 0 | 1 | 1 | 1 | 0 | 3 | mixed |
+| Agriculture & food production | writing | 0 | 1 | 1 | 4 | 0 | 6 | broad |
 | Water & resources | writing | 0 | 1 | 1 | 3 | 0 | 5 | mixed |
 | Generations & social change | both | 0 | 0 | 4 | 0 | 0 | 4 | speaking |
 
 ## Task 1 visual types
 
-* bar: 5
-* line: 7
-* map: 6
+* bar: 6
+* line: 8
+* map: 7
 * mixed: 3
 * multi: 2
-* pie: 5
-* process: 7
-* table: 7
+* pie: 6
+* process: 8
+* table: 8
 
 ## Task 2 essay types
 
