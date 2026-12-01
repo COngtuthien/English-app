@@ -1,6 +1,6 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T18:56:24 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T18:59:43 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
@@ -10,11 +10,11 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Studies | both | 8 | 3 | 0 | 1 | 0 | 12 | broad |
 | Hometown | speaking | 7 | 0 | 0 | 0 | 0 | 7 | speaking |
 | Accommodation | speaking | 8 | 1 | 0 | 0 | 0 | 9 | speaking |
-| Family | both | 6 | 2 | 3 | 0 | 3 | 14 | broad |
+| Family | both | 6 | 2 | 3 | 0 | 4 | 15 | broad |
 | Friends | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
 | Daily routine | speaking | 9 | 0 | 0 | 0 | 0 | 9 | speaking |
 | Hobbies | speaking | 8 | 2 | 0 | 0 | 0 | 10 | speaking |
-| Reading | speaking | 7 | 2 | 3 | 1 | 0 | 13 | broad |
+| Reading | speaking | 7 | 2 | 3 | 1 | 1 | 14 | broad |
 | Music | speaking | 8 | 1 | 1 | 0 | 0 | 10 | speaking |
 | Movies | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
 | Food | speaking | 8 | 2 | 0 | 1 | 0 | 11 | broad |
@@ -41,7 +41,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Happiness | speaking | 2 | 0 | 4 | 0 | 0 | 6 | speaking |
 | Time management | speaking | 5 | 3 | 0 | 0 | 0 | 8 | speaking |
 | Neighbours | speaking | 2 | 1 | 1 | 0 | 0 | 4 | speaking |
-| Festivals | speaking | 3 | 2 | 2 | 0 | 0 | 7 | speaking |
+| Festivals | speaking | 3 | 2 | 2 | 0 | 1 | 8 | broad |
 | Gifts | speaking | 3 | 2 | 0 | 0 | 0 | 5 | speaking |
 | Personal preferences | speaking | 3 | 0 | 0 | 0 | 0 | 3 | speaking |
 | Environment | both | 3 | 1 | 6 | 4 | 5 | 19 | broad |
@@ -59,7 +59,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Economy | writing | 0 | 0 | 5 | 3 | 3 | 11 | broad |
 | Government | writing | 0 | 0 | 5 | 0 | 2 | 7 | broad |
 | Public spending | writing | 0 | 0 | 3 | 0 | 2 | 5 | mixed |
-| Crime | writing | 0 | 0 | 4 | 0 | 3 | 7 | broad |
+| Crime | writing | 0 | 0 | 4 | 0 | 5 | 9 | broad |
 | Advertising | both | 0 | 1 | 2 | 1 | 6 | 10 | broad |
 | Tourism | writing | 0 | 1 | 4 | 3 | 3 | 11 | broad |
 | Culture | writing | 0 | 1 | 5 | 2 | 3 | 11 | broad |
@@ -93,12 +93,12 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 
 * advdis: 15
 * cause: 14
-* discuss: 22
-* mixed: 3
-* opinion: 25
-* posneg: 13
+* discuss: 23
+* mixed: 4
+* opinion: 26
+* posneg: 14
 * problem: 13
-* twopart: 10
+* twopart: 11
 
 ## Part 3 question types
 

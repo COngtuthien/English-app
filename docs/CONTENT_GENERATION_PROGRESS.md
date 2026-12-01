@@ -1,6 +1,6 @@
 # Content generation progress
 
-_Generated 2026-12-01T18:56:24. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
+_Generated 2026-12-01T18:59:43. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
 
 | Kind | Complete | Target | Remaining |
 |---|---:|---:|---:|
@@ -8,7 +8,7 @@ _Generated 2026-12-01T18:56:24. Each `.lsn` file is one authored batch; this tab
 | Speaking Part 2 | 100 | 100 | 0 |
 | Speaking Part 3 | 150 | 150 | 0 |
 | Writing Task 1 | 60 | 60 | 0 |
-| Writing Task 2 | 115 | 120 | 5 |
+| Writing Task 2 | 120 | 120 | 0 |
 
 ## Batches (files)
 
@@ -90,6 +90,7 @@ _Generated 2026-12-01T18:56:24. Each `.lsn` file is one authored batch; this tab
 | content/writing/t2_b16.lsn | 0 | 0 | 0 | 0 | 6 | 6 |
 | content/writing/t2_b17.lsn | 0 | 0 | 0 | 0 | 6 | 6 |
 | content/writing/t2_b18.lsn | 0 | 0 | 0 | 0 | 6 | 6 |
+| content/writing/t2_b19.lsn | 0 | 0 | 0 | 0 | 5 | 5 |
 | content/writing/t2_education.lsn | 0 | 0 | 0 | 0 | 1 | 1 |
 
 ## How to resume
