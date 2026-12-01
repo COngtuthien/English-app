@@ -1,0 +1,318 @@
+### T1 t1-bar-food-waste
+topic: consumerism
+qtype: bar
+title: Food waste per person in five countries
+title_vi: Lượng thực phẩm lãng phí trên đầu người ở năm quốc gia
+q: The bar chart below shows the amount of food wasted per person each year in five countries, divided into waste from households and waste from restaurants and shops. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ cột dưới đây cho thấy lượng thực phẩm bị lãng phí trên mỗi người mỗi năm ở năm quốc gia, chia thành lãng phí từ hộ gia đình và từ nhà hàng, cửa hàng. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"bar","title":"Food waste per person per year (kg)","unit":" kg","yLabel":"kg per person",
+ "categories":["Country A","Country B","Country C","Country D","Country E"],
+ "series":[
+  {"name":"Households","values":[65,58,72,40,35]},
+  {"name":"Restaurants and shops","values":[30,35,22,28,15]}]}
+ask: Biểu đồ cột nhóm: năm nước × hai nguồn. Đặc điểm: (1) hộ gia đình là nguồn lớn nhất ở mọi nước; (2) A, B, C có tổng gần bằng nhau (93–95 kg), D và E thấp hơn rõ rệt; (3) C cao nhất ở hộ gia đình, B cao nhất ở nhà hàng – cửa hàng; E thấp nhất cả hai.
+feat: Hộ gia đình: 72 kg (C) cao nhất, 35 kg (E) thấp nhất.
+feat: Nhà hàng và cửa hàng: 35 kg (B) cao nhất, 15 kg (E) thấp nhất.
+compare: Tổng: A 95, B 93, C 94, D 68, E 50 kg.
+compare: Ở C, hộ gia đình lãng phí gấp hơn ba lần nhà hàng và cửa hàng.
+overview: Overview: hộ gia đình là nguồn lãng phí chính ở mọi nước; A, B, C lãng phí nhiều nhất và gần bằng nhau; E thấp nhất.
+omit: Không giải thích nguyên nhân.
+plan: Mở bài + Overview | Paraphrase; nguồn chính, nhóm nước cao, nước thấp nhất.
+plan: Thân bài 1 | Hộ gia đình.
+plan: Thân bài 2 | Nhà hàng – cửa hàng và tổng.
+derived: 95 = tổng Country A (65 + 30)
+derived: 93 = tổng Country B (58 + 35)
+derived: 94 = tổng Country C (72 + 22)
+derived: 68 = tổng Country D (40 + 28)
+derived: 50 = tổng Country E (35 + 15)
+ans:
+The bar chart compares how many kilograms of food each person wasted per year in five countries, distinguishing between waste from households and waste from restaurants and shops. || Biểu đồ cột so sánh mỗi người lãng phí bao nhiêu ki-lô-gam thực phẩm mỗi năm ở năm quốc gia, phân biệt giữa lãng phí từ hộ gia đình và từ nhà hàng, cửa hàng. || Mở bài paraphrase.
+{overview}Overall, households were the main source of food waste in every country, and Countries A, B and C wasted [[considerably]] more food in total than Countries D and E, with Country E having the lowest figures in both categories. || Nhìn chung, hộ gia đình là nguồn lãng phí thực phẩm chính ở mọi quốc gia, và Country A, B, C lãng phí tổng cộng nhiều hơn đáng kể so với Country D và E, trong đó Country E có số liệu thấp nhất ở cả hai loại. || Overview ba ý.
+
+{topic}[[Household waste]] was highest in Country C, at 72 kg per person, followed by Country A at 65 kg and Country B at 58 kg. || Lãng phí ở hộ gia đình cao nhất tại Country C, 72 kg mỗi người, tiếp theo là Country A với 65 kg và Country B với 58 kg. || Nhóm cao.
+The figures for Countries D and E were much lower, at 40 kg and 35 kg [[respectively]]. || Số liệu của Country D và E thấp hơn nhiều, lần lượt 40 kg và 35 kg. || Nhóm thấp.
+In Country C, households threw away more than three times as much food as restaurants and shops, which accounted for only 22 kg. || Ở Country C, các hộ gia đình bỏ đi lượng thực phẩm nhiều hơn gấp ba lần so với nhà hàng và cửa hàng, nơi chỉ chiếm 22 kg. || So sánh hai nguồn trong một nước.
+
+{topic}[[By contrast]], waste from restaurants and shops was highest in Country B, at 35 kg, while the other countries [[ranged from|ranging from]] 30 kg in Country A down to just 15 kg in Country E. || Ngược lại, lãng phí từ nhà hàng và cửa hàng cao nhất ở Country B, 35 kg, trong khi các nước còn lại dao động từ 30 kg ở Country A xuống chỉ 15 kg ở Country E. || Nguồn thứ hai.
+When both sources are combined, Countries A, B and C had very similar totals of 95, 93 and 94 kg, whereas Country D wasted 68 kg and Country E only 50 kg. || Khi gộp cả hai nguồn, Country A, B và C có tổng rất gần nhau là 95, 93 và 94 kg, trong khi Country D lãng phí 68 kg và Country E chỉ 50 kg. || Tổng – số đã khai báo.
+This means that a person in Country E wasted [[roughly]] half as much food as a person in the three highest countries. || Điều này có nghĩa là một người ở Country E lãng phí khoảng một nửa lượng thực phẩm so với một người ở ba nước cao nhất. || Nhận xét rút ra từ dữ liệu.
+parans: Mở bài + overview: paraphrase; overview nêu nguồn chính, nhóm nước lãng phí nhiều và nước thấp nhất.
+parans: Thân bài 1: lãng phí hộ gia đình – nhóm cao, nhóm thấp, so sánh hai nguồn ở Country C.
+parans: Thân bài 2: lãng phí từ nhà hàng – cửa hàng, rồi tổng hợp hai nguồn và nhận xét.
+why: Bài viết phân tích theo nguồn rồi tổng hợp, phát hiện một đặc điểm không hiển nhiên (A, B, C có tổng gần bằng nhau dù cơ cấu khác). Các tổng được khai báo là số suy ra; nhận xét cuối dùng "roughly half" chính xác (50 so với 93–95).
+gram: distinguishing between X and Y | Phân biệt giữa X và Y. | The chart distinguishes between full-time and part-time workers.
+gram: more than three times as much + N + as | Nhiều hơn gấp ba lần. | They used three times as much water as us.
+gram: When both sources are combined, ... | Khi gộp lại. | When both groups are combined, the total is 50.
+alt: wasted => threw away
+alt: main source => largest contributor
+alt: combined => taken together
+mis: Viết "Country C wasted the most food" khi xét tổng – sai, A cao nhất tổng (95).
+mis: Viết "kilogram" số ít với số lớn hơn 1.
+mis: Giải thích "because people buy too much" – không có trong biểu đồ.
+prac: Tự viết (20 phút): biểu đồ cột về lượng rác nhựa mỗi người từ hộ gia đình và doanh nghiệp ở năm nước – phân tích theo nguồn rồi tổng hợp.
+
+### T1 t1-line-motorbike-sales
+topic: transport
+qtype: line
+title: Sales of petrol and electric motorbikes in a city (2018–2025)
+title_vi: Doanh số xe máy xăng và xe máy điện ở một thành phố (2018–2025)
+q: The line graph below shows the number of new petrol and electric motorbikes sold each year in one city between 2018 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ đường dưới đây cho thấy số xe máy xăng và xe máy điện mới được bán mỗi năm ở một thành phố từ năm 2018 đến 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"line","title":"New motorbikes sold (thousands)","unit":" thousand","yLabel":"motorbikes (thousands)",
+ "x":[2018,2019,2020,2021,2022,2023,2024,2025],
+ "series":[
+  {"name":"Petrol","values":[320,310,270,260,250,230,210,190]},
+  {"name":"Electric","values":[5,8,15,26,40,62,90,125]}]}
+ask: Biểu đồ đường hai đường ngược chiều. Đặc điểm: (1) xe xăng giảm đều; (2) xe điện tăng ngày càng nhanh (25 lần); (3) xe xăng vẫn nhiều hơn năm 2025 nhưng khoảng cách thu hẹp; (4) tổng thị trường gần như không đổi (325 → 315).
+feat: Xe xăng: 320 → 190 nghìn.
+feat: Xe điện: 5 → 125 nghìn, tăng 25 lần.
+feat: Mức tăng của xe điện lớn nhất cuối giai đoạn (90 → 125).
+compare: Tổng: 325 (2018) → 315 (2025) nghìn – gần như ổn định.
+compare: Năm 2025 xe xăng vẫn nhiều hơn xe điện 65 nghìn.
+overview: Overview: xe xăng giảm đều còn xe điện tăng nhanh; xe xăng vẫn nhiều hơn năm 2025 nhưng khoảng cách thu hẹp mạnh; tổng số gần như không đổi.
+omit: Không giải thích nguyên nhân (chính sách, giá xăng).
+plan: Mở bài + Overview | Paraphrase; hai xu hướng ngược chiều; khoảng cách thu hẹp; tổng ổn định.
+plan: Thân bài 1 | Xe máy xăng.
+plan: Thân bài 2 | Xe máy điện và so sánh.
+derived: 25 = số lần tăng của xe điện (125 ÷ 5)
+derived: 325 = tổng năm 2018 (320 + 5)
+derived: 315 = tổng năm 2025 (190 + 125)
+derived: 65 = chênh lệch năm 2025 (190 − 125)
+derived: 315 = chênh lệch năm 2018 (320 − 5); trùng với tổng năm 2025 (190 + 125)
+ans:
+The line graph shows how many new petrol and electric motorbikes were sold each year in one city from 2018 to 2025. || Biểu đồ đường cho thấy số xe máy xăng và xe máy điện mới được bán mỗi năm ở một thành phố từ năm 2018 đến 2025. || Mở bài paraphrase.
+{overview}Overall, sales of petrol motorbikes [[declined]] steadily, while sales of electric models grew at an increasingly rapid rate, so although petrol bikes still sold more in 2025, the gap between the two had narrowed considerably. || Nhìn chung, doanh số xe máy xăng giảm đều, trong khi doanh số xe điện tăng với tốc độ ngày càng nhanh, nên dù xe xăng vẫn bán chạy hơn vào năm 2025, khoảng cách giữa hai loại đã thu hẹp đáng kể. || Overview: hai xu hướng + khoảng cách.
+
+{topic}In 2018, around 320 thousand petrol motorbikes were sold in the city. || Năm 2018, khoảng 320 nghìn xe máy xăng được bán ra ở thành phố. || Điểm đầu xe xăng.
+Sales [[dropped]] to 270 thousand by 2020 and continued to fall every year after that, reaching 190 thousand in 2025. || Doanh số giảm xuống 270 nghìn vào năm 2020 và tiếp tục giảm mỗi năm sau đó, chỉ còn 190 nghìn vào năm 2025. || Xu hướng giảm.
+
+{topic}Electric motorbikes, [[meanwhile]], started from a very low base of only 5 thousand in 2018. || Trong khi đó, xe máy điện khởi đầu từ mức rất thấp, chỉ 5 nghìn chiếc vào năm 2018. || Điểm đầu xe điện.
+Their sales rose slowly at first, reaching 26 thousand in 2021, but then [[took off]], climbing to 62 thousand in 2023 and 125 thousand in 2025. || Doanh số tăng chậm lúc đầu, đạt 26 nghìn vào năm 2021, nhưng sau đó tăng vọt, lên 62 nghìn năm 2023 và 125 nghìn năm 2025. || Tăng tốc.
+This represents a [[twenty-five-fold|fold increase]] increase over the period. || Điều này tương đương mức tăng 25 lần trong giai đoạn. || Bội số – số đã khai báo.
+As a result, petrol models [[outsold]] electric ones by only 65 thousand in 2025, compared with a gap of 315 thousand in 2018. || Kết quả là xe xăng chỉ bán nhiều hơn xe điện 65 nghìn chiếc vào năm 2025, so với mức chênh lệch 315 nghìn vào năm 2018. || Khoảng cách thu hẹp – số đã khai báo.
+Interestingly, the total number of motorbikes sold remained almost the same, at 325 thousand in 2018 and 315 thousand in 2025. || Điều thú vị là tổng số xe máy bán ra gần như không đổi, 325 nghìn năm 2018 và 315 nghìn năm 2025. || Phát hiện tổng hợp – số đã khai báo.
+parans: Mở bài + overview: paraphrase; overview nêu hai xu hướng ngược chiều và khoảng cách thu hẹp.
+parans: Thân bài 1: xe máy xăng – điểm đầu và xu hướng giảm đều.
+parans: Thân bài 2: xe máy điện – điểm đầu thấp, tăng chậm rồi tăng vọt, bội số 25 lần, khoảng cách năm 2025 và tổng thị trường ổn định.
+why: Bài viết không dừng ở mô tả hai đường mà phát hiện thêm hai ý sâu: khoảng cách thu hẹp từ hơn 300 nghìn còn 65 nghìn, và tổng thị trường gần như không đổi (tức xe điện thay thế xe xăng). Mọi số suy ra đều được khai báo.
+gram: at an increasingly rapid rate | Với tốc độ ngày càng nhanh. | Prices rose at an increasingly rapid rate.
+gram: started from a very low base of + số | Khởi đầu từ mức rất thấp. | Sales started from a low base of 10 units.
+gram: outsold X by + số | Bán nhiều hơn X bao nhiêu. | Tea outsold coffee by 20%.
+alt: declined steadily => fell gradually
+alt: took off => began to rise very quickly
+alt: narrowed => became smaller
+mis: Viết "electric motorbikes increased 25 times" – tự nhiên hơn: "a twenty-five-fold increase".
+mis: Kết luận "electric bikes will overtake petrol bikes in 2026" – Task 1 không dự đoán.
+mis: Bỏ qua chi tiết tổng số gần như không đổi.
+prac: Tự viết (20 phút): biểu đồ đường về số vé xem phim tại rạp và lượt xem phim trực tuyến 2018–2025 – tìm khoảng cách và tổng.
+
+### T1 t1-pie-tuition-funding
+topic: education
+qtype: pie
+title: How students pay for university (2015 and 2025)
+title_vi: Cách sinh viên chi trả học phí đại học (2015 và 2025)
+q: The pie charts below show how university students in one country paid for their tuition fees in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Các biểu đồ tròn dưới đây cho thấy sinh viên đại học ở một quốc gia chi trả học phí như thế nào vào năm 2015 và 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"pie","unit":"%",
+ "charts":[
+  {"title":"2015","slices":[{"label":"Family support","value":60},{"label":"Scholarships","value":15},{"label":"Part-time work","value":15},{"label":"Student loans","value":5},{"label":"Other","value":5}]},
+  {"title":"2025","slices":[{"label":"Family support","value":45},{"label":"Scholarships","value":18},{"label":"Part-time work","value":20},{"label":"Student loans","value":14},{"label":"Other","value":3}]}]}
+ask: Hai biểu đồ tròn hai thời điểm. Đặc điểm: (1) gia đình vẫn là nguồn chính nhưng giảm từ 60% xuống 45%; (2) vay vốn sinh viên tăng gần gấp ba; (3) làm thêm và học bổng tăng nhẹ; (4) gia đình không còn chiếm quá nửa.
+feat: Gia đình: 60% → 45%.
+feat: Vay vốn: 5% → 14%.
+feat: Làm thêm: 15% → 20%; học bổng 15% → 18%.
+compare: Năm 2015 gia đình chiếm hơn một nửa; năm 2025 dưới một nửa.
+compare: Năm 2025 các nguồn tự lực (làm thêm + vay) = 34%.
+overview: Overview: gia đình vẫn là nguồn lớn nhất nhưng tỷ trọng giảm rõ; sinh viên dựa nhiều hơn vào vay vốn, làm thêm và học bổng.
+omit: Không giải thích nguyên nhân (học phí tăng).
+plan: Mở bài + Overview | Paraphrase; gia đình giảm nhưng vẫn lớn nhất; nguồn khác tăng.
+plan: Thân bài 1 | Cơ cấu 2015.
+plan: Thân bài 2 | Thay đổi đến 2025.
+derived: 34 = làm thêm + vay vốn năm 2025 (20 + 14)
+ans:
+The two pie charts compare the ways in which university students in one country funded their [[tuition fees]] in 2015 and 2025. || Hai biểu đồ tròn so sánh các cách sinh viên đại học ở một quốc gia chi trả học phí vào năm 2015 và 2025. || Mở bài paraphrase.
+{overview}Overall, family support remained the largest source of funding, but its share fell noticeably, while students relied more on loans, part-time work and scholarships. || Nhìn chung, hỗ trợ từ gia đình vẫn là nguồn chi trả lớn nhất, nhưng tỷ trọng giảm rõ rệt, trong khi sinh viên dựa nhiều hơn vào vay vốn, làm thêm và học bổng. || Overview hai ý.
+
+{topic}In 2015, families paid for [[the majority of]] students' fees, [[accounting for]] 60% of the total. || Năm 2015, gia đình chi trả phần lớn học phí của sinh viên, chiếm 60% tổng số. || Nguồn lớn nhất.
+Scholarships and part-time work each [[contributed]] 15%, while student loans and other sources made up just 5% each. || Học bổng và làm thêm mỗi nguồn đóng góp 15%, trong khi vay vốn sinh viên và các nguồn khác mỗi loại chỉ chiếm 5%. || Các nguồn còn lại.
+
+{topic}By 2025, the [[proportion]] covered by families had dropped to 45%, meaning that it no longer represented more than half of all funding. || Đến năm 2025, tỷ lệ do gia đình chi trả đã giảm xuống 45%, nghĩa là nó không còn chiếm hơn một nửa tổng nguồn chi trả. || Thay đổi chính.
+The most dramatic change was in student loans, whose share [[almost tripled]] to 14%. || Thay đổi ấn tượng nhất là ở vay vốn sinh viên, với tỷ trọng tăng gần gấp ba lên 14%. || Thay đổi lớn nhất theo tỷ lệ.
+Part-time work also became more important, rising to 20%, and scholarships increased slightly to 18%. || Làm thêm cũng trở nên quan trọng hơn, tăng lên 20%, và học bổng tăng nhẹ lên 18%. || Các nguồn tăng khác.
+Taken together, students' own earnings and loans covered 34% of fees in 2025, while other sources fell to only 3%. || Tính chung, thu nhập của chính sinh viên và các khoản vay trang trải 34% học phí năm 2025, trong khi các nguồn khác giảm còn 3%. || Tổng hợp – số đã khai báo.
+parans: Mở bài + overview: paraphrase; overview nêu gia đình vẫn lớn nhất nhưng giảm và các nguồn khác tăng.
+parans: Thân bài 1: cơ cấu năm 2015 từ lớn đến nhỏ.
+parans: Thân bài 2: thay đổi đến năm 2025 – gia đình giảm dưới một nửa, vay vốn tăng gần gấp ba, làm thêm và học bổng tăng, tổng hợp nguồn tự lực.
+why: Bài viết nêu một ngưỡng quan trọng (gia đình không còn chiếm quá nửa) và chọn thay đổi theo tỷ lệ (vay vốn gần gấp ba) làm điểm nhấn thay vì chỉ so sánh điểm phần trăm. Không suy đoán nguyên nhân.
+gram: each contributed + số | Mỗi nguồn đóng góp. | Wind and solar each contributed 10%.
+gram: meaning that it no longer + V | Nghĩa là nó không còn. | Sales fell to 40%, meaning that they no longer led the market.
+gram: whose share + V | Mệnh đề quan hệ sở hữu. | Online retail, whose share doubled, became the second largest.
+alt: funded => paid for / financed
+alt: relied more on => depended more on
+alt: dramatic => significant / striking
+mis: Viết "family support decreased 15%" – nên viết "fell by 15 percentage points" hoặc "from 60% to 45%".
+mis: Viết "student loan" số ít khi nói chung – dùng "student loans".
+mis: Kết luận "students are more independent now" như sự thật – chỉ nêu dữ liệu.
+prac: Tự viết (20 phút): hai biểu đồ tròn về cách các gia đình chi trả cho kỳ nghỉ năm 2015 và 2025 – nêu một ngưỡng quan trọng.
+
+### T1 t1-table-crop-production
+topic: agriculture
+qtype: table
+title: Crop production in four regions (2025)
+title_vi: Sản lượng cây trồng ở bốn vùng (2025)
+q: The table below shows the production of four crops in four regions of a country in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Bảng dưới đây cho thấy sản lượng của bốn loại cây trồng ở bốn vùng của một quốc gia vào năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"table","title":"Crop production, 2025 (thousand tonnes)","unit":" thousand tonnes","years":[2025],
+ "columns":["Region","Rice","Maize","Coffee","Vegetables"],
+ "rows":[["Northern Delta",3200,450,0,980],["Southern Delta",7800,300,0,1450],["Central Highlands",600,1200,1650,520],["North-west Mountains",900,1100,40,310]]}
+ask: Bảng bốn vùng × bốn cây. Mỗi vùng có thế mạnh riêng: Đồng bằng phía Nam (lúa, rau), Tây Nguyên (cà phê, ngô), miền núi Tây Bắc (ngô). Overview nêu sự chuyên môn hóa; tổng lúa 12.500 nghìn tấn, Nam Bộ chiếm hơn ba phần năm.
+feat: Lúa: Đồng bằng phía Nam 7,800 nghìn tấn – cao nhất bảng.
+feat: Cà phê: gần như chỉ ở Tây Nguyên (1,650); hai đồng bằng không trồng.
+feat: Ngô: Tây Nguyên 1,200 và miền núi 1,100.
+feat: Rau: hai đồng bằng dẫn đầu (1,450 và 980).
+compare: Tổng lúa = 12,500 nghìn tấn.
+overview: Overview: mỗi vùng chuyên về những cây khác nhau – hai đồng bằng về lúa và rau, Tây Nguyên về cà phê và ngô, miền núi về ngô; lúa là cây có sản lượng lớn nhất.
+omit: Không giải thích vì khí hậu, đất đai.
+plan: Mở bài + Overview | Paraphrase; chuyên môn hóa theo vùng.
+plan: Thân bài 1 | Hai vùng đồng bằng (lúa, rau).
+plan: Thân bài 2 | Hai vùng cao (cà phê, ngô).
+derived: 12500 = tổng sản lượng lúa (3200 + 7800 + 600 + 900)
+ans:
+The table gives information about how much rice, maize, coffee and vegetables were produced in four regions of a country in 2025. || Bảng cung cấp thông tin về sản lượng lúa, ngô, cà phê và rau ở bốn vùng của một quốc gia năm 2025. || Mở bài paraphrase.
+{overview}Overall, each region [[specialised in|specialise]] different crops: the two deltas produced mainly rice and vegetables, while the Central Highlands led in coffee and maize, and rice was by far the largest crop in terms of [[output]]. || Nhìn chung, mỗi vùng chuyên về những loại cây khác nhau: hai vùng đồng bằng chủ yếu sản xuất lúa và rau, trong khi Tây Nguyên dẫn đầu về cà phê và ngô, và lúa là cây có sản lượng lớn nhất, vượt xa các loại khác. || Overview: chuyên môn hóa.
+
+{topic}The Southern Delta was the country's main rice-growing region, producing 7,800 thousand tonnes, which was [[well over]] half of the national total of 12,500 thousand tonnes. || Đồng bằng phía Nam là vùng trồng lúa chính của cả nước, sản xuất 7.800 nghìn tấn, cao hơn nhiều so với một nửa tổng sản lượng toàn quốc là 12.500 nghìn tấn. || Vùng lúa chính – số đã khai báo.
+The Northern Delta came second, with 3,200 thousand tonnes. || Đồng bằng phía Bắc đứng thứ hai với 3.200 nghìn tấn. || Vùng thứ hai.
+These two regions also grew the most vegetables, at 1,450 and 980 thousand tonnes [[respectively]], but they produced relatively little maize and no coffee at all. || Hai vùng này cũng trồng nhiều rau nhất, lần lượt 1.450 và 980 nghìn tấn, nhưng sản xuất tương đối ít ngô và hoàn toàn không có cà phê. || Rau và điểm yếu.
+
+{topic}The [[upland]] regions showed a very different pattern. || Các vùng cao có cơ cấu rất khác. || Câu chủ đề nhóm 2.
+The Central Highlands produced almost all of the country's coffee, at 1,650 thousand tonnes, compared with just 40 thousand tonnes in the North-west Mountains. || Tây Nguyên sản xuất gần như toàn bộ cà phê của cả nước, 1.650 nghìn tấn, so với chỉ 40 nghìn tấn ở miền núi Tây Bắc. || Cà phê.
+Maize was also important in both upland areas, with 1,200 thousand tonnes in the Central Highlands and 1,100 thousand tonnes in the mountains. || Ngô cũng quan trọng ở cả hai vùng cao, với 1.200 nghìn tấn ở Tây Nguyên và 1.100 nghìn tấn ở vùng núi. || Ngô.
+[[By contrast]], rice production in these regions was low, at 600 and 900 thousand tonnes. || Ngược lại, sản lượng lúa ở các vùng này thấp, lần lượt 600 và 900 nghìn tấn. || Điểm yếu của vùng cao.
+parans: Mở bài + overview: paraphrase; overview nêu sự chuyên môn hóa theo vùng và cây có sản lượng lớn nhất.
+parans: Thân bài 1: hai vùng đồng bằng – lúa (có tổng quốc gia), rau, và điểm yếu (ngô, không có cà phê).
+parans: Thân bài 2: hai vùng cao – cà phê, ngô, và sản lượng lúa thấp.
+why: Bài viết nhóm bốn vùng thành hai cặp có đặc điểm giống nhau (đồng bằng – vùng cao), giúp so sánh rõ ràng thay vì mô tả từng hàng. Tổng sản lượng lúa được khai báo là số suy ra; "well over half" chính xác (7.800/12.500).
+gram: specialised in + N | Chuyên về. | The town specialised in pottery.
+gram: which was well over half of + N | Cao hơn nhiều so với một nửa. | They sold 70 units, which was well over half of the total.
+gram: no + N + at all | Hoàn toàn không có. | The region produced no coffee at all.
+alt: produced => grew / harvested
+alt: led in => was the top producer of
+alt: relatively little => only a small amount of
+mis: Mô tả lần lượt từng vùng theo hàng mà không nhóm.
+mis: Viết "7800 thousands tonnes" – đúng là "7,800 thousand tonnes".
+mis: Giải thích "because the highlands have red soil" – không có trong bảng.
+prac: Tự viết (20 phút): bảng sản lượng thủy sản (cá, tôm, mực) ở bốn tỉnh ven biển – nhóm theo đặc điểm.
+
+### T1 t1-multi-museum-visitors
+topic: culture
+qtype: mixed
+title: Visitors to a national museum
+title_vi: Khách tham quan một bảo tàng quốc gia
+q: The line graph below shows the number of visitors to a national museum between 2015 and 2025, and the bar chart shows the visitors in 2025 by age group. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+vi: Biểu đồ đường dưới đây cho thấy số khách tham quan một bảo tàng quốc gia từ năm 2015 đến 2025, và biểu đồ cột cho thấy khách tham quan năm 2025 theo nhóm tuổi. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, và so sánh khi thích hợp.
+chart:
+{"type":"multi","charts":[
+ {"type":"line","title":"Visitors to the museum (thousands)","unit":" thousand","yLabel":"visitors (thousands)",
+  "x":[2015,2017,2019,2021,2023,2025],
+  "series":[{"name":"Visitors","values":[180,210,240,90,260,320]}]},
+ {"type":"bar","title":"Visitors by age group, 2025 (thousands)","unit":" thousand","yLabel":"visitors (thousands)",
+  "categories":["Children","Young adults","Middle-aged adults","Older adults"],
+  "series":[{"name":"Visitors","values":[70,120,80,50]}]}]}
+ask: Đường (thay đổi theo thời gian) + cột (cơ cấu năm cuối). Overview một ý cho mỗi biểu đồ. Đường: tăng, giảm mạnh năm 2021, phục hồi và vượt đỉnh cũ. Cột: người trẻ đông nhất, người cao tuổi ít nhất.
+feat: 180 → 240 nghìn (2019), giảm còn 90 (2021), rồi 260 (2023) và 320 (2025).
+feat: Năm 2021 chưa bằng một nửa năm 2019.
+feat: Người trẻ: 120 nghìn – đông nhất; người cao tuổi: 50 nghìn.
+compare: Người trẻ chiếm khoảng ba phần tám tổng số.
+compare: 2025 cao hơn 2019 là 80 nghìn.
+overview: Overview: lượng khách tăng tổng thể dù giảm mạnh tạm thời năm 2021; năm 2025 người trẻ là nhóm đông nhất, người cao tuổi ít nhất.
+omit: Không giải thích vì sao năm 2021 giảm.
+plan: Mở bài + Overview | Paraphrase; một ý cho mỗi biểu đồ.
+plan: Thân bài 1 | Biểu đồ đường.
+plan: Thân bài 2 | Biểu đồ cột.
+derived: 80 = chênh lệch 2025 so với 2019 (320 − 240)
+derived: 320 = tổng khách năm 2025 theo nhóm tuổi (70 + 120 + 80 + 50)
+ans:
+The line graph shows how the number of visitors to a national museum changed between 2015 and 2025, and the bar chart breaks down the visitors in 2025 by age group. || Biểu đồ đường cho thấy số khách tham quan một bảo tàng quốc gia thay đổi như thế nào từ năm 2015 đến 2025, và biểu đồ cột phân chia khách tham quan năm 2025 theo nhóm tuổi. || Mở bài paraphrase hai biểu đồ.
+{overview}Overall, visitor numbers grew over the period despite a [[temporary]] collapse in 2021, and in 2025 young adults made up the largest group of visitors, while older adults formed the smallest. || Nhìn chung, lượng khách tăng trong giai đoạn này dù sụt giảm mạnh tạm thời vào năm 2021, và năm 2025 người trẻ là nhóm khách đông nhất, còn người cao tuổi là nhóm ít nhất. || Overview – một ý cho mỗi biểu đồ.
+
+{topic}In 2015, the museum attracted 180 thousand visitors, and this figure rose [[gradually]] to 240 thousand in 2019. || Năm 2015, bảo tàng thu hút 180 nghìn lượt khách, và con số này tăng dần lên 240 nghìn vào năm 2019. || Giai đoạn tăng.
+However, attendance then [[slumped]] to just 90 thousand in 2021, which was less than half the previous level. || Tuy nhiên, lượng khách sau đó sụt mạnh xuống chỉ 90 nghìn vào năm 2021, chưa bằng một nửa mức trước đó. || Sụt giảm.
+The museum [[recovered]] strongly afterwards, welcoming 260 thousand visitors in 2023 and 320 thousand in 2025, which was 80 thousand more than its previous peak. || Bảo tàng phục hồi mạnh sau đó, đón 260 nghìn lượt khách năm 2023 và 320 nghìn năm 2025, nhiều hơn đỉnh trước đó 80 nghìn. || Phục hồi – số đã khai báo.
+
+{topic}[[Turning to]] the age profile of visitors in 2025, young adults were by far the largest group, at 120 thousand. || Chuyển sang cơ cấu độ tuổi khách năm 2025, người trẻ là nhóm đông nhất, vượt xa các nhóm khác, với 120 nghìn. || Nhóm lớn nhất.
+Middle-aged adults came second with 80 thousand, followed by children at 70 thousand. || Người trung niên đứng thứ hai với 80 nghìn, tiếp theo là trẻ em với 70 nghìn. || Hai nhóm tiếp theo.
+Older adults were the least [[represented]] group, with 50 thousand visitors. || Người cao tuổi là nhóm có ít đại diện nhất, với 50 nghìn lượt khách. || Nhóm nhỏ nhất.
+Together, these four groups accounted for the total of 320 thousand visitors that year. || Cộng lại, bốn nhóm này tạo nên tổng số 320 nghìn lượt khách năm đó. || Liên kết hai biểu đồ bằng dữ liệu.
+parans: Mở bài + overview: paraphrase hai biểu đồ; overview một ý cho xu hướng (tăng dù sụt giảm tạm thời) và một ý cho cơ cấu tuổi.
+parans: Thân bài 1: biểu đồ đường – tăng dần, sụt mạnh năm 2021, phục hồi vượt đỉnh cũ.
+parans: Thân bài 2: biểu đồ cột – các nhóm tuổi từ lớn đến nhỏ, rồi liên kết với tổng số của năm 2025 trên biểu đồ đường.
+why: Bài viết liên kết hai biểu đồ bằng dữ liệu thực (tổng bốn nhóm tuổi = 320 nghìn = điểm cuối của đường) thay vì suy đoán. Từ vựng xu hướng mạnh (slumped, recovered strongly, previous peak); không giải thích nguyên nhân của năm 2021.
+gram: despite a temporary collapse in + năm | Dù có sự sụt giảm tạm thời. | Profits rose despite a temporary fall in 2020.
+gram: which was less than half the previous level | Chưa bằng một nửa mức trước. | Sales fell to 40, which was less than half the previous level.
+gram: welcoming + số + visitors | Mệnh đề phân từ diễn tả kết quả. | The festival grew, welcoming 10,000 guests.
+alt: attracted => drew / received
+alt: slumped => fell sharply
+alt: age profile => breakdown by age
+mis: Mô tả "museum visitors decreased because of COVID" – không có trong biểu đồ.
+mis: Overview chỉ nói về biểu đồ đường.
+mis: Viết "the young adults visitors" – đúng là "young adult visitors" hoặc "visitors who were young adults".
+prac: Tự viết (20 phút): biểu đồ đường về lượt khách đến một vườn quốc gia và biểu đồ cột về phương tiện đến đó năm 2025 – liên kết hai biểu đồ bằng dữ liệu.
+
+### T1 t1-process-bottles-to-clothing
+topic: environment
+qtype: process
+title: How plastic bottles are recycled into clothing
+title_vi: Quy trình tái chế chai nhựa thành quần áo
+q: The diagram below shows how used plastic bottles are recycled to make clothing. Summarise the information by selecting and reporting the main features.
+vi: Sơ đồ dưới đây cho thấy cách chai nhựa đã qua sử dụng được tái chế để làm quần áo. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.
+chart:
+{"type":"process","title":"Recycling plastic bottles into clothing (linear)",
+ "stages":[
+  {"label":"Collection","detail":"used plastic bottles are collected from recycling bins"},
+  {"label":"Sorting","detail":"bottles are sorted by colour; caps and labels are removed"},
+  {"label":"Washing","detail":"bottles are washed in hot water to remove dirt"},
+  {"label":"Shredding","detail":"bottles are cut into small flakes"},
+  {"label":"Melting and extruding","detail":"flakes are melted at about 260°C and pushed through tiny holes to form threads"},
+  {"label":"Spinning","detail":"threads are stretched and spun into polyester yarn"},
+  {"label":"Weaving and sewing","detail":"yarn is woven into fabric, which is cut and sewn into clothes"}]}
+ask: Quy trình công nghiệp tuyến tính bảy bước. Dùng bị động; có thể chia hai pha: xử lý chai (thu gom – phân loại – rửa – băm nhỏ) và sản xuất vải (nấu chảy – kéo sợi – dệt may). Nêu nhiệt độ 260°C.
+feat: Bảy bước, từ chai đã dùng đến quần áo.
+feat: Pha 1: thu gom, phân loại theo màu, bỏ nắp và nhãn, rửa, băm thành mảnh.
+feat: Pha 2: nấu chảy ở khoảng 260°C, đùn thành sợi, kéo thành sợi polyester, dệt và may.
+compare: Nguyên liệu đổi dạng: chai → mảnh → sợi → vải → quần áo.
+overview: Overview: bảy bước, hai pha – làm sạch và băm nhỏ chai; biến nhựa thành sợi, vải và quần áo.
+omit: Không thêm lợi ích môi trường hay số chai cho mỗi chiếc áo.
+plan: Mở bài + Overview | Paraphrase; bảy bước, hai pha.
+plan: Thân bài 1 | Pha 1: xử lý chai.
+plan: Thân bài 2 | Pha 2: sản xuất sợi và quần áo.
+ans:
+The diagram illustrates the process by which used plastic bottles are turned into clothing. || Sơ đồ minh họa quy trình biến chai nhựa đã qua sử dụng thành quần áo. || Mở bài paraphrase.
+{overview}Overall, the process involves seven stages and can be divided into two main phases: cleaning and breaking down the bottles, and then converting the plastic into fibres, fabric and finally clothes. || Nhìn chung, quy trình gồm bảy bước và có thể chia thành hai pha chính: làm sạch và băm nhỏ chai, sau đó chuyển nhựa thành sợi, vải và cuối cùng là quần áo. || Overview: số bước + hai pha.
+
+{topic}To begin with, used plastic bottles are collected from [[recycling bins]] and taken to a processing plant. || Đầu tiên, chai nhựa đã qua sử dụng được thu gom từ các thùng rác tái chế và đưa đến nhà máy xử lý. || Bước 1.
+There, they are sorted by colour, and their caps and labels are removed. || Tại đó, chai được phân loại theo màu, và nắp cùng nhãn được tháo bỏ. || Bước 2.
+The bottles are then washed in hot water to get rid of any dirt, after which they are [[shredded]] into small [[flakes]]. || Sau đó chai được rửa bằng nước nóng để loại bỏ bụi bẩn, rồi được băm thành những mảnh nhỏ. || Bước 3–4 – kết thúc pha 1.
+
+{topic}In the second phase, the flakes are melted at a temperature of about 260°C and pushed through tiny holes to form long threads. || Ở pha thứ hai, các mảnh nhựa được nấu chảy ở nhiệt độ khoảng 260°C và đẩy qua những lỗ nhỏ li ti để tạo thành sợi dài. || Bước 5 – có số liệu.
+These threads are stretched and spun into [[polyester]] [[yarn]]. || Những sợi này được kéo giãn và se thành sợi polyester. || Bước 6.
+Finally, the yarn is [[woven]] into fabric, which is cut and sewn to produce new clothes. || Cuối cùng, sợi được dệt thành vải, vải được cắt và may để tạo ra quần áo mới. || Bước 7 – kết thúc.
+Throughout the process, the material changes form several times, from bottles to flakes, threads, yarn, fabric and finally clothing. || Trong suốt quy trình, vật liệu thay đổi hình dạng nhiều lần, từ chai sang mảnh nhựa, sợi, sợi dệt, vải và cuối cùng là quần áo. || Câu tổng kết sự thay đổi vật liệu.
+parans: Mở bài + overview: paraphrase; overview nêu bảy bước và hai pha.
+parans: Thân bài 1: pha xử lý chai – thu gom, phân loại (màu, nắp, nhãn), rửa, băm nhỏ.
+parans: Thân bài 2: pha sản xuất – nấu chảy ở 260°C và đùn thành sợi, kéo sợi polyester, dệt vải và may.
+why: Bài viết theo dõi sự thay đổi hình dạng của vật liệu (chai → mảnh → sợi → vải → quần áo), dùng bị động nhất quán, từ nối trình tự đa dạng (To begin with, There, then, after which, Finally) và giữ đúng số liệu nhiệt độ duy nhất trên sơ đồ.
+gram: the process by which + mệnh đề | Quy trình mà qua đó. | This is the process by which glass is recycled.
+gram: after which + S + be + V3 | Sau đó thì. | The cans are washed, after which they are crushed.
+gram: which is cut and sewn to + V | Mệnh đề quan hệ bị động + mục đích. | The wood is cut, which is then polished to make tables.
+alt: turned into => converted into / made into
+alt: get rid of => remove
+alt: produce => make / manufacture
+mis: Viết "the bottles are shred" – quá khứ phân từ là "shredded".
+mis: Thêm thông tin "this helps protect the environment" – không có trong sơ đồ.
+mis: Viết "sewed" thay vì "sewn" cho bị động (cả hai có thể đúng nhưng "sewn" phổ biến hơn).
+prac: Tự viết (20 phút): sơ đồ tái chế lon nhôm thành lon mới – theo dõi sự thay đổi hình dạng vật liệu.

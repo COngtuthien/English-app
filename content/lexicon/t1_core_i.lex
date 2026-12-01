@@ -215,3 +215,106 @@ vi: bãi đỗ xe nhiều tầng
 en: a building with several floors for parking cars
 ex: A multi-storey car park was built near the market. || Một bãi đỗ xe nhiều tầng được xây gần chợ.
 use: Anh–Mỹ: parking garage.
+
+@ considerably
+type: word
+vi: đáng kể
+en: by a large amount
+ex: Prices rose considerably last year. || Giá tăng đáng kể vào năm ngoái.
+syn: significantly; substantially
+
+@ household waste
+type: collocation
+vi: rác/lãng phí từ hộ gia đình
+en: waste produced by people in their homes
+ex: Household waste is the main source of food waste. || Rác thải hộ gia đình là nguồn lãng phí thực phẩm chính.
+
+@ roughly
+type: word
+vi: khoảng, xấp xỉ
+en: approximately; not exactly
+ex: The figure roughly doubled. || Con số tăng xấp xỉ gấp đôi.
+syn: about; approximately
+
+@ took off
+type: phrasal
+vi: tăng vọt, cất cánh (nghĩa bóng)
+en: (of sales or an idea) suddenly started to be very successful or grow quickly
+ex: Online shopping took off after 2020. || Mua sắm trực tuyến tăng vọt sau năm 2020.
+forms: take off; taking off
+
+@ fold increase
+type: collocation
+vi: mức tăng gấp (bao nhiêu) lần
+en: used after a number to show how many times larger something has become
+ex: There was a twenty-five-fold increase in sales. || Doanh số tăng gấp hai mươi lăm lần.
+forms: twenty-five-fold; tenfold; threefold
+
+@ contributed
+type: word
+vi: đóng góp
+en: gave or provided part of a total
+ex: Tourism contributed 10% of income. || Du lịch đóng góp 10% thu nhập.
+forms: contribute; contributes
+
+@ upland
+type: word
+vi: (thuộc) vùng cao
+en: relating to high areas of land
+ex: Coffee is grown in upland areas. || Cà phê được trồng ở các vùng cao.
+syn: highland
+
+@ temporary
+type: word
+vi: tạm thời
+en: lasting only for a short time
+ex: There was a temporary fall in sales. || Có một sự sụt giảm doanh số tạm thời.
+syn: short-term
+
+@ slumped
+type: word
+vi: sụt mạnh
+en: fell suddenly and by a large amount
+ex: Visitor numbers slumped in 2021. || Lượng khách sụt mạnh năm 2021.
+forms: slump; slumping
+
+@ flakes
+type: word
+vi: mảnh nhỏ, vảy
+en: small, thin pieces broken off something
+ex: The bottles are shredded into flakes. || Chai được băm thành những mảnh nhỏ.
+forms: flake
+
+@ polyester
+type: word
+vi: sợi polyester
+en: an artificial material often used to make clothes
+ex: The jacket is made of recycled polyester. || Chiếc áo khoác làm từ polyester tái chế.
+
+@ yarn
+type: word
+vi: sợi (để dệt, đan)
+en: thread used for making cloth or knitting
+ex: The fibres are spun into yarn. || Các sợi nhỏ được se thành sợi dệt.
+
+@ woven
+type: word
+vi: được dệt
+en: (of thread) made into cloth by crossing threads over and under each other
+ex: The yarn is woven into fabric. || Sợi được dệt thành vải.
+forms: weave; weaving
+
+@ outsold
+type: word
+vi: bán chạy hơn
+en: was sold in larger numbers than something else
+ex: Electric cars outsold petrol cars for the first time. || Xe điện lần đầu bán chạy hơn xe xăng.
+forms: outsell; outsells
+
+@ the majority of
+type: structure
+vi: phần lớn
+en: more than half of a group or amount
+ex: The majority of students live at home. || Phần lớn sinh viên sống ở nhà.
+pat: the majority of + plural noun
+mis: Không nói "the most of".
