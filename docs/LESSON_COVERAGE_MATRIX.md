@@ -1,15 +1,15 @@
 # Lesson coverage matrix
 
-_Generated 2026-12-01T15:43:23 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
+_Generated 2026-12-01T15:47:02 from complete (shipped) lessons. Topic counts show breadth only – they do not prove that a topic is taught well._
 
 Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writing** = one skill only · **thin** = fewer than 3 lessons · **none** = no lessons.
 
 | Topic | Area | P1 | P2 | P3 | T1 | T2 | Total | Status |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | Work | both | 7 | 2 | 3 | 0 | 0 | 12 | speaking |
-| Studies | both | 8 | 2 | 0 | 1 | 0 | 11 | broad |
+| Studies | both | 8 | 3 | 0 | 1 | 0 | 12 | broad |
 | Hometown | speaking | 7 | 0 | 0 | 0 | 0 | 7 | speaking |
-| Accommodation | speaking | 8 | 0 | 0 | 0 | 0 | 8 | speaking |
+| Accommodation | speaking | 8 | 1 | 0 | 0 | 0 | 9 | speaking |
 | Family | both | 6 | 2 | 3 | 0 | 2 | 13 | broad |
 | Friends | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
 | Daily routine | speaking | 9 | 0 | 0 | 0 | 0 | 9 | speaking |
@@ -24,7 +24,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Mobile phones | speaking | 7 | 1 | 1 | 1 | 0 | 10 | broad |
 | Social media | both | 7 | 0 | 2 | 0 | 0 | 9 | speaking |
 | Weather | speaking | 7 | 0 | 1 | 0 | 0 | 8 | speaking |
-| Sports | both | 7 | 1 | 3 | 0 | 3 | 14 | broad |
+| Sports | both | 7 | 2 | 3 | 0 | 3 | 15 | broad |
 | Exercise | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
 | Transport | both | 7 | 1 | 3 | 5 | 2 | 18 | broad |
 | Public places | speaking | 6 | 1 | 0 | 1 | 0 | 8 | broad |
@@ -35,7 +35,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Animals | speaking | 7 | 0 | 1 | 0 | 0 | 8 | speaking |
 | Plants | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
 | Art | both | 7 | 1 | 3 | 0 | 0 | 11 | speaking |
-| Languages | speaking | 7 | 0 | 1 | 0 | 0 | 8 | speaking |
+| Languages | speaking | 7 | 1 | 1 | 0 | 0 | 9 | speaking |
 | Childhood | speaking | 6 | 1 | 0 | 0 | 0 | 7 | speaking |
 | Memories | speaking | 6 | 0 | 0 | 0 | 0 | 6 | speaking |
 | Happiness | speaking | 2 | 0 | 4 | 0 | 0 | 6 | speaking |
@@ -45,7 +45,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Gifts | speaking | 3 | 2 | 0 | 0 | 0 | 5 | speaking |
 | Personal preferences | speaking | 3 | 0 | 0 | 0 | 0 | 3 | speaking |
 | Environment | both | 3 | 1 | 6 | 3 | 2 | 15 | broad |
-| Community | both | 2 | 0 | 4 | 0 | 0 | 6 | speaking |
+| Community | both | 2 | 1 | 4 | 0 | 0 | 7 | speaking |
 | People & personalities | speaking | 0 | 11 | 0 | 0 | 0 | 11 | speaking |
 | Places & buildings | speaking | 0 | 5 | 0 | 0 | 0 | 5 | speaking |
 | Objects & possessions | speaking | 4 | 3 | 0 | 0 | 0 | 7 | speaking |
@@ -75,7 +75,7 @@ Status: **broad** = Speaking and Writing, ≥ 6 lessons · **speaking** / **writ
 | Migration | writing | 0 | 1 | 2 | 0 | 0 | 3 | speaking |
 | Public policy | writing | 0 | 1 | 0 | 0 | 2 | 3 | mixed |
 | Agriculture & food production | writing | 0 | 1 | 1 | 1 | 0 | 3 | mixed |
-| Water & resources | writing | 0 | 0 | 1 | 3 | 0 | 4 | mixed |
+| Water & resources | writing | 0 | 1 | 1 | 3 | 0 | 5 | mixed |
 | Generations & social change | both | 0 | 0 | 4 | 0 | 0 | 4 | speaking |
 
 ## Task 1 visual types
