@@ -263,7 +263,7 @@ def parse_answer(blocks, where, errors):
 def load_lessons(errors):
     lessons = []
     hdr = re.compile(r"^###\s+(P1|P2|P3|T1|T2)\s+([a-z0-9][a-z0-9_-]*)\s*$")
-    for sub in ("speaking", "writing", "forecast"):
+    for sub in ("forecast", "speaking", "writing"):  # forecast first: a new core lesson can never displace a sourced one
         for path in sorted((CONTENT / sub).glob("*.lsn")):
             try:
                 recs = parse_kv_file(path, hdr)
