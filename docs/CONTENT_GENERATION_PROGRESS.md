@@ -1,14 +1,14 @@
 # Content generation progress
 
-_Generated 2026-12-01T09:00:45. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
+_Generated 2026-12-01T09:58:57. Each `.lsn` file is one authored batch; this table is rebuilt from the files on every run, so it is always in sync with what is actually in the repository._
 
 | Kind | Complete | Target | Remaining |
 |---|---:|---:|---:|
-| Speaking Part 1 | 204 | 250 | 46 |
-| Speaking Part 2 | 27 | 100 | 73 |
-| Speaking Part 3 | 29 | 150 | 121 |
-| Writing Task 1 | 16 | 60 | 44 |
-| Writing Task 2 | 13 | 120 | 107 |
+| Speaking Part 1 | 220 | 250 | 30 |
+| Speaking Part 2 | 39 | 100 | 61 |
+| Speaking Part 3 | 101 | 150 | 49 |
+| Writing Task 1 | 26 | 60 | 34 |
+| Writing Task 2 | 37 | 120 | 83 |
 
 ## Batches (files)
 
@@ -30,18 +30,32 @@ _Generated 2026-12-01T09:00:45. Each `.lsn` file is one authored batch; this tab
 | content/speaking/p1_b06_transport_places_holidays_travel.lsn | 24 | 0 | 0 | 0 | 0 | 24 |
 | content/speaking/p1_b07_clothes_photo_animals_plants.lsn | 24 | 0 | 0 | 0 | 0 | 24 |
 | content/speaking/p1_b08_art_languages_childhood_memories.lsn | 24 | 0 | 0 | 0 | 0 | 24 |
+| content/speaking/p1_b09_happiness_time_neighbours_festivals.lsn | 16 | 0 | 0 | 0 | 0 | 16 |
 | content/speaking/p1_work_studies.lsn | 2 | 0 | 0 | 0 | 0 | 2 |
+| content/speaking/p2_b06_core.lsn | 0 | 6 | 0 | 0 | 0 | 6 |
+| content/speaking/p2_b07_core.lsn | 0 | 6 | 0 | 0 | 0 | 6 |
 | content/speaking/p2_people.lsn | 0 | 1 | 0 | 0 | 0 | 1 |
 | content/speaking/p3_b01.lsn | 0 | 0 | 10 | 0 | 0 | 10 |
 | content/speaking/p3_b02.lsn | 0 | 0 | 8 | 0 | 0 | 8 |
 | content/speaking/p3_b03.lsn | 0 | 0 | 10 | 0 | 0 | 10 |
+| content/speaking/p3_b04_ai_economy_government_health.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
+| content/speaking/p3_b05_climate_global_jobs_cities.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
+| content/speaking/p3_b06_crime_equality_culture_ads.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
+| content/speaking/p3_b07_science_media_consumer_generations.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
+| content/speaking/p3_b08_edu_tech_transport_spending.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
+| content/speaking/p3_b09_energy_housing_tourism_sport_migration.lsn | 0 | 0 | 12 | 0 | 0 | 12 |
 | content/speaking/p3_education.lsn | 0 | 0 | 1 | 0 | 0 | 1 |
 | content/writing/t1_b01.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
 | content/writing/t1_b02.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
 | content/writing/t1_b03.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
+| content/writing/t1_b04.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
+| content/writing/t1_b05.lsn | 0 | 0 | 0 | 5 | 0 | 5 |
 | content/writing/t1_line.lsn | 0 | 0 | 0 | 1 | 0 | 1 |
 | content/writing/t2_b02.lsn | 0 | 0 | 0 | 0 | 3 | 3 |
 | content/writing/t2_b03.lsn | 0 | 0 | 0 | 0 | 3 | 3 |
+| content/writing/t2_b04.lsn | 0 | 0 | 0 | 0 | 8 | 8 |
+| content/writing/t2_b05.lsn | 0 | 0 | 0 | 0 | 8 | 8 |
+| content/writing/t2_b06.lsn | 0 | 0 | 0 | 0 | 8 | 8 |
 | content/writing/t2_education.lsn | 0 | 0 | 0 | 0 | 1 | 1 |
 
 ## How to resume
