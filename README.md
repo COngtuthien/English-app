@@ -8,11 +8,14 @@
 
 [![Build Android APK](https://github.com/COngtuthien/English-app/actions/workflows/android-apk.yml/badge.svg)](https://github.com/COngtuthien/English-app/actions/workflows/android-apk.yml)
 [![Build iOS](https://github.com/COngtuthien/English-app/actions/workflows/ios.yml/badge.svg)](https://github.com/COngtuthien/English-app/actions/workflows/ios.yml)
-![Latest stable](https://img.shields.io/badge/latest%20stable-1.0.5-4338CA)
-![Next](https://img.shields.io/badge/1.1.0-release%20candidate-F59E0B)
+[![Latest release](https://img.shields.io/github/v/release/COngtuthien/English-app?label=latest%20release&color=4338CA)](https://github.com/COngtuthien/English-app/releases/latest)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-3.41-02569B?logo=flutter&logoColor=white)
 ![Offline](https://img.shields.io/badge/internet-not%20required-16A34A)
+
+### [⬇️ Download Latest Android APK – v1.1.0](https://github.com/COngtuthien/English-app/releases/download/v1.1.0/IELTS_Vocabulary_Master_v1.1.0.apk)
+
+<sub>86.4 MB · Android 7.0+ · SHA-256 `5cf4fecb…3100` ([SHA256.txt](https://github.com/COngtuthien/English-app/releases/download/v1.1.0/SHA256.txt)) · [release notes](https://github.com/COngtuthien/English-app/releases/tag/v1.1.0)</sub>
 
 [Download](#%EF%B8%8F-download) ·
 [Screenshots](#-screenshots) ·
@@ -37,15 +40,18 @@ no ads, no analytics and – on Android – no internet permission at all.
 
 | Version | Status | Download |
 |---|---|---|
-| **1.0.5** | Latest **stable** release (vocabulary, flashcards, quizzes, dictionary) | [**IELTS_Vocabulary_Master_v1.0.5.apk**](https://github.com/COngtuthien/English-app/releases/download/v1.0.5/IELTS_Vocabulary_Master_v1.0.5.apk) · [SHA-256](https://github.com/COngtuthien/English-app/releases/download/v1.0.5/IELTS_Vocabulary_Master_v1.0.5.apk.sha256) · [release notes](https://github.com/COngtuthien/English-app/releases/tag/v1.0.5) |
-| **1.1.0** | **Release candidate (RC4), not published yet** – adds the Speaking & Writing lessons below; waiting for real-device testing and the owner's approval | Not available for download yet. It will appear on the [Releases page](https://github.com/COngtuthien/English-app/releases) once approved. |
+| **1.1.0** | **Latest stable** (2026-12-02) – vocabulary + IELTS Speaking & Academic Writing (688 lessons) | [**IELTS_Vocabulary_Master_v1.1.0.apk**](https://github.com/COngtuthien/English-app/releases/download/v1.1.0/IELTS_Vocabulary_Master_v1.1.0.apk) (86,392,873 bytes) · [SHA256.txt](https://github.com/COngtuthien/English-app/releases/download/v1.1.0/SHA256.txt) · [release notes](https://github.com/COngtuthien/English-app/releases/tag/v1.1.0) |
+| 1.0.5 | Previous release (vocabulary, flashcards, quizzes, dictionary) | [IELTS_Vocabulary_Master_v1.0.5.apk](https://github.com/COngtuthien/English-app/releases/download/v1.0.5/IELTS_Vocabulary_Master_v1.0.5.apk) · [SHA-256](https://github.com/COngtuthien/English-app/releases/download/v1.0.5/IELTS_Vocabulary_Master_v1.0.5.apk.sha256) · [release notes](https://github.com/COngtuthien/English-app/releases/tag/v1.0.5) |
+
+SHA-256 of the v1.1.0 APK: `5cf4fecbf4823b1c810fb757e7c97b842d623feea6f1828c0026a18a73343100`.
+Older versions (1.0.0–1.0.4) remain available on the [Releases page](https://github.com/COngtuthien/English-app/releases).
 
 All builds are signed with the same key, so a newer version installs **over** an older one and keeps your progress.
 
 ## 📱 Screenshots
 
-> Real screenshots from the Android emulator (Android 16). Speaking & Writing screens are from the 1.1.0 release
-> candidate; the rest of the UI is unchanged since 1.0.5.
+> Real screenshots from the Android emulator (Android 16). Speaking & Writing screens show version 1.1.0; the rest of
+> the UI is unchanged since 1.0.5.
 
 **Speaking**
 
@@ -140,7 +146,7 @@ All builds are signed with the same key, so a newer version installs **over** an
 
 ## 📊 Learning content
 
-Counts from the generated content packs of the 1.1.0 release candidate (`assets/content/manifest.json`) and the
+Counts from the content packs bundled in v1.1.0 (`assets/content/manifest.json`) and the
 vocabulary database (`assets/db/vocab.db`):
 
 | Module | Lessons |
@@ -192,7 +198,8 @@ flowchart LR
 **Requirements:** Android **7.0 (API 24) or later**. The APK is about 82 MB; on first launch the app also copies its
 33 MB vocabulary database and builds a ~6 MB lesson database, so keep roughly 200 MB free.
 
-1. Download the APK from the table above and check its SHA-256 (optional but recommended).
+1. Download [`IELTS_Vocabulary_Master_v1.1.0.apk`](https://github.com/COngtuthien/English-app/releases/download/v1.1.0/IELTS_Vocabulary_Master_v1.1.0.apk) and
+   check its SHA-256 against [`SHA256.txt`](https://github.com/COngtuthien/English-app/releases/download/v1.1.0/SHA256.txt) (optional but recommended).
 2. Open the file on your phone and allow "install unknown apps" for your browser or file manager if asked.
 3. Tap **Install**.
 
@@ -236,8 +243,8 @@ open it again – the import is redone and no progress is lost.
 định: [`release/INSTALL_GUIDE_VI.md`](release/INSTALL_GUIDE_VI.md).
 
 **Lưu ý:** bài mẫu do AI hỗ trợ biên soạn để luyện tập, đã qua kiểm tra tự động nhưng **chưa được giáo viên IELTS
-duyệt và không phải điểm chấm chính thức**. Phiên bản 1.1.0 hiện là **bản thử nghiệm (release candidate)**, chưa
-phát hành chính thức. **iOS:** bản 1.1.0 build được và qua test tự động trên máy ảo iPhone (CI), nhưng phần Speaking/Writing
+duyệt và không phải điểm chấm chính thức**. Phiên bản **1.1.0 đã phát hành chính thức** (bản ổn
+định mới nhất): [tải APK](https://github.com/COngtuthien/English-app/releases/download/v1.1.0/IELTS_Vocabulary_Master_v1.1.0.apk) · [ghi chú phát hành](https://github.com/COngtuthien/English-app/releases/tag/v1.1.0). **iOS:** bản 1.1.0 build được và qua test tự động trên máy ảo iPhone (CI), nhưng phần Speaking/Writing
 và ghi âm chưa được kiểm tra trên iOS; Android là nền tảng chính của bản này.
 
 ## 🛠️ Technology stack
@@ -328,12 +335,20 @@ Checked against the source code and the built APK (`aapt2 dump permissions`):
 
 | | |
 |---|---|
-| Latest published stable | **v1.0.5** ([GitHub Release](https://github.com/COngtuthien/English-app/releases/tag/v1.0.5)) |
-| In progress | **1.1.0 RC4** (versionCode 10) on branch `feature/advanced-speaking-writing` – not merged, not tagged, not published |
-| Tested | Android 16 emulator (upgrades from 1.0.5 / 1.1.0+7 / RC2 / RC3, interrupted import, offline); iOS: CI build + simulator integration test only |
-| Pending | Testing on a physical phone (incl. listening to recordings), Speaking & Writing on iOS, human review of a content sample, approval for the v1.1.0 release |
+| Latest stable | **v1.1.0** (versionCode 10), released 2026-12-02 – [GitHub Release](https://github.com/COngtuthien/English-app/releases/tag/v1.1.0); tag `v1.1.0` → commit `a05243d` |
+| Android testing | Android 16 emulator: fresh install, upgrades from 1.0.5 / 1.1.0 test builds, interrupted first start, offline, dark mode, large fonts, small screen; the published APK was re-downloaded and verified (SHA-256) and installed over v1.0.5 with progress kept |
+| iOS | CI build + iPhone-simulator integration test only – not part of the Android release |
+| Still open | Testing on physical phones (incl. listening to recordings), Speaking & Writing on iOS, human review of a content sample |
 
-See [`docs/RELEASE_READINESS.md`](docs/RELEASE_READINESS.md) and [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
+### Release history
+
+| Version | Date | Highlights |
+|---|---|---|
+| [v1.1.0](https://github.com/COngtuthien/English-app/releases/tag/v1.1.0) | 2026-12-02 | IELTS Speaking (500 lessons) & Academic Writing (188 lessons), recording, writing editor, offline forecast topics |
+| [v1.0.5](https://github.com/COngtuthien/English-app/releases/tag/v1.0.5) | 2026-11-19 | iOS support; last vocabulary-only release |
+| [v1.0.0 – v1.0.4](https://github.com/COngtuthien/English-app/releases) | 2026-11-19 | Vocabulary app, flashcards (FSRS), quizzes, dictionary, fixes |
+
+Details: [`CHANGELOG.md`](CHANGELOG.md) · [`docs/RELEASE_READINESS.md`](docs/RELEASE_READINESS.md) · [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
 ## ✅ Testing
 
@@ -343,13 +358,14 @@ flutter test                                              # unit + database + wi
 flutter test integration_test/app_test.dart -d <device>   # end-to-end on a device or emulator
 ```
 
-Latest run (1.1.0 RC4 source): `flutter analyze` – no issues; `flutter test` – **127 passed, 1 skipped** (an FTS4
+Latest run (v1.1.0 release commit `a05243d`): `flutter analyze` – no issues; `flutter test` – **127 passed, 1 skipped** (an FTS4
 check that needs the platform SQLite); integration test – **passed** on the Android emulator in airplane mode.
 Tests cover the FSRS scheduler, flashcard sessions, repositories against the real bundled databases, lesson-pack
 import and validation, upgrade migrations, recovery from a corrupted lesson database, history of removed lessons,
 widget flows and layouts at large font sizes. Device results are in `release/1.1.0/candidate-4/TEST_REPORT.md`.
 CI on pull request #1: Android build (analyze, tests, release APK, no-INTERNET check) passed; iOS unsigned build and
-iPhone-simulator integration test passed. **No physical-device testing (Android or iPhone) has been done for 1.1.0 yet.**
+iPhone-simulator integration test passed; both workflows also passed on `main` at the release commit.
+**No physical-device testing (Android or iPhone) has been done for 1.1.0 yet.**
 
 ## 🗺️ Roadmap
 

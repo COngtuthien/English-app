@@ -4,7 +4,13 @@ All Android APKs are signed with the same release key
 (certificate SHA-256 `e7f0e58a4854d365fecf97fff7d82bfaee4739a0b8d6a6ac466e440ebccdc2b2`),
 so every version installs as an update over the previous one and keeps learning progress.
 
-## [Unreleased] – 1.1.0 RC4 · versionCode 10 · branch `feature/advanced-speaking-writing` (not merged, not tagged)
+## [1.1.0] – 2026-12-02 · versionCode 10 · tag `v1.1.0`
+Official Android release of the Speaking & Writing expansion (merged in PR #1, tag `v1.1.0` → `a05243d`).
+APK `IELTS_Vocabulary_Master_v1.1.0.apk` – SHA-256 `5cf4fecbf4823b1c810fb757e7c97b842d623feea6f1828c0026a18a73343100`
+(byte-identical to the RC4 test build). The entries below and those of the 1.1.0 test builds (RC3, RC2, testing build)
+together describe everything new since 1.0.5.
+
+### 1.1.0 RC4 · versionCode 10
 ### Added
 - Task 2 **128** (+8): water scarcity, water pricing, public vs private water supply, household energy use, fossil
   fuel transition, social media and mental health / relationships / oversharing – 688 lessons in total.
@@ -141,6 +147,7 @@ APK `IELTS_Vocabulary_Master_flashcard_fix.apk` – SHA-256 `c6e7a8ffc8557453bef
 
 APK `IELTS_Vocabulary_Master.apk` – SHA-256 `89f49bc453659dd6e458e7e5e189c62194d631f26111ea5e53462a26af16e414`
 
+[1.1.0]: https://github.com/COngtuthien/English-app/releases/tag/v1.1.0
 [1.0.5]: https://github.com/COngtuthien/English-app/releases/tag/v1.0.5
 [1.0.4]: https://github.com/COngtuthien/English-app/releases/tag/v1.0.4
 [1.0.3]: https://github.com/COngtuthien/English-app/releases/tag/v1.0.3

@@ -12,7 +12,14 @@ _Last updated: 2026-12-01_
 | Release APK | **Built & verified**: release/IELTS_Vocabulary_Master.apk, 78,397,944 bytes, SHA-256 89f49bc4…e414, signed (v2) with local release key |
 | Device verification | Release APK installed & used offline (airplane mode) on Android 16 emulator; no physical phone available |
 
-## v1.1.0 RC4 – Advanced Speaking & Writing (branch `feature/advanced-speaking-writing`, NOT merged)
+## v1.1.0 – RELEASED 2026-12-02 (latest stable)
+* GitHub Release https://github.com/COngtuthien/English-app/releases/tag/v1.1.0 – asset `IELTS_Vocabulary_Master_v1.1.0.apk`
+  (86,392,873 bytes, SHA-256 `5cf4fecb…3100`, byte-identical to RC4) + `SHA256.txt`; re-downloaded and verified.
+* Tag `v1.1.0` (annotated) → `a05243d` (merge of PR #1 into main). Build verification:
+  release/1.1.0/official/BUILD_VERIFICATION.md.
+* Open: physical-phone testing, Speaking & Writing on iOS, human content review, LICENSE decision.
+
+## v1.1.0 RC4 – Advanced Speaking & Writing (merged via PR #1, released as v1.1.0)
 * APK `release/1.1.0/candidate-4/IELTS_Vocabulary_Master_1.1.0_RC4.apk` – versionCode 10, 86,392,873 bytes, SHA-256
   `5cf4fecb…3100`, same certificate as all earlier versions, no INTERNET permission. Source commit `96e8176`.
 * Tests (2026-12-01): `flutter analyze` clean; `flutter test` 127 passed / 1 pre-existing skip; integration test
